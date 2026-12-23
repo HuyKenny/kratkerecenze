@@ -10,13 +10,15 @@ import { ldRecenze } from '../lib/schema';
 const { r } = Astro.props as { r: Recenze };
 const m = head(r.path), k = hlavniKat(r), s = souhrn(r.id), c = r.cover && obr(r.cover.src);
 const cesta = k ? [...predci(k), k].map((x) => [x.name, x.path] as [string, string]) : [];
-const dalsi = k ? zebricek(k.id).filter((x) => x.id !== r.id && x.skore).slice(0, 6) : [];
+// Two best of the category + four neighbours in the ranking (circular), so every review gets links, not only the top six.
+const z = k ? zebricek(k.id) : [], i = z.findIndex((x) => x.id === r.id);
+const dalsi = [...new Set([...z.slice(0, 2), ...[1, -1, 2, -2, 3, -3, 4, -4].map((d) => z[(i + d + z.length * 4) % z.length])])].filter((x) => x && x.id !== r.id).slice(0, 6);
 const zmena = datum(r.modified) !== datum(r.date);
 ---
 <Base m={m} path={r.path} ld={ldRecenze(r, m)} typ="article" clanek={r}>
 	<article class="obal recenze" data-pagefind-body>
 		<Drobecky cesta={cesta} />
-		<header class="recenze__hlava"><Znak r={r} /><div><h1 data-pagefind-meta="title">{r.title}</h1>
+		<header class="recenze__hlava"><Znak r={r} /><div><h1 data-pagefind-meta="title">{m.h1 || r.title}</h1>
 			<p class="meta"><a href="/o-nas/">Redakce Krátkých recenzí</a><span>{zmena ? 'Aktualizováno ' : 'Vydáno '}<time datetime={zmena ? r.modified : r.date}>{datum(zmena ? r.modified : r.date)}</time></span>{s && <a href="#zkusenosti">★ {cislo(s.prumer)} od čtenářů ({pocet(s.pocet, 'hodnocení', 'hodnocení', 'hodnocení')})</a>}</p></div></header>
 		<div class="recenze__sloupce">
 			<div class="recenze__hlavni">
