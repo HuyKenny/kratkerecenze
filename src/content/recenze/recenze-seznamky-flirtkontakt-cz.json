@@ -1,9 +1,9 @@
 {
  "id": 3228,
  "path": "/recenze-seznamky-flirtkontakt-cz/",
- "title": "Flirtkontakt recenze: cena, registrace a smazání profilu",
+ "title": "Flirtkontakt recenze: cena, umělé profily a smazání účtu",
  "date": "2024-06-17T10:44:03Z",
- "modified": "2026-12-23T13:54:32Z",
+ "modified": "2026-12-23T14:09:32Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/flirtkontakt-cz-homepage-2026-10.webp",
   "alt": "Flirtkontakt.cz: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,25 +15,25 @@
   100
  ],
  "tags": [],
- "skore": 7,
- "shrnuti": "Česká erotická seznamka na nezávazný flirt. Ženy mají plné členství zdarma, muži bez placení odešlou jen pět zpráv. Profil se maže přes podporu do tří pracovních dnů.",
+ "skore": 4,
+ "shrnuti": "Erotická seznamka na nezávazný flirt, ženy ji mají zdarma. Muži platí od 99 Kč za zkušební týden, který přejde do předplatného. Podmínky navíc připouštějí účty uměle vytvořené provozovatelem, proto ji mužům nedoporučujeme.",
  "klady": [
-  "Registrace zdarma a pět zpráv na vyzkoušení",
   "Ženy mají plné členství zdarma",
-  "Fotky před zveřejněním schvaluje administrátor"
+  "Pět zpráv zdarma na vyzkoušení",
+  "Ceník je zveřejněný v obchodních podmínkách"
  ],
  "zapory": [
+  "Podmínky připouštějí účty uměle vytvořené provozovatelem",
+  "Zkušební týden za 99 Kč přejde sám do předplatného",
   "Muži bez placení odešlou jen pět zpráv",
-  "Cenu plného členství web před registrací neukazuje",
-  "Profil nesmažete sami, musíte psát podpoře",
-  "Platbu kartou je nutné před smazáním zvlášť vypovědět"
+  "Profil nesmažete sami, musíte psát podpoře"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 7,
-   "zduvodneni": "Pro ženy zdarma. Muži platili orientačně 249 Kč měsíčně, což je mezi podobnými seznamkami málo.",
-   "zdroj": "nápověda flirtkontakt.cz a dřívější ceník"
+   "hodnota": 5,
+   "zduvodneni": "Ženy neplatí. Muž dá za měsíc 349 Kč a neví, jestli mu píše skutečný člověk.",
+   "zdroj": "obchodní podmínky flirtkontakt.cz, 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
@@ -43,15 +43,15 @@
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 5,
-   "zduvodneni": "Cenu vidíte až po přihlášení a členství placené kartou musíte před smazáním profilu vypovědět.",
-   "zdroj": "nápověda flirtkontakt.cz, 23. 12. 2026"
+   "hodnota": 2,
+   "zduvodneni": "Uměle vytvořené účty a samočinný přechod zkušebního týdne na předplatné jsou jen v podmínkách.",
+   "zdroj": "obchodní podmínky flirtkontakt.cz, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 5,
-   "zduvodneni": "Blokování a nahlášení profilů, doklady se ale neověřují.",
-   "zdroj": "text recenze"
+   "hodnota": 3,
+   "zduvodneni": "Smazání profilu jen přes podporu a u protějšku nemáte jistotu, že je skutečný.",
+   "zdroj": "nápověda a podmínky flirtkontakt.cz, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
@@ -64,54 +64,58 @@
  "odkaz": "https://espolupracecz.go2cloud.org/aff_c?offer_id=762&aff_id=18313",
  "toc": [
   [
-   "registrace-a-prihlaseni",
-   "Registrace a přihlášení"
+   "umele-vytvorene-profily",
+   "Uměle vytvořené profily"
   ],
   [
-   "kolik-flirtkontakt-stoji",
-   "Kolik Flirtkontakt stojí"
+   "zkusebni-tyden-za-99-kc",
+   "Zkušební týden za 99 Kč"
+  ],
+  [
+   "registrace-a-prihlaseni",
+   "Registrace a přihlášení"
   ],
   [
    "jak-smazat-profil",
    "Jak smazat profil"
   ],
   [
-   "bezpecnost",
-   "Bezpečnost"
-  ],
-  [
    "verdikt",
    "Verdikt"
   ]
  ],
- "body": "<p>Flirtkontakt.cz je česká seznamka pro dospělé, kteří hledají flirt nebo nezávazné schůzky. Ženy mají plné členství zdarma. Muži se zdarma zaregistrují a pošlou pět zpráv, pak musí platit. Na vážný vztah si vyberte jinou <a href=\"/sluzby/seznamky/\">seznamku</a>.</p><p>Nápovědu a úvodní stránku jsme ověřili 23. 12. 2026. Účet jsme si nezaložili, počet skutečných uživatelů proto nehodnotíme. Služba je jen pro osoby od 18 let.</p><div class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co platí</th></tr></thead><tbody><tr><td>Zaměření</td><td>flirt a nezávazné vztahy, 18+</td></tr><tr><td>Ženy</td><td>plné členství zdarma</td></tr><tr><td>Muži zdarma</td><td>nejvýš 5 odeslaných zpráv, omezené vyhledávání</td></tr><tr><td>Plné členství pro muže</td><td>placené, cena se ukáže po přihlášení; orientačně 249 Kč měsíčně</td></tr><tr><td>Fotky</td><td>schvaluje administrátor, většinou do 24 hodin, nejvýš 2 MB</td></tr><tr><td>Smazání profilu</td><td>žádost podpoře, do 3 pracovních dnů</td></tr></tbody></table></div><h2 id=\"registrace-a-prihlaseni\">Registrace a přihlášení</h2><p>K registraci stačí přezdívka, e-mail a heslo. Účet potvrdíte odkazem v e-mailu, a když nedorazí, podívejte se do spamu. Zapomenuté heslo obnovíte odkazem pod přihlášením. Vlastní jméno, telefon ani pracoviště do profilu nepište.</p><h2 id=\"kolik-flirtkontakt-stoji\">Kolik Flirtkontakt stojí</h2><p>Ženy neplatí. Mužům bez členství chybí erotické fotky ostatních, plné vyhledávání a zprávy nad limit pěti kusů. Cenu web ukáže až po přihlášení. Při naší dřívější kontrole stál měsíc orientačně 249 Kč a čtvrt roku 597 Kč, aktuální částku si ověřte před zaplacením.</p><p>Začněte nejkratším obdobím. Pět zpráv zdarma využijte na lidi z okolí a sledujte, jestli odpovídají konkrétně. Podrobněji porovnává ceny <a href=\"https://sbalit.cz/seznamka/flirtkontakt/\">recenze Flirtkontaktu na Sbalit.cz</a>.</p><h2 id=\"jak-smazat-profil\">Jak smazat profil</h2><p>Tlačítko na smazání v nápovědě není. Napište technické podpoře a profil zmizí do tří pracovních dnů. Pokud platíte kartou, pošlete nejdřív výpověď členství, jinak by platby mohly pokračovat. Potvrzení si uložte.</p><h2 id=\"bezpecnost\">Bezpečnost</h2><p>Falešné profily se objevují na všech seznamkách tohoto typu. Nikomu neposílejte peníze, kódy z SMS ani fotky, podle kterých vás jde poznat. Kdo hned tlačí na přesun do jiné aplikace nebo chce zaplatit „ověření“, toho nahlaste. První schůzku si domluvte na veřejném místě.</p><h2 id=\"verdikt\">Verdikt</h2><p>Ženy tu nemají co ztratit, muži by měli nejdřív využít zprávy zdarma. Web vypadá starší a mobilní aplikaci nemá, k rychlému seznámení ale stačí.</p>",
+ "body": "<p>Flirtkontakt.cz je česká seznamka na flirt a nezávazné schůzky pro dospělé. Ženy ji mají zdarma, muži platí 349 Kč měsíčně. Než zaplatíte, vězte jednu věc: obchodní podmínky přiznávají, že některé účty „byly a mohou být uměle vytvořeny provozovatelem“. Muži proto nemají jistotu, s kým si píšou.</p><p>Podmínky, ceník a nápovědu jsme přečetli 23. 12. 2026. Kvůli tomuhle zjištění jsme snížili hodnocení ze 7 na 4. Účet jsme si nezaložili. Služba je jen pro osoby od 18 let.</p><div class=\"tabulka\"><table><thead><tr><th>Členství pro muže</th><th>Kartou nebo online</th><th>Převodem</th></tr></thead><tbody><tr><td>Zkušební týden</td><td>99 Kč</td><td>–</td></tr><tr><td>1 měsíc</td><td>349 Kč</td><td>499 Kč</td></tr><tr><td>3 měsíce</td><td>899 Kč</td><td>999 Kč</td></tr><tr><td>6 měsíců</td><td>1 499 Kč</td><td>1 899 Kč</td></tr><tr><td>12 měsíců</td><td>2 699 Kč</td><td>3 499 Kč</td></tr></tbody></table></div><p>Měsíc zaplacený přes SMS stojí 599 Kč. Ženy neplatí nic.</p><h2 id=\"umele-vytvorene-profily\">Uměle vytvořené profily</h2><p>Podle podmínek je provozovatel zakládá kvůli kvalitě služeb a kontrole pravidel. Takové účty nejsou v seznamce označené. Pokud vám hned po registraci píše několik krásných lidí a na konkrétní otázky neodpovídají, berte to jako varování. Navrhněte krátký videohovor nebo schůzku na veřejném místě. Kdo se opakovaně vymlouvá, za toho neutrácejte.</p><h2 id=\"zkusebni-tyden-za-99-kc\">Zkušební týden za 99 Kč</h2><p>Po týdnu se změní v běžné předplatné. Kdo pokračovat nechce, musí ho včas písemně vypovědět. Napište podpoře hned po zaplacení a potvrzení si uložte. Podrobněji to rozebírá <a href=\"https://sbalit.cz/seznamka/flirtkontakt/\">recenze Flirtkontaktu na Sbalit.cz</a>.</p><h2 id=\"registrace-a-prihlaseni\">Registrace a přihlášení</h2><p>Stačí přezdívka, e-mail a heslo, účet potvrdíte odkazem v e-mailu. Bez placení muži pošlou pět zpráv, nevidí erotické fotky a mají omezené vyhledávání. Fotky schvaluje administrátor, obvykle do 24 hodin, a smí mít nejvýš 2 MB.</p><h2 id=\"jak-smazat-profil\">Jak smazat profil</h2><p>Napište technické podpoře, profil zmizí do tří pracovních dnů. Pokud platíte kartou, pošlete nejdřív výpověď členství, jinak by platby mohly pokračovat.</p><h2 id=\"verdikt\">Verdikt</h2><p>Ženy můžou Flirtkontakt vyzkoušet bez rizika. Mužům doporučujeme začít jinde, zdarma si popíšete třeba na <a href=\"/recenze-rande/\">Rande.cz</a>. Další možnosti srovnává rubrika <a href=\"/sluzby/seznamky/\">seznamky</a>.</p>",
  "faq": [
   [
-   "Je Flirtkontakt zdarma?",
-   "Pro ženy ano, včetně plného členství. Muži mají zdarma registraci a pět odeslaných zpráv."
+   "Kolik Flirtkontakt stojí?",
+   "Muži platí kartou 349 Kč za měsíc, 899 Kč za tři měsíce a 2 699 Kč za rok. Převodem je to dražší. Ženy mají členství zdarma."
   ],
   [
-   "Jak se odhlásit a smazat profil?",
-   "Napište technické podpoře, profil smaže do tří pracovních dnů. Členství placené kartou předtím vypovězte."
+   "Jsou na Flirtkontaktu falešné profily?",
+   "Obchodní podmínky připouštějí účty uměle vytvořené provozovatelem. Kolik jich je, web neuvádí."
   ],
   [
-   "Proč se neukázala moje fotka?",
-   "Schvaluje ji administrátor, obvykle do 24 hodin. Soubor nesmí mít víc než 2 MB."
+   "Jak zrušit zkušební týden?",
+   "Písemně u podpory, co nejdřív po zaplacení. Jinak se změní v předplatné."
   ],
   [
-   "Hodí se Flirtkontakt na vážný vztah?",
-   "Ne, je zaměřený na flirt a nezávazné schůzky."
+   "Jak smazat profil?",
+   "Žádostí technické podpoře, vyřídí ji do tří pracovních dnů. Členství placené kartou předtím vypovězte."
   ]
  ],
  "zdroje": [
   [
-   "Často kladené otázky flirtkontakt.cz (23. 12. 2026)",
+   "Obchodní podmínky a ceník flirtkontakt.cz (23. 12. 2026)",
+   "https://flirtkontakt.cz/p/obchodni-podminky/"
+  ],
+  [
+   "Často kladené otázky (23. 12. 2026)",
    "https://flirtkontakt.cz/p/casto-kladene-otazky/"
   ]
  ],
  "porovnani": [
-  "recenze-seznamky-victoria-milan",
-  "recenze-seznamky-yellobar",
+  "recenze-rande",
+  "recenze-badoo",
   "recenze-stesti"
  ],
  "overeno": "2026-12-23"

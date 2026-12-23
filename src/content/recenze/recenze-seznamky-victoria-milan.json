@@ -1,9 +1,9 @@
 {
  "id": 3215,
  "path": "/recenze-seznamky-victoria-milan/",
- "title": "Victoria Milan recenze: cena, anonymita a rizika",
+ "title": "Victoria Milan recenze: cena, systémové profily a zrušení",
  "date": "2024-09-17T10:11:20Z",
- "modified": "2026-12-23T13:54:32Z",
+ "modified": "2026-12-23T14:09:32Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/victoria-milan-homepage-2026-10.webp",
   "alt": "Victoria Milan: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,24 +15,24 @@
   100
  ],
  "tags": [],
- "skore": 6,
- "shrnuti": "Victoria Milan je diskrétní seznamka pro zadané s promyšlenou anonymitou: rozmazané fotky, tlačítko paniky a neutrální platby. Muži ale za komunikaci platí od 499 Kč měsíčně při ročním členství a nejkratší varianta trvá tři měsíce. Předplatné se samo obnovuje.",
+ "skore": 4,
+ "shrnuti": "Seznamka pro zadané s propracovanou anonymitou. Podmínky ale mluví o systémových profilech, které členům píšou, a předplatné se samo obnovuje s výpovědní lhůtou. Zkušební členství na 48 hodin přejde na půl roku.",
  "klady": [
-  "Rozmazané a privátní fotografie, tlačítko paniky",
-  "Platba se na výpisu zobrazuje pod neutrálním názvem",
-  "Ženy mají klíčové funkce zdarma nebo výrazně levněji"
+  "Rozmazání fotek a tlačítko paniky pro rychlý únik ze stránky",
+  "Neutrální název platby na výpisu"
  ],
  "zapory": [
-  "Muži bez prémia nenapíšou, prémium stojí od 499 Kč měsíčně",
-  "Nejkratší členství je tříměsíční, zhruba za 2 247 Kč",
-  "Předplatné se samo obnovuje a muži na seznamce převažují"
+  "Členům píšou i automatické systémové profily",
+  "Předplatné se samo obnovuje, výpověď je nutná nejméně 14 dní předem",
+  "Zkušební členství na 48 hodin přejde na šest měsíců",
+  "Ceník na webu uvidíte až po registraci"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 6,
-   "zduvodneni": "Roční členství vyjde na 499 Kč měsíčně, kratší varianty jsou dražší a jeden měsíc koupit nejde.",
-   "zdroj": "text recenze"
+   "hodnota": 4,
+   "zduvodneni": "Ceník je vidět až po registraci. V App Store začíná Premium na 1 190 Kč.",
+   "zdroj": "App Store, 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
@@ -42,15 +42,15 @@
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 5,
-   "zduvodneni": "Předplatné se samo obnovuje a muži bez prémia nekomunikují.",
-   "zdroj": "text recenze"
+   "hodnota": 2,
+   "zduvodneni": "Systémové profily, výpovědní lhůta i přechod zkušebního členství na šest měsíců jsou jen v anglických podmínkách.",
+   "zdroj": "podmínky victoriamilan.com, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 6,
-   "zduvodneni": "Šifrovaná komunikace a smazání profilu, rozmazané fotky ale ztěžují odhalení falešných účtů.",
-   "zdroj": "text recenze"
+   "hodnota": 3,
+   "zduvodneni": "Údaje členů podle podmínek neověřuje a sama provozuje profily, které píšou.",
+   "zdroj": "podmínky victoriamilan.com, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
@@ -67,6 +67,10 @@
    "Kolik Victoria Milan stojí"
   ],
   [
+   "jak-predplatne-zrusit",
+   "Jak předplatné zrušit"
+  ],
+  [
    "jak-chrani-soukromi",
    "Jak chrání soukromí"
   ],
@@ -79,28 +83,39 @@
    "Verdikt"
   ]
  ],
- "body": "<p>Victoria Milan je mezinárodní <a href=\"/sluzby/seznamky/\">seznamka</a> pro zadané lidi, kteří hledají poměr nebo flirt. Umí dobře skrýt, kdo jste, ale muži si bez placení nenapíšou a nejkratší členství trvá tři měsíce. Je určená jen dospělým.</p><p>Účet jsme si nezaložili. Vycházíme z veřejných informací, a protože úvodní stránka ceny neukazuje, berte částky níže jako orientační.</p><div class=\"tabulka\"><table><thead><tr><th>Délka členství</th><th>Měsíčně</th><th>Najednou zaplatíte</th></tr></thead><tbody><tr><td>1 měsíc</td><td>nenabízí se</td><td>–</td></tr><tr><td>3 měsíce</td><td>asi 749 Kč</td><td>asi 2 247 Kč</td></tr><tr><td>6 měsíců</td><td>asi 582 Kč</td><td>asi 3 492 Kč</td></tr><tr><td>12 měsíců</td><td>asi 499 Kč</td><td>asi 5 988 Kč</td></tr></tbody></table></div><h2 id=\"kolik-victoria-milan-stoji\">Kolik Victoria Milan stojí</h2><p>Registrace a prohlížení profilů jsou zdarma. Muži pro psaní zpráv potřebují prémiové členství, ženy mají hlavní funkce zdarma nebo výrazně levněji. Měsíc na zkoušku koupit nejde, první platba proto začíná nad dvěma tisíci korun.</p><p>Členství se po skončení samo obnoví. Vypněte to v nastavení účtu hned po zaplacení, předplacené období vám zůstane. Podrobný rozpis cen a postup smazání profilu má <a href=\"https://sbalit.cz/seznamka/victoria-milan/\">test Victoria Milan na Sbalit.cz</a>.</p><h2 id=\"jak-chrani-soukromi\">Jak chrání soukromí</h2><ul><li>Fotku můžete rozmazat nebo zakrýt maskou a ukázat ji jen vybraným lidem.</li><li>Tlačítko paniky jedním klepnutím přepne stránku na neškodný web.</li><li>Platba má na výpisu neutrální název.</li><li>Místo jména se používá přezdívka.</li></ul><p>Žádná z těch funkcí ale nezabrání tomu, aby si druhá strana udělala snímek obrazovky. Použijte zvláštní e-mail a neposílejte nic, co by vás mohlo prozradit.</p><h2 id=\"rizika\">Rizika</h2><p>Rozmazané fotky chrání vás i podvodníka. Kdo brzy žádá peníze, posílá odkazy nebo vyhrožuje zveřejněním konverzace, s tím přestaňte komunikovat, uložte si důkazy a obraťte se na policii. Muži na podobných seznamkách převažují, takže s rychlou odpovědí nepočítejte.</p><h2 id=\"verdikt\">Verdikt</h2><p>Anonymitu má propracovanou, zkušební měsíc jí ale chybí. Pokud vám stačí nezávazný flirt a vztah skrývat nemusíte, vyjde levněji <a href=\"/recenze-seznamky-flirtkontakt-cz/\">Flirtkontakt</a>.</p>",
+ "body": "<p>Victoria Milan je mezinárodní <a href=\"/sluzby/seznamky/\">seznamka</a> pro zadané, kteří hledají poměr. Anonymitu má propracovanou, placení ale nedoporučujeme. V podmínkách stojí, že členům píšou i automatické systémové profily, a hlavním účelem webu je podle nich zábava pro dospělé, ne skutečná setkání.</p><p>Podmínky pro EU jsme přečetli 23. 12. 2026 a snížili kvůli nim hodnocení ze 6 na 4. Účet jsme si nezaložili. Služba je jen pro dospělé.</p><div class=\"tabulka\"><table><thead><tr><th>Otázka</th><th>Co je v podmínkách</th></tr></thead><tbody><tr><td>Kdo vám může psát</td><td>členové, zástupci firmy i automatické systémové profily</td></tr><tr><td>Ověřuje web údaje členů?</td><td>ne</td></tr><tr><td>Obnova předplatného</td><td>automaticky, za stejnou cenu a na stejnou dobu</td></tr><tr><td>Výpověď</td><td>nejméně 14 dní před koncem u členství na 1 a 3 měsíce, u delších dřív</td></tr><tr><td>Zkušební členství na 48 hodin</td><td>přejde na 6 měsíců</td></tr><tr><td>Členství koupené v aplikaci</td><td>rušíte v App Store nebo Google Play</td></tr></tbody></table></div><h2 id=\"kolik-victoria-milan-stoji\">Kolik Victoria Milan stojí</h2><p>Na webu se ceník ukáže až po registraci. V českém App Store stojí Premium podle varianty 1 190 až 2 390 Kč, délku u jednotlivých položek obchod neuvádí. Starší údaj „od 499 Kč měsíčně“, který jsme tu měli, se nám nepodařilo potvrdit, proto jsme ho smazali.</p><p>Než zaplatíte, vyfoťte si obrazovku s cenou, délkou a datem obnovy.</p><h2 id=\"jak-predplatne-zrusit\">Jak předplatné zrušit</h2><p>Vypovězte ho v nastavení profilu hned po zaplacení. Když to necháte na poslední týden, výpovědní lhůtu nestihnete a zaplatíte další období. Zkušební členství na 48 hodin zrušte okamžitě. Podrobný postup má <a href=\"https://sbalit.cz/seznamka/victoria-milan/\">test Victoria Milan na Sbalit.cz</a>.</p><h2 id=\"jak-chrani-soukromi\">Jak chrání soukromí</h2><ul><li>Fotku rozmažete nebo zakryjete maskou a ukážete ji jen vybraným lidem.</li><li>Tlačítko paniky přepne stránku na neškodný web.</li><li>Platba má na výpisu neutrální název.</li></ul><p>Snímku obrazovky na druhé straně to nezabrání. Použijte zvláštní e-mail a neposílejte nic, podle čeho vás jde poznat.</p><h2 id=\"rizika\">Rizika</h2><p>Kdo brzy chce peníze, posílá odkazy nebo vyhrožuje zveřejněním konverzace, je podvodník. Neplaťte, uložte si důkazy a obraťte se na policii.</p><h2 id=\"verdikt\">Verdikt</h2><p>Funkce na ochranu soukromí jsou dobré, ale systémové profily a tvrdá pravidla obnovy je převáží. Pokud ji chcete zkusit, zůstaňte u bezplatné registrace.</p>",
  "faq": [
   [
    "Kolik stojí Victoria Milan?",
-   "Orientačně 749 Kč měsíčně při třech měsících, 582 Kč při šesti a 499 Kč při dvanácti. Platí se celé období najednou."
+   "Ceník na webu uvidíte až po registraci. V App Store stojí Premium 1 190 až 2 390 Kč podle varianty."
   ],
   [
-   "Je Victoria Milan pro ženy zdarma?",
-   "Hlavní funkce mají ženy zdarma nebo výrazně levněji, muži za psaní zpráv platí."
+   "Jsou na Victoria Milan falešné profily?",
+   "Podmínky uvádějí, že členům píšou i automatické systémové profily. Údaje členů web neověřuje."
   ],
   [
-   "Pozná někdo platbu na výpisu z účtu?",
-   "Podle seznamky se zobrazuje pod neutrálním názvem. Samotná platba ale na výpisu vidět je."
+   "Jak Victoria Milan zrušit?",
+   "V nastavení profilu, nejméně 14 dní před koncem krátkého členství. Předplatné z aplikace se ruší v App Store nebo Google Play."
   ],
   [
-   "Jak zastavit automatické obnovení?",
-   "V nastavení účtu, nejlépe hned po nákupu. Zaplacené období doběhne celé."
+   "Pozná někdo platbu na výpisu?",
+   "Název má být neutrální, samotná platba ale na výpisu vidět je."
   ]
  ],
  "porovnani": [
   "recenze-seznamky-flirtkontakt-cz",
-  "recenze-seznamky-yellobar",
+  "recenze-badoo",
   "recenze-elite-date"
- ]
+ ],
+ "zdroje": [
+  [
+   "Podmínky Victoria Milan pro EU, anglicky (23. 12. 2026)",
+   "https://www.victoriamilan.com/cs/static/eu-terms-and-conditions"
+  ],
+  [
+   "Victoria Milan v App Store",
+   "https://apps.apple.com/cz/app/victoria-milan-casual-dating/id1116934101"
+  ]
+ ],
+ "overeno": "2026-12-23"
 }
