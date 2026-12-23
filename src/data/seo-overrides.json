@@ -267,7 +267,9 @@
   "desc": "Canon EOS 2000D jako první zrcadlovka: snadné ovládání, slušné fotky, ale malý posun proti 1300D. Pro koho se ještě vyplatí."
  },
  "/creditgo-podrobna-recenze-spolehlive-nebankovni-pujcky/": {
-  "desc": "CreditGo: za 4 500 Kč na 30 dní vrátíte 6 523 Kč, RPSN 9 056 %. První půjčka tu zdarma není. Poplatky, podmínky a na co si dát pozor."
+  "desc": "CreditGO si za 12 000 Kč na měsíc vezme 5 395 Kč. V Indexu odpovědného úvěrování nemá ani jednu hvězdu. Kolik stojí prodloužení a kdo půjčuje.",
+  "title": "CreditGO recenze: cena, prodloužení a hodnocení",
+  "h1": "CreditGO recenze: měsíční půjčka stojí 45 % půjčené částky"
  },
  "/decathlon-rockrider-e-st100-recenze-elektrickeho-horskeho-kola/": {
   "desc": "Elektrokolo Rockrider E-ST100 za 23 999 Kč: 27,5\" kola, nabití za 6 hodin. Kde Decathlon šetřil a komu bude stačit."
@@ -475,7 +477,9 @@
   "desc": "Panda Dome VPN Premium vyjde na 335,40 Kč ročně (běžně 559 Kč) — jenže jen za jedno zařízení, zatímco konkurence kryje deset i víc."
  },
  "/recenze-platebni-sluzby-twisto/": {
-  "desc": "Twisto: zaplatíte až po doručení, za pozdní úhradu ale 10 Kč z každé stovky. Poplatky, limity a kdy se odklad nevyplatí."
+  "desc": "Twisto odloží platbu až o 45 dní zdarma. Kolik stojí další měsíc, splátky a zpoždění, co umí karta a jestli platí promo kód nebo bonus.",
+  "title": "Twisto recenze: účet, karta, bonus a poplatky",
+  "h1": "Twisto recenze: 45 dní zdarma, potom drahé splátky"
  },
  "/recenze-playstation-5-jak-si-vede-next-gen-od-sony/": {
   "desc": "PlayStation 5: haptický ovladač, rychlé načítání a hry z PS4. Rozměry, cena a jestli se vyplatí přejít ze starší konzole."
@@ -532,16 +536,24 @@
   "h1": "Creditea recenze: nové půjčky už neposkytuje"
  },
  "/recenze-pujcky-flexifin/": {
-  "desc": "Flexifin inzeruje RPSN 24,06 %, Člověk v tísni ale u starších smluv psal o RPSN přes 1 500 %. Co se změnilo a co si ověřit."
+  "desc": "FlexiFin láká na RPSN 24 %. Člověk v tísni ale u FlexiPůjčky uvádí typickou sazbu 126 %. Čím se liší FlexiPůjčka a FlexiSplátkáč a kdo půjčuje.",
+  "title": "FlexiFin recenze a zkušenosti: skutečný úrok a RPSN",
+  "h1": "FlexiFin recenze: na webu RPSN 24 %, v praxi typicky víc"
  },
  "/recenze-pujcky-movinero/": {
-  "desc": "Movinero: z rámce 5 000 Kč ve dvanácti splátkách je 23 300 Kč, RPSN 4 679 %. Kolik z toho tvoří úrok a proč se půjčce vyhnout."
+  "desc": "Movinero je úvěrový rámec do 40 000 Kč. Prvních 7 dní nic neplatíte, potom 1,25 % denně. Z 5 000 Kč může být za rok 23 300 Kč.",
+  "title": "Movinero recenze: jak funguje půjčka a kolik stojí",
+  "h1": "Movinero recenze: jak funguje úvěrový rámec a kolik stojí"
  },
  "/recenze-pujcky-plus/": {
-  "desc": "Půjčka Plus: první do 20 000 Kč na 10 dní je zdarma, opakovaná stojí 2 600 Kč. Podmínky a co se stane při zpoždění."
+  "desc": "První půjčka od PůjčkaPlus do 20 000 Kč na 10 dní je zdarma, opakovaná stojí 2 600 Kč. Kolik zaplatíte při zpoždění a co změní únor 2027.",
+  "title": "PůjčkaPlus recenze: první zdarma, druhá za 2 600 Kč",
+  "h1": "PůjčkaPlus recenze: první půjčka zdarma, druhá za 2 600 Kč"
  },
  "/recenze-pujcky-provident/": {
-  "desc": "Provident: za 30 000 Kč na 14 měsíců vrátíte 38 360 Kč, RPSN 50,43 %. Poplatky, maximální úrok a kdy zvolit banku."
+  "desc": "Provident půjčí 30 000 Kč za 35 999, nebo za 73 778 Kč. Záleží, kterou půjčku dostanete. Vyplacení na účet, předčasné splacení a odstoupení.",
+  "title": "Provident recenze: na účet, předčasné splacení a cena",
+  "h1": "Provident recenze: Desetinka za 41 %, běžná půjčka za 101 % RPSN"
  },
  "/recenze-pujcky-razdvapujcka/": {
   "desc": "RazDvaPůjčka: 120 000 Kč na čtyři roky vyjde na 138 432 Kč, RPSN 7,43 %. Nejlevnější nebankovní půjčka v našem srovnání."
@@ -713,8 +725,9 @@
   "desc": "Redmi Note 12 Pro+ 5G zlevnil z 12 500 na zhruba 7 500 Kč. Jak fotí, jak rychle nabíjí a jestli se vyplatí i dnes."
  },
  "/xtb-recenze-priorita-bezpecnosti-a-regulace/": {
-  "desc": "XTB: broker s českou pobočkou a platformou xStation. Poplatky, regulace a proč na CFD většina drobných investorů prodělá.",
-  "title": "XTB recenze 2026: poplatky, regulace a rizika CFD"
+  "desc": "XTB nechce poplatek za akcie a ETF do 100 000 EUR měsíčně, za převod měny ale 0,5 %. Nevýhody, ochrana vkladu a proč se vyhnout CFD.",
+  "title": "XTB recenze: poplatky, výhody a nevýhody",
+  "h1": "XTB recenze: akcie a ETF bez poplatku, na CFD prodělá 79 % účtů"
  },
  "/blog/forendors-cz-herohero-co-patreon-com-a-dalsi-kompletni-pruvodce-pro-tvurce-placeneho-obsahu/": {
   "desc": "Forendors, Herohero nebo Patreon? Srovnání poplatků, plateb v korunách a funkcí pro tvůrce, kteří chtějí prodávat obsah."
@@ -1014,5 +1027,20 @@
   "title": "Fondee recenze: poplatky, výnos a bezpečnost",
   "desc": "Fondee si účtuje 1,09 % ročně a láká na výnos až 10,5 %. Spočítali jsme, kolik zbyde z 2 000 Kč měsíčně za 10 let a co se stane při krachu.",
   "h1": "Fondee recenze: kolik zbyde po poplatku 1,09 % a co znamená „až 10,5 %“"
+ },
+ "/recenze-pujcky-openfactor/": {
+  "title": "OpenFactor recenze: půjčka na IČO, cena a sankce",
+  "desc": "OpenFactor půjčuje podnikatelům 5 000 až 30 000 Kč. První půjčka vyjde na 192 Kč, zpoždění o měsíc ale na víc než 7 000 Kč. Co je ve smlouvě.",
+  "h1": "OpenFactor recenze: půjčka na IČO, při zpoždění 0,5 % denně"
+ },
+ "/recenze-hypospace-cz-moderni-online-srovnavac-hypotecnich-uveru/": {
+  "title": "HypoSpace recenze: sazba od 4,89 % a kdo ho platí",
+  "desc": "HypoSpace srovná hypotéky zdarma, platí ho banky. Slogan „o 0,60 % níž“ je proti průměru trhu, ne proti vaší bance. Co si ověřit před podpisem.",
+  "h1": "HypoSpace recenze: sazba od 4,89 % a co znamená „o 0,60 % níž“"
+ },
+ "/recenze-nejpripojeni-cz-spolehlivy-pomocnik-pri-vyberu-internetoveho-pripojeni/": {
+  "title": "NejPřipojení.cz recenze: tarify, internet a televize",
+  "desc": "NejPřipojení nabízí neomezený tarif za 496 Kč bez závazku. Data ale jedou jen 8 Mb/s. Ceny internetu, televize, slevy za víc SIM a SOLUS.",
+  "h1": "NejPřipojení.cz recenze: neomezená data za 496 Kč, ale jen 8 Mb/s"
  }
 }

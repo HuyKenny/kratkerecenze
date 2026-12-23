@@ -1,9 +1,9 @@
 {
  "id": 3277,
  "path": "/recenze-pujcky-movinero/",
- "title": "Movinero recenze: RPSN 4 679 %, z 5 000 Kč je 23 300",
+ "title": "Movinero recenze: jak funguje úvěrový rámec a kolik stojí",
  "date": "2024-03-19T09:17:55Z",
- "modified": "2026-10-11T16:45:16Z",
+ "modified": "2026-12-23T19:28:04Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/movinero-homepage-2026-10.webp",
   "alt": "Movinero: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,25 +15,26 @@
   136
  ],
  "tags": [],
- "skore": 3,
- "shrnuti": "Movinero u rámce 5 000 Kč uvádí RPSN 4 678,99 % — ve dvanácti splátkách vrátíte 23 300 Kč, z toho 18 300 Kč je úrok. Vyřízení je rychlé a online a poskytovatel příklad poctivě zveřejňuje, ale cena je mimořádně vysoká i na krátkodobou nebankovní půjčku.",
+ "skore": 3.0,
+ "shrnuti": "Úvěrový rámec do 40 000 Kč s licencí ČNB. Nový zákazník má 7 dní bez úroku, pak platí 1,25 % denně. Z 5 000 Kč splácených rok je 23 300 Kč. V Indexu odpovědného úvěrování je 32. z 37 poskytovatelů.",
  "klady": [
-  "Reprezentativní příklad i celkovou splatnou částku uvádí na webu bez hledání",
-  "Vyřízení plně online, peníze obvykle rychle",
-  "Splácí se po měsíčních splátkách, ne jednorázově"
+  "Prvních 7 dní bez úroku pro nové zákazníky",
+  "Předčasné splacení je bez poplatku",
+  "Denní cenu i roční příklad web ukazuje otevřeně",
+  "Podpora i o víkendu"
  ],
  "zapory": [
-  "RPSN 4 678,99 % podle vlastního příkladu poskytovatele",
-  "Z půjčených 5 000 Kč zaplatíte celkem 23 300 Kč",
-  "Úrok 18 300 Kč je víc než trojnásobek jistiny",
-  "Prodloužení splatnosti a jeho cena nejsou v podmínkách vidět"
+  "Po týdnu 1,25 % denně, RPSN 4 678,99 %",
+  "Z 5 000 Kč je ve 12 splátkách 23 300 Kč",
+  "Rámec zůstává otevřený i po splacení",
+  "Telefonická upomínka stojí 250 Kč"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 1,
-   "zduvodneni": "RPSN 4 678,99 %: z 5 000 Kč se stane 23 300 Kč. Na český trh krajní hodnota i mezi krátkodobými půjčkami.",
-   "zdroj": "ceník poskytovatele"
+   "zduvodneni": "Týden zdarma, potom 1,25 % denně. Roční splácení přidá k 5 000 Kč dalších 18 300 Kč.",
+   "zdroj": "movinero.cz, 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
@@ -44,57 +45,102 @@
   {
    "nazev": "Skryté podmínky",
    "hodnota": 6,
-   "zduvodneni": "Reprezentativní příklad je zveřejněný i s celkovou částkou, cena prodloužení splatnosti chybí.",
-   "zdroj": "ceník poskytovatele"
+   "zduvodneni": "Cena, upomínky i příklad jsou na úvodní stránce. Že rámec po splacení nekončí, je potřeba si všimnout.",
+   "zdroj": "movinero.cz, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 6,
-   "zduvodneni": "Poskytovatel Viva Credit s licencí ČNB, podmínky dostupné na webu.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Movinero s.r.o. s licencí ČNB, telefon každý den. V Indexu 32. z 37.",
+   "zdroj": "movinero.cz a Index 11/2026, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
    "hodnota": 2,
-   "zduvodneni": "Jen pro toho, kdo opravdu nemá jinou možnost a částku zvládne splatit. Prakticky vždy se vyplatí hledat dál.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Jen pro nového zákazníka, který všechno vrátí do sedmi dní.",
+   "zdroj": "posouzení redakce"
   }
  ],
  "zdroj": "reserse",
  "odkaz": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1305&aff_id=18313&source=kr-movinero",
  "toc": [
   [
-   "hlavni-parametry-pujcky-movinero-cz",
-   "Hlavní parametry půjčky Movinero.cz"
+   "kolik-zaplatite-z-5-000-kc",
+   "Kolik zaplatíte z 5 000 Kč"
   ],
   [
-   "jak-pozadat-o-pujcku-movinero-cz",
-   "Jak požádat o půjčku Movinero.cz?"
+   "jak-movinero-funguje",
+   "Jak Movinero funguje"
   ],
   [
-   "splaceni-pujcky-movinero-cz",
-   "Splácení půjčky Movinero.cz"
+   "kolik-stoji-zpozdeni",
+   "Kolik stojí zpoždění"
   ],
   [
-   "vyhody-pujcky-movinero-cz",
-   "Výhody půjčky Movinero.cz"
+   "jak-ramec-zrusit",
+   "Jak rámec zrušit"
   ],
   [
-   "co-je-v-podminkach-napsane-malym-pismem",
-   "Co je v podmínkách napsané malým písmem"
+   "jak-si-movinero-stoji-mezi-ostatnimi",
+   "Jak si Movinero stojí mezi ostatními"
   ],
   [
-   "pro-koho-to-dava-smysl",
-   "Pro koho to dává smysl"
+   "co-se-zmeni-v-unoru-2027",
+   "Co se změní v únoru 2027"
   ],
   [
-   "kolik-movinero-opravdu-stoji-a-na-co-si-dat-pozor",
-   "Kolik Movinero opravdu stojí a na co si dát pozor"
+   "pro-koho-se-movinero-hodi",
+   "Pro koho se Movinero hodí"
   ],
   [
-   "shrnuti-na-zaver",
-   "Shrnutí na závěr"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p><strong>Movinero u úvěrového rámce 5 000 Kč uvádí RPSN 4 678,99 %.</strong> Ve dvanácti měsíčních splátkách po 1 941,67 Kč vrátíte celkem <strong>23 300 Kč</strong> — smluvní úrok sám dělá 18 300 Kč, tedy víc než trojnásobek toho, co jste si půjčili. Čísla jsou z reprezentativního příkladu na webu Movinera (ověřeno 17. 9. 2026).</p>\n<p>Movinero.cz je nebankovní poskytovatel krátkodobých půjček s rychlým online vyřízením. Sjednání je jednoduché a peníze přijdou rychle; co za to zaplatíte, ukazuje příklad výše.</p>\n<p>Poskytovatelem je <strong>Movinero s.r.o.</strong> (IČ 04233735), které na svém webu uvádí, že je <strong>držitelem licence udělené Českou národní bankou</strong>.</p>\n<p>Movinero se pyšní přehlednými podmínkami, férovým přístupem a rychlostí vyřízení, což z něj dělá oblíbenou volbu pro lidi, kteří potřebují menší částky na krátkodobé výdaje. Celý proces probíhá online, což šetří čas a umožňuje vyřízení půjčky během několika minut.</p>\n<p>Prošli jsme parametry půjčky Movinero.cz, její výhody, nevýhody, proces žádosti a splácení. Zjistíte také, pro koho je tato <a href=\"/finance/pujcky/\">půjčka</a> nejvhodnější a jaké specifické vlastnosti nabízí.</p>\n<p><iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/6SXdW5pyt_k?si=TxL7-OkIVh-FpXpJ\" title=\"YouTube video player\"></iframe></p>\n<h2 id=\"hlavni-parametry-pujcky-movinero-cz\">Hlavní parametry půjčky Movinero.cz</h2>\n<h3>Základní specifikace půjčky:</h3>\n<ul>\n<li>Výše půjčky: od 1 000 Kč do 30 000 Kč</li>\n<li>Doba splatnosti: od 7 dní do 30 dní</li>\n<li>Úroková sazba: Transparentní, závisí na výši půjčky a době splatnosti</li>\n<li>RPSN: Odvíjí se od délky splatnosti, u krátkodobých půjček je obvyklé vyšší procento</li>\n<li>Poplatky: Bez skrytých poplatků, všechny náklady jsou uvedeny před podpisem smlouvy</li>\n<li>Vyřízení půjčky: Kompletně online, bez nutnosti osobní návštěvy pobočky</li>\n<li>Způsob výplaty: Převod na bankovní účet klienta</li>\n<li>Účel půjčky: Neúčelová, peníze můžete využít na cokoliv</li>\n</ul>\n<p>Movinero je navrženo tak, aby nabízelo rychlé řešení nenadálých výdajů, jako jsou například oprava auta, platba složenek nebo jiné krátkodobé finanční potřeby.</p>\n<h2 id=\"jak-pozadat-o-pujcku-movinero-cz\">Jak požádat o půjčku Movinero.cz?</h2>\n<p>Jedním z hlavních benefitů půjčky Movinero.cz je její rychlý a jednoduchý proces žádosti, který lze kompletně zvládnout online během několika minut.</p>\n<h3>Krok za krokem: Jak získat půjčku Movinero.cz?</h3>\n<ol>\n<li>Vyplnění žádosti online:\n<ul>\n<li>Na webových stránkách Movinero si vyberete výši půjčky a dobu splatnosti pomocí posuvníku.</li>\n<li>Vyplníte základní údaje, jako je jméno, příjmení, adresa, telefon, e-mail a další osobní informace.</li>\n</ul>\n</li>\n<li>Ověření identity:\n<ul>\n<li>K ověření totožnosti je třeba nahrát kopii občanského průkazu a případně další doklad totožnosti.</li>\n<li>Pro potvrzení bankovního účtu obvykle pošlete symbolickou ověřovací platbu ve výši 1 Kč.</li>\n</ul>\n</li>\n<li>Posouzení žádosti:\n<ul>\n<li>Movinero vaši žádost posoudí během několika minut. Systém prověří vaši bonitu a informace v registrech dlužníků.</li>\n<li>Pokud splníte podmínky, půjčka je schválena a vy obdržíte smlouvu.</li>\n</ul>\n</li>\n<li>Schválení a převod peněz:\n<ul>\n<li>Po schválení žádosti a podpisu smlouvy (elektronicky pomocí SMS kódu) jsou peníze odeslány na váš účet.</li>\n<li>Peníze obdržíte zpravidla do 15 minut od schválení žádosti, v závislosti na vaší bance.</li>\n</ul>\n</li>\n</ol>\n<h2 id=\"splaceni-pujcky-movinero-cz\">Splácení půjčky Movinero.cz</h2>\n<p>Splácení půjčky je jednoduché a přizpůsobené vašim potřebám. Celková částka k úhradě, včetně úroků a poplatků, je stanovena při sjednání smlouvy a nemění se.</p>\n<h3>Možnosti splácení:</h3>\n<ul>\n<li>Jednorázová splátka: Půjčka je splatná jednorázově na konci doby splatnosti (maximálně 30 dní).</li>\n<li>Prodloužení splatnosti: Pokud nemůžete půjčku splatit včas, Movinero nabízí možnost prodloužení splatnosti o dalších 7, 14 nebo 30 dní za poplatek. Tuto možnost je třeba dohodnout před datem splatnosti.</li>\n</ul>\n<h3>Předčasné splacení:</h3>\n<ul>\n<li>Půjčku můžete kdykoliv splatit předčasně bez jakýchkoliv sankcí, což snižuje celkové náklady na úvěr.</li>\n</ul>\n<h2 id=\"vyhody-pujcky-movinero-cz\">Výhody půjčky Movinero.cz</h2>\n<ol>\n<li>Rychlé vyřízení: Peníze můžete mít na účtu již do 15 minut od schválení žádosti.</li>\n<li>Kompletně online: Není potřeba žádné papírování nebo osobní návštěva pobočky.</li>\n<li>Transparentní podmínky: Všechny náklady jsou jasně uvedeny předem, bez skrytých poplatků.</li>\n<li>Flexibilní částky: Možnost půjčit si menší částky už od 1 000 Kč, což je ideální pro drobné výdaje.</li>\n<li>Možnost prodloužení splatnosti: Pokud nemáte dostatek financí na splátku, můžete si splatnost půjčky prodloužit.</li>\n<li>Předčasné splacení zdarma: Ušetříte na úrocích, pokud splatíte půjčku dříve.</li>\n<li>Neúčelová půjčka: Peníze můžete použít na cokoliv, podle svých potřeb.</li>\n<li>Dostupnost: Vhodné pro klienty s pravidelným příjmem i pro ty, kteří hledají krátkodobé řešení.</li>\n</ol>\n<h2 id=\"co-je-v-podminkach-napsane-malym-pismem\">Co je v podmínkách napsané malým písmem</h2>\n<ol>\n<li>Krátká doba splatnosti: Maximální splatnost je 30 dní, což nemusí být ideální pro všechny klienty.</li>\n<li>Vyšší náklady: Stejně jako u jiných krátkodobých půjček mohou být náklady na půjčku (RPSN) relativně vysoké.</li>\n<li>Nutnost doložení příjmů: Movinero vyžaduje doložení příjmů, což může být překážkou pro některé klienty (například OSVČ nebo lidi s nepravidelnými příjmy).</li>\n<li>Jednorázová splatka: Půjčka musí být splacena najednou, což může být pro některé klienty finančně náročné.</li>\n</ol>\n<h2 id=\"pro-koho-to-dava-smysl\">Pro koho to dává smysl</h2>\n<ul>\n<li>Pro ty, kteří potřebují rychle získat menší finanční částku na nečekané výdaje.</li>\n<li>Pro klienty, kteří hledají jednoduché a přehledné podmínky bez zbytečné administrativy.</li>\n<li>Pro lidi s pravidelným příjmem, kteří si mohou dovolit půjčku splatit v krátkém čase.</li>\n<li>Pro osoby, které hledají půjčku s možností prodloužení splatnosti nebo předčasného splacení bez sankcí.</li>\n</ul>\n<h2 id=\"kolik-movinero-opravdu-stoji-a-na-co-si-dat-pozor\">Kolik Movinero opravdu stojí a na co si dát pozor</h2>\n<p>RPSN recenze neuvádí žádným číslem, jen konstatuje, že u krátkodobých půjček bývá vyšší. To je málo — RPSN je jediné číslo, kterým se dvě půjčky dají porovnat.</p>\n<p>Splácí se v rozmezí 7 až 30 dní. Krátký konec téhle škály znamená jedinou výplatu mezi půjčením a vrácením, což je málo prostoru na nečekané výdaje.</p>\n<p>Cenu prodloužení splatnosti recenze neuvádí. U nebankovních půjček je to položka, ze které poskytovatel vydělává nejvíc, a zeptat se na ni je namístě dřív než při podpisu.</p>\n<p>Než sáhnete po mikropůjčce, zkuste kontokorent nebo posunutí splatnosti u dodavatele. Obojí bývá levnější a nikdo vám za to nepočítá poplatek za odklad.</p>\n<h2 id=\"shrnuti-na-zaver\">Shrnutí na závěr</h2>\n<p>Movinero.cz je spolehlivým poskytovatelem krátkodobých půjček, který se zaměřuje na rychlost, jednoduchost a transparentnost. Díky možnosti půjčit si menší částky na krátkou dobu a rychlému schválení je ideální pro klienty, kteří potřebují rychlou finanční pomoc.</p>\n<p>Velkou výhodou jsou jasně stanovené podmínky, bez skrytých poplatků, a možnost prodloužení splatnosti nebo předčasného splacení zdarma. Nevýhodou je vyšší RPSN u krátkodobých půjček, což je však běžné u tohoto typu úvěrů.</p>\n<p>Když hledáte rychlou a spolehlivou krátkodobou půjčku, která vám pomůže překlenout krátkodobý finanční nedostatek, je Movinero.cz solidní volbou.</p>"
+ "body": "<p>Movinero není klasická půjčka, ale úvěrový rámec do 40 000 Kč, ze kterého si berete opakovaně. Nový zákazník má prvních 7 dní bez úroku, potom platí 1,25 % denně. Kdo splatí do týdne, nedá navíc nic. Kdo splácí rok, vrátí z 5 000 Kč celkem 23 300 Kč.</p>\n<p>Nabídku, sankce a reprezentativní příklad jsme na webu ověřili 23. 12. 2026. O úvěr jsme nežádali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Poskytovatel</td><td>Movinero s.r.o., Praha 5, IČO 04233735, licence ČNB</td></tr><tr><td>Částka</td><td>500 až 40 000 Kč</td></tr><tr><td>Cena</td><td>7 dní 0 % pro nové zákazníky, pak 1,25 % denně</td></tr><tr><td>RPSN</td><td>4 678,99 %</td></tr><tr><td>Smlouva</td><td>na dobu neurčitou, splacené peníze jde čerpat znovu</td></tr><tr><td>Předčasné splacení</td><td>bez poplatku</td></tr><tr><td>Podpora</td><td>246 094 079, po–pá 8–18, so–ne 9–17</td></tr></tbody></table><figcaption>Movinero na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/movinero-uvod-2026-12.webp\" alt=\"Kalkulačka Movinero: 3 000 Kč prvních 7 dní za 0 Kč, potom 37,50 Kč denně\" loading=\"lazy\"><figcaption>Po sedmi dnech naskočí u 3 000 Kč denně 37,50 Kč, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"kolik-zaplatite-z-5-000-kc\">Kolik zaplatíte z 5 000 Kč</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Kdy všechno vrátíte</th><th>Zaplatíte navíc</th><th>Celkem</th></tr></thead><tbody><tr><td>do 7 dní</td><td>0 Kč</td><td>5 000 Kč</td></tr><tr><td>za 14 dní</td><td>437,50 Kč</td><td>5 437,50 Kč</td></tr><tr><td>za 30 dní</td><td>1 437,50 Kč</td><td>6 437,50 Kč</td></tr><tr><td>ve 12 měsíčních splátkách po 1 941,67 Kč</td><td>18 300 Kč</td><td><strong>23 300 Kč</strong></td></tr></tbody></table><figcaption>První tři řádky jsme spočítali ze sazby 1,25 % denně, poslední je příklad Movinera. Stav k 23. 12. 2026</figcaption></figure>\n<p>Nejdražší tedy není první týden, ale pohodlné splácení po malých částkách. Každá koruna, kterou vrátíte dřív, vám ušetří 1,25 % denně.</p>\n<h2 id=\"jak-movinero-funguje\">Jak Movinero funguje</h2>\n<ol><li>Vyberete částku, vyplníte formulář a ověříte platební kartu.</li><li>Přihlásíte se do banky, aby firma viděla příjmy.</li><li>Po schválení převedete peníze z klientského profilu na účet. Od schválení to má trvat do 15 minut.</li><li>V den splatnosti se platba strhne automaticky z karty.</li></ol>\n<figure><img src=\"/wp-content/uploads/2026/12/movinero-podminky-2026-12.webp\" alt=\"Popis úvěrového rámce Movinero: převod peněz, splacení a opakované čerpání\" loading=\"lazy\"><figcaption>Podmínky čerpání a splacení na webu Movinera, stav k 23. 12. 2026.</figcaption></figure>\n<p>Pohlídejte si poslední bod. Když v den splatnosti na účtu nebudou peníze, čekejte upomínky.</p>\n<h2 id=\"kolik-stoji-zpozdeni\">Kolik stojí zpoždění</h2>\n<p>SMS i e-mailová upomínka stojí 70 Kč, telefonická 250 Kč. Při delším prodlení může firma chtít celý dluh najednou a předat ho k vymáhání.</p>\n<h2 id=\"jak-ramec-zrusit\">Jak rámec zrušit</h2>\n<p>Samotné splacení smlouvu neukončí, rámec zůstává otevřený a svádí k dalšímu čerpání. Pokud ho nechcete, požádejte po doplacení písemně o ukončení na dotazy@movinero.cz a nechte si ho potvrdit.</p>\n<h2 id=\"jak-si-movinero-stoji-mezi-ostatnimi\">Jak si Movinero stojí mezi ostatními</h2>\n<p>V listopadovém Indexu odpovědného úvěrování skončilo Movinero na 32. místě z 37 se 61 body. Index u něj uvádí typickou sazbu 453 % ročně. Pro srovnání: Flexibilní půjčka od <a href=\"/recenze-home-credit/\">Home Credit</a> má ve stejné tabulce 25,9 %.</p>\n<h2 id=\"co-se-zmeni-v-unoru-2027\">Co se změní v únoru 2027</h2>\n<p>Zákon od 1. února 2027 omezí cenu spotřebitelských půjček. U malých krátkodobých nesmí přeplacení překročit polovinu půjčené částky, u delších než rok smí být RPSN nejvýš 48 %. Dnešní příklad s 18 300 Kč navíc z 5 000 Kč je daleko za oběma hranicemi, takže Movinero bude muset nabídku změnit.</p>\n<h2 id=\"pro-koho-se-movinero-hodi\">Pro koho se Movinero hodí</h2>\n<p>Jen pro nového zákazníka, který si půjčí pár tisíc a do týdne je vrátí. Na splátky je to jedna z nejdražších možností. Zkuste nejdřív kontokorent, <a href=\"/recenze-pujcka-od-air-bank-moderni-a-flexibilni-reseni-pro-kazdeho/\">Air Bank</a> nebo <a href=\"/recenze-home-credit/\">Home Credit</a>. Bezplatná dluhová poradna, například v Člověku v tísni, pomůže i tomu, kdo ještě v prodlení není.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Týden zdarma je férový, všechno po něm je drahé. Nastavte si připomínku na šestý den.</p>",
+ "faq": [
+  [
+   "Jak funguje Movinero?",
+   "Schválí vám úvěrový rámec do 40 000 Kč. Čerpáte z něj, kolik potřebujete, a co splatíte, můžete čerpat znovu."
+  ],
+  [
+   "Kolik Movinero stojí?",
+   "Nový zákazník neplatí prvních 7 dní úrok. Potom je to 1,25 % denně, u 5 000 Kč tedy 62,50 Kč za den."
+  ],
+  [
+   "Jde Movinero splatit předčasně?",
+   "Ano, bez poplatku. Úrok se počítá jen do dne splacení."
+  ],
+  [
+   "Má Movinero licenci ČNB?",
+   "Ano, Movinero s.r.o. uvádí licenci České národní banky. IČO je 04233735."
+  ],
+  [
+   "Jak zrušit úvěrový rámec Movinero?",
+   "Doplaťte dluh a písemně požádejte o ukončení smlouvy. Uzavírá se na dobu neurčitou, takže splacením sama neskončí."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Movinero: nabídka, sankce a příklad (23. 12. 2026)",
+   "https://movinero.cz/"
+  ],
+  [
+   "Index odpovědného úvěrování, listopad 2026, Člověk v tísni (23. 12. 2026)",
+   "https://www.clovekvtisni.cz/index-odpovedneho-uverovani-9433gp"
+  ],
+  [
+   "Rozbor zákona č. 217/2026 Sb., ARROWS (23. 12. 2026)",
+   "https://arws.cz/novinky-v-arrows/co-meni-novela-zakona-o-spotrebitelskem-uveru"
+  ],
+  [
+   "ARES: Movinero s.r.o. (23. 12. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=04233735"
+  ]
+ ],
+ "porovnani": [
+  "recenze-home-credit",
+  "recenze-pujcky-zaplo"
+ ],
+ "overeno": "2026-12-23"
 }

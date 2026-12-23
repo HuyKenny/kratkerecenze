@@ -1,9 +1,9 @@
 {
  "id": 3388,
  "path": "/recenze-hypospace-cz-moderni-online-srovnavac-hypotecnich-uveru/",
- "title": "HypoSpace recenze: sazba od 4,79 %, o 0,5 % níž než průměr",
+ "title": "HypoSpace recenze: sazba od 4,89 % a co znamená „o 0,60 % níž“",
  "date": "2024-06-11T17:42:02Z",
- "modified": "2026-10-11T08:21:49Z",
+ "modified": "2026-12-23T19:30:29Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/hypospace-uvod-2026-10.webp",
   "alt": "Úvodní stránka HypoSpace.cz, snímek k 10. 10. 2026",
@@ -15,23 +15,23 @@
   105
  ],
  "tags": [],
- "skore": 7,
- "shrnuti": "Bezplatná online hypoteční poradna s vázaným zástupcem zapsaným u ČNB a širokou nabídkou typů hypoték. Slogan „o 0,5 % níž“ je ale srovnání s průměrem trhu (5,29 %), ne záruka oproti vaší bance, a specialisty platí banky provizí, jejíž výše nemusí být předem známa.",
+ "skore": 6.5,
+ "shrnuti": "Bezplatná online hypoteční poradna, kterou platí banky provizí. Slogan „o 0,60 % níž“ je srovnání s průměrem trhu 5,49 %, ne záruka proti vaší bance. Firma vznikla v květnu 2025, zkušenosti mají její specialisté.",
  "klady": [
   "Pro klienta zdarma, odměnu platí banky (web to otevřeně uvádí)",
   "Specialista vyřídí porovnání nabídek, dokumentaci i komunikaci s bankou",
   "Právní řetězec je v patičce popsaný: vázaný zástupce v registru ČNB pod samostatným zprostředkovatelem ZFP akademie",
   "Řeší i složitější případy: investiční a americkou hypotéku, OSVČ, cizince, předschválenou hypotéku",
-  "Kalkulačka ukáže rozdíl ve splátce a v celkovém úroku (1 až 30 mil. Kč, 5 až 30 let)",
-  "Tým 21 specialistů s certifikacemi EFP, EFA a PFP a rychlé porovnání nabídek do 24 hodin"
+  "Kalkulačka ukáže rozdíl ve splátce a v celkovém úroku (1 až 30 mil. Kč, 5 až 30 let)",
+  "Tým 21 specialistů s certifikacemi EFP, EFA a PFP a rychlé porovnání nabídek do 24 hodin"
  ],
  "zapory": [
-  "„O 0,5 % níž“ se počítá proti průměru trhu 5,29 %, sazba 4,79 % je akční „od“ a není zaručená",
-  "Výše provize od banky nemusí být předem známa a může ovlivnit pořadí doporučených nabídek",
-  "Provozovatel HypoSpace s.r.o. vznikl 20. 5. 2025, „15 let v oboru“ se týká lidí v týmu, ne firmy",
-  "Web říká „všechny banky“ i „přední finanční instituce“ a seznam bank neuvádí",
-  "Kalkulačka je orientační a pojištění do ní nezadáte, řeší se až s poradcem",
-  "Telefonická podpora jen ve všední dny 9 až 18 hodin"
+  "„O 0,60 % níž“ se počítá proti průměru trhu, sazba 4,89 % je „od“ a není zaručená",
+  "Výše provize od banky nemusí být předem známa a může ovlivnit pořadí nabídek",
+  "Provozovatel HypoSpace s.r.o. vznikl až 20. 5. 2025",
+  "Web neuvádí seznam porovnávaných bank",
+  "Kalkulačka nepočítá pojištění ani poplatky",
+  "Telefon jen ve všední dny 9 až 18 hodin"
  ],
  "kriteria": [
   {
@@ -43,14 +43,14 @@
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 7,
-   "zduvodneni": "Kalkulačka, telefonické ověření do dvou hodin, porovnání nabídek do 24 hodin a specialista, který vyřídí dokumentaci. Konkrétní postup jsme ale sami nevyzkoušeli.",
-   "zdroj": "hypospace.cz (kalkulačka, jak to funguje), 10. 10. 2026"
+   "zduvodneni": "Kalkulačka, kontakt podle webu do 30 minut a porovnání do 24 hodin. Postup jsme nevyzkoušeli.",
+   "zdroj": "hypospace.cz, 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
    "hodnota": 6,
-   "zduvodneni": "Provize od banky nemusí být předem známá. Slogan „o 0,5 % níž“ se u webu vykládá dvěma způsoby a sazba 4,79 % je akční „od“. Seznam srovnávaných bank není uveden.",
-   "zdroj": "hypospace.cz (obchodní podmínky, úvod), 10. 10. 2026"
+   "zduvodneni": "Provize od banky nemusí být předem známá. „O 0,60 % níž“ je proti průměru trhu a seznam bank chybí.",
+   "zdroj": "hypospace.cz, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
@@ -78,7 +78,7 @@
   ],
   [
    "je-sazba-opravdu-o-0-5-niz",
-   "Je sazba opravdu o 0,5 % níž?"
+   "Je sazba opravdu o 0,60 % níž?"
   ],
   [
    "kdo-za-hypospace-stoji",
@@ -87,6 +87,10 @@
   [
    "podpora",
    "Podpora"
+  ],
+  [
+   "na-co-se-zeptat-nez-podepisete",
+   "Na co se zeptat, než podepíšete"
   ],
   [
    "hypospace-a-alternativy",
@@ -102,8 +106,49 @@
   ],
   [
    "shrnuti-na-zaver",
-   "Shrnutí na závěr"
+   "Závěr"
   ]
  ],
- "body": "<p>HypoSpace.cz je online hypoteční poradna a srovnávač, který za vás osloví banky, porovná nabídky a vyřídí dokumentaci. Klient za službu neplatí, specialisty platí banky provizí. Provozuje ji HypoSpace s.r.o. a web uvádí tým 21 hypotečních specialistů, sazbu od 4,79 % a slogan „o 0,5 % níž“.</p>\n<p>Právě ten slogan je potřeba přečíst pozorně: porovnává se s průměrem trhu, nikoli se sazbou, kterou by vám nabídla vaše banka. Údaje níže jsme ověřili přímo na hypospace.cz a v ARES 10. 10. 2026. Službu jsme sami netestovali a nic z textu není hypoteční poradenství.</p>\n<h2 id=\"jak-hypospace-funguje\">Jak HypoSpace funguje</h2>\n<p>V kalkulačce zadáte výši hypotéky od 1 do 30 milionů Kč a dobu splácení od 5 do 30 let. Kalkulačka umí novou hypotéku, výpočet, na jakou hypotéku dosáhnete, a změnu úroků. Pak zadáte kontakt a podle webu se vám za dvě a více hodin ozve hypoteční specialista, aby údaje ověřil. Porovnání nabídek web slibuje do 24 hodin. Banku nakonec navštívíte sami a podepíšete smlouvy.</p>\n<p>Specialisté řeší koupi, výstavbu, rekonstrukci, refinancování, předschválenou hypotéku, americkou i investiční hypotéku. Web má samostatné nabídky pro OSVČ, podnikatele, cizince a Čechy pracující v zahraničí. Slib „expresního schválení do 24 hodin“ web nepotvrzuje. Dvacet čtyři hodin je lhůta na porovnání nabídek, ne na schválení úvěru bankou.</p>\n<figure><img alt=\"Hypoteční kalkulačka HypoSpace: při 2 mil. Kč na 30 let vychází splátka 10 481 Kč při sazbě 4,79 % a 11 094 Kč při 5,29 %. Snímek k 10. 10. 2026\" height=\"592\" src=\"/wp-content/uploads/2026/10/hypospace-kalkulacka-2026-10.webp\" width=\"1074\"/><figcaption>Kalkulačka na hypospace.cz, stav k 10. 10. 2026. Je orientační: přesné podmínky určuje banka.</figcaption></figure>\n<h2 id=\"kolik-hypospace-stoji\">Kolik HypoSpace stojí</h2>\n<p>Pro klienta je služba zdarma. Web otevřeně uvádí, že specialisté jsou placeni z provize od finančních institucí. V obchodních podmínkách je k tomu upřesnění: odměnu vázaného zástupce obvykle hradí poskytovatel úvěru, její výše může záviset na parametrech úvěru a nemusí být předem známa. Na žádost spotřebitele ji vázaný zástupce sdělí. Současně platí zákaz dvojí odměny, takže od vás a od banky zároveň ji pobírat nesmí.</p>\n<p>Zprostředkovatel tedy vydělává ze vzniklé hypotéky, ne za to, že vám najde nejnižší sazbu. Rozdíly v provizích mezi bankami mohou ovlivnit, kterou nabídku doporučí jako první. Proto se vyplatí zeptat se přímo, kolik na vašem případu u každé banky vydělá.</p>\n<h2 id=\"je-sazba-opravdu-o-0-5-niz\">Je sazba opravdu o 0,5 % níž?</h2>\n<p>Web používá tvrzení dvakrát, ale pokaždé jinak. Na úvodní straně stojí „průměr 5,29 % (data z ČBA Hypomonitoru) – naše sazba 4,79 %, o 0,50 % níž“. V kontaktním formuláři a v kalkulačce je „snížení úroku o 0,5 % oproti vaší bance“. Kalkulačka ale jako „vaši banku“ počítá právě těch 5,29 %. Je to tedy průměr trhu, ne konkrétní nabídka vaší banky.</p>\n<p>Sazba 4,79 % je navíc označená „od“ a „akční nabídka“. Co dostanete, určí banka podle příjmu, zástavy a poměru úvěru k hodnotě nemovitosti. Kalkulačka při 2 milionech Kč na 30 let ukazuje splátku 10 481 Kč proti 11 094 Kč, tedy rozdíl 612 Kč měsíčně a 220 484 Kč za celou dobu. Čísla jsme přepočítali a odpovídají běžnému anuitnímu úvěru. Jsou ale jen tak spolehlivá jako výchozí předpoklad, že vaše banka nabídne průměr.</p>\n<h2 id=\"kdo-za-hypospace-stoji\">Kdo za HypoSpace stojí</h2>\n<p>Provozovatelem je HypoSpace s.r.o., IČ 23297239, sídlo 17. listopadu 3112/12, Břeclav, s kanceláří v Olomouci. Podle ARES vznikla 20. 5. 2025. Web přitom uvádí „15 let v oboru“. Odkazuje tím na zkušenosti lidí v týmu, ne na stáří společnosti.</p>\n<p>V patičce web uvádí, že spotřebitelské úvěry zprostředkovává jako vázaný zástupce zapsaný v registru ČNB pod IČO 73953750 a že je současně registrovaný pod samostatným zprostředkovatelem ZFP akademie, a.s. (IČO 26304805). Podle ARES je první IČO fyzická osoba, podnikatel Jakub Pluháček od roku 2006, a ZFP akademie je akciová společnost od roku 2002. Registr ČNB jsme přímo neprověřovali, údaje jsou z webu a z ARES. Dá se to ověřit ve veřejném registru ČNB a doporučujeme to.</p>\n<p>Web uvádí přes 750 klientů, 21 specialistů s evropskými certifikacemi EFP, EFA a PFP a hodnocení 5,0 z 217 recenzí na Googlu. Čísla jsou údaje firmy, nezávisle jsme je neověřovali.</p>\n<h2 id=\"podpora\">Podpora</h2>\n<p>Kontakt je na telefonu +420 724 285 125 (pondělí až pátek 9 až 18 hodin), na e-mailu info@hypospace.cz a přes formulář pro online konzultaci. Web nabízí i AI poradkyni Klára, která odpovídá na dotazy zdarma. Tuto zkušenost jsme sami neověřovali.</p>\n<h2 id=\"hypospace-a-alternativy\">HypoSpace a alternativy</h2>\n<p>Výhoda zprostředkovatele je v tom, že vás nemusí obcházet banky. Nevýhodou je, že o nabídce rozhoduje i odměna, kterou banky platí. Podobný nástroj popisujeme v recenzi <a href=\"/recenze-hyponamiru-cz-online-nastroj-pro-rychle-a-vyhodne-sjednani-hypoteky/\">Hyponamíru.cz</a>. Kdo chce srovnat vlastní nabídku banky, najde ji třeba v recenzi <a href=\"/recenze-hypoteka-od-ceske-sporitelny-stabilni-reseni-pro-splneni-vasich-snu-o-bydleni/\">hypotéky České spořitelny</a>. Rozumné je nechat si spočítat nabídku u banky přímo a porovnat ji s tím, co přinese zprostředkovatel.</p>\n<h2 id=\"na-co-si-dat-u-hypospace-pozor\">Na co si dát u HypoSpace pozor</h2>\n<p>Slogan „o 0,5 % níž“ je srovnání s průměrem trhu a sazba 4,79 % je akční „od“. Vaše skutečná sazba bude záviset na bance a na vašem případu.</p>\n<p>Odměnu platí banky a její výše nemusí být předem známa. Zeptejte se, jakou provizi specialista na vašem případu u jednotlivých bank má.</p>\n<p>Web tvrdí „srovnáme všechny banky“ a na jiném místě „všechny přední finanční instituce“. Vyžádejte si seznam bank, ze kterých se nabídky skutečně berou.</p>\n<p>Provozující společnost vznikla v květnu 2025. Zkušenost „15 let“ patří lidem, ne firmě. Zkontrolujte registraci vázaného zástupce v registru ČNB.</p>\n<p>Kalkulačka je orientační a zadáte do ní jen výši a dobu splácení. Pojištění nemovitosti ani schopnosti splácet v ní není, řeší se až s poradcem. Poradce vám s ním pomůže, před podpisem si ale porovnejte, jestli není pojištění u banky nebo jinde výhodnější.</p>\n<p>Telefonická podpora funguje ve všední dny od 9 do 18 hodin. Mimo tuto dobu zbývá e-mail a AI poradkyně.</p>\n<h2 id=\"pro-koho-je-hypospace-a-pro-koho-ne\">Pro koho je HypoSpace a pro koho ne</h2>\n<p>Sedí tomu, kdo hypotéku sjednává poprvé nebo refinancuje a nechce obcházet banky. Hodí se i pro OSVČ, podnikatele, cizince a ty, kdo mají složitější případ, protože web má pro tyto skupiny samostatné nabídky.</p>\n<p>Nesedí tomu, kdo hledá garantovanou slevu proti své bance. Nesedí ani tomu, kdo nechce řešit zprostředkovatele placeného provizí, nebo kdo bydlí mimo dosah a potřebuje podporu o víkendu.</p>\n<h2 id=\"shrnuti-na-zaver\">Shrnutí na závěr</h2>\n<p>HypoSpace je bezplatná poradna s registrovaným vázaným zástupcem, širokou nabídkou typů hypoték a kalkulačkou, která ukáže rozdíl ve splátce. Za pohodlí platí banky a to je třeba mít na paměti.</p>\n<p>Největší past je slogan „o 0,5 % níž“: je to srovnání s průměrem trhu, ne záruka oproti vaší bance. Využijte službu na porovnání, ale nabídku si ověřte přímo u banky a vyžádejte si seznam srovnávaných bank i údaje o provizi.</p>"
+ "body": "<p>HypoSpace za vás osloví banky, porovná nabídky hypoték a vyřídí papíry. Neplatíte nic, odměnu mu dávají banky. Sazba od 4,89 % a slogan „o 0,60 % níž“ ale neslibují slevu proti vaší bance: srovnávají se s průměrem trhu 5,49 %.</p>\n<p>Web a kalkulačku jsme znovu prošli 23. 12. 2026, firmy v ARES 10. 10. 2026. O hypotéku jsme nežádali a text není hypoteční poradenství.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Provozovatel</td><td>HypoSpace s.r.o., Břeclav, IČO 23297239, od května 2025</td></tr><tr><td>Cena pro klienta</td><td>zdarma, provizi platí banka</td></tr><tr><td>Sazba</td><td>od 4,89 %</td></tr><tr><td>Průměr trhu podle webu</td><td>5,49 %</td></tr><tr><td>Tým</td><td>21 hypotečních specialistů</td></tr><tr><td>Hypotéky</td><td>1 až 30 milionů Kč, 5 až 30 let</td></tr><tr><td>Hodnocení na Googlu</td><td>5,0 z 217 recenzí, údaj firmy</td></tr><tr><td>Kontakt</td><td>724 285 125, po–pá 9–18</td></tr></tbody></table><figcaption>HypoSpace na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<h2 id=\"jak-hypospace-funguje\">Jak HypoSpace funguje</h2>\n<p>V kalkulačce zadáte výši hypotéky od 1 do 30 milionů Kč a dobu splácení od 5 do 30 let. Kalkulačka umí novou hypotéku, výpočet, na jakou hypotéku dosáhnete, a změnu úroků. Pak zadáte kontakt a podle webu se vám do 30 minut ozve hypoteční specialista, aby údaje ověřil. Porovnání nabídek web slibuje do 24 hodin. Banku nakonec navštívíte sami a podepíšete smlouvy.</p>\n<p>Specialisté řeší koupi, výstavbu, rekonstrukci, refinancování, předschválenou hypotéku, americkou i investiční hypotéku. Web má samostatné nabídky pro OSVČ, podnikatele, cizince a Čechy pracující v zahraničí. Slib „expresního schválení do 24 hodin“ web nepotvrzuje. Dvacet čtyři hodin je lhůta na porovnání nabídek, ne na schválení úvěru bankou.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/hypospace-kalkulacka-2026-12.webp\" alt=\"Kalkulačka HypoSpace: 2 miliony Kč na 30 let, splátka 10 602 Kč při 4,89 % a 11 343 Kč při 5,49 %\" loading=\"lazy\"><figcaption>Kalkulačka na hypospace.cz, stav k 23. 12. 2026. Přesné podmínky určí banka.</figcaption></figure>\n<h2 id=\"kolik-hypospace-stoji\">Kolik HypoSpace stojí</h2>\n<p>Pro klienta je služba zdarma. Web otevřeně uvádí, že specialisté jsou placeni z provize od finančních institucí. V obchodních podmínkách je k tomu upřesnění: odměnu vázaného zástupce obvykle hradí poskytovatel úvěru, její výše může záviset na parametrech úvěru a nemusí být předem známa. Na žádost spotřebitele ji vázaný zástupce sdělí. Současně platí zákaz dvojí odměny, takže od vás a od banky zároveň ji pobírat nesmí.</p>\n<p>Zprostředkovatel tedy vydělává ze vzniklé hypotéky, ne za to, že vám najde nejnižší sazbu. Rozdíly v provizích mezi bankami mohou ovlivnit, kterou nabídku doporučí jako první. Proto se vyplatí zeptat se přímo, kolik na vašem případu u každé banky vydělá.</p>\n<h2 id=\"je-sazba-opravdu-o-0-5-niz\">Je sazba opravdu o 0,60 % níž?</h2>\n<p>Na úvodní straně stojí „Průměr: 5,49 %, naše sazba: 4,89 % (o 0,60 % níž)“. Kalkulačka stejných 5,49 % vydává za sazbu, „kterou dostanete ve vaší bance“. Je to ale průměr trhu. Vaše banka vám může nabídnout víc i míň.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>2 000 000 Kč na 30 let</th><th>HypoSpace 4,89 %</th><th>Průměr 5,49 %</th><th>Rozdíl</th></tr></thead><tbody><tr><td>Měsíční splátka</td><td>10 602 Kč</td><td>11 343 Kč</td><td>741 Kč</td></tr><tr><td>Za celou dobu</td><td>3 816 858 Kč</td><td>4 083 565 Kč</td><td>266 707 Kč</td></tr></tbody></table><figcaption>Kalkulačka HypoSpace, splátky jsme přepočítali. Stav k 23. 12. 2026</figcaption></figure><p>Úspora platí jen tehdy, když by vám vaše banka nabídla přesně průměr a sazba se po fixaci nezměnila. Sazba je navíc „od“: skutečnou určí banka podle příjmu, zástavy a poměru úvěru k ceně nemovitosti. Rychle se mění, 10. října 2026 web ukazoval 4,79 %.</p>\n<h2 id=\"kdo-za-hypospace-stoji\">Kdo za HypoSpace stojí</h2>\n<p>Provozovatelem je HypoSpace s.r.o., IČ 23297239, sídlo 17. listopadu 3112/12, Břeclav, s kanceláří v Olomouci. Podle ARES vznikla 20. 5. 2025. Web přitom uvádí „20 let zkušeností na trhu“. Odkazuje tím na zkušenosti lidí v týmu, ne na stáří společnosti.</p>\n<p>V patičce web uvádí, že spotřebitelské úvěry zprostředkovává jako vázaný zástupce zapsaný v registru ČNB pod IČO 73953750 a že je současně registrovaný pod samostatným zprostředkovatelem ZFP akademie, a.s. (IČO 26304805). Podle ARES je první IČO fyzická osoba, podnikatel Jakub Pluháček od roku 2006, a ZFP akademie je akciová společnost od roku 2002. Registr ČNB jsme přímo neprověřovali, údaje jsou z webu a z ARES. Dá se to ověřit ve veřejném registru ČNB a doporučujeme to.</p>\n<p>Web uvádí přes 2 000 klientů, sjednané hypotéky za 7 miliard Kč, 21 specialistů s evropskými certifikacemi EFP, EFA a PFP a hodnocení 5,0 z 217 recenzí na Googlu. Čísla jsou údaje firmy, nezávisle jsme je neověřovali.</p>\n<h2 id=\"podpora\">Podpora</h2>\n<p>Kontakt je na telefonu +420 724 285 125 (pondělí až pátek 9 až 18 hodin), na e-mailu info@hypospace.cz a přes formulář pro online konzultaci. Web nabízí i AI poradkyni Klára, která odpovídá na dotazy zdarma. Poradkyni jsme nezkoušeli.</p>\n<h2 id=\"na-co-se-zeptat-nez-podepisete\">Na co se zeptat, než podepíšete</h2>\n<ol><li>Které banky jste oslovili a které ne?</li><li>Jakou provizi máte od každé z nabídek?</li><li>Jaká je RPSN a kolik zaplatím celkem, včetně pojištění a odhadu?</li><li>Dostanu stejnou sazbu, když přijdu do banky sám?</li><li>Kolik stojí předčasné splacení?</li></ol>\n<figure><img src=\"/wp-content/uploads/2026/12/hypospace-uvod-2026-12.webp\" alt=\"Úvodní stránka HypoSpace se sazbou od 4,89 % a nabídkou zdarma\" loading=\"lazy\"><figcaption>Úvodní stránka HypoSpace, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"hypospace-a-alternativy\">HypoSpace a alternativy</h2>\n<p>Výhoda zprostředkovatele je v tom, že vás nemusí obcházet banky. Nevýhodou je, že o nabídce rozhoduje i odměna, kterou banky platí. Podobný nástroj popisujeme v recenzi <a href=\"/recenze-hyponamiru-cz-online-nastroj-pro-rychle-a-vyhodne-sjednani-hypoteky/\">Hyponamíru.cz</a>. Kdo chce srovnat vlastní nabídku banky, najde ji třeba v recenzi <a href=\"/recenze-hypoteka-od-ceske-sporitelny-stabilni-reseni-pro-splneni-vasich-snu-o-bydleni/\">hypotéky České spořitelny</a>. Rozumné je nechat si spočítat nabídku u banky přímo a porovnat ji s tím, co přinese zprostředkovatel.</p>\n<h2 id=\"na-co-si-dat-u-hypospace-pozor\">Na co si dát u HypoSpace pozor</h2>\n<p>Slogan „o 0,60 % níž“ je srovnání s průměrem trhu a sazba 4,89 % je „od“. Vaše skutečná sazba bude záviset na bance a na vašem případu.</p>\n<p>Odměnu platí banky a její výše nemusí být předem známa. Zeptejte se, jakou provizi specialista na vašem případu u jednotlivých bank má.</p>\n<p>Web tvrdí „srovnáme všechny banky“ a na jiném místě „všechny přední finanční instituce“. Vyžádejte si seznam bank, ze kterých se nabídky skutečně berou.</p>\n<p>Provozující společnost vznikla v květnu 2025. Zkušenost „20 let“ patří lidem, ne firmě. Zkontrolujte registraci vázaného zástupce v registru ČNB.</p>\n<p>Kalkulačka je orientační a zadáte do ní jen výši a dobu splácení. Pojištění nemovitosti ani schopnosti splácet v ní není, řeší se až s poradcem. Poradce vám s ním pomůže, před podpisem si ale porovnejte, jestli není pojištění u banky nebo jinde výhodnější.</p>\n<p>Telefonická podpora funguje ve všední dny od 9 do 18 hodin. Mimo tuto dobu zbývá e-mail a AI poradkyně.</p>\n<h2 id=\"pro-koho-je-hypospace-a-pro-koho-ne\">Pro koho je HypoSpace a pro koho ne</h2>\n<p>Sedí tomu, kdo hypotéku sjednává poprvé nebo refinancuje a nechce obcházet banky. Hodí se i pro OSVČ, podnikatele, cizince a ty, kdo mají složitější případ, protože web má pro tyto skupiny samostatné nabídky.</p>\n<p>Nesedí tomu, kdo hledá garantovanou slevu proti své bance. Nesedí ani tomu, kdo nechce řešit zprostředkovatele placeného provizí, nebo kdo bydlí mimo dosah a potřebuje podporu o víkendu.</p>\n<h2 id=\"shrnuti-na-zaver\">Závěr</h2>\n<p>HypoSpace je bezplatná poradna s registrovaným vázaným zástupcem, širokou nabídkou typů hypoték a kalkulačkou, která ukáže rozdíl ve splátce. Za pohodlí platí banky a to je třeba mít na paměti.</p>\n<p>Největší past je slogan „o 0,60 % níž“: je to srovnání s průměrem trhu, ne záruka oproti vaší bance. Využijte službu na porovnání, ale nabídku si ověřte přímo u banky a vyžádejte si seznam srovnávaných bank i údaje o provizi.</p>",
+ "faq": [
+  [
+   "Je HypoSpace zdarma?",
+   "Ano. Specialistovi platí provizi banka, u které hypotéku podepíšete."
+  ],
+  [
+   "Jakou sazbu má HypoSpace?",
+   "Web uvádí od 4,89 % (23. 12. 2026). Konečnou sazbu určí banka podle vašeho příjmu a nemovitosti."
+  ],
+  [
+   "Co znamená „o 0,60 % níž“?",
+   "Rozdíl mezi sazbou od 4,89 % a průměrem trhu 5,49 %. Není to slib, že porazí vaši banku."
+  ],
+  [
+   "Kdo HypoSpace provozuje?",
+   "HypoSpace s.r.o., IČO 23297239, založená 20. 5. 2025 v Břeclavi."
+  ],
+  [
+   "Jak rychle se HypoSpace ozve?",
+   "Web slibuje kontakt do 30 minut a porovnání nabídek do 24 hodin. Neověřovali jsme to."
+  ]
+ ],
+ "zdroje": [
+  [
+   "HypoSpace: sazby a kalkulačka (23. 12. 2026)",
+   "https://hypospace.cz/"
+  ],
+  [
+   "HypoSpace: obchodní podmínky (23. 12. 2026)",
+   "https://hypospace.cz/obchodni-podminky/"
+  ],
+  [
+   "ARES: HypoSpace s.r.o. (10. 10. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=23297239"
+  ]
+ ],
+ "porovnani": [
+  "recenze-hyponamiru-cz-online-nastroj-pro-rychle-a-vyhodne-sjednani-hypoteky",
+  "recenze-hypoteka-od-ceske-sporitelny-stabilni-reseni-pro-splneni-vasich-snu-o-bydleni"
+ ],
+ "overeno": "2026-12-23"
 }

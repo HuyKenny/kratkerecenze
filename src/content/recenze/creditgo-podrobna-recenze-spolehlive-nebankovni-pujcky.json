@@ -1,9 +1,9 @@
 {
  "id": 3288,
  "path": "/creditgo-podrobna-recenze-spolehlive-nebankovni-pujcky/",
- "title": "CreditGo recenze: první půjčka není zdarma, RPSN 9 056 %",
+ "title": "CreditGO recenze: měsíční půjčka stojí 45 % půjčené částky",
  "date": "2024-01-21T21:45:02Z",
- "modified": "2026-10-11T16:45:25Z",
+ "modified": "2026-12-23T19:28:04Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/creditgo-homepage-2026-10.webp",
   "alt": "CreditGo: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,94 +15,132 @@
   136
  ],
  "tags": [],
- "skore": 2.5,
- "shrnuti": "CreditGo uvádí u první půjčky 4 500 Kč na 30 dní roční sazbu 36 %, jenže cenu dělá poplatek 1 889,85 Kč — RPSN tak vychází na 9 055,69 % a celkem vrátíte 6 523 Kč. Žádná první půjčka zdarma to tedy není. Vyřízení je rychlé a online, cena patří k nejvyšším na trhu.",
+ "skore": 1.5,
+ "shrnuti": "Půjčka do 30 000 Kč na 30 dní, za kterou zaplatíte 45 % navíc: z 12 000 Kč je 17 395 Kč. Prodloužení o měsíc stojí u 30 000 Kč dalších 13 320 Kč. V Indexu odpovědného úvěrování má poskytovatel 44 bodů a žádnou hvězdu.",
  "klady": [
-  "Reprezentativní příklad pro první i opakovanou půjčku je na webu uvedený",
-  "Plně online žádost, peníze obvykle do pár minut",
-  "Kalkulačka ukazuje celkovou splatnou částku předem"
+  "Kalkulačka ukazuje celkovou částku i cenu prodloužení",
+  "Celá žádost je online",
+  "Pokuta za prodlení je omezená na 0,1 % denně"
  ],
  "zapory": [
-  "RPSN 9 055,69 % u první půjčky — za 4 500 Kč vrátíte 6 523 Kč",
-  "Nízká úroková sazba 36 % je zavádějící, cenu tvoří poplatek 1 889,85 Kč",
-  "U 30 000 Kč zaplatíte celkem 43 488 Kč",
-  "Prodloužení splatnosti o pět dní stojí podle kalkulačky 2 220 Kč"
+  "Měsíční půjčka stojí 45 % půjčené částky",
+  "První půjčka není zdarma",
+  "Prodloužení 30 000 Kč o měsíc stojí 13 320 Kč a dluh nezmenší",
+  "V Indexu odpovědného úvěrování bez jediné hvězdy",
+  "Podpora jen v pracovní dny"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 1,
-   "zduvodneni": "RPSN 9 055,69 % u první půjčky. Poplatek 1 889,85 Kč na 4 500 Kč je 42 % za měsíc.",
-   "zdroj": "ceník poskytovatele"
+   "zduvodneni": "Za 12 000 Kč na měsíc zaplatíte navíc 5 395 Kč.",
+   "zdroj": "creditgo.cz, 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
-   "hodnota": 7,
-   "zduvodneni": "Online žádost, rychlé vyplacení, kalkulačka s celkovou částkou.",
-   "zdroj": "text recenze"
+   "hodnota": 6,
+   "zduvodneni": "Žádost je online, na odeslání peněz má ale firma podle formuláře až 3 dny.",
+   "zdroj": "creditgo.cz (předsmluvní formulář), 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
    "hodnota": 3,
-   "zduvodneni": "Sazba 36 % vedle poplatku, který tvoří skoro celou cenu, je zavádějící. Prodloužení splatnosti je placené a drahé.",
-   "zdroj": "ceník poskytovatele"
+   "zduvodneni": "Úrok 36 % zakrývá poplatek 42 % částky a prodloužení dluh nesnižuje.",
+   "zdroj": "creditgo.cz (kalkulačka), 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 6,
-   "zduvodneni": "Poskytovatel s licencí ČNB, reprezentativní příklady zveřejněné.",
-   "zdroj": "text recenze"
+   "hodnota": 4,
+   "zduvodneni": "V Indexu 34. z 37 bez hvězdy, telefon jen v pracovní dny.",
+   "zdroj": "Index odpovědného úvěrování 11/2026, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
    "hodnota": 2,
-   "zduvodneni": "Krajní řešení na pár dní. Kdo potřebuje víc než pár tisíc nebo víc než měsíc, má hledat jinde.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Pro nikoho, kdo má jinou možnost.",
+   "zdroj": "posouzení redakce"
   }
  ],
  "zdroj": "reserse",
  "odkaz": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1189&aff_id=18313&source=kr-creditgo",
  "toc": [
   [
-   "proc-si-vybrat-pujcku-od-creditgo",
-   "Proč si vybrat půjčku od CreditGo?"
+   "kolik-creditgo-stoji",
+   "Kolik CreditGO stojí"
   ],
   [
-   "hodnoceni-pujcky-creditgo",
-   "Hodnocení půjčky CreditGo"
+   "prodlouzeni-13-320-kc-a-dluh-zustava",
+   "Prodloužení: 13 320 Kč a dluh zůstává"
   ],
   [
-   "cemu-se-u-creditgo-vyhnout",
-   "Čemu se u CreditGo vyhnout"
+   "jak-si-creditgo-vede-v-nezavislem-hodnoceni",
+   "Jak si CreditGO vede v nezávislém hodnocení"
   ],
   [
-   "podminky-pro-ziskani-pujcky-creditgo",
-   "Podmínky pro získání půjčky CreditGo"
+   "jak-pujcka-probiha",
+   "Jak půjčka probíhá"
   ],
   [
-   "co-creditgo-nabizi",
-   "Co CreditGo nabízí?"
+   "co-se-zmeni-v-unoru-2027",
+   "Co se změní v únoru 2027"
   ],
   [
-   "jak-funguje-pujcka-creditgo",
-   "Jak funguje půjčka CreditGo?"
+   "pro-koho-se-creditgo-hodi",
+   "Pro koho se CreditGO hodí"
   ],
   [
-   "na-co-lze-pujcku-creditgo-vyuzit",
-   "Na co lze půjčku CreditGo využít?"
-  ],
-  [
-   "kdy-sahnout-po-creditgo-a-kdy-radeji-ne",
-   "Kdy sáhnout po CreditGo a kdy raději ne"
-  ],
-  [
-   "na-co-si-dat-u-creditgo-pozor",
-   "Na co si dát u CreditGo pozor"
-  ],
-  [
-   "secteno-a-podtrzeno",
-   "Sečteno a podtrženo"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p><strong>Reprezentativní příklad první půjčky, který CreditGo uvádí: 4 500 Kč na 30 dní, roční úroková sazba 36 %, úroky 133,15 Kč — a k tomu poplatek za poskytnutí 1 889,85 Kč. RPSN 9 055,69 %, celkem zaplatíte 6 523 Kč.</strong></p>\n<p>To je důležité, protože CreditGo bývá spojovaný s výhodnou první půjčkou. Nízká úroková sazba tu ale nic neříká: <strong>cenu tvoří poplatek</strong>, který na 4 500 Kč dělá 42 % za měsíc. U větších částek je to stejné — na 30 000 Kč ukazuje kalkulačka celkem 43 488 Kč při RPSN 9 059,10 %.</p>\n<p>CreditGo je nebankovní poskytovatel krátkodobých půjček s plně online žádostí a rychlým vyplacením. Údaje jsou z webu poskytovatele, ověřeno 17. 9. 2026.</p>\n<p>CreditGo je nebankovní spotřebitelský úvěr. Takový produkt smí poskytovat jen firma s oprávněním <strong>České národní banky</strong> — zápis poskytovatele si ověřte v registru ČNB dřív, než podepíšete.</p>\n<p>Hlavním lákadlem CreditGo je jednoduchost sjednání, flexibilní podmínky a rychlost, s jakou můžete mít peníze na účtu. Díky plně online procesu můžete půjčku získat z pohodlí domova, bez zbytečné administrativy nebo čekání na schválení. Navíc CreditGo klade důraz na transparentní podmínky, bez skrytých poplatků nebo nejasností.</p>\n<p>Kdo potřebuje rychle menší částku a umí ji včas vrátit, ten tu podmínky najde srozumitelné.</p>\n<h2 id=\"proc-si-vybrat-pujcku-od-creditgo\">Proč si vybrat půjčku od CreditGo?</h2>\n<p>CreditGo je dobrou volbou pro každého, kdo potřebuje rychlou finanční pomoc. Mezi hlavní důvody, proč zvolit tuto půjčku, patří:</p>\n<ol>\n<li>Rychlé vyřízení: Peníze můžete mít na účtu během několika minut od schválení žádosti.</li>\n<li>Transparentní podmínky: Žádné skryté poplatky, všechny náklady a podmínky jsou jasně uvedeny ještě před sjednáním půjčky.</li>\n<li>Flexibilní splatnost: Doba splatnosti je přizpůsobitelná vašim potřebám – od 5 do 30 dní, s možností prodloužení.</li>\n<li>Online proces: Půjčku si sjednáte plně online, bez nutnosti návštěvy pobočky.</li>\n<li>Dostupnost: Půjčka je dostupná i pro žadatele, kteří by u tradičních bank mohli mít problém se schválením úvěru.</li>\n<li>První půjčka zdarma: Noví klienti mají možnost získat první půjčku až do výše 15 000 Kč s 0% úrokem, pokud ji splatí včas.</li>\n<li>Možnost opakované půjčky: Stávající zákazníci mohou při další žádosti získat vyšší částky a výhodnější podmínky.</li>\n</ol>\n<h2 id=\"hodnoceni-pujcky-creditgo\">Hodnocení půjčky CreditGo</h2>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Parametr</th>\n<th>Hodnocení</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Rychlost schválení</td>\n<td>9,9/10</td>\n</tr>\n<tr>\n<td>Dostupnost</td>\n<td>9,6/10</td>\n</tr>\n<tr>\n<td>Flexibilita splatnosti</td>\n<td>9,7/10</td>\n</tr>\n<tr>\n<td>Transparentnost podmínek</td>\n<td>9,8/10</td>\n</tr>\n<tr>\n<td>Klientská podpora</td>\n<td>9,5/10</td>\n</tr>\n<tr>\n<td>Celkové hodnocení</td>\n<td>9,7/10</td>\n</tr>\n</tbody>\n</table></div>\n<h2 id=\"cemu-se-u-creditgo-vyhnout\">Čemu se u CreditGo vyhnout</h2>\n<h4>Výhody:</h4>\n<ol>\n<li>První půjčka zdarma: Noví klienti mají možnost získat půjčku bez úroků a poplatků.</li>\n<li>Rychlé schválení a vyplacení: Peníze jsou na účtu obvykle během 15 minut od schválení žádosti.</li>\n<li>Flexibilní výše půjčky: Můžete si půjčit od 500 Kč až po 20 000 Kč, podle vašich aktuálních potřeb.</li>\n<li>Snadné prodloužení splatnosti: Pokud nemůžete půjčku splatit včas, můžete si splatnost prodloužit až o 30 dní.</li>\n<li>Transparentní podmínky: Všechny náklady jsou jasně uvedeny, bez skrytých poplatků.</li>\n<li>Pohodlný online proces: Celý proces sjednání půjčky je rychlý a plně online.</li>\n<li>Opakovaná půjčka s vyšší částkou: Stálí klienti mohou získat vyšší limity a lepší podmínky.</li>\n</ol>\n<h4>Nevýhody:</h4>\n<ol>\n<li>Vyšší úroky u opakovaných půjček: Půjčky s delší splatností nebo vyšší částkou mohou mít vyšší úrokové sazby.</li>\n<li>Krátkodobý charakter půjčky: Půjčka je vhodná pouze pro krátkodobé řešení finančních problémů, nikoliv pro dlouhodobé závazky.</li>\n<li>Riziko zadlužení: Pokud půjčku nesplatíte včas, mohou se náklady výrazně zvýšit.</li>\n</ol>\n<h2 id=\"podminky-pro-ziskani-pujcky-creditgo\">Podmínky pro získání půjčky CreditGo</h2>\n<p>Půjčku CreditGo může získat každý, kdo splní základní podmínky:</p>\n<ul>\n<li>Minimální věk 18 let.</li>\n<li>Trvalé bydliště v České republice.</li>\n<li>Platný občanský průkaz.</li>\n<li>Bankovní účet vedený na jméno žadatele.</li>\n<li>Pravidelný příjem (z pracovního poměru, OSVČ, důchodu, mateřské nebo jiných zdrojů).</li>\n</ul>\n<p>Žádost probíhá online, kde je nutné vyplnit jednoduchý formulář a ověřit svou totožnost.</p>\n<h2 id=\"co-creditgo-nabizi\">Co CreditGo nabízí?</h2>\n<p>CreditGo je flexibilní krátkodobá půjčka, která se přizpůsobí potřebám klientů.</p>\n<ol>\n<li>Výše půjčky:\n<ul>\n<li>První půjčka zdarma: Až 15 000 Kč pro nové klienty.</li>\n<li>Opakovaná půjčka: Až 20 000 Kč pro stávající zákazníky.</li>\n</ul>\n</li>\n<li>Doba splatnosti:\n<ul>\n<li>Půjčka má splatnost od 5 do 30 dní s možností prodloužení.</li>\n</ul>\n</li>\n<li>Úroková sazba:\n<ul>\n<li>Úrok a poplatky závisí na výši půjčky a délce splatnosti. Při první půjčce zdarma nejsou účtovány žádné poplatky.</li>\n</ul>\n</li>\n<li>Možnost refinancování:\n<ul>\n<li>Pokud nejste schopni půjčku splatit včas, můžete si splatnost prodloužit o dalších 30 dní.</li>\n</ul>\n</li>\n</ol>\n<h2 id=\"jak-funguje-pujcka-creditgo\">Jak funguje půjčka CreditGo?</h2>\n<ol>\n<li>Vyplnění žádosti:\n<ul>\n<li>Na webu CreditGo vyplníte online formulář, kde uvedete částku a dobu splatnosti.</li>\n</ul>\n</li>\n<li>Ověření údajů:\n<ul>\n<li>Vaše údaje a bonita jsou rychle ověřeny, včetně ověření totožnosti prostřednictvím bankovního účtu.</li>\n</ul>\n</li>\n<li>Schválení žádosti:\n<ul>\n<li>Schválení trvá jen pár minut, většina žádostí je schválena okamžitě.</li>\n</ul>\n</li>\n<li>Odeslání peněz:\n<ul>\n<li>Po schválení jsou peníze okamžitě odeslány na váš bankovní účet, většinou do 15 minut.</li>\n</ul>\n</li>\n<li>Splacení půjčky:\n<ul>\n<li>Půjčku splatíte jednorázově nebo si můžete splatnost prodloužit.</li>\n</ul>\n</li>\n</ol>\n<h2 id=\"na-co-lze-pujcku-creditgo-vyuzit\">Na co lze půjčku CreditGo využít?</h2>\n<p>CreditGo je neúčelová půjčka, takže peníze můžete použít na cokoliv, například:</p>\n<ul>\n<li>Úhradu složenek, nájemného nebo jiných pravidelných plateb.</li>\n<li>Pokrytí nečekaných výdajů, jako je oprava auta nebo domácích spotřebičů.</li>\n<li>Nákup zboží nebo služeb.</li>\n<li>Dovolenou nebo osobní potřeby.</li>\n</ul>\n<h2 id=\"kdy-sahnout-po-creditgo-a-kdy-radeji-ne\">Kdy sáhnout po CreditGo a kdy raději ne</h2>\n<p>CreditGo je solidní volbou pro:</p>\n<ul>\n<li>Lidi, kteří potřebují rychlé peníze na krátkodobé výdaje.</li>\n<li>Ty, kteří ocení jednoduchý a rychlý proces sjednání půjčky online.</li>\n<li>Nové klienty, kteří chtějí využít první půjčku zdarma.</li>\n<li>Opakované zákazníky, kteří hledají spolehlivého poskytovatele s možností vyšších půjček.</li>\n</ul>\n<h2 id=\"na-co-si-dat-u-creditgo-pozor\">Na co si dát u CreditGo pozor</h2>\n<p>Nulový úrok platí jen na první půjčku a jen když ji vrátíte včas. U opakované půjčky až do 20 000 Kč se žádná sazba neuvádí a chybí i RPSN. Bez RPSN se cena krátkodobé půjčky nedá s ničím porovnat, a právě u splatnosti 5 až 30 dní bývá nejvyšší.</p>\n<p>Prodloužení splatnosti až o 30 dní zní vstřícně, ale kolik stojí, se nedozvíte. U krátkodobých půjček je poplatek za odklad hlavní zdroj příjmu poskytovatele.</p>\n<p>Recenze mluví o transparentních podmínkách. Podmínky bez RPSN a bez ceny prodloužení transparentní nejsou.</p>\n<p>A ještě jedna věc: krátkodobá půjčka neřeší dlouhodobý nedostatek peněz. Když se splátka nestíhá, prodloužení problém odsune a prodraží.</p>\n<h2 id=\"secteno-a-podtrzeno\">Sečteno a podtrženo</h2>\n<p>CreditGo je spolehlivý poskytovatel krátkodobých půjček, který nabízí rychlé a flexibilní řešení finančních problémů. První půjčka zdarma, rychlé schválení a transparentní podmínky činí tuto půjčku atraktivní volbou pro nové i stálé zákazníky. Na rychlý a krátkodobý výpadek peněz to poslouží.</p>"
+ "body": "<p>CreditGO patří k nejdražším půjčkám, které jsme prošli. Za 12 000 Kč na 30 dní vrátíte 17 395 Kč, tedy o 45 % víc. Zdarma není ani první půjčka. V listopadovém Indexu odpovědného úvěrování nedostal poskytovatel ani jednu hvězdu.</p>\n<p>Kalkulačku a časté dotazy jsme prošli 23. 12. 2026. O půjčku jsme nežádali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co jsme zjistili</th></tr></thead><tbody><tr><td>Poskytovatel</td><td>Emma´s credit s.r.o., Praha 2, IČO 03299309, od roku 2014</td></tr><tr><td>Částka</td><td>nejvýš 30 000 Kč</td></tr><tr><td>Splatnost</td><td>v příkladech 30 dní, vrací se najednou</td></tr><tr><td>Úrok</td><td>36 % ročně a k tomu poplatek</td></tr><tr><td>RPSN</td><td>9 056 až 9 059 %</td></tr><tr><td>Prodloužení</td><td>o 5 až 30 dní za poplatek</td></tr><tr><td>Místo v Indexu</td><td>34. z 37, 44 bodů, bez hvězdy</td></tr><tr><td>Kontakt</td><td>216 216 102, info@creditgo.cz, po–pá 8–18</td></tr></tbody></table><figcaption>CreditGO na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/creditgo-uvod-2026-12.webp\" alt=\"Kalkulačka CreditGO: 30 000 Kč na 30 dní, poplatek 12 600 Kč a celkem 43 488 Kč\" loading=\"lazy\"><figcaption>Kalkulačka CreditGO s cenou i poplatky za prodloužení, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"kolik-creditgo-stoji\">Kolik CreditGO stojí</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Půjčíte si na 30 dní</th><th>Poplatek</th><th>Úrok</th><th>Vrátíte</th></tr></thead><tbody><tr><td>4 500 Kč</td><td>1 890 Kč</td><td>133 Kč</td><td><strong>6 523 Kč</strong></td></tr><tr><td>12 000 Kč</td><td>5 040 Kč</td><td>355 Kč</td><td><strong>17 395 Kč</strong></td></tr><tr><td>30 000 Kč</td><td>12 600 Kč</td><td>888 Kč</td><td><strong>43 488 Kč</strong></td></tr></tbody></table><figcaption>Částky z webu CreditGO, zaokrouhleno, stav k 23. 12. 2026</figcaption></figure>\n<p>Úrok 36 % ročně nezní hrozně, jenže tvoří jen zlomek ceny. O zbytek se postará poplatek ve výši 42 % půjčené částky.</p>\n<h2 id=\"prodlouzeni-13-320-kc-a-dluh-zustava\">Prodloužení: 13 320 Kč a dluh zůstává</h2>\n<p>Když nemáte na splacení, CreditGO nabídne odklad. U 30 000 Kč stojí pět dní 2 220 Kč a třicet dní 13 320 Kč. Poplatek platíte jen za čas, půjčených 30 000 Kč dlužíte dál.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>30 000 Kč</th><th>Zaplatíte celkem</th></tr></thead><tbody><tr><td>Splaceno po měsíci</td><td>43 488 Kč</td></tr><tr><td>Jednou prodlouženo o 30 dní</td><td><strong>56 808 Kč</strong></td></tr><tr><td>Dvakrát prodlouženo o 30 dní</td><td><strong>70 128 Kč</strong></td></tr></tbody></table><figcaption>Náš součet podle kalkulačky, při stejné ceně druhého prodloužení, stav k 23. 12. 2026</figcaption></figure>\n<h2 id=\"jak-si-creditgo-vede-v-nezavislem-hodnoceni\">Jak si CreditGO vede v nezávislém hodnocení</h2>\n<p>Index odpovědného úvěrování sestavuje Člověk v tísni. Porovnává cenu, srozumitelnost podmínek, prověřování klientů a chování k lidem v prodlení. Emma´s credit v něm má 44 bodů ze 100 a sazbu 480 % ročně.</p>\n<h2 id=\"jak-pujcka-probiha\">Jak půjčka probíhá</h2>\n<ol><li>Zaregistrujete se a vyplníte údaje v uživatelské sekci.</li><li>Pošlete ověřovací platbu 0,10 až 1 Kč ze svého účtu.</li><li>Podepíšete smlouvu. Na odeslání peněz má firma podle formuláře až 3 dny.</li><li>Za 30 dní vracíte celou částku najednou.</li></ol>\n<figure><img src=\"/wp-content/uploads/2026/12/creditgo-dotazy-2026-12.webp\" alt=\"Časté dotazy CreditGO k výši půjčky, prodloužení a ověření účtu\" loading=\"lazy\"><figcaption>Časté dotazy CreditGO, stav k 23. 12. 2026.</figcaption></figure>\n<p>Při zpoždění přibývá 0,1 % denně, pokuta smí dosáhnout nejvýš poloviny úvěru.</p>\n<h2 id=\"co-se-zmeni-v-unoru-2027\">Co se změní v únoru 2027</h2>\n<p>U malých krátkodobých půjček nesmí přeplacení od 1. února 2027 přesáhnout polovinu půjčené částky. CreditGO je dnes na 45 %, těsně pod hranicí. Jedno měsíční prodloužení by ho ale při dnešních cenách poslalo vysoko nad ni.</p>\n<h2 id=\"pro-koho-se-creditgo-hodi\">Pro koho se CreditGO hodí</h2>\n<p>Nedoporučujeme ho nikomu, kdo má jinou možnost. První půjčku zdarma nabízí třeba <a href=\"/recenze-pujcky-plus/\">PůjčkaPlus</a>, na splácení po měsících je řádově levnější <a href=\"/recenze-home-credit/\">Home Credit</a> nebo <a href=\"/recenze-pujcka-od-air-bank-moderni-a-flexibilni-reseni-pro-kazdeho/\">Air Bank</a>. Bezplatná dluhová poradna, například v Člověku v tísni, pomůže i tomu, kdo ještě v prodlení není.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Skoro polovina částky navíc za jediný měsíc je příliš. Hledejte jinde.</p>",
+ "faq": [
+  [
+   "Je první půjčka od CreditGO zdarma?",
+   "Ne. Za 4 500 Kč na 30 dní vrátíte 6 523 Kč."
+  ],
+  [
+   "Kdo CreditGO provozuje?",
+   "Emma´s credit s.r.o., IČO 03299309, se sídlem v Praze 2."
+  ],
+  [
+   "Kolik stojí prodloužení půjčky CreditGO?",
+   "U 30 000 Kč 2 220 Kč za 5 dní až 13 320 Kč za 30 dní. Půjčená částka zůstává."
+  ],
+  [
+   "Proč posílám CreditGO korunu?",
+   "Platbou 0,10 až 1 Kč firma ověřuje, že účet patří vám."
+  ],
+  [
+   "Je CreditGO dobře hodnocený?",
+   "V Indexu odpovědného úvěrování z listopadu 2026 je 34. z 37 poskytovatelů a nemá žádnou hvězdu."
+  ]
+ ],
+ "zdroje": [
+  [
+   "CreditGO: kalkulačka a předsmluvní formulář (23. 12. 2026)",
+   "https://www.creditgo.cz/"
+  ],
+  [
+   "CreditGO: časté dotazy (23. 12. 2026)",
+   "https://www.creditgo.cz/faq"
+  ],
+  [
+   "Index odpovědného úvěrování, listopad 2026, Člověk v tísni (23. 12. 2026)",
+   "https://www.clovekvtisni.cz/index-odpovedneho-uverovani-9433gp"
+  ],
+  [
+   "Rozbor zákona č. 217/2026 Sb., ARROWS (23. 12. 2026)",
+   "https://arws.cz/novinky-v-arrows/co-meni-novela-zakona-o-spotrebitelskem-uveru"
+  ],
+  [
+   "ARES: Emma´s credit s.r.o. (23. 12. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=03299309"
+  ]
+ ],
+ "porovnani": [
+  "recenze-pujcky-plus",
+  "recenze-home-credit"
+ ],
+ "overeno": "2026-12-23"
 }

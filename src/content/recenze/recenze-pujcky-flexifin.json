@@ -1,9 +1,9 @@
 {
  "id": 3269,
  "path": "/recenze-pujcky-flexifin/",
- "title": "Flexifin recenze: RPSN 24 % dnes, spor s Člověkem v tísni",
+ "title": "FlexiFin recenze: na webu RPSN 24 %, v praxi typicky víc",
  "date": "2024-05-19T08:20:13Z",
- "modified": "2026-10-11T16:45:08Z",
+ "modified": "2026-12-23T19:28:04Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/flexifin-homepage-2026-10.webp",
   "alt": "Flexifin: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,26 +15,27 @@
   136
  ],
  "tags": [],
- "skore": 2,
- "shrnuti": "Flexifin dnes inzeruje reprezentativní příklad s RPSN 24,06 % u splátkového úvěru na 50 měsíců. Člověk v tísni ale v prosinci 2025 psal o RPSN přes 1 500 % a o stovkách smluv se známkami nedostatečného posouzení schopnosti splácet; Flexifin na to reagoval hrozbou žalobou. Navíc je to zprostředkovatel, ne věřitel — smlouvu podepisujete s jinou firmou.",
+ "skore": 2.5,
+ "shrnuti": "Nebankovní úvěry s příkladem RPSN 24 %, jenže typická sazba FlexiPůjčky je podle listopadového Indexu 126 % ročně. Rozumnější je FlexiSplátkáč s pevnými splátkami. FlexiFin prime má licenci a v Indexu je 23. z 37.",
  "klady": [
-  "Reprezentativní příklad i s poplatkem za vyplacení tranše má na webu",
-  "U splátkového úvěru na 50 měsíců vychází RPSN 24,06 %, což je na nebankovní půjčku nízké",
-  "Žádost online a rychlé vyřízení",
-  "Splácení v pravidelných měsíčních splátkách"
+  "FlexiSplátkáč má pevné splátky a typickou sazbu 26 % ročně",
+  "FlexiFin prime je licencovaný poskytovatel",
+  "Úvěr jde kdykoli splatit předčasně",
+  "Prvních pět dní po splatnosti bez sankce"
  ],
  "zapory": [
-  "Člověk v tísni uvádí u jeho půjček RPSN i přes 1 500 % a stovky smluv se známkami nedostatečného posouzení schopnosti splácet (4. 12. 2025)",
-  "Na kritiku reagoval hrozbou žalobou, ne vysvětlením",
-  "Je to zprostředkovatel, ne poskytovatel — věřitel je jiná firma",
-  "Poplatek 1,99 % z čerpané částky se platí při každém vyplacení tranše"
+  "Typická sazba FlexiPůjčky 126 % ročně, nejvyšší 372 %",
+  "Reklamní příklad s RPSN 24 % neodpovídá typické ceně",
+  "Poplatek 1,99 % z každé vyplacené částky",
+  "Kalkulačka nabízí jako první půjčku na IČO bez ochrany spotřebitele",
+  "Firma chtěla z nezávislého Indexu vyřadit"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 3,
-   "zduvodneni": "U dlouhého splátkového úvěru RPSN 24,06 %, u krátkých půjček podle Člověka v tísni i přes 1 500 %. Cena závisí na produktu víc než kde jinde.",
-   "zdroj": "ceník poskytovatele"
+   "zduvodneni": "FlexiSplátkáč typicky 26 % ročně, FlexiPůjčka 126 %.",
+   "zdroj": "Index odpovědného úvěrování 11/2026, 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
@@ -45,57 +46,118 @@
   {
    "nazev": "Skryté podmínky",
    "hodnota": 3,
-   "zduvodneni": "Že jde o zprostředkovatele a ne věřitele, se pozná až z patičky. Poplatek za vyplacení tranše se v hlavních parametrech neuvádí.",
-   "zdroj": "ceník poskytovatele"
+   "zduvodneni": "Příklad na webu je výrazně levnější než typická nabídka a poplatek se platí z každého čerpání.",
+   "zdroj": "flexifin.cz a Index 11/2026, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 3,
-   "zduvodneni": "Veřejná kritika Člověka v tísni ohledně posuzování úvěruschopnosti a reakce v podobě hrozby žalobou jsou závažný signál.",
-   "zdroj": "text recenze"
+   "hodnota": 4,
+   "zduvodneni": "Licencovaný poskytovatel, v Indexu 23. z 37. Kvůli hodnocení posílal předžalobní výzvu.",
+   "zdroj": "Člověk v tísni, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
    "hodnota": 3,
-   "zduvodneni": "Jen pro toho, kdo si nechá písemně potvrdit RPSN pro svou částku a dobu a ověří si, s kým smlouvu uzavírá.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Jen pro toho, kdo v bance neuspěl a dostane FlexiSplátkáč s nízkou sazbou.",
+   "zdroj": "posouzení redakce"
   }
  ],
  "zdroj": "reserse",
  "odkaz": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1408&aff_id=18313&source=kr-flexifin",
  "toc": [
   [
-   "hlavni-parametry-pujcky-flexifin-cz",
-   "Hlavní parametry půjčky Flexifin.cz"
+   "flexipujcka-nebo-flexisplatkac",
+   "FlexiPůjčka, nebo FlexiSplátkáč?"
   ],
   [
-   "jak-pozadat-o-pujcku-flexifin-cz",
-   "Jak požádat o půjčku Flexifin.cz?"
+   "je-flexifin-poskytovatel-nebo-zprostredkovatel",
+   "Je FlexiFin poskytovatel, nebo zprostředkovatel?"
   ],
   [
-   "splaceni-pujcky-flexifin-cz",
-   "Splácení půjčky Flexifin.cz"
+   "spor-s-clovekem-v-tisni",
+   "Spor s Člověkem v tísni"
   ],
   [
-   "vyhody-pujcky-flexifin-cz",
-   "Výhody půjčky Flexifin.cz"
+   "co-zaplatite-pri-zpozdeni",
+   "Co zaplatíte při zpoždění"
   ],
   [
-   "kde-to-skripe",
-   "Kde to skřípe"
+   "priplatky-ktere-muzete-odmitnout",
+   "Příplatky, které můžete odmítnout"
   ],
   [
-   "pro-koho-to-je-a-pro-koho-rozhodne-ne",
-   "Pro koho to je a pro koho rozhodně ne"
+   "pozor-na-fleximoney",
+   "Pozor na FlexiMoney"
   ],
   [
-   "kolik-flexifin-opravdu-stoji-a-na-co-si-dat-pozor",
-   "Kolik Flexifin opravdu stojí a na co si dát pozor"
+   "co-se-zmeni-v-unoru-2027",
+   "Co se změní v únoru 2027"
   ],
   [
-   "co-si-z-toho-odnest",
-   "Co si z toho odnést"
+   "pro-koho-se-flexifin-hodi",
+   "Pro koho se FlexiFin hodí"
+  ],
+  [
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p><strong>Flexifin dnes na svém webu uvádí reprezentativní příklad s RPSN 24,06 %</strong>: měsíční splátka 1 529 Kč po dobu 50 měsíců, poplatek za vyplacení tranše 1,99 % z čerpané částky (995 Kč) a celkem splacených <strong>76 462,31 Kč</strong>.</p>\n<p>Je tu ale druhá věc, kterou byste měli vědět. <strong>4. prosince 2025 zveřejnil Člověk v tísni článek s titulkem „FlexiFin nám hrozí žalobou kvůli Indexu odpovědného úvěrování. Jeho půjčky přitom mají RPSN i více než 1500 %“.</strong> Organizace v něm uvádí, že její dluhové poradkyně a poradci za rok 2025 identifikovali u Flexifinu <em>stovky případů vykazujících známky nedostatečného posouzení schopnosti dlužníka splácet</em> — a že takové úvěrové smlouvy mohou být neplatné. Flexifin podle článku místo dialogu zvolil zpochybnění metodiky a právní výhrůžky.</p>\n<p>Ta dvě čísla si neodporují: 24,06 % platí pro splátkový úvěr na 50 měsíců, zatímco vysoká RPSN vzniká u krátkých půjček na pár týdnů. Než něco podepíšete, <strong>trvejte na RPSN pro vaši konkrétní částku a dobu</strong>.</p>\n<p>Pozor ještě na jedno: Flexifin je podle údajů ve své patičce <strong>samostatný zprostředkovatel spotřebitelských úvěrů</strong>, ne poskytovatel — smlouvu tedy podepisujete s někým jiným (web odkazuje na Credivo Finance s.r.o.). Vždy si ověřte, kdo je ve smlouvě uvedený jako věřitel a jestli má oprávnění <strong>České národní banky</strong>.</p>\n<p>Velkou výhodou půjčky Flexifin je rychlost vyřízení žádosti a přehledné podmínky bez skrytých poplatků. Celý proces probíhá online, což šetří čas a usnadňuje sjednání půjčky z pohodlí domova. Půjčka je vhodná jak pro nové klienty, kteří hledají menší částky, tak pro ty, kteří již mají s Flexifinem zkušenosti a mohou si půjčit vyšší sumu.</p>\n<p>Prošli jsme pro vás hlavní parametry půjčky, postup žádosti, výhody, nevýhody a další důležité informace, které vám pomohou rozhodnout, zda je Flexifin správnou volbou pro vás.</p>\n<h2 id=\"hlavni-parametry-pujcky-flexifin-cz\">Hlavní parametry půjčky Flexifin.cz</h2>\n<h3>Specifikace půjčky:</h3>\n<ul>\n<li>Výše půjčky: od 500 Kč do 30 000 Kč</li>\n<li>Doba splatnosti: 7 až 30 dní s možností prodloužení</li>\n<li>Úroková sazba: Poplatek je pevně daný, obvykle se pohybuje kolem 20 % z půjčené částky (záleží na výši půjčky a délce splatnosti).</li>\n<li>RPSN: Liší se podle půjčené částky a doby splatnosti, u krátkodobých půjček je standardně vyšší.</li>\n<li>Poplatky: Transparentní, bez skrytých nákladů.</li>\n<li>Způsob vyplacení: Převod na bankovní účet.</li>\n<li>Účel půjčky: Neúčelová půjčka, peníze lze využít na cokoliv.</li>\n</ul>\n<p>Flexifin nabízí především rychlé a krátkodobé financování, které je ideální pro pokrytí náhlých výdajů, například při opravě auta, platbě nečekaného účtu nebo jiných krátkodobých finančních potížích.</p>\n<h2 id=\"jak-pozadat-o-pujcku-flexifin-cz\">Jak požádat o půjčku Flexifin.cz?</h2>\n<p>Jedním z hlavních benefitů půjčky Flexifin je jednoduchý proces žádosti, který je navržen tak, aby byl rychlý a pohodlný. Celý proces lze dokončit zcela online během několika minut.</p>\n<h3>Postup krok za krokem:</h3>\n<ol>\n<li>Vyplnění online žádosti:\n<ul>\n<li>Na webových stránkách Flexifin si pomocí posuvníku nastavíte požadovanou výši půjčky a dobu splatnosti.</li>\n<li>Vyplníte osobní údaje (jméno, adresa, datum narození, kontaktní údaje) a informace o vašich příjmech.</li>\n</ul>\n</li>\n<li>Ověření identity:\n<ul>\n<li>Nahrajete kopii občanského průkazu nebo jiného dokladu totožnosti.</li>\n<li>Pro ověření vlastnictví účtu odešlete ověřovací platbu ve výši 1 Kč.</li>\n</ul>\n</li>\n<li>Schválení žádosti:\n<ul>\n<li>Vaše žádost je posouzena během několika minut. Flexifin kontroluje vaši bonitu a prověřuje, zda splňujete podmínky pro schválení půjčky.</li>\n</ul>\n</li>\n<li>Převod peněz:\n<ul>\n<li>Po schválení žádosti jsou peníze ihned převedeny na váš bankovní účet. Většina klientů má peníze na účtu do 15 minut od schválení.</li>\n</ul>\n</li>\n</ol>\n<h2 id=\"splaceni-pujcky-flexifin-cz\">Splácení půjčky Flexifin.cz</h2>\n<p>Flexifin nabízí jednoduché a přehledné podmínky splácení, které odpovídají výši půjčky a zvolené době splatnosti.</p>\n<h3>Standardní splatnost:</h3>\n<p>Půjčku je nutné splatit v jedné splátce, jejíž datum splatnosti je pevně stanoveno při sjednání půjčky.</p>\n<h3>Možnost prodloužení:</h3>\n<p>Pokud nemůžete půjčku splatit včas, Flexifin nabízí možnost prodloužení splatnosti o dalších 7, 14 nebo 30 dní za poplatek. Tuto možnost je třeba aktivovat před datem splatnosti.</p>\n<h3>Předčasné splacení:</h3>\n<p>Půjčku můžete kdykoliv splatit předčasně bez jakýchkoliv sankcí, což vám umožní ušetřit na celkových nákladech.</p>\n<h2 id=\"vyhody-pujcky-flexifin-cz\">Výhody půjčky Flexifin.cz</h2>\n<ol>\n<li>Rychlé vyřízení: Peníze na účtu můžete mít již do 15 minut od schválení žádosti.</li>\n<li>Jednoduchá online žádost: Celý proces probíhá online bez zbytečného papírování.</li>\n<li>Transparentní podmínky: Žádné skryté poplatky, všechny náklady jsou předem jasně stanoveny.</li>\n<li>Flexibilní částky: Možnost půjčit si menší částky od 500 Kč, což je ideální pro pokrytí drobných výdajů.</li>\n<li>Možnost prodloužení splatnosti: Pokud nemůžete splatit půjčku včas, máte možnost splatnost prodloužit za poplatek.</li>\n<li>Předčasné splacení zdarma: Flexifin umožňuje kdykoliv půjčku splatit dříve bez dalších nákladů.</li>\n<li>Dostupnost: Půjčka je vhodná i pro klienty s nižším příjmem nebo nepravidelnými příjmy.</li>\n</ol>\n<h2 id=\"kde-to-skripe\">Kde to skřípe</h2>\n<ol>\n<li>Krátká doba splatnosti: Splatnost půjčky je omezena na maximálně 30 dní, což může být příliš krátké pro některé klienty.</li>\n<li>Vyšší náklady u opakovaných půjček: U krátkodobých půjček je standardem vyšší RPSN.</li>\n<li>Nutnost ověření účtu: Pro schválení půjčky je vyžadována ověřovací platba, což může být pro některé klienty mírnou komplikací.</li>\n<li>Jednorázová splatnost: Půjčka musí být splacena najednou, což může být náročné při vyšších částkách.</li>\n</ol>\n<h2 id=\"pro-koho-to-je-a-pro-koho-rozhodne-ne\">Pro koho to je a pro koho rozhodně ne</h2>\n<ul>\n<li>Pro ty, kteří potřebují rychlou finanční injekci na pokrytí nenadálých výdajů.</li>\n<li>Pro klienty, kteří hledají menší částky na krátkou dobu s možností flexibilního splácení.</li>\n<li>Pro lidi, kteří ocení rychlost a jednoduchost vyřízení půjčky online.</li>\n<li>Pro osoby, které si jsou jisté, že mohou půjčku splatit v krátkém časovém horizontu.</li>\n</ul>\n<h2 id=\"kolik-flexifin-opravdu-stoji-a-na-co-si-dat-pozor\">Kolik Flexifin opravdu stojí a na co si dát pozor</h2>\n<p>Splatnost 7 až 30 dní je rámec, ve kterém se pohybujete. U kratší varianty počítejte s tím, že peníze vracíte z příští výplaty.</p>\n<p>Cenu prodloužení splatnosti recenze neuvádí. U nebankovních půjček je to položka, ze které poskytovatel vydělává nejvíc, a zeptat se na ni je namístě dřív než při podpisu.</p>\n<p>Zvláštnost téhle nabídky: poplatek je pevně daný podle částky. Přečtěte si, za jakých podmínek platí.</p>\n<p>Tenhle produkt má smysl jen tehdy, když víte, z čeho ho vrátíte. Jinak z něj bývá řetězec prodlužování, ze kterého se vychází dráž, než člověk čekal.</p>\n<h2 id=\"co-si-z-toho-odnest\">Co si z toho odnést</h2>\n<p>Flexifin.cz je dobrou volbou pro klienty, kteří hledají rychlé, jednoduché a přehledné řešení krátkodobých finančních problémů. Díky nízkým požadavkům na administrativu, rychlému schválení a okamžitému převodu peněz patří Flexifin mezi nejrychlejší poskytovatele krátkodobých půjček na trhu.</p>\n<p>Nevýhodou může být vyšší RPSN u opakovaných půjček a krátká doba splatnosti, která vyžaduje schopnost splatit půjčku v jednorázové splátce. Naproti tomu však Flexifin nabízí možnost prodloužení splatnosti a bezplatné předčasné splacení, což zvyšuje flexibilitu produktu.</p>\n<p>Když hledáte rychlou a spolehlivou krátkodobou půjčku, která vás nezatíží zbytečnými poplatky, Flexifin.cz je rozhodně jedním z povedenějších řešení na trhu.</p>"
+ "body": "<p>FlexiFin na webu ukazuje půjčku 50 000 Kč s RPSN 24,06 %. Listopadový Index odpovědného úvěrování ale u stejné FlexiPůjčky uvádí typickou sazbu 126 % a nejvyšší 372 % ročně. O ceně tedy rozhoduje nabídka, kterou dostanete vy, ne příklad v reklamě.</p>\n<p>Web, časté dotazy a Index od Člověka v tísni jsme prošli 23. 12. 2026. O půjčku jsme nežádali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co jsme zjistili</th></tr></thead><tbody><tr><td>Kdo půjčuje</td><td>FlexiFin prime s.r.o., Brno, IČO 27208923, licencovaný poskytovatel</td></tr><tr><td>Druhá firma na webu</td><td>FlexiFin One s.r.o., zprostředkovatel</td></tr><tr><td>FlexiPůjčka</td><td>úvěr, který čerpáte postupně, příklad na 50 měsíců</td></tr><tr><td>FlexiSplátkáč</td><td>pevné splátky, příklad 240 000 Kč na 40 měsíců</td></tr><tr><td>FlexiMoney</td><td>podnikatelská půjčka na IČO</td></tr><tr><td>Poplatek za vyplacení</td><td>1,99 % u FlexiPůjčky, 0,99 % u FlexiSplátkáče</td></tr><tr><td>Místo v Indexu</td><td>23. z 37 poskytovatelů, 71 bodů, dvě hvězdy ze čtyř</td></tr></tbody></table><figcaption>FlexiFin na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/flexifin-uvod-2026-12.webp\" alt=\"Úvodní stránka FlexiFin s výběrem FlexiMoney, FlexiPůjčka a FlexiSplátkáč\" loading=\"lazy\"><figcaption>Kalkulačka otevírá jako první podnikatelskou FlexiMoney, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"flexipujcka-nebo-flexisplatkac\">FlexiPůjčka, nebo FlexiSplátkáč?</h2>\n<figure class=\"tabulka\"><table><thead><tr><th></th><th>FlexiPůjčka</th><th>FlexiSplátkáč</th></tr></thead><tbody><tr><td>Příklad na webu</td><td>50 000 Kč na 50 měsíců</td><td>240 000 Kč na 40 měsíců</td></tr><tr><td>Splátka</td><td>1 529 Kč</td><td>7 424 Kč</td></tr><tr><td>Celkem zaplatíte</td><td>76 462 Kč</td><td>296 975 Kč</td></tr><tr><td>RPSN v příkladu</td><td>24,06 %</td><td>13,79 %</td></tr><tr><td>Typická sazba podle Indexu</td><td><strong>126 % ročně</strong></td><td><strong>26 % ročně</strong></td></tr><tr><td>Nejvyšší sazba podle Indexu</td><td>372 % ročně</td><td>105 % ročně</td></tr></tbody></table><figcaption>Příklady FlexiFin a data Indexu z listopadu 2026, stav k 23. 12. 2026</figcaption></figure>\n<p>Rozdíl je obrovský. Když už si vybíráte u FlexiFinu, chtějte FlexiSplátkáč s pevnými splátkami a před podpisem si přečtěte svoji RPSN a celkovou částku ve smlouvě.</p>\n<h2 id=\"je-flexifin-poskytovatel-nebo-zprostredkovatel\">Je FlexiFin poskytovatel, nebo zprostředkovatel?</h2>\n<p>Obojí. Pod značkou vystupují dvě firmy se stejnou adresou: FlexiFin prime má licenci na poskytování úvěrů, FlexiFin One je jen zprostředkuje. Kdo je váš věřitel, stojí v záhlaví smlouvy.</p>\n<p>Třetí firma, Credivo Finance, se podle Člověka v tísni dřív jmenovala FlexiFin, se spotřebitelskými úvěry skončila a požádala o zánik oprávnění. Její klienty dnešní web posílá na Credivo.cz.</p>\n<h2 id=\"spor-s-clovekem-v-tisni\">Spor s Člověkem v tísni</h2>\n<p>Na podzim 2025 poslal FlexiFin Člověku v tísni předžalobní výzvu a chtěl, aby ho organizace z Indexu vyřadila. Tvrdil, že metodika je chybná. Advokát Člověka v tísni to 28. listopadu 2025 odmítl. V letošním Indexu FlexiFin prime zůstává. Jestli se věc dostala k soudu, jsme nezjistili.</p>\n<h2 id=\"co-zaplatite-pri-zpozdeni\">Co zaplatíte při zpoždění</h2>\n<p>Prvních pět dní se částka nezvyšuje. Pak FlexiFin účtuje 0,1 % denně z dluhu, 35 Kč denně za vymáhání (nejvýš 490 Kč měsíčně) a zákonný úrok z prodlení. U dluhu 10 000 Kč to dělá zhruba 300 Kč pokuty a 490 Kč nákladů za měsíc.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/flexifin-dotazy-2026-12.webp\" alt=\"Časté dotazy FlexiFin rozdělené podle jednotlivých půjček\" loading=\"lazy\"><figcaption>Podmínky jednotlivých půjček jsou v častých dotazech, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"priplatky-ktere-muzete-odmitnout\">Příplatky, které můžete odmítnout</h2>\n<p>Okamžité vyplacení Presto stojí 165 Kč, bez něj přijdou peníze do 24 hodin. Klidné spaní je doplňková služba pro odklad splátek a má dlouhý seznam podmínek. Na schválení půjčky podle webu Presto vliv nemá.</p>\n<h2 id=\"pozor-na-fleximoney\">Pozor na FlexiMoney</h2>\n<p>FlexiMoney je půjčka na IČO. Od smlouvy podle webu nejde odstoupit a nechrání vás zákon o spotřebitelském úvěru ani strop ceny od února 2027. Na soukromé výdaje ji neberte, i když ji kalkulačka nabízí jako první.</p>\n<h2 id=\"co-se-zmeni-v-unoru-2027\">Co se změní v únoru 2027</h2>\n<p>U úvěrů nad 20 000 Kč nebo delších než rok nesmí RPSN od 1. února 2027 přesáhnout 48 %. Typická FlexiPůjčka z letošního Indexu by se do limitu nevešla. Kdo nespěchá, udělá líp, když počká na nové podmínky.</p>\n<h2 id=\"pro-koho-se-flexifin-hodi\">Pro koho se FlexiFin hodí</h2>\n<p>Pro toho, kdo v bance neuspěl a dostane FlexiSplátkáč se sazbou blízkou příkladu. Nejdřív ale zkuste <a href=\"/recenze-pujcka-od-air-bank-moderni-a-flexibilni-reseni-pro-kazdeho/\">Air Bank</a> nebo <a href=\"/recenze-home-credit/\">Home Credit</a>, který má v Indexu 92 bodů a typickou sazbu kolem 10 %. Bezplatná dluhová poradna, například v Člověku v tísni, pomůže i tomu, kdo ještě v prodlení není.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Příklad na webu vypadá slušně, typická cena FlexiPůjčky je jinde. Rozhodujte se jen podle RPSN ve vlastní smlouvě.</p>",
+ "faq": [
+  [
+   "Jaký úrok má FlexiFin?",
+   "Příklad na webu má RPSN 24,06 %. Podle Indexu z listopadu 2026 je ale typická sazba FlexiPůjčky 126 % a FlexiSplátkáče 26 % ročně."
+  ],
+  [
+   "Je FlexiFin poskytovatel, nebo zprostředkovatel?",
+   "FlexiFin prime úvěry poskytuje a má licenci, FlexiFin One je zprostředkovává. Věřitele najdete v záhlaví smlouvy."
+  ],
+  [
+   "Kolik peněz FlexiFin půjčí?",
+   "Web láká na částku až 250 000 Kč. U FlexiPůjčky časté dotazy uvádějí nejvýš 80 000 Kč."
+  ],
+  [
+   "Jde půjčka FlexiFin splatit předčasně?",
+   "Ano, podle častých dotazů kdykoli."
+  ],
+  [
+   "Co je FlexiMoney?",
+   "Podnikatelská půjčka na IČO. Nejde od ní odstoupit a neplatí pro ni ochrana spotřebitele."
+  ]
+ ],
+ "zdroje": [
+  [
+   "FlexiFin: nabídka a příklady (23. 12. 2026)",
+   "https://flexifin.cz/flexi-pujcka"
+  ],
+  [
+   "FlexiSplátkáč (23. 12. 2026)",
+   "https://flexifin.cz/flexi-splatkac"
+  ],
+  [
+   "FlexiFin: časté dotazy (23. 12. 2026)",
+   "https://flexifin.cz/caste-dotazy"
+  ],
+  [
+   "Index odpovědného úvěrování, listopad 2026, Člověk v tísni (23. 12. 2026)",
+   "https://www.clovekvtisni.cz/index-odpovedneho-uverovani-9433gp"
+  ],
+  [
+   "Odpověď na předžalobní výzvu, Člověk v tísni (28. 11. 2025)",
+   "https://www.clovekvtisni.cz/media/publications/2715/file/replica_signed.pdf"
+  ],
+  [
+   "Stanovisko FlexiFinu, placený článek na Echo24 (25. 11. 2025)",
+   "https://www.echo24.cz/a/HMPJ3/clovek-v-tisni-poskozuje-nebankovni-sektor-tvrdi-flexifin-a-podava-predzalobni-vyzvu"
+  ],
+  [
+   "ARES: FlexiFin prime s.r.o. (23. 12. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=27208923"
+  ]
+ ],
+ "porovnani": [
+  "recenze-home-credit",
+  "recenze-pujcka-od-air-bank-moderni-a-flexibilni-reseni-pro-kazdeho"
+ ],
+ "overeno": "2026-12-23"
 }

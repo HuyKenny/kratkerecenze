@@ -1,9 +1,9 @@
 {
  "id": 2826,
  "path": "/xtb-recenze-priorita-bezpecnosti-a-regulace/",
- "title": "XTB Recenze – Priorita bezpečnosti a regulace",
+ "title": "XTB recenze: akcie a ETF bez poplatku, na CFD prodělá 79 % účtů",
  "date": "2023-11-09T20:28:30Z",
- "modified": "2026-10-11T16:43:28Z",
+ "modified": "2026-12-23T19:32:53Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/xtb-homepage-2026-10.webp",
   "alt": "XTB: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,99 +15,133 @@
   137
  ],
  "tags": [],
- "skore": 3.5,
- "shrnuti": "Broker s dvacetiletou historií, regulací pěti finančních orgánů a vlastní platformou xStation. Sami jsme službu netestovali. Rozhodující je ale povaha produktu: u 76 % účtů retailových investorů končí obchodování s rozdílovými smlouvami u tohoto poskytovatele ztrátou.",
+ "skore": 6.5,
+ "shrnuti": "Regulovaný broker s českou pobočkou. Akcie a ETF bez poplatku do 100 000 EUR měsíčně, převod měny za 0,5 %. V téže aplikaci ale nabízí i CFD, na kterých prodělá 79 % účtů drobných investorů.",
  "klady": [
-  "Regulace pěti finančními orgány",
-  "Dvacetiletá historie společnosti",
-  "Vlastní platforma xStation s nástroji pro technickou analýzu",
-  "Široká nabídka obchodních instrumentů"
+  "Akcie a ETF bez poplatku do 100 000 EUR měsíčně",
+  "Žádný minimální vklad, zlomky akcií od 1 EUR",
+  "Dohled KNF a ochrana do 20 100 EUR při krachu brokera",
+  "Úplný sazebník na webu"
  ],
  "zapory": [
-  "U 76 % účtů retailových investorů končí obchodování s rozdílovými smlouvami ztrátou",
-  "Rozdílové smlouvy jsou pákový nástroj s rizikem rychlé ztráty",
-  "Spready u Bitcoinu 0,22 až 0,33 % tržní ceny se při častém obchodování sčítají",
-  "Swapové poplatky za držení pozice přes noc"
+  "79 % účtů drobných investorů prodělá na CFD",
+  "Převod měny stojí 0,5 % při nákupu i prodeji",
+  "Neaktivní účet bez otevřené pozice až 10 EUR měsíčně",
+  "Převod akcií jinam 25 EUR za každý titul",
+  "Akcie i pákové produkty jsou v jedné aplikaci"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 3,
-   "zduvodneni": "U 76 % účtů končí obchodování ztrátou. Za takového poměru je otázka „vyplatí se to?“ zodpovězená sama.",
-   "zdroj": "odhad redakce"
+   "hodnota": 7,
+   "zduvodneni": "Akcie a ETF bez provize, platí se 0,5 % za převod měny. Na CFD naopak většina účtů prodělá.",
+   "zdroj": "xtb.com (sazebník od 30. 12. 2026), 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 6,
-   "zduvodneni": "Platforma xStation nabízí nástroje pro analýzu, sami jsme ji ale nezkoušeli.",
-   "zdroj": "odhad redakce"
+   "zduvodneni": "Účet online do 15 minut a nákup od 1 EUR podle XTB. Sami jsme ho nezkoušeli.",
+   "zdroj": "xtb.com, 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 4,
-   "zduvodneni": "Swapy a proměnlivé spready jsou náklady, které se objeví až při obchodování.",
-   "zdroj": "veřejné podmínky"
+   "hodnota": 6,
+   "zduvodneni": "Sazebník je veřejný. Pozor na poplatek za nečinnost, převod měny a převod akcií jinam.",
+   "zdroj": "xtb.com (sazebník), 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 8,
-   "zduvodneni": "Regulace pěti orgány a dvacetiletá historie jsou v tomhle oboru silná záruka zázemí.",
-   "zdroj": "veřejné podmínky"
+   "zduvodneni": "Kótovaná firma pod dohledem KNF s českou pobočkou.",
+   "zdroj": "xtb.com a ARES, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
-   "hodnota": 3,
-   "zduvodneni": "Pro zkušeného obchodníka. Pro člověka, který chce zhodnotit úspory, je to nevhodný nástroj.",
-   "zdroj": "text recenze"
+   "hodnota": 6,
+   "zduvodneni": "Pro toho, kdo si akcie a ETF vybírá sám a CFD vynechá.",
+   "zdroj": "posouzení redakce"
   }
  ],
  "zdroj": "prehled",
  "odkaz": "https://link-pso.xtb.com/pso/XCBWJ",
  "toc": [
   [
-   "xtb-recenze-informace-o-spolecnosti-bezpecnost-a-regulace",
-   "XTB recenze – Informace o společnosti, bezpečnost a regulace"
+   "kolik-xtb-stoji",
+   "Kolik XTB stojí"
   ],
   [
-   "xtb-recenze-regulace-brokera",
-   "XTB recenze: Regulace brokera"
+   "nevyhody-xtb",
+   "Nevýhody XTB"
   ],
   [
-   "historie-spolecnosti-xtb",
-   "Historie společnosti XTB"
+   "proc-se-vyhnout-cfd",
+   "Proč se vyhnout CFD"
   ],
   [
-   "obchodni-instrumenty-co-lze-obchodovat-s-xtb",
-   "Obchodní instrumenty – Co lze obchodovat s XTB?"
+   "jsou-penize-u-xtb-v-bezpeci",
+   "Jsou peníze u XTB v bezpečí?"
   ],
   [
-   "typy-uctu",
-   "Typy účtů"
+   "jak-ucet-zalozit",
+   "Jak účet založit"
   ],
   [
-   "podpora-a-edukace-obchodniku",
-   "Podpora a edukace obchodníků"
+   "xtb-portu-nebo-fondee",
+   "XTB, Portu, nebo Fondee"
   ],
   [
-   "recenze-xstation-obchodni-platforma-xtb",
-   "Recenze xStation – Obchodní platforma XTB"
+   "pro-koho-se-xtb-hodi",
+   "Pro koho se XTB hodí"
   ],
   [
-   "poplatky-a-naklady",
-   "Poplatky a náklady"
-  ],
-  [
-   "na-co-si-dat-u-xtb-pozor",
-   "Na co si dát u XTB pozor"
-  ],
-  [
-   "pro-koho-je-xtb-a-pro-koho-ne",
-   "Pro koho je XTB a pro koho ne"
-  ],
-  [
-   "jak-to-dopadlo",
-   "Jak to dopadlo"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<div class=\"promo\"><i></i>\r\n\t\t\tRozdílové smlouvy jsou komplexní nástroje a v důsledku použití finanční páky jsou spojeny s vysokým rizikem rychlého vzniku finanční ztráty. U 76 % účtů retailových investorů došlo při obchodování s rozdílovými smlouvami u tohoto poskytovatele ke vzniku ztráty. Měli byste zvážit, zda rozumíte tomu, jak rozdílové smlouvy fungují, a zda si můžete dovolit vysoké riziko ztráty svých finančních prostředků.<br/>\n</div>\n<p><strong>XTB Recenze: Přední mezinárodní forexový broker</strong></p>\n<p>XTB patří mezi přední mezinárodní forexové makléřské společnosti, specializující se na online obchodování. Jeho jedinečnost spočívá v tom, že je regulováno pěti finančními orgány a uchovává finanční prostředky uživatelů na oddělených účtech. Tato recenze se zaměřuje na bezpečnost, regulace a obchodní podmínky XTB a zahrnuje názory od praktikujících obchodníků.</p>\n<p><strong>Stručně řečeno:</strong><br/>\nSpolečnost XTB je mezinárodní investiční a fintech firma, nabízející obchodní platformu xStation ve webové a mobilní verzi (Android, iOS). Desktopová verze platformy již není k dispozici. Tato platforma poskytuje retailovým obchodníkům přístup na globální trhy a stovky finančních instrumentů.</p>\n<h2 id=\"xtb-recenze-informace-o-spolecnosti-bezpecnost-a-regulace\">XTB recenze – Informace o společnosti, bezpečnost a regulace</h2>\n<p>XTB, dříve známá pod názvem X-Trade Brokers, se poprvé objevila v roce 2002. Hlavní sídlo společnosti se nachází ve Varšavě, Polsku. Společnost působí i v České republice a na Slovensku a poskytuje zprostředkovatelské služby prostřednictvím oficiálního webového portálu <a href=\"https://link-pso.xtb.com/pso/XCBWJ\" rel=\"noopener\" target=\"_blank\">www.xtb.com</a>.</p>\n<h2 id=\"xtb-recenze-regulace-brokera\">XTB recenze: Regulace brokera</h2>\n<p>Klíčovým prvkem je dostupnost certifikátů od pěti regulačních orgánů, včetně FCA, IFSC, CNMV, CMB a KNF. Získání takových licencí vyžaduje splnění přísných kritérií a jejich porušení vede k okamžité ztrátě licence. Další pozitivní aspekt pro spolehlivého poskytovatele je oddělení finančních prostředků klientů od firemních fondů v Evropě, což zvyšuje důvěryhodnost platformy. XTB dále poskytuje záruku vkladu až do výše 20 000 €, čímž posiluje dojem seriózní a důvěryhodné platformy.</p>\n<p><img alt=\"XTB recenze: Regulace brokera\" height=\"630\" src=\"/wp-content/uploads/2023/11/xtb-1.png\" width=\"1144\"/></p>\n<h2 id=\"historie-spolecnosti-xtb\">Historie společnosti XTB</h2>\n<p>Společnost za 20 let své existence prošla několika změnami značky. V současnosti pomáhá obchodníkům na mezibankovním devizovém trhu po celém světě s pobočkami nejen v Evropě, ale i mimo ni. XTB má více než milion uživatelů a zaměřuje se především na evropské investory. Firma získala několik ocenění, včetně titulu Nejlepší makléř v Evropě od Global Banking &amp; Finance Review.</p>\n<h2 id=\"obchodni-instrumenty-co-lze-obchodovat-s-xtb\">Obchodní instrumenty – Co lze obchodovat s XTB?</h2>\n<p>XTB umožňuje obchodování s měnovými páry, komoditami, akciemi, indexy, CFD a kryptoměnami, včetně Bitcoinu. Aktuálně broker neumožňuje obchodování dluhopisů, ačkoli se to původně plánovalo. Spready jsou proměnlivé, např. u Bitcoinu se pohybují mezi 0,22-0,33 % tržní ceny. XTB nabízí přístup ke vzdělávacím materiálům pro všechny uživatele.</p>\n<h2 id=\"typy-uctu\">Typy účtů</h2>\n<p>Celá sekce o typech účtů byla aktualizována. XTB aktuálně nabízí pouze jeden typ účtu pro většinu klientů. Existuje také možnost mít účet profesionálního klienta, ale to se týká pouze velmi malého procenta obchodníků.</p>\n<p><img alt=\"XTB: Typy účtů\" height=\"721\" src=\"/wp-content/uploads/2023/11/xtb-2.png\" width=\"798\"/></p>\n<h2 id=\"podpora-a-edukace-obchodniku\">Podpora a edukace obchodníků</h2>\n<p>XTB poskytuje 24/5 podporu, včetně lokální podpory v ČR a na Slovensku. Každý klient má k dispozici svého account managera, neexistuje žádný VIP účet s výhradními výhodami. Mezi hlavní komunikační kanály patří e-mail, telefon a online chat. Platforma také nabízí spoustu edukačních materiálů, včetně videí, webinářů a seminářů.</p>\n<h2 id=\"recenze-xstation-obchodni-platforma-xtb\">Recenze xStation – Obchodní platforma XTB</h2>\n<p>Jednou z hlavních výhod je platforma xStation, dostupná ve webové a mobilní verzi. Desktopová verze již není podporována. Webová verze není náročná na výkon a umožňuje rychlé provedení obchodů odkudkoli s připojením k internetu. Platforma je přehledná, s intuitivním ovládáním a nabízí nástroje pro technickou analýzu, obchodní signály a novinky.</p>\n<p><iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/wee1nHTJlYI?si=9FssYsqUALm6FUfQ\" title=\"YouTube video player\"></iframe></p>\n<h2 id=\"poplatky-a-naklady\">Poplatky a náklady</h2>\n<p>XTB nabízí několik typů poplatků, včetně spreadů a swapů. Spread je rozdíl mezi nákupní a prodejní cenou a mění se v závislosti na aktivu. Swapové poplatky jsou účtovány za přenocování otevřených pozic. XTB nemá žádné skryté poplatky a informace o nákladech jsou jasně uvedeny na webu.</p>\n<h2 id=\"na-co-si-dat-u-xtb-pozor\">Na co si dát u XTB pozor</h2>\n<p>Sami jsme to nezkoušeli. Podklad k téhle recenzi tvoří veřejně dostupné podmínky a parametry.</p>\n<p>U 76 % účtů retailových investorů dojde při obchodování s rozdílovými smlouvami u tohoto poskytovatele ke ztrátě. Není to formalita v patičce — je to nejdůležitější číslo v celé recenzi a říká, jak taková investice nejčastěji dopadne.</p>\n<p>Rozdílové smlouvy jsou pákový nástroj. Ztratit můžete rychleji a víc, než kolik činila původní vklad, a pohyb trhu přes noc vám účet uzavře bez ptaní.</p>\n<p>Spready se mění podle aktiva a u Bitcoinu se pohybují mezi 0,22 a 0,33 % tržní ceny. U častého obchodování je to náklad, který se sčítá do částky, jakou si na začátku většina lidí nepředstaví.</p>\n<p>Swapové poplatky se platí za držení pozice přes noc. Kdo si nechá pozici otevřenou týdny, zaplatí je i tehdy, když se cena nehne.</p>\n<p>Regulace pěti orgány chrání vaše peníze před zneužitím brokerem. Nechrání je před ztrátou z obchodování — to jsou dvě různé věci a pletou se často.</p>\n<h2 id=\"pro-koho-je-xtb-a-pro-koho-ne\">Pro koho je XTB a pro koho ne</h2>\n<p>Sedí tomu, kdo obchodování rozumí, počítá se ztrátou a hledá regulovaného brokera s vlastní platformou. Dvacetiletá historie a dohled pěti orgánů jsou v tomhle oboru argument.</p>\n<p>Nesedí začátečníkovi, který hledá způsob, jak zhodnotit úspory. Na to jsou rozdílové smlouvy ten nejhorší možný nástroj a čísla poskytovatele to potvrzují.</p>\n<h2 id=\"jak-to-dopadlo\">Jak to dopadlo</h2>\n<p>Regulovaný broker s dlouhou historií, vlastní platformou xStation a dohledem pěti finančních orgánů. Po stránce bezpečnosti a zázemí je to seriózní jméno.</p>\n<p>To ale nemění nic na povaze produktu: u 76 % účtů retailových investorů končí obchodování s rozdílovými smlouvami ztrátou. Spready a swapy náklady dál zvyšují. Kdo nemá zkušenost a peníze navíc, ať sem nechodí.</p>"
+ "body": "<p>XTB je polský broker s českou pobočkou. Akcie a ETF tu do 100 000 EUR měsíčně nakoupíte bez poplatku, zaplatíte jen 0,5 % při převodu měny. Úplně jiná věc jsou rozdílové smlouvy (CFD): na nich u XTB prodělává 79 % účtů drobných investorů.</p>\n<p>Web a sazebník platný od 30. 12. 2026 jsme prošli 23. 12. 2026. Účet jsme si nezakládali. Text není investiční doporučení, hodnota investic může klesnout.</p>\n<div class=\"promo\">Rozdílové smlouvy jsou komplexní nástroje a v důsledku použití finanční páky jsou spojeny s vysokým rizikem rychlého vzniku finanční ztráty. U 79 % účtů retailových investorů došlo při obchodování s rozdílovými smlouvami u tohoto poskytovatele ke vzniku ztráty. Měli byste zvážit, zda rozumíte tomu, jak rozdílové smlouvy fungují, a zda si můžete dovolit vysoké riziko ztráty svých finančních prostředků.</div>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web a sazebník uvádí</th></tr></thead><tbody><tr><td>Společnost</td><td>XTB S.A., česká pobočka v Praze 8, IČO 27867102</td></tr><tr><td>Dohled</td><td>polský KNF</td></tr><tr><td>Nejnižší vklad</td><td>žádný</td></tr><tr><td>Akcie a ETF</td><td>0 % do 100 000 EUR měsíčně, pak 0,2 % a nejméně 10 EUR</td></tr><tr><td>Převod měny</td><td>0,5 %, o víkendu a svátcích mezi účty 0,8 %</td></tr><tr><td>Vedení účtu</td><td>zdarma, u neaktivního až 10 EUR měsíčně</td></tr><tr><td>Výběr</td><td>v CZK nad 3 000 Kč zdarma, uvádí web</td></tr><tr><td>Nabídka</td><td>přes 12 900 instrumentů</td></tr><tr><td>Ochrana při krachu brokera</td><td>nejvýš 20 100 EUR</td></tr></tbody></table><figcaption>XTB na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/xtb-poplatky-2026-12.webp\" alt=\"Stránka XTB Podmínky a poplatky s přepínačem Akcie a ETF a Instrumenty CFD\" loading=\"lazy\"><figcaption>Poplatky má XTB zvlášť pro akcie s ETF a pro CFD, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"kolik-xtb-stoji\">Kolik XTB stojí</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Co uděláte</th><th>Poplatek</th></tr></thead><tbody><tr><td>Koupíte ETF v eurech za 10 000 Kč z korunového účtu</td><td>asi 50 Kč za převod měny</td></tr><tr><td>Stejné ETF později prodáte zpět do korun</td><td>asi 50 Kč za převod měny</td></tr><tr><td>Koupíte českou akcii za koruny</td><td>0 Kč</td></tr><tr><td>Posíláte 2 000 Kč měsíčně do ETF v eurech</td><td>asi 120 Kč za rok</td></tr><tr><td>Převedete akcie k jinému brokerovi</td><td>od 30. 12. 2026 25 EUR, 25 USD nebo 650 Kč za každý titul</td></tr></tbody></table><figcaption>Náš výpočet ze sazebníku XTB, bez spreadu a poplatků samotných ETF, stav k 23. 12. 2026</figcaption></figure>\n<p>Nulová provize tedy neznamená nulové náklady. U zahraničních titulů počítejte s půl procentem tam a půl procentem zpátky.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/xtb-podminky-2026-12.webp\" alt=\"Investiční podmínky XTB: poplatek za akcie a ETF, minimální investice a převod měny\" loading=\"lazy\"><figcaption>Poplatky za akcie a ETF na webu XTB, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"nevyhody-xtb\">Nevýhody XTB</h2>\n<ul><li><strong>CFD hned vedle akcií.</strong> V jedné aplikaci jsou obyčejné akcie i pákové produkty. Sledujte, co kupujete: pákové nástroje mají v názvu CFD.</li><li><strong>Převod měny 0,5 %.</strong> Při častém obchodování v dolarech se nasčítá.</li><li><strong>Poplatek za nečinnost.</strong> 10 EUR měsíčně platíte, když rok neobchodujete, 90 dní nevložíte peníze a nemáte otevřenou žádnou pozici. Kdo jen drží ETF, neplatí.</li><li><strong>Převod jinam.</strong> Odchod s deseti tituly vyjde na 6 500 Kč.</li></ul>\n<h2 id=\"proc-se-vyhnout-cfd\">Proč se vyhnout CFD</h2>\n<p>Rozdílová smlouva není akcie. Sázíte na pohyb ceny s pákou, takže malý pokles smaže velkou část vkladu. K tomu platíte spread a za držení přes noc swap.</p>\n<p>Ze sta účtů drobných investorů jich na CFD u XTB prodělá 79. Údaj zveřejňuje broker sám, protože musí. Dřív uváděl 76, situace se tedy nezlepšuje. Začátečník by se jich neměl dotknout.</p>\n<h2 id=\"jsou-penize-u-xtb-v-bezpeci\">Jsou peníze u XTB v bezpečí?</h2>\n<p>XTB je kótovaná společnost pod dohledem polského KNF a uvádí přes 3 miliony klientů. Kdyby zkrachovala a peníze chyběly, polský záruční systém vyplatí 100 % do 3 000 EUR a 90 % ze zbytku do 22 000 EUR, dohromady nejvýš 20 100 EUR.</p>\n<p>Před poklesem ceny akcií vás nechrání nikdo. To je riziko investování, ne brokera.</p>\n<h2 id=\"jak-ucet-zalozit\">Jak účet založit</h2>\n<ol><li>Vyplníte formulář a dotazník o zkušenostech. Podle XTB to zabere 15 minut.</li><li>Nahrajete občanku nebo pas.</li><li>Pošlete peníze převodem nebo kartou na své jméno.</li><li>Vyberete akcii nebo ETF. Kupovat jde i zlomek, od 1 EUR.</li></ol>\n<p>Zisk z prodeje a dividendy si hlídejte kvůli daním. XTB za vás české přiznání nepodá.</p>\n<h2 id=\"xtb-portu-nebo-fondee\">XTB, Portu, nebo Fondee</h2>\n<figure class=\"tabulka\"><table><thead><tr><th></th><th>XTB</th><th>Portu</th><th>Fondee</th></tr></thead><tbody><tr><td>Kdo vybírá investice</td><td>vy</td><td>služba</td><td>služba</td></tr><tr><td>Roční poplatek</td><td>0 % za správu</td><td>1 %, u vyšších částek méně</td><td>1,09 %</td></tr><tr><td>Riziko, že sáhnete po CFD</td><td>ano</td><td>ne</td><td>ne</td></tr></tbody></table><figcaption>Poplatky podle našich recenzí, stav k 23. 12. 2026</figcaption></figure>\n<p>Z 100 000 Kč zaplatíte u <a href=\"/recenze-portu-investicni-portal-s-sirokou-nabidkou/\">Portu</a> zhruba 1 000 Kč a u <a href=\"/recenze-investicni-platformy-fondee-zkusenosti-a-nazory/\">Fondee</a> 1 090 Kč ročně. U XTB správu neplatíte, všechno ale vybíráte a hlídáte sami.</p>\n<h2 id=\"pro-koho-se-xtb-hodi\">Pro koho se XTB hodí</h2>\n<p>Pro toho, kdo ví, jaké akcie nebo ETF chce, a dokáže ignorovat CFD. Kdo nechce nic vybírat, má klidnější cestu přes spravované portfolio. Kdo hledá rychlý výdělek, ať sem nechodí.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Na akcie a ETF je XTB levný a dobře regulovaný broker. Na CFD platí číslo 79 %.</p>",
+ "faq": [
+  [
+   "Kolik stojí XTB?",
+   "Akcie a ETF jsou do 100 000 EUR měsíčně bez poplatku. Za převod měny platíte 0,5 %, vedení aktivního účtu je zdarma."
+  ],
+  [
+   "Jaké má XTB nevýhody?",
+   "Převod měny za 0,5 %, zpoplatněný převod akcií jinam, poplatek za nečinný účet a rizikové CFD ve stejné aplikaci."
+  ],
+  [
+   "Je XTB bezpečné?",
+   "Dohlíží na něj polský KNF. Při krachu brokera je ochrana nejvýš 20 100 EUR, ztrátu z investic nekryje nic."
+  ],
+  [
+   "Kolik lidí na XTB prodělá?",
+   "Na rozdílových smlouvách 79 % účtů drobných investorů. Na běžné akcie a ETF se to číslo nevztahuje."
+  ],
+  [
+   "Platí se u XTB za nečinnost?",
+   "Až 10 EUR měsíčně, když 365 dní neobchodujete, 90 dní nevložíte peníze a nemáte otevřenou pozici."
+  ]
+ ],
+ "zdroje": [
+  [
+   "XTB: účet a poplatky (23. 12. 2026)",
+   "https://www.xtb.com/cz/ucet-a-poplatky"
+  ],
+  [
+   "XTB: sazebník platný od 30. 12. 2026 (23. 12. 2026)",
+   "https://www.xtb.com/cz/soubory/tabulkapoplatkuaprovizi30122026.pdf"
+  ],
+  [
+   "XTB: ochrana vkladu a podíl ztrátových účtů (23. 12. 2026)",
+   "https://www.xtb.com/cz"
+  ],
+  [
+   "ARES: XTB S.A., organizační složka (23. 12. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=27867102"
+  ]
+ ],
+ "porovnani": [
+  "recenze-portu-investicni-portal-s-sirokou-nabidkou",
+  "recenze-investicni-platformy-fondee-zkusenosti-a-nazory"
+ ],
+ "overeno": "2026-12-23"
 }

@@ -1,9 +1,9 @@
 {
  "id": 3243,
  "path": "/recenze-pujcky-plus/",
- "title": "Půjčka Plus recenze: první zdarma, opakovaná 2 600 Kč za 10 dní",
+ "title": "PůjčkaPlus recenze: první půjčka zdarma, druhá za 2 600 Kč",
  "date": "2024-05-17T13:05:25Z",
- "modified": "2026-10-11T16:45:10Z",
+ "modified": "2026-12-23T19:28:04Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/pjka-plus-homepage-2026-10.webp",
   "alt": "Půjčka Plus: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,26 +15,26 @@
   136
  ],
  "tags": [],
- "skore": 4,
- "shrnuti": "První půjčka do 20 000 Kč na 10 dní je u Půjčky Plus opravdu zdarma — vrátíte přesně tolik, kolik si vezmete. Opakovaná už stojí 2 600 Kč za deset dní (13 % z částky), přičemž cenu tvoří hlavně poplatek 2 400 Kč, ne inzerovaný úrok 36,5 % ročně.",
+ "skore": 4.0,
+ "shrnuti": "Krátkodobá půjčka s licencí ČNB, 1 000 až 30 000 Kč na 10 až 30 dní. První do 20 000 Kč na 10 dní je zdarma, opakovaná za stejných podmínek stojí 2 600 Kč. Prodloužení splatnosti je placené a dluh nezmenší.",
  "klady": [
-  "První půjčka až 20 000 Kč na 10 dní skutečně za 0 Kč, RPSN 0 %",
-  "Kalkulačka ukazuje první i opakovanou půjčku vedle sebe, takže rozdíl je vidět",
-  "Možnost prodloužit první půjčku až na 30 dní se slevou 50 %",
-  "Žádost online, příjem žádostí nepřetržitě"
+  "První půjčka do 20 000 Kč na 10 dní za 0 Kč",
+  "Kalkulačka ukazuje cenu první i opakované půjčky",
+  "Sankce za zpoždění jsou přehledně na jedné stránce",
+  "Podpora sedm dní v týdnu"
  ],
  "zapory": [
-  "Opakovaná půjčka stojí 2 600 Kč za 10 dní, tedy 13 % z půjčené částky",
-  "Cenu tvoří poplatek 2 400 Kč, inzerovaný úrok 36,5 % ročně je jen zlomek",
-  "Splatnost nejvýš 30 dní, na větší výdaj se produkt nehodí",
-  "Model „první zdarma\" svádí k opakovanému půjčování, které už levné není"
+  "Opakovaná půjčka 20 000 Kč na 10 dní stojí 2 600 Kč",
+  "Cenu tvoří hlavně poplatek, ne inzerovaný úrok",
+  "Prodloužení je placené a jistina zůstává",
+  "Po dvou týdnech prodlení přibývá 700 Kč a další poplatky za vymáhání"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 3,
-   "zduvodneni": "První půjčka zdarma je reálná hodnota. Opakovaná za 2 600 Kč na deset dní už je drahá jako zbytek trhu.",
-   "zdroj": "ceník poskytovatele"
+   "zduvodneni": "První půjčka zdarma, opakovaná za 13 % částky na deset dní.",
+   "zdroj": "pujckaplus.cz (kalkulačka), 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
@@ -45,14 +45,14 @@
   {
    "nazev": "Skryté podmínky",
    "hodnota": 6,
-   "zduvodneni": "Rozdíl mezi první a opakovanou půjčkou je vidět, ale že cenu tvoří poplatek a ne úrok, musí čtenář dopočítat sám.",
-   "zdroj": "ceník poskytovatele"
+   "zduvodneni": "Sankce i prodloužení mají vlastní stránky, poplatek ale tvoří většinu ceny.",
+   "zdroj": "pujckaplus.cz (důsledky nesplacení), 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 6,
-   "zduvodneni": "Licencovaný poskytovatel pod dohledem ČNB, kontakt i podmínky dostupné.",
-   "zdroj": "text recenze"
+   "zduvodneni": "LeaderFin s.r.o. s licencí ČNB, telefon každý den.",
+   "zdroj": "pujckaplus.cz a ARES, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
@@ -65,37 +65,82 @@
  "odkaz": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1485&aff_id=18313&source=kr-plus",
  "toc": [
   [
-   "hlavni-parametry-pujcky-plus",
-   "Hlavní parametry Půjčky Plus"
+   "kolik-pujckaplus-stoji",
+   "Kolik PůjčkaPlus stojí"
   ],
   [
-   "jak-probiha-zadost-o-pujcku-plus",
-   "Jak probíhá žádost o Půjčku Plus?"
+   "co-se-stane-kdyz-nesplatite-vcas",
+   "Co se stane, když nesplatíte včas"
   ],
   [
-   "splaceni-pujcky-plus-prehledny-a-flexibilni-system",
-   "Splácení Půjčky Plus: Přehledný a flexibilní systém"
+   "prodlouzeni-splatnosti-pozor-dluh-se-nezmensi",
+   "Prodloužení splatnosti: pozor, dluh se nezmenší"
   ],
   [
-   "komu-to-sedne-a-komu-ne",
-   "Komu to sedne a komu ne"
+   "jak-o-pujckaplus-zazadat",
+   "Jak o PůjčkaPlus zažádat"
   ],
   [
-   "vyhody-pujcky-plus",
-   "Výhody Půjčky Plus"
+   "co-se-zmeni-v-unoru-2027",
+   "Co se změní v únoru 2027"
   ],
   [
-   "co-je-v-podminkach-napsane-malym-pismem",
-   "Co je v podmínkách napsané malým písmem"
+   "pro-koho-se-pujckaplus-hodi",
+   "Pro koho se PůjčkaPlus hodí"
   ],
   [
-   "kolik-pujcka-plus-opravdu-stoji-a-na-co-si-dat-pozor",
-   "Kolik Půjčka Plus opravdu stojí a na co si dát pozor"
-  ],
-  [
-   "zaverem",
-   "Závěrem"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p><strong>První půjčka až 20 000 Kč na 10 dní je u Půjčky Plus skutečně zdarma</strong> — kalkulačka u ní ukazuje úrok 0 Kč, poplatek 0 Kč, RPSN 0 % a celkem splatíte přesně 20 000 Kč. To je poctivá nabídka a mezi krátkodobými půjčkami výjimka.</p>\n<p>Rozhodující je ale ta druhá kolonka. <strong>U opakované půjčky 20 000 Kč na 10 dní kalkulačka ukazuje úrok 200 Kč a poplatek 2 400 Kč, tedy celkem 22 600 Kč.</strong> Za deset dní zaplatíte navíc <strong>2 600 Kč</strong>, což je 13 % z půjčené částky — a cenu z drtivé většiny tvoří poplatek, ne inzerovaný úrok 36,5 % ročně.</p>\n<p>Půjčuje se 1 000 až 30 000 Kč na 10 až 30 dní, první půjčku lze prodloužit až na 30 dní se slevou 50 %. Žádost je online. Jako nebankovní poskytovatel spotřebitelského úvěru podléhá dohledu <strong>České národní banky</strong>. Údaje ověřeny 17. 9. 2026.</p>\n<p>Tato <a href=\"/finance/pujcky/\">půjčka</a> si zakládá na rychlosti, flexibilitě a přehlednosti. Díky online žádosti a okamžitému schvalování je možné mít peníze na účtu během několika minut, což je velká výhoda pro ty, kteří potřebují finance ihned. V této rozšířené recenzi se zaměříme na parametry půjčky, podmínky schválení, průběh žádosti a splácení, poplatky, bezpečnost a praktické tipy, které vám pomohou rozhodnout, zda je Půjčka Plus pro vás to pravé.</p>\n<h2 id=\"hlavni-parametry-pujcky-plus\">Hlavní parametry Půjčky Plus</h2>\n<h3>Výše půjčky a splatnost:</h3>\n<ul>\n<li>Minimální částka: 1 000 Kč</li>\n<li>Maximální částka: 30 000 Kč</li>\n<li>Doba splatnosti: od 7 dnů do 12 měsíců</li>\n</ul>\n<p>Tato flexibilita umožňuje klientům přizpůsobit výši půjčky i dobu splácení podle aktuálních možností. Krátkodobé půjčky jsou vhodné například pro rychlé pokrytí menších výdajů (oprava spotřebičů, lékařské výlohy), zatímco delší splatnost poskytuje dostatek času na rozložení větších výdajů do dostupných splátek.</p>\n<h3>Úrokové sazby a RPSN:</h3>\n<ul>\n<li>Úroková sazba se pohybuje od 20 % p.a. a může se lišit podle konkrétních podmínek půjčky a bonity žadatele.</li>\n<li>Roční procentní sazba nákladů (RPSN) začíná zhruba na 25 % a může být vyšší u kratší doby splatnosti.</li>\n</ul>\n<p>Půjčka Plus má jasně stanovené podmínky, takže víte předem, kolik za půjčku zaplatíte. Úroková sazba je pevná a nemění se během splácení.</p>\n<h3>Poplatky:</h3>\n<ul>\n<li>Poplatek za vyřízení půjčky: 0 Kč</li>\n<li>Poplatek za předčasné splacení: 0 Kč – půjčku můžete kdykoliv splatit celou nebo částečně bez sankcí.</li>\n<li>Poplatek za prodloužení splatnosti: Individuální, podle délky prodloužení a výše půjčky.</li>\n</ul>\n<h2 id=\"jak-probiha-zadost-o-pujcku-plus\">Jak probíhá žádost o Půjčku Plus?</h2>\n<h3>1. Vyplnění online žádosti</h3>\n<ul>\n<li>Žádost o půjčku probíhá zcela online. Na webových stránkách vyplníte krátký formulář s údaji o:\n<ul>\n<li>Vaší identitě (jméno, příjmení, datum narození),</li>\n<li>Kontaktních údajích (telefon, e-mail),</li>\n<li>Vašich příjmech a výdajích.</li>\n</ul>\n</li>\n<li>Zvolíte požadovanou výši půjčky a dobu splatnosti.</li>\n</ul>\n<h3>2. Ověření identity</h3>\n<ul>\n<li>Z důvodu bezpečnosti a ověření vaší totožnosti budete požádáni o:\n<ul>\n<li>Naskenování nebo fotografii občanského průkazu,</li>\n<li>Symbolickou ověřovací platbu (1 Kč) z vašeho bankovního účtu.</li>\n</ul>\n</li>\n<li>Tento krok je standardní a slouží k ochraně před podvody a zneužitím identity.</li>\n</ul>\n<h3>3. Posouzení žádosti a schválení</h3>\n<p>Vaše žádost je posouzena automaticky během několika minut. Credibilita klienta je ověřována na základě údajů v žádosti, registrů dlužníků (např. SOLUS) a případně doloženého potvrzení o příjmech.</p>\n<p>V případě schválení obdržíte informace o schválené výši půjčky a podmínkách splácení.</p>\n<h3>4. Převod peněz na účet</h3>\n<p>Po schválení a podepsání smlouvy (online potvrzení pomocí SMS kódu) jsou peníze ihned odeslány na váš bankovní účet. Ve většině případů obdržíte finance do 15–30 minut.</p>\n<h2 id=\"splaceni-pujcky-plus-prehledny-a-flexibilni-system\">Splácení Půjčky Plus: Přehledný a flexibilní systém</h2>\n<p>Splácení probíhá formou pravidelných měsíčních splátek, které zahrnují jistinu a úroky.</p>\n<h3>Možnosti splácení:</h3>\n<ol>\n<li>Bankovní převod: Splátky zasíláte přímo na účet poskytovatele.</li>\n<li>Inkaso z účtu: Možnost nastavit si automatické strhávání splátek, aby nedošlo k opoždění.</li>\n<li>Předčasné splacení zdarma: Půjčku můžete kdykoliv splatit zcela nebo částečně bez jakýchkoliv sankcí, což snižuje celkové náklady na úvěr.</li>\n</ol>\n<h3>Prodloužení splatnosti:</h3>\n<p>Pokud nemáte možnost splátku uhradit včas, nabízí Půjčka Plus možnost prodloužení splatnosti za poplatek. Tento krok je třeba řešit předem, abyste se vyhnuli zbytečným pokutám.</p>\n<h3>Sankce za opožděné splácení:</h3>\n<p>V případě prodlení se splácením mohou být účtovány sankční úroky nebo pokuty. Proto je důležité kontaktovat poskytovatele a domluvit se na řešení situace.</p>\n<h2 id=\"komu-to-sedne-a-komu-ne\">Komu to sedne a komu ne</h2>\n<ul>\n<li>Pro klienty, kteří potřebují rychle získat menší až střední částky (do 30 000 Kč) na pokrytí nečekaných výdajů.</li>\n<li>Pro ty, kteří preferují jednoduché a transparentní podmínky a možnost sjednání půjčky online.</li>\n<li>Pro osoby s pravidelným příjmem, které hledají krátkodobý úvěr s možností předčasného splacení.</li>\n<li>Pro klienty, kteří nemohou nebo nechtějí žádat o úvěr v bankovních institucích.</li>\n</ul>\n<h2 id=\"vyhody-pujcky-plus\">Výhody Půjčky Plus</h2>\n<ol>\n<li>Rychlost a dostupnost: Schválení žádosti během několika minut, peníze na účtu do 15–30 minut.</li>\n<li>Jednoduchá online žádost: Bez složitého papírování.</li>\n<li>Transparentní podmínky: Žádné skryté poplatky, jasně stanovené splátky.</li>\n<li>Možnost předčasného splacení zdarma.</li>\n<li>Flexibilní splácení: Možnost přizpůsobit splátky vaší aktuální situaci.</li>\n<li>Bezúčelovost: Peníze můžete využít na cokoliv.</li>\n</ol>\n<h2 id=\"co-je-v-podminkach-napsane-malym-pismem\">Co je v podmínkách napsané malým písmem</h2>\n<ol>\n<li>Maximální limit 30 000 Kč: Pro větší investice je potřeba hledat jiné řešení.</li>\n<li>Vyšší úroky: Jako u většiny nebankovních půjček mohou být úrokové sazby vyšší než u bank.</li>\n<li>Možnost sankcí při opoždění splátek: Je nutné hlídat termíny splátek, aby nedošlo k dalším nákladům.</li>\n</ol>\n<h2 id=\"kolik-pujcka-plus-opravdu-stoji-a-na-co-si-dat-pozor\">Kolik Půjčka Plus opravdu stojí a na co si dát pozor</h2>\n<p>Úroková sazba od 20 % ročně je uvedená, RPSN ale ne. Rozdíl mezi nimi u krátkodobých půjček dělá poplatek za poskytnutí, takže skutečná cena může být výrazně vyšší než uvedená sazba.</p>\n<p>Doba na splacení je 7 dnů až 12 měsíců. Čím kratší lhůtu zvolíte, tím dřív musíte mít peníze zpátky — a tím větší je riziko, že sáhnete po odkladu.</p>\n<p>Poplatek za posunutí splatnosti v textu chybí. Zjistěte si ho předem, ne až ve chvíli, kdy peníze na splátku nemáte.</p>\n<p>Než sáhnete po mikropůjčce, zkuste kontokorent nebo posunutí splatnosti u dodavatele. Obojí bývá levnější a nikdo vám za to nepočítá poplatek za odklad.</p>\n<h2 id=\"zaverem\">Závěrem</h2>\n<p>Půjčka Plus je solidní volbou pro klienty, kteří potřebují rychlou a dostupnou finanční pomoc s minimální administrativou. Díky jednoduché online žádosti, rychlému schválení a převodu peněz na účet je tato půjčka vhodná pro řešení neočekávaných výdajů nebo krátkodobých finančních potíží.</p>\n<p>Transparentní podmínky, možnost předčasného splacení zdarma a flexibilita v nastavení splátek dělají z Půjčky Plus férový produkt mezi nebankovními půjčkami. Maximální limit 30 000 Kč ji však předurčuje spíše pro menší výdaje.</p>\n<p>Hledáte-li rychlou a spolehlivou nebankovní půjčku, která vám poskytne okamžitý přístup k potřebným financím, Půjčka Plus rozhodně stojí za zvážení.</p>\n<p><iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/fSf84FxS74g?si=Pmt1TynBddg04gYb\" title=\"YouTube video player\"></iframe></p>"
+ "body": "<p>První půjčka od PůjčkaPlus do 20 000 Kč na 10 dní je opravdu zdarma: vrátíte přesně to, co si půjčíte. Druhá stejná už stojí 2 600 Kč. Je to 13 % z částky za deset dní, takže služba má smysl nejvýš jednou.</p>\n<p>Kalkulačku, sankce a reprezentativní příklad jsme na webu ověřili 23. 12. 2026. O půjčku jsme nežádali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Poskytovatel</td><td>LeaderFin s.r.o., Praha 1, IČO 04440170, licence ČNB</td></tr><tr><td>Částka</td><td>1 000 až 30 000 Kč</td></tr><tr><td>Doba</td><td>10 až 30 dní, vrací se najednou</td></tr><tr><td>První půjčka</td><td>do 20 000 Kč na 10 dní zdarma, na delší dobu se slevou 50 %</td></tr><tr><td>Úrok</td><td>36,5 % ročně a k tomu poplatek</td></tr><tr><td>Reprezentativní příklad</td><td>1 000 Kč na 30 dní, celkem 1 390 Kč, RPSN 5 395,58 %</td></tr><tr><td>Kontakt</td><td>228 222 792, po–pá 8–20, so–ne 9–17</td></tr></tbody></table><figcaption>PůjčkaPlus na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/pujckaplus-uvod-2026-12.webp\" alt=\"Kalkulačka PůjčkaPlus: první půjčka 20 000 Kč na 10 dní za 0 Kč\" loading=\"lazy\"><figcaption>První půjčka v kalkulačce, přeškrtnuté částky platí pro opakovanou. Stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"kolik-pujckaplus-stoji\">Kolik PůjčkaPlus stojí</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>20 000 Kč na 10 dní</th><th>První půjčka</th><th>Opakovaná</th></tr></thead><tbody><tr><td>Úrok</td><td>0 Kč</td><td>200 Kč</td></tr><tr><td>Poplatek</td><td>0 Kč</td><td>2 400 Kč</td></tr><tr><td><strong>Vrátíte</strong></td><td><strong>20 000 Kč</strong></td><td><strong>22 600 Kč</strong></td></tr><tr><td>RPSN</td><td>0 %</td><td>8 557 % (náš výpočet)</td></tr></tbody></table><figcaption>Ceny z kalkulačky PůjčkaPlus, stav k 23. 12. 2026</figcaption></figure>\n<p>Inzerovaný úrok 36,5 % ročně tvoří z ceny opakované půjčky jen malou část. Zbytek je poplatek. Dívejte se proto vždycky na řádek „Celkem splatíte“.</p>\n<h2 id=\"co-se-stane-kdyz-nesplatite-vcas\">Co se stane, když nesplatíte včas</h2>\n<figure><img src=\"/wp-content/uploads/2026/12/pujckaplus-nesplaceni-2026-12.webp\" alt=\"Stránka PůjčkaPlus o důsledcích pozdní platby s výší pokuty a upomínek\" loading=\"lazy\"><figcaption>Sankce má PůjčkaPlus na samostatné stránce, stav k 23. 12. 2026.</figcaption></figure>\n<ul><li><strong>Smluvní pokuta</strong> 0,1 % denně z nesplacené jistiny, nejvýš polovina úvěru.</li><li><strong>Upomínky:</strong> SMS 50 Kč, e-mail 30 Kč, dopis 500 Kč.</li><li><strong>Po 14 dnech</strong> jednorázově 700 Kč za administraci prodlení.</li><li><strong>Vymáhání</strong> 700 Kč za prvních 14 dní a 500 Kč za dalších 14 dní. Po 30 dnech může dluh převzít jiná firma.</li></ul>\n<p>Měsíc zpoždění u 20 000 Kč tak přidá 600 Kč na pokutě a až 1 900 Kč na poplatcích, upomínky nepočítáme.</p>\n<h2 id=\"prodlouzeni-splatnosti-pozor-dluh-se-nezmensi\">Prodloužení splatnosti: pozor, dluh se nezmenší</h2>\n<p>Splatnost jde v klientském profilu posunout až o 30 dní. Zaplatíte za to úroky, poplatek a případné sankce, půjčená částka ale zůstává celá. Když prodloužíte dvakrát, můžete na poplatcích dát tisíce a pořád dlužit všechno.</p>\n<h2 id=\"jak-o-pujckaplus-zazadat\">Jak o PůjčkaPlus zažádat</h2>\n<ol><li>V kalkulačce nastavíte částku a počet dní.</li><li>Vyplníte žádost a doložíte totožnost, příjem a účet.</li><li>Podepíšete smlouvu a peníze přijdou na účet. Žádosti firma bere nepřetržitě.</li><li>Splácíte převodem, jako variabilní symbol se uvádí rodné číslo.</li></ol>\n<h2 id=\"co-se-zmeni-v-unoru-2027\">Co se změní v únoru 2027</h2>\n<p>Od 1. února 2027 zákon poprvé omezí cenu půjček. U malých krátkodobých smí celkové přeplacení dosáhnout nejvýš poloviny půjčené částky. Dnešních 13 % za deset dní se do limitu vejde, levnější tedy PůjčkaPlus kvůli zákonu být nemusí.</p>\n<h2 id=\"pro-koho-se-pujckaplus-hodi\">Pro koho se PůjčkaPlus hodí</h2>\n<p>Jako jednorázová pomoc před výplatou je první půjčka výhodná, pokud máte jistotu, že za deset dní vrátíte celou částku. Na nic delšího se nehodí.</p>\n<p>Pokud budete splácet několik měsíců, vyjde řádově levněji <a href=\"/recenze-home-credit/\">Home Credit</a> nebo <a href=\"/recenze-pujcka-od-air-bank-moderni-a-flexibilni-reseni-pro-kazdeho/\">Air Bank</a>. Mezi krátkodobými půjčkami máme rozebrané i <a href=\"/recenze-pujcky-zaplo/\">Zaplo</a>. Bezplatná dluhová poradna, například v Člověku v tísni, pomůže i tomu, kdo ještě v prodlení není.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Využijte ji nejvýš jednou, na deset dní a bez prodlužování. Druhá půjčka už patří k drahým.</p>",
+ "faq": [
+  [
+   "Je první PůjčkaPlus opravdu zdarma?",
+   "Ano, do 20 000 Kč na 10 dní vrátíte jen půjčenou částku. Při delší době platíte se slevou 50 %."
+  ],
+  [
+   "Kolik stojí opakovaná PůjčkaPlus?",
+   "20 000 Kč na 10 dní vyjde na 22 600 Kč, z toho 2 400 Kč je poplatek a 200 Kč úrok."
+  ],
+  [
+   "Dá se PůjčkaPlus prodloužit?",
+   "Ano, až o 30 dní v klientském profilu. Uhradíte úroky, poplatek a případné sankce, půjčená částka zůstává."
+  ],
+  [
+   "Co hrozí při nesplacení PůjčkaPlus?",
+   "Pokuta 0,1 % denně, zpoplatněné upomínky, 700 Kč po 14 dnech a náklady na vymáhání. Firma může dluh nahlásit do registrů."
+  ],
+  [
+   "Kdo PůjčkaPlus provozuje?",
+   "LeaderFin s.r.o., IČO 04440170, se sídlem v Praze a s licencí České národní banky."
+  ]
+ ],
+ "zdroje": [
+  [
+   "PůjčkaPlus: kalkulačka (23. 12. 2026)",
+   "https://pujckaplus.cz/"
+  ],
+  [
+   "PůjčkaPlus: důsledky nesplacení (23. 12. 2026)",
+   "https://pujckaplus.cz/dusledky-nesplaceni/"
+  ],
+  [
+   "PůjčkaPlus: splacení a prodloužení (23. 12. 2026)",
+   "https://pujckaplus.cz/jak-to-funguje/jak-splatit-prodlouzit-pujcku/"
+  ],
+  [
+   "Index odpovědného úvěrování, listopad 2026, Člověk v tísni (23. 12. 2026)",
+   "https://www.clovekvtisni.cz/index-odpovedneho-uverovani-9433gp"
+  ],
+  [
+   "ARES: LeaderFin s.r.o. (23. 12. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=04440170"
+  ]
+ ],
+ "porovnani": [
+  "recenze-pujcky-zaplo",
+  "recenze-home-credit"
+ ],
+ "overeno": "2026-12-23"
 }

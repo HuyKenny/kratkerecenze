@@ -1,9 +1,9 @@
 {
  "id": 2421,
  "path": "/recenze-platebni-sluzby-twisto/",
- "title": "Recenze platební služby Twisto",
+ "title": "Twisto recenze: 45 dní zdarma, potom drahé splátky",
  "date": "2023-08-28T17:36:38Z",
- "modified": "2026-10-11T09:14:37Z",
+ "modified": "2026-12-23T19:30:29Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/twisto-homepage-2026-10.webp",
   "alt": "Twisto: úvodní stránka webu, stav k 11. 10. 2026",
@@ -16,23 +16,26 @@
  ],
  "tags": [],
  "skore": 5.5,
- "shrnuti": "Twisto umožní zaplatit až po doručení, po prvním nákupu do 15 dní a později až do 45 dní, a obchodník se nedostane k číslu karty. Za neuhrazené částky si ale účtuje 10 Kč z každé stovky a delší lhůty jsou navázané na placený účet Premium. Pro spolehlivého plátce užitečné, jinak drahé.",
+ "shrnuti": "Platba za nákup až po 45 dnech bez poplatku, základní tarif je zdarma. Odklad o další měsíc stojí u 8 000 Kč 388 Kč, splátky malých nákupů skoro 60 % ročně a měsíc zpoždění 650 Kč a 10 % navíc.",
  "klady": [
-  "Zboží zaplatíte až po doručení, po prvním nákupu do 15 dní",
-  "Ověřený uživatel má na úhradu až 45 dní",
-  "Obchodník se nedostane k číslu platební karty"
+  "Až 45 dní bez poplatku",
+  "Tarif Online nestojí nic",
+  "Vrácené zboží vůbec neplatíte",
+  "Tři hvězdy v Indexu odpovědného úvěrování",
+  "Ceník a sankce jsou veřejné"
  ],
  "zapory": [
-  "Za každých neuhrazených 100 Kč si Twisto účtuje 10 Kč",
-  "Delší lhůty a nižší poplatky za odklad jsou navázané na placený účet Premium",
-  "Odklad platby není sleva, zboží zaplatíte v plné výši"
+  "Splátky do 5 000 Kč s úrokem 58 až 59,8 % ročně",
+  "Po 30 dnech zpoždění 650 Kč a 10 % navíc",
+  "Placený tarif se po zkušebním měsíci účtuje dál",
+  "Platby v kamenných obchodech až od tarifu za 99 Kč měsíčně"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 6,
-   "zduvodneni": "Pro toho, kdo platí včas, je základní použití bez nákladů. Kdo se opozdí, platí 10 Kč z každé stovky.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Při včasné platbě zdarma, odklad stojí 5 % za měsíc a splátky skoro 60 % ročně.",
+   "zdroj": "twisto.cz (ceník od 2. 5. 2026), 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
@@ -42,15 +45,15 @@
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 5,
-   "zduvodneni": "Sankce 10 % z neuhrazené částky je zmíněná jen mimochodem a podmínky Premium recenze nerozepisuje.",
-   "zdroj": "text recenze"
+   "hodnota": 6,
+   "zduvodneni": "Ceník je úplný a veřejný. Placený tarif ale po zkušebním měsíci pokračuje sám.",
+   "zdroj": "twisto.cz (ceník), 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 6,
-   "zduvodneni": "Za neuhrazené částky si služba účtuje 10 Kč ze stovky. Kdo platí včas, nic neřeší; kdo ne, platí hodně.",
-   "zdroj": "odhad redakce"
+   "hodnota": 7,
+   "zduvodneni": "Registrace u ČNB a tři hvězdy v Indexu, 19. z 37.",
+   "zdroj": "twisto.cz a Index 11/2026, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
@@ -63,37 +66,90 @@
  "odkaz": "https://www.twisto.cz/",
  "toc": [
   [
-   "co-je-twisto",
-   "Co je Twisto?"
+   "jak-twisto-funguje",
+   "Jak Twisto funguje"
   ],
   [
-   "jak-funguje-twisto",
-   "Jak funguje Twisto?"
+   "kolik-twisto-stoji",
+   "Kolik Twisto stojí"
   ],
   [
-   "jak-zalozit-ucet-twisto",
-   "Jak založit účet Twisto?"
+   "karta-a-tarify-vyplati-se-standard-nebo-premium",
+   "Karta a tarify: vyplatí se Standard nebo Premium?"
   ],
   [
-   "poplatky-za-ucet-twisto",
-   "Poplatky za účet Twisto"
+   "twisto-promo-kod-sleva-a-bonus",
+   "Twisto promo kód, sleva a bonus"
   ],
   [
-   "vyhody-twisto",
-   "Výhody Twisto"
+   "co-se-stane-kdyz-zaplatite-pozde",
+   "Co se stane, když zaplatíte pozdě"
   ],
   [
-   "na-co-si-dat-u-twista-pozor",
-   "Na co si dát u Twista pozor"
+   "je-twisto-bezpecne",
+   "Je Twisto bezpečné?"
   ],
   [
-   "pro-koho-je-twisto-a-pro-koho-ne",
-   "Pro koho je Twisto a pro koho ne"
+   "twisto-nebo-kreditni-karta",
+   "Twisto, nebo kreditní karta"
   ],
   [
-   "verdikt-vyplati-se-twisto",
-   "Verdikt: vyplatí se Twisto?"
+   "pro-koho-se-twisto-hodi",
+   "Pro koho se Twisto hodí"
+  ],
+  [
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p>Možná jste už slyšeli o platební službě Twisto, zejména pokud jste někdy nakupovali online. Twisto působí na trhu od roku 2014 a nabízí inovativní alternativu placení, kterou můžete využít při nákupu zboží v e-shopech nebo u vybraných partnerských kamenných obchodů. Pokud však nemáte zkušenosti s Twisto nebo jeho službami, rádi vám přiblížíme, co Twisto přesně nabízí, jak funguje a kde jej můžete využít.</p>\n<h2 id=\"co-je-twisto\">Co je Twisto?</h2>\n<p><iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/1po_fwtFX-Y?si=VEpoTFhPZvVAlyLa\" title=\"YouTube video player\"></iframe><br/>\nTwisto vám umožňuje odložit platbu za zboží zakoupené online nebo v kamenných obchodech. Každý uživatel má k dispozici určitý limit, který může čerpat na své nákupy bez potřeby naplňovat svůj účet nebo dobíjet platební kartu. S Twistem můžete platbu odložit, rozdělit na splátky nebo dokonce ušetřit peníze s prémiovým účtem. Jak to všechno funguje, se dozvíte v následujícím textu.</p>\n<h2 id=\"jak-funguje-twisto\">Jak funguje Twisto?</h2>\n<p>Twisto lze přirovnat k virtuální kreditní kartě nebo službě, která chrání vaše osobní údaje a zároveň spravuje vaši peněženku. Zákazník zaplatí za zboží pomocí Twisto Pay a má 14 nebo dokonce 45 dní na úhradu celé částky. Možná se ptáte, proč byste měli odložit platbu za nákupy. To vám vysvětlíme na příkladu.</p>\n<p><img alt=\"Jak funguje Twisto\" height=\"467\" src=\"/wp-content/uploads/2023/10/Screen-Shot-2023-10-04-at-19.42.01-PM-e1696441375161.png\" width=\"1292\"/></p>\n<p>Každý, kdo někdy nakupoval online, se pravděpodobně setkal s nepříjemnými situacemi, jako je poškozené zboží nebo nevhodné produkty. Řešení reklamací a žádostí o vrácení peněz může být zdlouhavé a náročné. Pokud však využijete Twisto Pay, neplatíte za zboží přímo z vašeho účtu, což znamená, že nemusíte řešit vrácení peněz. Peníze zůstávají stále ve vaší peněžence, což je jedna z hlavních výhod Twista.</p>\n<p>Další výhodou je Twisto Snap, který vám umožňuje proplatit zálohovou fakturu v případě, že obchod nepodporuje Twisto Pay. Stačí nahrát fakturu do svého účtu, a Twisto ji za vás zaplatí.</p>\n<p>Po prvním nákupu máte 15 dní na úhradu. Po úspěšném uhrazení se stáváte ověřeným uživatelem a získáte 45 dní na úhradu dalších nákupů. Pokud však nemůžete zaplatit v daném termínu, můžete platbu odložit za poplatek. Za každých neuhrazených 100 Kč si Twisto účtuje 10 Kč. Pokuty za neuhrazené platby mohou být vysoké, takže je důležité řešit tuto situaci co nejdříve.</p>\n<p>Tento princip platí i pro Twisto splátky, které můžete využít pro nákupy nad 1 500 Kč. Pokud se rozhodnete pro Twisto splátky, mějte na paměti, že úroky nejsou zrovna nízké.</p>\n<h2 id=\"jak-zalozit-ucet-twisto\">Jak založit účet Twisto?</h2>\n<p>Založení účtu Twisto je rychlý proces. Online formulář na webových stránkách vás provede registrací a požádá o nahrání dvou osobních dokladů a kontaktování. Po dokončení registrace můžete začít platit s Twistem. Přihlásit se do svého účtu můžete přes webové stránky nebo pomocí mobilní aplikace. Deaktivace účtu je stejně snadná jako jeho založení, stačí kontaktovat Twisto telefonicky nebo emailem.</p>\n<h2 id=\"poplatky-za-ucet-twisto\">Poplatky za účet Twisto</h2>\n<p>Twisto může být zcela zdarma, ale tato varianta má omezené výhody. Zdarma můžete používat Twisto pouze pro nákupy online a máte k dispozici pouze Twisto Pay. Standardní účet Twisto stojí 99 Kč měsíčně a umožňuje využít nákupy na splátky, Apple Pay, Google Pay a Twisto Split. K účtu Standard získáte i platební kartu pro nákupy v kamenných obchodech.</p>\n<p>Premium varianta účtu stojí 199 Kč měsíčně a nabízí veškeré výhody Standardu, navíc cestovní pojištění a 3 % cashback z mezinárodních plateb. Zároveň snižuje poplatky za odložení splátek o polovinu. Občas se dají najít slevové kódy, které odloží první platbu za účet Premium až o tři měsíce.</p>\n<p><img alt=\"Poplatky za účet Twisto\" height=\"834\" src=\"/wp-content/uploads/2023/10/Screen-Shot-2023-10-04-at-19.40.18-PM-e1696441261893.png\" width=\"1264\"/></p>\n<h2 id=\"vyhody-twisto\">Výhody Twisto</h2>\n<p>Obchodník se při platbě přes Twisto nedostane k číslu vaší karty. Nemusíte se obávat podvodníků během placení online.</p>\n<p>Platby s Twistem jsou bezpečnou alternativou pro online nákupy a umožňují vám snadné sledování výdajů. Kategorizace výdajů vám pomůže lépe spravovat své financí a potenciálně ušetřit.</p>\n<p>Po registraci získáte delší dobu na úhradu nákupů, možnost sdílet platby s přáteli pomocí Twisto Split a navýšit své měsíční limity.</p>\n<h2 id=\"na-co-si-dat-u-twista-pozor\">Na co si dát u Twista pozor</h2>\n<p>Sankce za pozdní platbu je to hlavní. Za každých neuhrazených 100 Kč si Twisto účtuje 10 Kč. Na tisícikoruně je to sto korun a u odložené platby se to nasčítá rychleji, než člověk čeká.</p>\n<p>Odklad platby není sleva. Zboží zaplatíte v plné výši, jen později. Kdo si odkladem řeší nedostatek peněz, odsouvá problém o čtrnáct nebo pětačtyřicet dní dál.</p>\n<p>Účet Premium je placený. Bez něj máte po prvním nákupu 15 dní na úhradu, delší lhůty a nižší poplatky za odložení jsou navázané na placený tarif.</p>\n<h2 id=\"pro-koho-je-twisto-a-pro-koho-ne\">Pro koho je Twisto a pro koho ne</h2>\n<p>Sedí tomu, kdo nakupuje online často a chce zboží nejdřív vidět a pak zaplatit. Při vracení zboží je to pohodlnější než čekat na vrácení peněz.</p>\n<p>Nesedí tomu, kdo si odkladem kryje díru v rozpočtu. Sankce deset procent z dlužné částky z toho udělá drahý úvěr.</p>\n<h2 id=\"verdikt-vyplati-se-twisto\">Verdikt: vyplatí se Twisto?</h2>\n<p>Twisto nabízí bezpečný způsob placení online, který chrání vaše osobní údaje. Pokud si chcete Twisto vyzkoušet, není důvod váhat. Může se stát vaší oblíbenou platební metodou. Pokud se však rozhodnete Twisto nevyužívat, můžete svůj účet snadno zrušit. Buďte však zodpovědní a dodržujte své platby, abyste se vyhnuli nepříjemným pokutám. Twisto je ideální pro lidi s dobrou platební morálkou.</p>"
+ "body": "<p>Twisto za vás zaplatí nákup a vy mu peníze pošlete později, s účtem až za 45 dní a bez poplatku. Zdarma to ale zůstane jen při včasné platbě. Odklad 8 000 Kč o další měsíc stojí 388 Kč a po třiceti dnech zpoždění si Twisto přičte 650 Kč a k tomu 10 % z dlužné částky.</p>\n<p>Tarify, ceník a sankce jsme na webu Twista ověřili 23. 12. 2026. Účet jsme si nezakládali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Poskytovatel</td><td>Twisto payments a.s., Praha 8, IČO 01615165, registrace u ČNB</td></tr><tr><td>Platba bez účtu</td><td>Twisto Pay, zaplatíte do 30 dní</td></tr><tr><td>Platba s účtem</td><td>splatnost až 45 dní bez poplatku</td></tr><tr><td>Tarify</td><td>Online 0 Kč, Standard 99 Kč, Premium 199 Kč měsíčně</td></tr><tr><td>Nákup na třetiny</td><td>3 platby bez navýšení, jen u vybraných obchodů</td></tr><tr><td>Splátky</td><td>3 až 12 měsíců, úrok u malých nákupů skoro 60 % ročně</td></tr><tr><td>Místo v Indexu úvěrování</td><td>19. z 37, 80 bodů, tři hvězdy ze čtyř</td></tr></tbody></table><figcaption>Twisto na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/twisto-uvod-2026-12.webp\" alt=\"Úvodní stránka Twisto s nabídkou zaplatit až za 30 dní\" loading=\"lazy\"><figcaption>Úvodní stránka Twista, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"jak-twisto-funguje\">Jak Twisto funguje</h2>\n<ol><li>V e-shopu vyberete Twisto, nebo zaplatíte virtuální kartou z aplikace.</li><li>Twisto obchodu pošle peníze a vám nákup připíše do vyúčtování.</li><li>Zboží si doma prohlédnete. Co vrátíte, to neplatíte.</li><li>V den splatnosti pošlete celou částku, nebo si zbytek za poplatek odložíte.</li></ol>\n<h2 id=\"kolik-twisto-stoji\">Kolik Twisto stojí</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Situace</th><th>Zaplatíte navíc</th></tr></thead><tbody><tr><td>Vyúčtování zaplatíte včas</td><td>0 Kč</td></tr><tr><td>Odklad 2 000 Kč o měsíc</td><td>100 Kč</td></tr><tr><td>Odklad 5 000 Kč o měsíc</td><td>250 Kč</td></tr><tr><td>Odklad 8 000 Kč o měsíc</td><td>388 Kč</td></tr><tr><td>10 000 Kč na 3 splátky</td><td>asi 1 010 Kč</td></tr><tr><td>10 000 Kč na 12 splátek</td><td>asi 3 220 Kč</td></tr></tbody></table><figcaption>Náš výpočet z ceníků platných od 2. 5. 2026, stav k 23. 12. 2026</figcaption></figure>\n<p>Za odklad prvních 5 000 Kč platíte 5 Kč z každé stovky za měsíc. Když to uděláte dvakrát po sobě, vyjde to dráž než běžná kreditní karta. Splátky mají u nákupů do 5 000 Kč úrok 58 až 59,8 % ročně.</p>\n<h2 id=\"karta-a-tarify-vyplati-se-standard-nebo-premium\">Karta a tarify: vyplatí se Standard nebo Premium?</h2>\n<figure><img src=\"/wp-content/uploads/2026/12/twisto-tarify-2026-12.webp\" alt=\"Tarify Twisto: Online zdarma, Standard za 99 Kč a Premium za 199 Kč měsíčně\" loading=\"lazy\"><figcaption>Porovnání tarifů Twisto, stav k 23. 12. 2026.</figcaption></figure>\n<p>Na nákupy v e-shopech stačí Online zdarma. Standard přidává placení v kamenných obchodech, Premium výhodné platby v cizí měně a cestovní pojištění. Standard stojí ročně 1 188 Kč, Premium 2 388 Kč.</p>\n<p>První měsíc placeného tarifu mají noví zákazníci zdarma. Potom běží dál a začne se platit. Jestli ho nechcete, vypněte ho v aplikaci ještě během zkušebního měsíce.</p>\n<h2 id=\"twisto-promo-kod-sleva-a-bonus\">Twisto promo kód, sleva a bonus</h2>\n<p>Žádný veřejný promo kód jsme na webu Twista 23. 12. 2026 nenašli. Platí měsíc zdarma u tarifů Standard a Premium pro nové zákazníky. Twisto pořádá i časově omezené kampaně s kredity a doporučení pro přátele, podmínky každé z nich má na stránce s dokumenty. Kódům z cizích webů bez data platnosti nevěřte.</p>\n<h2 id=\"co-se-stane-kdyz-zaplatite-pozde\">Co se stane, když zaplatíte pozdě</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Dní po splatnosti</th><th>Náklady</th></tr></thead><tbody><tr><td>5</td><td>150 Kč</td></tr><tr><td>10</td><td>250 Kč</td></tr><tr><td>15</td><td>350 Kč</td></tr><tr><td>20</td><td>450 Kč</td></tr><tr><td>25</td><td>550 Kč</td></tr><tr><td>30 a víc</td><td>650 Kč + 10 % z vyúčtování nebo objednávky</td></tr></tbody></table><figcaption>Ceník Twista, stav k 23. 12. 2026</figcaption></figure>\n<p>U zapomenutého nákupu za 1 000 Kč to po měsíci dělá 750 Kč, tedy tři čtvrtiny ceny. Zapněte si upozornění v aplikaci.</p>\n<h2 id=\"je-twisto-bezpecne\">Je Twisto bezpečné?</h2>\n<p>Obchod se nedostane k číslu vaší bankovní karty a CVC kód virtuální karty najdete jen v aplikaci. Pokud přijde vyúčtování za nákup, který jste neudělali, kartu v aplikaci zablokujte a hned napište podpoře. Na odkazy z SMS a e-mailů neklikejte, vyúčtování otevírejte přímo v aplikaci.</p>\n<h2 id=\"twisto-nebo-kreditni-karta\">Twisto, nebo kreditní karta</h2>\n<p>Kreditka od banky má podle listopadového Indexu typickou sazbu 19 až 24 % ročně, odklad u Twista 38 %. Kdo platí vždy včas, má obojí zdarma. Kdo ví, že bude splácet déle, ušetří u banky nebo u <a href=\"/recenze-home-credit/\">Home Creditu</a>. Na placení v cizině porovnejte Premium s <a href=\"/recenze-revolut-vyplati-se-tuto-financni-aplikaci-pouzivat/\">Revolutem</a>.</p>\n<h2 id=\"pro-koho-se-twisto-hodi\">Pro koho se Twisto hodí</h2>\n<p>Hodí se, když často nakupujete oblečení, část vracíte a nechcete čekat na peníze zpátky. Nehodí se, když vám peníze chybí. Odklad je pořád dluh.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Používejte tarif Online, plaťte včas a splátky vynechte. Tak vás Twisto nestojí nic.</p>",
+ "faq": [
+  [
+   "Je Twisto zdarma?",
+   "Tarif Online ano, pokud platíte včas. Standard stojí 99 Kč a Premium 199 Kč měsíčně, první měsíc je pro nové zákazníky zdarma."
+  ],
+  [
+   "Existuje Twisto promo kód?",
+   "Veřejný kód jsme na webu Twista 23. 12. 2026 nenašli. Noví zákazníci mají měsíc placeného tarifu zdarma."
+  ],
+  [
+   "Kolik stojí odklad platby u Twista?",
+   "Do 5 000 Kč je to 5 Kč z každé stovky na měsíc. Za 8 000 Kč zaplatíte 388 Kč."
+  ],
+  [
+   "Co když Twisto nezaplatím včas?",
+   "Po 5 dnech naskočí 150 Kč, po 30 dnech 650 Kč a 10 % z dlužné částky."
+  ],
+  [
+   "Je Twisto karta bezpečná?",
+   "Obchod nevidí vaši bankovní kartu a CVC kód je jen v aplikaci. Při podezření kartu zablokujte a kontaktujte podporu."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Twisto: ceník a sankce (23. 12. 2026)",
+   "https://www.twisto.cz/podminky/cenik/"
+  ],
+  [
+   "Twisto: tarify (23. 12. 2026)",
+   "https://www.twisto.cz/"
+  ],
+  [
+   "Twisto: registrace u ČNB (23. 12. 2026)",
+   "https://www.twisto.cz/podminky/registrace-cnb/"
+  ],
+  [
+   "Index odpovědného úvěrování, listopad 2026, Člověk v tísni (23. 12. 2026)",
+   "https://www.clovekvtisni.cz/index-odpovedneho-uverovani-9433gp"
+  ],
+  [
+   "ARES: Twisto payments a.s. (23. 12. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=01615165"
+  ]
+ ],
+ "porovnani": [
+  "recenze-home-credit",
+  "recenze-revolut-vyplati-se-tuto-financni-aplikaci-pouzivat"
+ ],
+ "overeno": "2026-12-23"
 }

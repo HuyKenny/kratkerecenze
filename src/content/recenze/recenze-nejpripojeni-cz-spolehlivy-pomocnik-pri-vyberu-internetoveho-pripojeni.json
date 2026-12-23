@@ -1,9 +1,9 @@
 {
  "id": 3410,
  "path": "/recenze-nejpripojeni-cz-spolehlivy-pomocnik-pri-vyberu-internetoveho-pripojeni/",
- "title": "NejPřipojení.cz recenze: mobilní tarify od 249 Kč bez závazku",
+ "title": "NejPřipojení.cz recenze: neomezená data za 496 Kč, ale jen 8 Mb/s",
  "date": "2024-05-26T11:13:25Z",
- "modified": "2026-10-11T08:21:42Z",
+ "modified": "2026-12-23T19:30:29Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/nejpripojeni-homepage-2026-10.webp",
   "alt": "NejPřipojení.cz: úvodní stránka webu, stav k 10. 10. 2026",
@@ -15,39 +15,40 @@
   93
  ],
  "tags": [],
- "skore": 7,
- "shrnuti": "Zprostředkovatel s třemi mobilními tarify (249, 395 a 496 Kč), bez závazku a s přenesením čísla zdarma. Web neříká, v které síti tarify běží, jaká je rychlost a pokrytí, a objednat nejde při záznamu v SOLUSu.",
+ "skore": 6.5,
+ "shrnuti": "Mobilní tarify bez závazku za 249, 395 a 496 Kč, internet a televize. Neomezený tarif má data bez FUP rychlostí 8 Mb/s, víc SIM vyjde až na 420 Kč za kus. Síť web neuvádí a se záznamem v SOLUSu objednat nejde.",
  "klady": [
-  "Neomezený tarif za 496 Kč a množstevní slevy až na 392 Kč za číslo",
+  "Neomezený tarif za 496 Kč, při šesti SIM 420 Kč za kus",
   "Tarify jsou podle webu bez závazku, číslo se přenáší zdarma",
-  "Tarif lze objednat samostatně a IPTV za 1 Kč na půl roku je k objednávce navíc",
-  "Provozovatel dohledatelný v ARES od roku 2017, telefon uveden"
+  "Televize na půl roku za 1 Kč měsíčně k internetu nebo volání",
+  "Srovnání domácího internetu zdarma",
+  "Firma v ARES od roku 2017"
  ],
  "zapory": [
-  "Web neuvádí, v které síti tarify běží, rychlost dat ani pokrytí",
-  "Objednat nelze při záznamu v registru SOLUS, insolvenci či exekuci",
-  "Nejlevnější tarif nabízí 1 GB dat, SMS se platí 1,51 Kč",
-  "Objednávka jde přes kontaktní formulář, obchodní podmínky u tarifů jsme nenašli",
-  "Telefon jen 9–19 hodin, chat u tarifů chybí"
+  "Neomezená data jedou jen 8 Mb/s",
+  "Web neuvádí síť, pokrytí ani 5G",
+  "Objednat nejde při záznamu v SOLUSu, insolvenci nebo exekuci",
+  "Televize po půl roce stojí 245 nebo 345 Kč měsíčně",
+  "Obchodní podmínky u tarifů jsme nenašli"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 7,
-   "zduvodneni": "Neomezený tarif za 496 Kč a slevy při více číslech jsou zajímavé, ale bez znalosti sítě a rychlosti se špatně srovnává.",
-   "zdroj": "nejpripojeni.cz/volani, 10. 10. 2026"
+   "zduvodneni": "Neomezený tarif za 496 Kč bez závazku je levný, rychlost 8 Mb/s ho ale omezuje.",
+   "zdroj": "nejpripojeni.cz (volání), 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 6,
-   "zduvodneni": "Objednávka přes formulář a telefonát, přenos čísla zdarma. Síť, rychlost a pokrytí web neuvádí a tarify jsme nevyzkoušeli.",
-   "zdroj": "nejpripojeni.cz/volani, 10. 10. 2026"
+   "zduvodneni": "Objednávka přes formulář a telefonát, přenos čísla zdarma. Síť web neuvádí a tarify jsme nevyzkoušeli.",
+   "zdroj": "nejpripojeni.cz, 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
    "hodnota": 6,
-   "zduvodneni": "Bez závazku podle webu, ale podmínka SOLUS, nejasný limit u neomezených dat a chybějící obchodní podmínky u tarifů.",
-   "zdroj": "nejpripojeni.cz/volani, 10. 10. 2026"
+   "zduvodneni": "Rychlost 8 Mb/s i podmínka SOLUS jsou na webu, obchodní podmínky u tarifů chybí.",
+   "zdroj": "nejpripojeni.cz (volání), 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
@@ -67,7 +68,7 @@
  "toc": [
   [
    "jake-tarify-nabizi",
-   "Jaké tarify nabízí"
+   "Který tarif vybrat"
   ],
   [
    "mnozstevni-slevy",
@@ -83,7 +84,11 @@
   ],
   [
    "iptv-za-1-kc",
-   "IPTV za 1 Kč"
+   "Televize za 1 Kč: kolik stojí potom"
+  ],
+  [
+   "internet-domu-srovnani-zdarma",
+   "Internet domů: srovnání zdarma"
   ],
   [
    "podpora",
@@ -95,8 +100,53 @@
   ],
   [
    "verdikt",
-   "Verdikt"
+   "Závěr"
   ]
  ],
- "body": "<p>NejPřipojení.cz není mobilní operátor. Je to zprostředkovatel: sjednává internet od různých poskytovatelů, prodává internetovou televizi NejPřipojení TV a nabízí tři mobilní tarify s neomezeným voláním. Provozuje ho NejPřipojení.cz s.r.o. z Rebešovic u Brna (IČ 05884659), v rejstříku od března 2017. Tarify jsou podle webu bez závazku a číslo vám přenesou zdarma.</p>\n<p>Údaje níže jsme ověřili přímo na nejpripojeni.cz a v ARES 10. 10. 2026. Tarify jsme sami neobjednávali. </p>\n<h2 id=\"jake-tarify-nabizi\">Jaké tarify nabízí</h2>\n<p>Na webu jsou tři mobilní tarify: neomezené volání s SMS za 1,51 Kč a 1 GB dat za 249 Kč měsíčně, neomezené volání i SMS s 5 GB dat za 395 Kč a neomezené volání, SMS i data za 496 Kč. </p>\n<figure><img alt=\"NejPřipojení.cz: mobilní tarify 249, 395 a 496 Kč s neomezeným voláním, stav k 10. 10. 2026\" height=\"289\" src=\"/wp-content/uploads/2026/10/nejpripojeni-tarify-2026-10.webp\" width=\"1100\"/><figcaption>Mobilní tarify NejPřipojení.cz, stav k 10. 10. 2026.</figcaption></figure>\n<p>Co web neuvádí, je důležité: <strong>v které síti tarify běží</strong>, jaká je rychlost dat, jestli je u „neomezených“ dat nějaký limit po vyčerpání a jestli je v tarifu 5G. Web nic neříká o 5G ani o neomezené rychlosti. Zeptejte se před objednávkou.</p>\n<h2 id=\"mnozstevni-slevy\">Množstevní slevy</h2>\n<p>Pokud berete víc čísel, cena neomezeného tarifu klesá: 2 čísla po 475 Kč, 3 po 447 Kč, 4 po 420 Kč, 5 po 419 Kč a 6 po 392 Kč. Jiné množství jde domluvit přes kontakt.</p>\n<h2 id=\"bez-zavazku-a-preneseni-cisla\">Bez závazku a přenesení čísla</h2>\n<figure><img alt=\"NejPřipojení.cz: mobilní tarify bez závazku, přenesení čísla zdarma, IPTV za 1 Kč, stav k 10. 10. 2026\" height=\"366\" src=\"/wp-content/uploads/2026/10/nejpripojeni-uvod-2026-10.webp\" width=\"1100\"/><figcaption>Hlavní sliby u mobilních tarifů, stav k 10. 10. 2026.</figcaption></figure>\n<p>Web slibuje tarify „zcela bez závazku“, které můžete kdykoli změnit nebo ukončit, přenesení čísla zdarma a to, že tarif lze objednat samostatně. Smlouvu ani obchodní podmínky operátora jsme na stránce tarifů nenašli, takže výpovědní lhůtu a podmínky při ukončení jsme neověřili.</p>\n<h2 id=\"objednavka-a-podminka-solus\">Objednávka a podmínka SOLUS</h2>\n<p>Tarify se neobjednávají v košíku. Vyplníte kontaktní formulář a ozvou se vám. U formuláře musíte potvrdit, že nejste v registru SOLUS a nemáte insolvenci ani exekuci. Web výslovně píše: pokud jste v SOLUSu, objednat nelze. Registr se vždy ověřuje, takže s negativním záznamem to nepůjde.</p>\n<h2 id=\"iptv-za-1-kc\">IPTV za 1 Kč</h2>\n<p>K objednávce internetu nebo volání dostanete NejPřipojení TV na půl roku za 1 Kč měsíčně. Poté běží předplatné za 245 Kč (2 souběžné streamy) nebo 345 Kč (4 streamy) a můžete ho zrušit v zóně Můj účet. Samotnou televizi lze vyzkoušet na 7 dní za 1 Kč. Web říká „ke každé objednávce“ a nabídka je vázaná na objednávku.</p>\n<h2 id=\"podpora\">Podpora</h2>\n<p>Telefon 588 880 508 je podle webu k dispozici od 9 do 19 hodin, dny nejsou uvedené. K televizi je online chat do půlnoci. U tarifů jsme chat nenašli. Na webu jsou přes stovku hodnocení Google, ale vybrané ukázky se týkají hlavně internetu a obsluhy zprostředkovatele, ne mobilních tarifů, a samy o sobě nic neprokazují.</p>\n<h2 id=\"pro-koho-je-nejpripojeni-vhodne\">Pro koho je NejPřipojení vhodné</h2>\n<p>Hodí se, když chcete tarif bez smlouvy na delší dobu a neřešíte, v které síti běží, nebo když sháníte víc čísel pro rodinu či firmu. Neověřili jsme pokrytí, takže si před přechodem ověřte signál tam, kde potřebujete volat. Pokud chcete jistotu značky a síť znát předem, srovnejte tarify s velkými operátory.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Tarify jsou cenově zajímavé, zejména neomezený za 496 Kč a množstevní slevy. Slabé je to, že web neříká nic o síti, rychlosti a pokrytí a že nelze objednat bez ověření v SOLUSu. Hodnotíme je jako zajímavou volbu pro ty, kdo si před objednávkou vše doptají.</p>"
+ "body": "<p>NejPřipojení.cz prodává mobilní tarify od 249 Kč bez závazku, internetovou televizi a zprostředkuje domácí internet od různých poskytovatelů. Neomezený tarif za 496 Kč má data bez limitu, ale s rychlostí 8 Mb/s. Na video v HD to stačí, na velké stahování ne.</p>\n<p>Ceny a podmínky na webu jsme znovu ověřili 23. 12. 2026. Nic jsme neobjednali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Služba</th><th>Cena měsíčně</th><th>Co dostanete</th></tr></thead><tbody><tr><td>Volání</td><td>249 Kč</td><td>neomezené volání, 1 GB dat, SMS za 1,51 Kč</td></tr><tr><td>Střední tarif</td><td>395 Kč</td><td>neomezené volání a SMS, 5 GB dat</td></tr><tr><td>Neomezené všechno</td><td>496 Kč</td><td>volání, SMS i data bez FUP rychlostí 8 Mb/s, v EU 50 GB</td></tr><tr><td>Internet domů</td><td>od 299 Kč</td><td>optika, DSL nebo bezdrát podle adresy</td></tr><tr><td>Přenosný internet</td><td>od 449 Kč</td><td>stačí zásuvka</td></tr><tr><td>Televize</td><td>245 nebo 345 Kč</td><td>70 programů, 2 nebo 4 současné streamy</td></tr></tbody></table><figcaption>Ceník NejPřipojení.cz, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/nejpripojeni-tarify-2026-12.webp\" alt=\"Neomezený mobilní tarif NejPřipojení.cz za 496 Kč měsíčně bez závazku\" loading=\"lazy\"><figcaption>Neomezený tarif na webu, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"jake-tarify-nabizi\">Který tarif vybrat</h2>\n<p>Rozdíl mezi prostředním a neomezeným tarifem je 101 Kč. Kdo mimo wi-fi spotřebuje víc než 5 GB měsíčně, vezme si rovnou ten neomezený. Na volání a občasnou mapu stačí 249 Kč.</p>\n<p>Dvě věci na webu pořád chybí: <strong>v které síti tarify běží</strong> a jestli mají 5G. Zeptejte se na obojí před objednávkou a ověřte si pokrytí doma i v práci.</p>\n<h2 id=\"mnozstevni-slevy\">Množstevní slevy</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Počet SIM</th><th>Cena za SIM</th><th>Celkem měsíčně</th><th>Ušetříte za rok</th></tr></thead><tbody><tr><td>1</td><td>496 Kč</td><td>496 Kč</td><td>–</td></tr><tr><td>3</td><td>476 Kč</td><td>1 428 Kč</td><td>720 Kč</td></tr><tr><td>4</td><td>448 Kč</td><td>1 792 Kč</td><td>2 304 Kč</td></tr><tr><td>6</td><td>420 Kč</td><td>2 520 Kč</td><td>5 472 Kč</td></tr></tbody></table><figcaption>Slevy na neomezený tarif, stav k 23. 12. 2026</figcaption></figure><p>Pro dvě SIM web slevu neuvádí. Od října ceny balíčků trochu vzrostly: šest SIM stálo 392 Kč za kus, teď 420 Kč. Jiný počet nacení na dotaz.</p>\n<h2 id=\"bez-zavazku-a-preneseni-cisla\">Bez závazku a přenesení čísla</h2>\n<figure><img alt=\"NejPřipojení.cz: mobilní tarify bez závazku, přenesení čísla zdarma, IPTV za 1 Kč, stav k 10. 10. 2026\" height=\"366\" src=\"/wp-content/uploads/2026/10/nejpripojeni-uvod-2026-10.webp\" width=\"1100\"/><figcaption>Hlavní sliby u mobilních tarifů, stav k 10. 10. 2026.</figcaption></figure>\n<p>Web slibuje tarify „zcela bez závazku“, které můžete kdykoli změnit nebo ukončit, přenesení čísla zdarma a to, že tarif lze objednat samostatně. Smlouvu ani obchodní podmínky operátora jsme na stránce tarifů nenašli, takže výpovědní lhůtu a podmínky při ukončení jsme neověřili.</p>\n<h2 id=\"objednavka-a-podminka-solus\">Objednávka a podmínka SOLUS</h2>\n<p>Tarify se neobjednávají v košíku. Vyplníte kontaktní formulář a ozvou se vám. U formuláře musíte potvrdit, že nejste v registru SOLUS a nemáte insolvenci ani exekuci. Web výslovně píše: pokud jste v SOLUSu, objednat nelze. Registr se vždy ověřuje, takže s negativním záznamem to nepůjde.</p>\n<h2 id=\"iptv-za-1-kc\">Televize za 1 Kč: kolik stojí potom</h2>\n<p>K internetu nebo volání dostanete základní televizi na půl roku za 1 Kč měsíčně. Potom stojí 245 Kč (dva současné streamy) nebo 345 Kč (čtyři). Bez další objednávky ji vyzkoušíte na 7 dní za 1 Kč. Předplatné zrušíte sami v zóně Můj účet. Dejte si připomínku, jinak po půl roce začnete platit plnou cenu.</p>\n<h2 id=\"internet-domu-srovnani-zdarma\">Internet domů: srovnání zdarma</h2>\n<p>Na webu zadáte adresu a firma vám najde dostupné připojení po optice, telefonní lince nebo vzduchem. Srovnání i poradenství je zdarma, ceny začínají na 299 Kč měsíčně a rychlost sahá do 250 Mb/s. Smlouvu uzavíráte na konkrétní službu, proto si u ní zvlášť ověřte závazek a cenu po akci.</p>\n<p>Zprostředkovatel ukáže jen nabídky, které sám sjednává. Zeptejte se i místního poskytovatele.</p>\n<h2 id=\"podpora\">Podpora</h2>\n<p>Telefon 588 880 508 funguje od 9 do 19 hodin, chat k televizi denně do půlnoci. Na webu je 104 hodnocení z Googlu, vybrané ukázky se ale týkají hlavně internetu a obsluhy, ne mobilních tarifů.</p>\n<h2 id=\"pro-koho-je-nejpripojeni-vhodne\">Pro koho je NejPřipojení vhodné</h2>\n<p>Hodí se, když chcete tarif bez smlouvy na delší dobu a neřešíte, v které síti běží, nebo když sháníte víc čísel pro rodinu či firmu. Neověřili jsme pokrytí, takže si před přechodem ověřte signál tam, kde potřebujete volat. Pokud chcete jistotu značky a síť znát předem, srovnejte tarify s velkými operátory.</p>\n<h2 id=\"verdikt\">Závěr</h2>\n<p>Neomezený tarif za 496 Kč bez závazku je slušná nabídka pro toho, komu stačí 8 Mb/s. Rodině se vyplatí hlavně balíček čtyř nebo šesti SIM. Než přejdete, zjistěte si síť a pokrytí.</p>",
+ "faq": [
+  [
+   "Jak rychlá jsou neomezená data u NejPřipojení?",
+   "8 Mb/s, bez omezení objemu. V EU máte 50 GB měsíčně."
+  ],
+  [
+   "Mají tarify NejPřipojení závazek?",
+   "Podle webu ne, měnit i ukončit je jde kdykoli. Výpovědní podmínky si vyžádejte písemně."
+  ],
+  [
+   "V jaké síti NejPřipojení funguje?",
+   "Web to 23. 12. 2026 neuváděl. Zeptejte se na lince 588 880 508."
+  ],
+  [
+   "Dostanu tarif se záznamem v SOLUSu?",
+   "Ne. Web vylučuje i zájemce v insolvenci nebo exekuci."
+  ],
+  [
+   "Kolik stojí televize po půl roce?",
+   "245 Kč měsíčně se dvěma současnými streamy nebo 345 Kč se čtyřmi. Zrušíte ji v zóně Můj účet."
+  ]
+ ],
+ "zdroje": [
+  [
+   "NejPřipojení: mobilní tarify (23. 12. 2026)",
+   "https://nejpripojeni.cz/volani/"
+  ],
+  [
+   "NejPřipojení: televize (23. 12. 2026)",
+   "https://nejpripojeni.cz/iptv/"
+  ],
+  [
+   "NejPřipojení: internet (23. 12. 2026)",
+   "https://nejpripojeni.cz/"
+  ],
+  [
+   "ARES: NejPřipojení.cz s.r.o. (23. 12. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=05884659"
+  ]
+ ],
+ "porovnani": [
+  "recenze-usetreno-cz-propocitejte-a-srovnejte-pojisteni",
+  "recenze-vodafone"
+ ],
+ "overeno": "2026-12-23"
 }

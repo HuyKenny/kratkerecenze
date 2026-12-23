@@ -1,9 +1,9 @@
 {
  "id": 3249,
  "path": "/recenze-pujcky-provident/",
- "title": "Provident recenze: RPSN 50,43 %, za 30 000 vrátíte 38 360",
+ "title": "Provident recenze: Desetinka za 41 %, běžná půjčka za 101 % RPSN",
  "date": "2024-04-16T13:47:26Z",
- "modified": "2026-10-11T16:45:13Z",
+ "modified": "2026-12-23T19:28:04Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/provident-homepage-2026-10.webp",
   "alt": "Provident: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,26 +15,28 @@
   136
  ],
  "tags": [],
- "skore": 4,
- "shrnuti": "Provident za 30 000 Kč na 14 měsíců chce celkem 38 360 Kč, což je RPSN 50,43 %; u 20 000 Kč vychází RPSN dokonce 57,65 % kvůli poplatku za zpracování 2 100 Kč. Maximální úrok garantuje na 69 % p.a. Zavedený poskytovatel s osobním jednáním, ale zaplatíte za to řádově víc než v bance.",
+ "skore": 4.0,
+ "shrnuti": "Zavedený nebankovní poskytovatel s výplatou na účet i v hotovosti. Provi Desetinka má RPSN 41 % a z 30 000 Kč je za rok 35 999 Kč. Běžná Půjčka Provident na tři roky stojí 73 778 Kč při RPSN 101 %.",
  "klady": [
-  "Reprezentativní příklady pro dvě různé částky včetně celkové zaplacené sumy",
-  "Garantovaný strop úroku 69 % p.a.",
-  "Možnost jednat osobně s obchodním zástupcem, ne jen online",
-  "Na trhu od roku 1997, licencovaný poskytovatel"
+  "Provi Desetinka bez poplatku a s jednoduchým výpočtem splátky",
+  "Peníze i v hotovosti hned při podpisu",
+  "Předčasné splacení kdykoli, s Provi Plus zdarma",
+  "Odstoupení do 14 dní bez poplatku",
+  "Na trhu od roku 1997"
  ],
  "zapory": [
-  "RPSN 50,43 % u 30 000 Kč a 57,65 % u 20 000 Kč",
-  "Za 30 000 Kč vrátíte 38 360 Kč, tedy o 8 360 Kč víc",
-  "U menších částek zdražuje poplatek za zpracování 2 100 Kč",
-  "Garantovaný strop úroku je 69 % ročně"
+  "Půjčka Provident má v příkladu RPSN 101,03 %",
+  "Z 30 000 Kč na tři roky zaplatíte 73 778 Kč",
+  "Poplatek za sjednání běžné půjčky je 2 100 Kč",
+  "Desetinka je jen pro nové zákazníky do 40 000 Kč",
+  "Garanci celkové ceny můžete ztratit"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 2,
-   "zduvodneni": "RPSN 50,43 až 57,65 % podle částky. Za 30 000 Kč zaplatíte navíc 8 360 Kč za 14 měsíců.",
-   "zdroj": "ceník poskytovatele"
+   "hodnota": 3,
+   "zduvodneni": "Desetinka s RPSN 41 % je na nebankovní půjčku snesitelná, běžná půjčka s RPSN 101 % velmi drahá.",
+   "zdroj": "provident.cz (kalkulačky), 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
@@ -44,15 +46,15 @@
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 7,
-   "zduvodneni": "Oba reprezentativní příklady i poplatek za zpracování jsou na webu vidět, stejně jako strop úroku.",
-   "zdroj": "ceník poskytovatele"
+   "hodnota": 6,
+   "zduvodneni": "Ceny obou půjček i poplatek web ukazuje. Podmínky Garance celkové ceny jsou až ve smlouvě.",
+   "zdroj": "provident.cz, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 7,
-   "zduvodneni": "Na trhu od roku 1997, licencovaný poskytovatel s dostupnou zákaznickou linkou.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Na trhu od roku 1997, linka každý den a osobní asistent. V Indexu 22. z 37.",
+   "zdroj": "provident.cz a Index 11/2026, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
@@ -65,37 +67,82 @@
  "odkaz": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1415&aff_id=18313&source=kr-provident",
  "toc": [
   [
-   "hlavni-parametry-pujcky-provident",
-   "Hlavní parametry Půjčky Provident"
+   "kolik-provident-stoji",
+   "Kolik Provident stojí"
   ],
   [
-   "jak-probiha-zadost-o-pujcku-provident",
-   "Jak probíhá žádost o Půjčku Provident?"
+   "predcasne-splaceni-u-providentu",
+   "Předčasné splacení u Providentu"
   ],
   [
-   "splaceni-pujcky-provident",
-   "Splácení Půjčky Provident"
+   "pujcka-na-ucet-nebo-v-hotovosti",
+   "Půjčka na účet, nebo v hotovosti"
   ],
   [
-   "vyhody-pujcky-provident",
-   "Výhody Půjčky Provident"
+   "co-kdyz-nemuzete-splacet",
+   "Co když nemůžete splácet"
   ],
   [
-   "kde-je-zakopany-pes",
-   "Kde je zakopaný pes"
+   "co-se-zmeni-v-unoru-2027",
+   "Co se změní v únoru 2027"
   ],
   [
-   "pro-koho-se-to-hodi",
-   "Pro koho se to hodí"
+   "pro-koho-se-provident-hodi",
+   "Pro koho se Provident hodí"
   ],
   [
-   "kolik-provident-opravdu-stoji-a-na-co-si-dat-pozor",
-   "Kolik Provident opravdu stojí a na co si dát pozor"
-  ],
-  [
-   "jak-to-dopadlo",
-   "Jak to dopadlo"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p><strong>Reprezentativní příklad, který Provident uvádí: 30 000 Kč na 14 měsíců, měsíční splátka 2 740 Kč, úroková sazba 31,61 % p.a., RPSN 50,43 % — celkem zaplatíte 38 360 Kč.</strong> U menší částky je to ještě dražší: 20 000 Kč na 14 měsíců vychází na RPSN 57,65 % a celkem 26 273 Kč, protože k úroku 4 173 Kč přibývá částka za zpracování 2 100 Kč.</p>\n<p>Provident sám garantuje, že úrok nepřekročí 69 % p.a. To je zároveň dobrá zpráva (strop existuje) i špatná (strop je 69 %).</p>\n<p>Provident je jeden z nejznámějších nebankovních poskytovatelů u nás, na trhu od roku 1997. Sjednání zvládnete online i přes obchodního zástupce, který za vámi přijede. Údaje jsou z webu poskytovatele, ověřeno 17. 9. 2026.</p>\n<p>Provident Financial s.r.o. (IČO 25621351) je licencovaný poskytovatel spotřebitelského úvěru pod dohledem <strong>České národní banky</strong>.</p>\n<p>Provident cílí na zákazníky, kteří hledají menší až středně velké půjčky na pokrytí nenadálých výdajů nebo financování osobních potřeb. Jedním z hlavních benefitů je transparentnost – klienti vždy dopředu vědí, kolik zaplatí, a nemusí se bát žádných skrytých poplatků. Půjčka Provident navíc umožňuje hotovostní i bezhotovostní variantu, což zvyšuje její dostupnost pro různé skupiny klientů.</p>\n<p>Podívali jsme se na parametry půjčky, proces žádosti, výhody, nevýhody a další důležité informace, které vám pomohou rozhodnout, zda je Provident správnou volbou právě pro vás.</p>\n<h2 id=\"hlavni-parametry-pujcky-provident\">Hlavní parametry Půjčky Provident</h2>\n<h3>Typy půjček od Providentu:</h3>\n<p>Provident nabízí dva hlavní typy půjček:</p>\n<ol>\n<li>Bezhotovostní půjčka Provident:\n<ul>\n<li>Peníze jsou převedeny přímo na váš bankovní účet.</li>\n<li>Výhodnější úroková sazba a celkové náklady.</li>\n<li>Rychlé a pohodlné vyřízení.</li>\n</ul>\n</li>\n<li>Hotovostní půjčka Provident:\n<ul>\n<li>Peníze vám osobně doručí obchodní zástupce Providentu až k vám domů.</li>\n<li>Vyšší poplatky za osobní servis, ale vhodné pro klienty, kteří nemají bankovní účet nebo preferují hotovost.</li>\n</ul>\n</li>\n</ol>\n<h3>Parametry půjčky:</h3>\n<ul>\n<li>Výše půjčky: 10 000 Kč až 170 000 Kč</li>\n<li>Doba splatnosti: 3 měsíce až 48 měsíců</li>\n<li>Úroková sazba: individuální, začíná od cca 20 % p.a., závisí na typu půjčky a bonitě klienta</li>\n<li>RPSN: od 25 % (u bezhotovostní půjčky) – může být vyšší u hotovostních půjček kvůli osobnímu servisu</li>\n<li>Způsob výplaty:\n<ul>\n<li>Hotovost (při doručení obchodním zástupcem),</li>\n<li>Bezhotovostně na bankovní účet.</li>\n</ul>\n</li>\n<li>Účel půjčky: neúčelová půjčka – peníze můžete využít na cokoliv.</li>\n</ul>\n<h2 id=\"jak-probiha-zadost-o-pujcku-provident\">Jak probíhá žádost o Půjčku Provident?</h2>\n<h3>1. Podání žádosti online nebo po telefonu</h3>\n<ul>\n<li>Žádost o půjčku Provident můžete podat jednoduše online přes webové stránky nebo telefonicky na zákaznické lince.</li>\n<li>Vyplníte základní údaje, jako jsou:\n<ul>\n<li>Osobní údaje (jméno, příjmení, rodné číslo),</li>\n<li>Kontaktní údaje (telefon, e-mail),</li>\n<li>Výše požadované půjčky a doba splatnosti.</li>\n</ul>\n</li>\n</ul>\n<h3>2. Posouzení žádosti a ověření bonity</h3>\n<ul>\n<li>Provident provede posouzení vaší žádosti a ověří vaši bonitu (schopnost splácet půjčku).</li>\n<li>Ověření probíhá na základě informací o příjmech a výdajích a prověření v registrech dlužníků (např. SOLUS).</li>\n</ul>\n<h3>3. Výběr typu půjčky</h3>\n<ul>\n<li>Po schválení žádosti si vyberete, zda chcete půjčku v hotovosti (osobní doručení) nebo bezhotovostně (převod na bankovní účet).</li>\n</ul>\n<h3>4. Podpis smlouvy</h3>\n<ul>\n<li>Smlouvu můžete podepsat online (při bezhotovostním vyřízení) nebo osobně s obchodním zástupcem, který vám v případě hotovostní půjčky peníze přinese domů.</li>\n</ul>\n<h3>5. Výplata půjčky</h3>\n<ul>\n<li>Bezhotovostní půjčka: Peníze obdržíte na bankovní účet do 24 hodin od schválení.</li>\n<li>Hotovostní půjčka: Peníze vám předá obchodní zástupce Providentu při osobní návštěvě.</li>\n</ul>\n<h2 id=\"splaceni-pujcky-provident\">Splácení Půjčky Provident</h2>\n<p>Provident nabízí flexibilní možnosti splácení, které lze přizpůsobit vašim finančním možnostem.</p>\n<h3>Možnosti splácení:</h3>\n<p>Týdenní splátky – pravidelné týdenní splátky v hotovosti obchodnímu zástupci.</p>\n<p>Měsíční splátky – splácení formou bankovního převodu na účet Providentu.</p>\n<h3>Předčasné splacení půjčky:</h3>\n<p>Půjčku můžete kdykoliv předčasně splatit bez sankcí.</p>\n<p>Předčasné splacení vám může snížit celkové náklady na půjčku.</p>\n<h3>Sankce za opožděné splácení:</h3>\n<p>V případě opoždění se splátkami vám může Provident účtovat sankční úroky a poplatky za prodlení.</p>\n<p>Pokud se dostanete do finančních potíží, je doporučeno co nejdříve kontaktovat Provident a domluvit si individuální splátkový kalendář.</p>\n<h2 id=\"vyhody-pujcky-provident\">Výhody Půjčky Provident</h2>\n<p>Rychlé a snadné vyřízení: Peníze můžete mít na účtu do 24 hodin nebo v hotovosti ihned při osobním doručení.</p>\n<p>Hotovostní i bezhotovostní půjčka: Možnost volby podle vašich potřeb.</p>\n<p>Flexibilní splácení: Možnost týdenních nebo měsíčních splátek.</p>\n<p>Transparentní podmínky: Žádné skryté poplatky, přesně víte, kolik zaplatíte.</p>\n<p>Osobní přístup: Možnost setkání s obchodním zástupcem, který vám pomůže s vyřízením půjčky a splácením.</p>\n<p>Předčasné splacení zdarma: Možnost kdykoliv splatit půjčku předčasně a ušetřit na úrocích.</p>\n<p>Dlouhá tradice a důvěryhodnost: Provident působí na trhu již více než 25 let, což svědčí o stabilitě a serióznosti poskytovatele.</p>\n<h2 id=\"kde-je-zakopany-pes\">Kde je zakopaný pes</h2>\n<p>Vyšší úrokové sazby: Úroky a RPSN mohou být vyšší než u bankovních půjček.</p>\n<p>Poplatky za osobní servis: U hotovostní varianty půjčky jsou celkové náklady vyšší kvůli poplatkům za doručení hotovosti a osobní servis.</p>\n<p>Kontrola registrů: Pokud máte negativní záznam v registrech dlužníků, může být schválení žádosti problematické.</p>\n<h2 id=\"pro-koho-se-to-hodi\">Pro koho se to hodí</h2>\n<ul>\n<li>Pro ty, kteří potřebují rychle menší až středně velkou půjčku.</li>\n<li>Pro klienty, kteří preferují hotovostní doručení půjčky s osobním přístupem obchodního zástupce.</li>\n<li>Pro osoby, které nemohou nebo nechtějí žádat o půjčku v bance.</li>\n<li>Pro ty, kteří hledají jasné podmínky a možnost předčasného splacení zdarma.</li>\n</ul>\n<h2 id=\"kolik-provident-opravdu-stoji-a-na-co-si-dat-pozor\">Kolik Provident opravdu stojí a na co si dát pozor</h2>\n<p>RPSN od 25 % platí pro bezhotovostní půjčku. U hotovostní, kterou vám přiveze obchodní zástupce domů, je vyšší, a recenze neuvádí o kolik. Právě ta služba je přitom důvod, proč si lidé Provident vybírají.</p>\n<p>Na vrácení máte 3 až 48 měsíců. Než si vyberete kratší lhůtu kvůli nižšímu poplatku, ověřte si, že peníze do té doby opravdu budete mít.</p>\n<p>Recenze mlčí o tom, co stojí prodloužení. U krátkodobých půjček přitom právě odklady tvoří většinu toho, co klient nakonec zaplatí.</p>\n<p>Než sáhnete po mikropůjčce, zkuste kontokorent nebo posunutí splatnosti u dodavatele. Obojí bývá levnější a nikdo vám za to nepočítá poplatek za odklad.</p>\n<h2 id=\"jak-to-dopadlo\">Jak to dopadlo</h2>\n<p>Půjčka Provident je spolehlivým řešením pro klienty, kteří hledají rychlou a dostupnou nebankovní půjčku s možností flexibilního splácení. Hlavními výhodami jsou jasně stanovené podmínky, rychlé schválení a možnost osobního přístupu v rámci hotovostní půjčky.</p>\n<p>Díky možnosti výběru mezi hotovostní a bezhotovostní variantou se Provident přizpůsobuje potřebám různých typů klientů. Ačkoliv úroky a poplatky mohou být vyšší než u bankovních půjček, výhodou je snadná dostupnost půjčky i pro klienty, kteří nemají ideální úvěrovou historii.</p>\n<p>Pokud potřebujete rychle peníze na cokoliv a preferujete osobní a férový přístup, je Půjčka Provident rozumnou volbou.<br/>\n<iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/b0TfgQioTl0?si=ouHZMJ8lXaWCKuIR\" title=\"YouTube video player\"></iframe></p>"
+ "body": "<p>Provident má dvě půjčky a jejich cena se liší o desítky tisíc. Za 30 000 Kč vrátíte s Provi Desetinkou za rok 35 999 Kč, s běžnou Půjčkou Provident na tři roky ale 73 778 Kč. Půjčku můžete kdykoli doplatit předčasně, s balíčkem Provi Plus zdarma.</p>\n<p>Obě kalkulačky a časté dotazy jsme ověřili 23. 12. 2026. O půjčku jsme nežádali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Poskytovatel</td><td>Provident Financial s.r.o., Praha 4, IČO 25621351, od roku 1997</td></tr><tr><td>Provi Desetinka</td><td>6 000 až 40 000 Kč pro nové zákazníky, 12 měsíců</td></tr><tr><td>Půjčka Provident</td><td>3 000 až 130 000 Kč</td></tr><tr><td>Nejvyšší úrok</td><td>69 % ročně</td></tr><tr><td>Poplatek za sjednání</td><td>Desetinka 0 Kč, Půjčka Provident 2 100 Kč</td></tr><tr><td>Výplata</td><td>hned v hotovosti, nebo na účet do 3 pracovních dnů</td></tr><tr><td>Odstoupení</td><td>14 dní, bez důvodu a zdarma</td></tr><tr><td>Kontakt</td><td>800 148 148, po–pá 8–20, víkend 9–13</td></tr></tbody></table><figcaption>Provident na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/provident-uvod-2026-12.webp\" alt=\"Kalkulačka Provident: Provi Desetinka 30 000 Kč, splátka 3 000 Kč, RPSN 41,29 %\" loading=\"lazy\"><figcaption>Provi Desetinka v kalkulačce, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"kolik-provident-stoji\">Kolik Provident stojí</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>30 000 Kč</th><th>Provi Desetinka</th><th>Půjčka Provident</th></tr></thead><tbody><tr><td>Doba splácení</td><td>12 měsíců</td><td>36 měsíců</td></tr><tr><td>Měsíční splátka</td><td>3 000 Kč</td><td>2 050 Kč</td></tr><tr><td>Úrok</td><td>35,07 % ročně</td><td>69 % ročně</td></tr><tr><td>Poplatek za sjednání</td><td>0 Kč</td><td>2 100 Kč</td></tr><tr><td>RPSN</td><td>41,29 %</td><td><strong>101,03 %</strong></td></tr><tr><td><strong>Celkem zaplatíte</strong></td><td><strong>35 999 Kč</strong></td><td><strong>73 778 Kč</strong></td></tr></tbody></table><figcaption>Příklady z kalkulačky Providentu, stav k 23. 12. 2026</figcaption></figure>\n<p>Nižší splátka 2 050 Kč vypadá lákavě, přeplatíte ale 43 778 Kč. Desetinka stojí jen o 950 Kč měsíčně víc a za rok máte hotovo.</p>\n<p>Cenu si snadno zapamatujete: každý měsíc vracíte desetinu půjčené částky, a to dvanáctkrát.</p>\n<h2 id=\"predcasne-splaceni-u-providentu\">Předčasné splacení u Providentu</h2>\n<p>Doplatit půjčku nebo její část můžete kdykoli. S balíčkem Provi Plus je to podle Providentu zcela zdarma. Bez něj smí věřitel podle zákona chtít jen účelně vynaložené náklady. Zavolejte na 800 148 148, nechte si vyčíslit částku k určitému dni a po zaplacení si vyžádejte potvrzení.</p>\n<p>Vyplatí se to hlavně u dlouhé půjčky. Úrok 69 % ročně z 20 000 Kč dělá přes 1 100 Kč každý měsíc.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/provident-dotazy-2026-12.webp\" alt=\"Časté dotazy Providentu ke sjednání a splácení půjčky\" loading=\"lazy\"><figcaption>Podmínky výplaty a splacení v častých dotazech, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"pujcka-na-ucet-nebo-v-hotovosti\">Půjčka na účet, nebo v hotovosti</h2>\n<ul><li><strong>V hotovosti</strong> dostanete peníze od finančního asistenta hned při podpisu smlouvy.</li><li><strong>Na účet</strong> přijdou nejpozději do tří pracovních dnů od podpisu a telefonického ověření.</li></ul>\n<h2 id=\"co-kdyz-nemuzete-splacet\">Co když nemůžete splácet</h2>\n<p>Provi Plus obsahuje Garanci celkové ceny, která vás po dohodnutou dobu chrání před sankcemi. Má podmínky a dá se o ni přijít. Bez ní může Provident účtovat zákonný úrok z prodlení a další náklady podle smlouvy. Ozvěte se dřív, než splátku vynecháte.</p>\n<p>Pojištění od 179 Kč měsíčně je dobrovolné. Za rok přidá k půjčce aspoň 2 148 Kč.</p>\n<h2 id=\"co-se-zmeni-v-unoru-2027\">Co se změní v únoru 2027</h2>\n<p>Úvěry nad 20 000 Kč nebo delší než rok nesmí mít od 1. února 2027 RPSN nad 48 %. Desetinka se do limitu vejde. Půjčka Provident s RPSN 101 % ne, takže bude muset zlevnit. Už podepsané smlouvy se podle rozboru zákona nemění. Pokud chcete delší půjčku a snese to odklad, počkejte.</p>\n<h2 id=\"pro-koho-se-provident-hodi\">Pro koho se Provident hodí</h2>\n<p>Pro toho, kdo nedosáhne na banku, chce hotovost nebo osobní jednání a vystačí s Desetinkou. V listopadovém Indexu odpovědného úvěrování je Provident na 22. místě z 37, výš než většina ostatních nebankovních firem s drahými půjčkami.</p>\n<p>Nejdřív ale zkuste <a href=\"/recenze-pujcka-od-air-bank-moderni-a-flexibilni-reseni-pro-kazdeho/\">Air Bank</a> nebo <a href=\"/recenze-home-credit/\">Home Credit</a>. Index u nich uvádí typickou sazbu kolem 10 % ročně. Bezplatná dluhová poradna, například v Člověku v tísni, pomůže i tomu, kdo ještě v prodlení není.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Když Provident, tak Desetinku na dvanáct měsíců. Tříletá půjčka vás vyjde na víc než dvojnásobek toho, co si půjčíte.</p>",
+ "faq": [
+  [
+   "Jde Provident splatit předčasně?",
+   "Ano, kdykoli celý nebo zčásti. S balíčkem Provi Plus je to zdarma."
+  ],
+  [
+   "Pošle Provident půjčku na účet?",
+   "Ano, nejpozději do 3 pracovních dnů od podpisu smlouvy a telefonického ověření. V hotovosti ji dostanete hned."
+  ],
+  [
+   "Kolik zaplatím za 30 000 Kč od Providentu?",
+   "S Provi Desetinkou 35 999 Kč za 12 měsíců, s Půjčkou Provident na 36 měsíců 73 778 Kč."
+  ],
+  [
+   "Můžu od půjčky Provident odstoupit?",
+   "Ano, do 14 dnů od podpisu bez udání důvodu a zdarma. Oznamuje se písemně."
+  ],
+  [
+   "Co když nemám na splátku?",
+   "Volejte hned 800 148 148. S Garancí celkové ceny vás po dohodnutou dobu chrání před sankcemi, bez ní se platí úrok z prodlení."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Provident: kalkulačky a příklady (23. 12. 2026)",
+   "https://www.provident.cz/"
+  ],
+  [
+   "Provident: časté dotazy (23. 12. 2026)",
+   "https://www.provident.cz/caste-dotazy"
+  ],
+  [
+   "Index odpovědného úvěrování, listopad 2026, Člověk v tísni (23. 12. 2026)",
+   "https://www.clovekvtisni.cz/index-odpovedneho-uverovani-9433gp"
+  ],
+  [
+   "Rozbor zákona č. 217/2026 Sb., ARROWS (23. 12. 2026)",
+   "https://arws.cz/novinky-v-arrows/co-meni-novela-zakona-o-spotrebitelskem-uveru"
+  ],
+  [
+   "ARES: Provident Financial s.r.o. (23. 12. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=25621351"
+  ]
+ ],
+ "porovnani": [
+  "recenze-home-credit",
+  "recenze-pujcka-od-air-bank-moderni-a-flexibilni-reseni-pro-kazdeho"
+ ],
+ "overeno": "2026-12-23"
 }

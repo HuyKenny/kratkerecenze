@@ -1,9 +1,9 @@
 {
  "id": 3273,
  "path": "/recenze-pujcky-openfactor/",
- "title": "Openfactor recenze: zdrží-li se splátka, zaplatíte o 3 028 Kč víc",
+ "title": "OpenFactor recenze: půjčka na IČO, při zpoždění 0,5 % denně",
  "date": "2024-04-19T08:58:04Z",
- "modified": "2026-10-11T16:45:12Z",
+ "modified": "2026-12-23T19:28:04Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/openfactor-homepage-2026-10.webp",
   "alt": "Openfactor: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,26 +15,27 @@
   136
  ],
  "tags": [],
- "skore": 3.5,
- "shrnuti": "Openfactor cílí na podnikatele a jeho cena stojí a padá s včasným splacením: 10 000 Kč na 14 dnů vyjde na 10 192 Kč, když stihnete termín, a na 13 220 Kč, když ne. Poplatek 3 028 Kč je tedy sankce za zdržení, ne cena půjčky. První půjčka je bez poplatku a vedle úvěrů nabízí i proplacení faktur.",
+ "skore": 3.0,
+ "shrnuti": "Krátkodobá půjčka jen pro podnikatele, 5 000 až 30 000 Kč. První 10 000 Kč na 14 dní vyjde při včasném splacení na 192 Kč. Bez slevy zaplatíte 3 220 Kč a při prodlení přibývá 0,5 % denně, 500 Kč za upomínku a 15 % za předání agentuře.",
  "klady": [
-  "První půjčka do 10 000 Kč na 14 dnů se 100% slevou na poplatek",
-  "Při včasném splacení zaplatíte jen úrok 192 Kč z 10 000 Kč",
-  "Vedle půjček i proplacení faktur do 80 % hodnoty, peníze do druhého dne",
-  "Celkovou částku i slevu ukáže kalkulačka předem"
+  "První půjčka do 10 000 Kč na 14 dní jen za úrok 192 Kč",
+  "Kalkulačka ukazuje cenu se slevou i bez ní",
+  "Vzorovou smlouvu si přečtete na webu před žádostí",
+  "Nabízí i proplacení faktur do 80 % hodnoty"
  ],
  "zapory": [
-  "Zdržení jediný den stojí 3 028 Kč, tedy 30 % z půjčené částky",
-  "Úroková sazba 50 % ročně",
-  "Splatnost jen 14 dnů, na delší financování se nehodí",
-  "Model „sleva za včasné splacení\" znamená, že inzerovaná cena platí jen v ideálním případě"
+  "Úrok z prodlení 0,5 % denně z jistiny i poplatku",
+  "500 Kč za každou ze čtyř písemných upomínek",
+  "15 % dluhu navíc při předání vymáhací agentuře",
+  "Neplatí ochrana spotřebitele ani strop ceny od února 2027",
+  "Prodloužení splatnosti firma nemusí povolit"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 3,
-   "zduvodneni": "Při včasném splacení 192 Kč z 10 000 Kč, při zdržení 3 220 Kč. Cena je tedy celá v riziku, že termín nestihnete.",
-   "zdroj": "ceník poskytovatele"
+   "zduvodneni": "Včas 192 Kč z 10 000 Kč, bez slevy 3 220 Kč za dva týdny.",
+   "zdroj": "openfactor.cz (kalkulačka), 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
@@ -44,62 +45,95 @@
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 4,
-   "zduvodneni": "Sleva za včasné splacení je fakticky sankce obrácená naruby — inzerovaná cena platí jen v nejlepším případě. Kalkulačka to naštěstí ukazuje.",
-   "zdroj": "ceník poskytovatele"
+   "hodnota": 3,
+   "zduvodneni": "Sankce 0,5 % denně, 500 Kč za upomínku a 15 % při předání agentuře najdete až ve smlouvě.",
+   "zdroj": "openfactor.cz (vzorová smlouva), 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 6,
-   "zduvodneni": "Provozovatel nabízí i faktoring, podmínky jsou na webu. Licenci ČNB si ověřte v registru.",
-   "zdroj": "text recenze"
+   "hodnota": 5,
+   "zduvodneni": "Firma od roku 2018 s telefonem a smlouvou na webu. Jako podnikatel ale nemáte ochranu spotřebitele.",
+   "zdroj": "openfactor.cz a ARES, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
-   "hodnota": 5,
-   "zduvodneni": "Pro podnikatele, který přesně ví, kdy mu přijde platba. Pro nejisté cash flow je to past.",
-   "zdroj": "text recenze"
+   "hodnota": 4,
+   "zduvodneni": "Jen pro podnikatele, který má platbu od zákazníka jistou.",
+   "zdroj": "posouzení redakce"
   }
  ],
  "zdroj": "reserse",
  "odkaz": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1397&aff_id=18313&source=kr-openfactor",
  "toc": [
   [
-   "co-je-faktoring-od-openfactor-cz",
-   "Co je faktoring od Openfactor.cz?"
+   "kolik-openfactor-stoji-kdyz-splatite-pozde",
+   "Kolik OpenFactor stojí, když splatíte pozdě"
   ],
   [
-   "parametry-sluzby-openfactor-cz",
-   "Parametry služby Openfactor.cz"
+   "proc-zalezi-na-tom-ze-je-to-pujcka-na-ico",
+   "Proč záleží na tom, že je to půjčka na IČO"
   ],
   [
-   "hlavni-vyhody-sluzby-openfactor-cz",
-   "Hlavní výhody služby Openfactor.cz"
+   "jak-openfactor-funguje",
+   "Jak OpenFactor funguje"
   ],
   [
-   "co-vazit-pred-rozhodnutim",
-   "Co vážit před rozhodnutím"
+   "faktoring-rozumnejsi-cast-nabidky",
+   "Faktoring: rozumnější část nabídky"
   ],
   [
-   "jak-pozadat-o-financovani-pres-openfactor-cz",
-   "Jak požádat o financování přes Openfactor.cz?"
+   "pro-koho-se-openfactor-hodi",
+   "Pro koho se OpenFactor hodí"
   ],
   [
-   "priklad-financovani",
-   "Příklad financování:"
-  ],
-  [
-   "pro-koho-to-je-a-pro-koho-rozhodne-ne",
-   "Pro koho to je a pro koho rozhodně ne"
-  ],
-  [
-   "kolik-openfactor-stoji-a-na-co-si-dat-pozor",
-   "Kolik OpenFactor stojí a na co si dát pozor"
-  ],
-  [
-   "secteno-a-podtrzeno",
-   "Sečteno a podtrženo"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p><strong>Openfactor staví cenu na slevě za včasné splacení. U půjčky 10 000 Kč na 14 dnů ukazuje jeho kalkulačka poplatek 3 028 Kč a úrok 192 Kč — celkem 13 220 Kč. Když splatíte včas, poplatek se odečte a zaplatíte 10 192 Kč.</strong></p>\n<p>Jinými slovy: splatíte-li v termínu, je to levné. Jediný den zpoždění vás stojí <strong>3 028 Kč navíc, tedy 30 % z půjčené částky</strong>. Úroková sazba je 50 % ročně. Čísla jsou z webu Openfactoru, ověřeno 17. 9. 2026.</p>\n<p><strong>První půjčku do 10 000 Kč na 14 dnů nabízí se 100% slevou na poplatek.</strong></p>\n<p>Openfactor.cz je platforma zaměřená na podnikatele a menší firmy — vedle krátkodobých půjček nabízí i <strong>proplacení faktur</strong> (10 000 až 100 000 Kč, až 80 % z hodnoty faktury, peníze do druhého dne). Poskytovat spotřebitelský úvěr smí jen firma s oprávněním <strong>České národní banky</strong>; zápis si ověřte v registru ČNB.</p>\n<p>Tato služba je ideální pro podnikatele, kteří hledají rychlý přístup k hotovosti bez nutnosti čekání na splatnost faktur od svých zákazníků. Díky transparentním podmínkám, rychlému schválení a možnosti financovat až 85 % hodnoty faktur se Openfactor stává oblíbeným řešením pro ty, kdo potřebují zlepšit svou cash flow a zajistit plynulý chod svého podnikání.</p>\n<p>Prošli jsme pro vás parametry služby Openfactor, výhody a nevýhody, postup financování a další důležité informace, které vám pomohou rozhodnout, zda je tato služba vhodná pro vaše podnikání.</p>\n<p><iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/2J6zs5NUMyA?si=Hyyhx2cCFAFgP8M9\" title=\"YouTube video player\"></iframe></p>\n<h2 id=\"co-je-faktoring-od-openfactor-cz\">Co je faktoring od Openfactor.cz?</h2>\n<p>Faktoring je forma financování, kdy vám poskytovatel (v tomto případě Openfactor.cz) vyplatí část hodnoty vašich faktur ještě před jejich splatností. Místo čekání na platbu od vašich zákazníků můžete získat peníze ihned po vystavení faktury a použít je na provozní náklady, investice nebo jiné potřeby.</p>\n<p>Jak funguje faktoring u Openfactor.cz:</p>\n<ol>\n<li>Vy vystavíte fakturu svému zákazníkovi.</li>\n<li>Fakturu nahrajete do systému Openfactor.cz.</li>\n<li>Openfactor vám do několika hodin vyplatí až 85 % hodnoty faktury.</li>\n<li>Po splatnosti faktury zákazník zaplatí přímo Openfactoru.</li>\n<li>Openfactor vám následně vyplatí zbývající částku po odečtení poplatků.</li>\n</ol>\n<p>Tento model je ideální pro podnikatele, kteří potřebují rychle získat peníze z vystavených faktur a nechcete čekat na jejich splatnost, která bývá často 30–90 dní.</p>\n<h2 id=\"parametry-sluzby-openfactor-cz\">Parametry služby Openfactor.cz</h2>\n<h3>Hlavní specifikace služby:</h3>\n<ul>\n<li>Typ financování: Faktoring (krátkodobé financování zajištěné fakturami).</li>\n<li>Výše financování: Až 85 % hodnoty faktur.</li>\n<li>Doba splatnosti faktur: Financování faktur se splatností až 90 dní.</li>\n<li>Poplatky: Pohybují se v rozmezí 2–5 % z hodnoty faktury (v závislosti na objemu faktur a době splatnosti).</li>\n<li>Rychlost vyplacení: Peníze jsou vyplaceny obvykle do 24 hodin od schválení faktury.</li>\n<li>Podmínky: Openfactor spolupracuje pouze s firmami, které fakturují podnikatelským subjektům (B2B).</li>\n</ul>\n<h2 id=\"hlavni-vyhody-sluzby-openfactor-cz\">Hlavní výhody služby Openfactor.cz</h2>\n<ol>\n<li>Okamžité financování: Peníze z vašich faktur získáte již do 24 hodin, což zajišťuje rychlou stabilizaci vašeho cash flow.</li>\n<li>Bez skrytých poplatků: Openfactor uvádí všechny náklady předem, takže přesně víte, kolik zaplatíte za faktoringovou službu.</li>\n<li>Financování až 85 % hodnoty faktury: Získáte většinu prostředků ihned, aniž byste museli čekat na splatnost faktury.</li>\n<li>Zlepšení cash flow: Nemusíte řešit problémy s nedostatkem hotovosti, což umožňuje plynulejší chod podnikání.</li>\n<li>Jednoduchý online proces: Vše lze spravovat online – od registrace až po nahrání faktur.</li>\n<li>Bez nutnosti ručení: Faktoring je zajištěn samotnými fakturami, takže není potřeba poskytovat ručení majetkem nebo osobní záruky.</li>\n<li>Žádné dlouhodobé závazky: Openfactor nevyžaduje dlouhodobé smlouvy – můžete si vybrat, které faktury chcete financovat.</li>\n</ol>\n<h2 id=\"co-vazit-pred-rozhodnutim\">Co vážit před rozhodnutím</h2>\n<ol>\n<li>Určeno pouze pro firmy: Služba je dostupná pouze podnikatelům a firmám fakturujícím v B2B sektoru, není určena pro spotřebitele.</li>\n<li>Poplatky za službu: Faktoringové poplatky (2–5 %) mohou být vyšší než u jiných forem financování, jako je například úvěr.</li>\n<li>Zákaznická spolehlivost: Pokud váš zákazník nezaplatí, můžete nést částečnou odpovědnost v závislosti na konkrétní smlouvě.</li>\n<li>Financování do 85 %: Zbylých 15 % hodnoty faktury získáte až po uhrazení faktury vaším zákazníkem, což může být nevýhodné při větších objemech faktur.</li>\n</ol>\n<h2 id=\"jak-pozadat-o-financovani-pres-openfactor-cz\">Jak požádat o financování přes Openfactor.cz?</h2>\n<p>Služba Openfactor.cz je navržena tak, aby byl celý proces maximálně jednoduchý a pohodlný.</p>\n<h3>Postup krok za krokem:</h3>\n<ol>\n<li>Registrace a vytvoření účtu:\n<ul>\n<li>Na webu Openfactor.cz si vytvoříte účet a vyplníte základní údaje o své firmě.</li>\n<li>Registrace je zdarma a nezávazná.</li>\n</ul>\n</li>\n<li>Nahrání faktur:\n<ul>\n<li>Přihlásíte se do svého účtu a nahrajete faktury, které chcete financovat.</li>\n<li>Faktury musí být vystavené podnikatelským subjektům (B2B) a mít splatnost maximálně 90 dní.</li>\n</ul>\n</li>\n<li>Schválení faktury:\n<ul>\n<li>Openfactor ověří vašeho zákazníka a posoudí bonitu faktury. Tento proces obvykle trvá několik hodin.</li>\n</ul>\n</li>\n<li>Vyplacení peněz:\n<ul>\n<li>Po schválení faktury vám Openfactor vyplatí až 85 % hodnoty faktury na váš účet.</li>\n</ul>\n</li>\n<li>Doplatek:\n<ul>\n<li>Jakmile váš zákazník fakturu uhradí, obdržíte zbývajících 15 % po odečtení poplatků za faktoring.</li>\n</ul>\n</li>\n</ol>\n<h2 id=\"priklad-financovani\">Příklad financování:</h2>\n<p>Představme si, že jste vystavili fakturu ve výši 100 000 Kč se splatností 30 dní. Pokud využijete službu Openfactor.cz:</p>\n<ul>\n<li>Openfactor vám okamžitě vyplatí 85 000 Kč.</li>\n<li>Po splatnosti faktury vám zákazník zaplatí 100 000 Kč přímo Openfactoru.</li>\n<li>Openfactor vám po odečtení poplatků (například 3 000 Kč) doplatí zbývajících 12 000 Kč.</li>\n</ul>\n<h2 id=\"pro-koho-to-je-a-pro-koho-rozhodne-ne\">Pro koho to je a pro koho rozhodně ne</h2>\n<ul>\n<li>Pro podnikatele a malé firmy, které potřebují rychle zlepšit cash flow.</li>\n<li>Pro firmy fakturující zákazníkům v B2B sektoru s dlouhou splatností faktur (např. 30–90 dní).</li>\n<li>Pro společnosti, které nechtějí čekat na platby od zákazníků a potřebují hotovost na provozní výdaje, mzdy nebo investice.</li>\n<li>Pro podnikatele, kteří hledají rychlé financování bez nutnosti ručení nebo dlouhodobých závazků.</li>\n</ul>\n<h2 id=\"kolik-openfactor-stoji-a-na-co-si-dat-pozor\">Kolik OpenFactor stojí a na co si dát pozor</h2>\n<p>Tohle není půjčka pro domácnost. OpenFactor financuje faktury, tedy vyplatí firmě peníze za vystavenou fakturu dřív, než ji zaplatí odběratel. Splatnost financovaných faktur je až 90 dní.</p>\n<p>Cenu služby recenze neuvádí. U faktoringu se obvykle platí procento z hodnoty faktury a právě to rozhoduje, jestli se to firmě vyplatí — u marže deset procent je poplatek dvě procenta rozdíl mezi ziskem a ztrátou.</p>\n<p>Není uvedeno ani to, jestli jde o faktoring s regresem, nebo bez. Tedy jestli riziko nezaplacení odběratelem nese OpenFactor, nebo zůstává na vás. To je u faktoringu nejdůležitější otázka.</p>\n<p>A chybí informace o tom, jaké faktury služba financuje — ne každého odběratele faktoringová firma přijme.</p>\n<h2 id=\"secteno-a-podtrzeno\">Sečteno a podtrženo</h2>\n<p>Openfactor.cz je skvělým řešením pro podnikatele a firmy, které se potýkají s problémy cash flow způsobenými dlouhou splatností faktur. Díky možnosti financovat až 85 % hodnoty faktur během několika hodin poskytuje Openfactor flexibilní a rychlé financování bez nutnosti čekat na platby od zákazníků.</p>\n<p>Výhodou je také jednoduchý online proces, absence nutnosti ručení a transparentní poplatková politika. Nevýhodou mohou být vyšší náklady ve srovnání s tradičními úvěry, což je ale u faktoringových služeb běžné.</p>\n<p>Jestli hledáte rychlé a efektivní financování vašeho podnikání, je Openfactor.cz rozhodně solidní volbou. Tato služba vám umožní soustředit se na rozvoj vaší firmy místo řešení platebních prodlení vašich zákazníků.</p>"
+ "body": "<p>OpenFactor půjčuje jen podnikatelům, 5 000 až 30 000 Kč na pár týdnů. Za prvních 10 000 Kč na 14 dní vrátíte při včasném splacení 10 192 Kč. Když termín nestihnete, sleva na poplatek padá, dluh je rázem 13 220 Kč a každý den k němu přibývá půl procenta.</p>\n<p>Kalkulačku, časté dotazy a celou vzorovou smlouvu jsme prošli 23. 12. 2026. O půjčku jsme nežádali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web a smlouva uvádí</th></tr></thead><tbody><tr><td>Poskytovatel</td><td>Open Factor s.r.o., Praha 10, IČO 07520310, od roku 2018</td></tr><tr><td>Pro koho</td><td>podnikatelé s IČO, starší 18 let</td></tr><tr><td>Částka</td><td>5 000 až 30 000 Kč, napoprvé nejvýš 10 000 Kč</td></tr><tr><td>Úrok</td><td>50 % ročně</td></tr><tr><td>Poplatek z 10 000 Kč na 14 dní</td><td>3 028 Kč, u první půjčky 100% sleva při včasném splacení</td></tr><tr><td>Odklad splatnosti</td><td>o 7, 14 nebo 28 dní za poplatek, když ho účet nabídne</td></tr><tr><td>Proplacení faktur</td><td>10 000 až 100 000 Kč, až 80 % hodnoty</td></tr><tr><td>Kontakt</td><td>228 226 759, info@openfactor.cz</td></tr></tbody></table><figcaption>OpenFactor na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/openfactor-uvod-2026-12.webp\" alt=\"Kalkulačka OpenFactor: 10 000 Kč na 14 dní, poplatek 3 028 Kč a úrok 192 Kč\" loading=\"lazy\"><figcaption>Kalkulačka ukazuje cenu se slevou i bez ní, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"kolik-openfactor-stoji-kdyz-splatite-pozde\">Kolik OpenFactor stojí, když splatíte pozdě</h2>\n<p>Kalkulačka na webu končí dnem splatnosti. Co následuje, stojí až ve smlouvě: prvních 90 dní úrok z prodlení 0,5 % denně z jistiny i poplatku, k tomu 500 Kč za každou písemnou upomínku 5., 10., 15. a 20. den. Od 15. dne může firma dluh předat vymáhací agentuře a připočítat 15 % dlužné částky.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>10 000 Kč na 14 dní</th><th>Zaplatíte celkem</th></tr></thead><tbody><tr><td>První půjčka splacená včas</td><td>10 192 Kč</td></tr><tr><td>Bez slevy na poplatek</td><td>13 220 Kč</td></tr><tr><td>30 dní po splatnosti: úrok z prodlení 1 954 Kč a čtyři upomínky za 2 000 Kč</td><td><strong>asi 17 170 Kč</strong></td></tr><tr><td>Totéž po předání agentuře (+ 15 %)</td><td><strong>asi 19 750 Kč</strong></td></tr></tbody></table><figcaption>Náš výpočet podle vzorové smlouvy, bez běžného úroku za dobu prodlení, stav k 23. 12. 2026</figcaption></figure>\n<h2 id=\"proc-zalezi-na-tom-ze-je-to-pujcka-na-ico\">Proč záleží na tom, že je to půjčka na IČO</h2>\n<p>Smlouva výslovně říká, že úvěr dostáváte jako podnikatel. Nevztahuje se na něj tedy ochrana spotřebitele: nemáte zákonných 14 dní na odstoupení a neplatí pro něj ani strop ceny, který od 1. února 2027 zavádí novela zákona o spotřebitelském úvěru.</p>\n<p>Člověk v tísni k půjčkám na IČO upozorňuje na další věc. Kdo peníze použije na nájem nebo jídlo místo na podnikání, tomu to věřitel může vyčíst jako úvěrový podvod. Na osobní výdaje si takhle nepůjčujte.</p>\n<h2 id=\"jak-openfactor-funguje\">Jak OpenFactor funguje</h2>\n<ol><li>Na webu zvolíte částku a počet dní a založíte účet s IČO.</li><li>Z podnikatelského účtu pošlete ověřovací platbu 1 Kč.</li><li>Po schválení podepíšete smlouvu online a peníze přijdou na účet.</li><li>V den splatnosti vracíte všechno najednou, splátky nejsou.</li></ol>\n<figure><img src=\"/wp-content/uploads/2026/12/openfactor-dotazy-2026-12.webp\" alt=\"Časté dotazy OpenFactor k prodloužení a předčasnému splacení půjčky\" loading=\"lazy\"><figcaption>Časté dotazy s kalkulačkou, stav k 23. 12. 2026.</figcaption></figure>\n<p>Prodloužení splatnosti web slibuje snadné. Podle smlouvy ho ale firma nemusí povolit a jeho cenu uvidíte až v účtu. Nespoléhejte na něj.</p>\n<h2 id=\"faktoring-rozumnejsi-cast-nabidky\">Faktoring: rozumnější část nabídky</h2>\n<p>Když čekáte na zaplacení faktury, OpenFactor z ní pošle až 80 % do druhého dne, na nejvýš 60 dní. Cena tu závisí na konkrétní faktuře, takže si ji nechte napsat předem a porovnejte s kontokorentem od své banky.</p>\n<h2 id=\"pro-koho-se-openfactor-hodi\">Pro koho se OpenFactor hodí</h2>\n<p>Dává smysl podnikateli, kterému do dvou týdnů jistě přijde platba a využije slevu na první půjčku. Kdo si jistý není, riskuje za 192 Kč úroku několik tisíc na sankcích.</p>\n<p>Pro soukromé výdaje se podívejte na úvěry s ochranou spotřebitele, třeba <a href=\"/recenze-home-credit/\">Home Credit</a> nebo <a href=\"/recenze-pujcka-od-air-bank-moderni-a-flexibilni-reseni-pro-kazdeho/\">Air Bank</a>. Bezplatná dluhová poradna, například v Člověku v tísni, pomůže i tomu, kdo ještě v prodlení není.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>První půjčka je při včasném splacení levná. Smlouva je ale na dlužníka tvrdá a zákon o spotřebitelském úvěru vás tu nechrání.</p>",
+ "faq": [
+  [
+   "Je OpenFactor půjčka pro každého?",
+   "Ne. Půjčuje jen podnikatelům s IČO a peníze smíte použít jen na podnikání."
+  ],
+  [
+   "Kolik stojí první půjčka od OpenFactoru?",
+   "10 000 Kč na 14 dní vyjde při včasném splacení na 10 192 Kč. Bez slevy je to 13 220 Kč."
+  ],
+  [
+   "Co se stane, když OpenFactor nesplatím včas?",
+   "Přijdete o slevu, platíte 0,5 % denně z jistiny a poplatku a 500 Kč za každou písemnou upomínku. Od 15. dne může dluh převzít agentura za dalších 15 %."
+  ],
+  [
+   "Dá se půjčka OpenFactor prodloužit?",
+   "O 7, 14 nebo 28 dní za poplatek, ale jen když vám to účet nabídne. Firma prodloužení povolit nemusí."
+  ],
+  [
+   "Co je faktoring u OpenFactoru?",
+   "Proplacení až 80 % hodnoty vystavené faktury v rozmezí 10 000 až 100 000 Kč, na nejvýš 60 dní."
+  ]
+ ],
+ "zdroje": [
+  [
+   "OpenFactor: kalkulačka a vzorová smlouva (23. 12. 2026)",
+   "https://www.openfactor.cz/"
+  ],
+  [
+   "OpenFactor: časté dotazy (23. 12. 2026)",
+   "https://www.openfactor.cz/caste-dotazy"
+  ],
+  [
+   "Index odpovědného úvěrování, listopad 2026, Člověk v tísni (23. 12. 2026)",
+   "https://www.clovekvtisni.cz/index-odpovedneho-uverovani-9433gp"
+  ],
+  [
+   "ARES: Open Factor s.r.o. (23. 12. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=07520310"
+  ]
+ ],
+ "porovnani": [
+  "recenze-home-credit",
+  "recenze-pujcka-od-air-bank-moderni-a-flexibilni-reseni-pro-kazdeho"
+ ],
+ "overeno": "2026-12-23"
 }
