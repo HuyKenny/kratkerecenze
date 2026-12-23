@@ -21,7 +21,7 @@ const sest = recenze.filter((r) => r.skore && r.zapory[0] && !jeHazard(r) && hla
 // Real cons quoted in the hero bubbles.
 const citace = ['Zonky', 'Sinsay', 'Revolut'].map((n) => recenze.find((r) => r.nazev === n)).filter((r) => r?.zapory[0]).slice(0, 3) as typeof recenze;
 const nejhur = recenze.filter((r) => r.skore && !jeHazard(r)).sort((a, b) => a.skore! - b.skore!).slice(0, 6);
-const nazor = vsechnyKomentare.filter((k) => !k.parent && !k.redakce).sort((a, b) => (a.datum < b.datum ? 1 : -1)).map((k) => ({ k, r: recenze.find((r) => r.id === k.post)! })).filter((x) => x.r && !jeHazard(x.r)).slice(0, 3);
+const nazor = vsechnyKomentare.filter((k) => !k.parent && !k.redakce).sort((a, b) => (a.datum < b.datum ? 1 : -1)).map((k) => ({ k, r: recenze.find((r) => r.id === k.post)! })).filter((x, i, a) => x.r && !jeHazard(x.r) && a.findIndex((y) => y.k.post === x.k.post) === i).slice(0, 4);
 ---
 <Base m={m} path="/" ld={ldHome(m.title)}>
 	<div class="uvod"><div class="obal uvod__in">
@@ -38,10 +38,10 @@ const nazor = vsechnyKomentare.filter((k) => !k.parent && !k.redakce).sort((a, b
 		</section>
 	))}
 	<section class="seda"><div class="obal dvojice">
-		<div><h2>Tady to skřípalo</h2><p class="male">Šest nejníž hodnocených recenzí.</p><Radky polozky={nejhur} cislovat={false} /></div>
+		<div><h2>Tady to skřípalo</h2><p class="male">Šest nejníž hodnocených recenzí.</p><Radky polozky={nejhur} cislovat={false} />
+			<h2>Z blogu</h2><ul class="nove">{blog.slice(0, 4).map((b) => <li><a href={b.path}>{b.title}</a><span>{datum(b.date)}</span></li>)}</ul></div>
 		<div>
 			{nazor.length > 0 && <><h2>Co píšou čtenáři</h2><ul class="nazory">{nazor.map(({ k, r }) => <li><blockquote>{k.text.length > 170 ? k.text.slice(0, 170).replace(/\s\S*$/, '') + '…' : k.text}</blockquote><span>{k.jmeno} k recenzi <a href={r.path + '#zkusenosti'}>{r.nazev}</a></span></li>)}</ul></>}
-			<h2>Z blogu</h2><ul class="nove">{blog.slice(0, 4).map((b) => <li><a href={b.path}>{b.title}</a><span>{datum(b.date)}</span></li>)}</ul>
 		</div>
 	</div></section>
 </Base>
