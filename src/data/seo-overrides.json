@@ -463,7 +463,9 @@
   "desc": "Oculus Quest 2: vstup do VR bez výkonného počítače. Výdrž přes dvě hodiny, pohodlí, hry a jestli má dnes ještě smysl."
  },
  "/recenze-onlinepriznani-cz-nejrychlejsi-cesta-k-bezchybnemu-danovemu-priznani/": {
-  "desc": "OnlinePřiznání.cz: daňové přiznání od 199 do 799 Kč s kontrolou a elektronickým podáním. Co hlídat a kdy jít za poradcem."
+  "desc": "Přiznání si vyplníte a podáte sami za 290 Kč, s kontrolou a podáním přes poradce od 990 Kč. Termíny 2027, co je v ceně a kdy to nepotřebujete.",
+  "title": "OnlinePřiznání.cz recenze: cena 290 až 2 190 Kč",
+  "h1": "OnlinePřiznání.cz recenze: cena od 290 Kč a kdy se vyplatí poradce"
  },
  "/recenze-panda-security-vpn-stoji-za-to-ji-pouzivat/": {
   "desc": "Panda Dome VPN Premium vyjde na 335,40 Kč ročně (běžně 559 Kč) — jenže jen za jedno zařízení, zatímco konkurence kryje deset i víc."
@@ -566,10 +568,14 @@
   "desc": "Samsung Galaxy A33 5G: Super AMOLED, 5G a odolnost proti vodě. Displej má jen 90 Hz. Jestli se vyplatí proti A53 a konkurenci."
  },
  "/recenze-seznamky-academic-singles-seznamka-na-urovni-pro-narocne/": {
-  "desc": "Academic Singles: osobnostní test a prémium za 899 Kč měsíčně, na půl roku levněji. Kolik je tu lidí a jak předplatné zrušit."
+  "desc": "Academic Singles patří pod seznamku be2, má jen aplikaci pro Android a ceny ukáže až po registraci. Co zkontrolovat před zaplacením.",
+  "title": "Academic Singles recenze: cena, aplikace a kdo ji vlastní",
+  "h1": "Academic Singles recenze: cenu uvidíte až po registraci, aplikaci vydává be2"
  },
  "/recenze-seznamky-be2/": {
-  "desc": "Be2 páruje podle testu kompatibility, prémium stojí asi 799 Kč měsíčně a samo se obnovuje. Jak ho včas zrušit a komu sedne."
+  "desc": "Seznamka be2 stojí 1 150 Kč na měsíc nebo 3 290 Kč na půl roku. V App Store má 2,3 hvězdy. Co je zdarma a jak zrušit předplatné.",
+  "title": "be2 recenze: cena Premium, zrušení a hodnocení",
+  "h1": "be2 recenze: Premium stojí 1 150 Kč za měsíc a v obchodech má slabé známky"
  },
  "/recenze-seznamky-flirtkontakt-cz/": {
   "desc": "Flirtkontakt.cz: ženy zdarma, muži 349 Kč měsíčně. Podmínky připouštějí uměle vytvořené účty. Ceník, zkušební týden a smazání profilu.",
@@ -577,7 +583,9 @@
   "h1": "Flirtkontakt.cz recenze: cena, umělé profily a smazání účtu"
  },
  "/recenze-seznamky-rich-meet-beautiful/": {
-  "desc": "Rich Meet Beautiful v roce 2026 skončila, registrace ani platba už nejdou. Co se stalo se seznamkou a jaké jsou náhrady."
+  "desc": "Seznamka Rich Meet Beautiful ukončila provoz, přihlásit se nejde. Jak zkontrolovat obnovené platby, co s osobními údaji a jaké má alternativy.",
+  "title": "Rich Meet Beautiful skončila: co s účtem a platbami",
+  "h1": "Rich Meet Beautiful skončila: co s účtem a kam jít dál"
  },
  "/recenze-seznamky-victoria-milan/": {
   "desc": "Victoria Milan: seznamka pro zadané. Podmínky připouštějí systémové profily a zkušebních 48 hodin přejde na půl roku. Jak ji zrušit.",
@@ -935,5 +943,35 @@
  "/jak-si-novy-samsung-a32-vedl-recenze/": {
   "title": "Samsung Galaxy A32 recenze: co umí a kde šetří",
   "h1": "Samsung Galaxy A32 recenze: co umí a kde šetří"
+ },
+ "/recenze-odkarla-cz/": {
+  "title": "Od Karla recenze: vrácení zboží, reklamace a poplatky",
+  "desc": "Od Karla vrací peníze do 14 dnů, za 29 Kč lhůtu prodloužíte na 90. Pozor na balné 49 Kč u nákupu do 450 Kč a na to, u koho se reklamuje.",
+  "h1": "Od Karla recenze: vrácení zboží, záruka a balné 49 Kč u malých objednávek"
+ },
+ "/recenze-alori-cz/": {
+  "title": "Alori recenze: ceny, doprava, sleva a vrácení",
+  "desc": "Česká nano kosmetika na úklid. Doprava 59 nebo 89 Kč, od 1 500 Kč zdarma, dobírka zdražila na 69 Kč. Kdy se vyplatí sada a jak zboží vrátit.",
+  "h1": "Alori recenze: ceny, doprava od 59 Kč a dobírka nově za 69 Kč"
+ },
+ "/recenze-badoo/": {
+  "title": "Badoo recenze: cena Premium, co je zdarma a zrušení",
+  "desc": "Badoo Premium stojí 129 Kč na den, 179 Kč na týden a 459 Kč na měsíc. Co jde zdarma, jak vypnout obnovu a proč hlídat dobíjení kreditů.",
+  "h1": "Badoo recenze: Premium za 459 Kč měsíčně, co je zdarma a jak ho zrušit"
+ },
+ "/recenze-rande/": {
+  "title": "Rande.cz recenze: co je zdarma a kolik stojí VIP",
+  "desc": "Na Rande.cz si píšete zdarma, VIP přes SMS stojí 50 až 99 Kč a neobnovuje se. Web ale uvádí dvě různé délky. Co VIP přidá a jak zrušit účet.",
+  "h1": "Rande.cz recenze: psaní zdarma, VIP od 50 Kč a dva různé ceníky"
+ },
+ "/recenze-fieldmann-cz/": {
+  "title": "Fieldmann recenze: doprava, sleva, servis a vrácení",
+  "desc": "E-shop Fieldmann doručí od 47 Kč, registrovaným nad 1 000 Kč zdarma. Jak je to se slevou 20 %, kde je servis a kdo platí vrácení.",
+  "h1": "Fieldmann recenze: doprava od 47 Kč, slevy, servis a vrácení"
+ },
+ "/recenze-lobey-cz/": {
+  "title": "Lobey recenze: zkušenosti s vrácením, doprava, cena",
+  "desc": "Kosmetiku Lobey nejde vrátit do 14 dnů bez důvodu. Garance platí 40 dní jen při nežádoucí reakci. Doprava 79 až 109 Kč, od 1 600 Kč zdarma.",
+  "h1": "Lobey recenze: vrácení kosmetiky, garance 40 dní a doprava zdarma od 1 600 Kč"
  }
 }

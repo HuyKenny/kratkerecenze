@@ -1,9 +1,9 @@
 {
  "id": 3570,
  "path": "/recenze-onlinepriznani-cz-nejrychlejsi-cesta-k-bezchybnemu-danovemu-priznani/",
- "title": "Recenze OnlinePřiznání.cz: Nejrychlejší cesta k bezchybnému daňovému přiznání",
+ "title": "OnlinePřiznání.cz recenze: cena od 290 Kč a kdy se vyplatí poradce",
  "date": "2025-01-31T08:55:54Z",
- "modified": "2026-10-11T09:07:11Z",
+ "modified": "2026-12-23T18:59:17Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/onlinepiznn-cz-homepage-2026-10.webp",
   "alt": "OnlinePřiznání.cz: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,97 +15,122 @@
   114
  ],
  "tags": [],
- "skore": 8,
- "shrnuti": "Podání daňového přiznání online od 199 Kč, s automatickou kontrolou a elektronickým odesláním. Cena ale roste až na 799 Kč podle složitosti, a co složitost znamená, recenze nevysvětluje. Odpovědnost za správnost zůstává na vás.",
+ "skore": 7.0,
+ "shrnuti": "Aplikace poradenské firmy NeoTax pro daňové přiznání fyzických osob. Vlastní podání stojí 290 Kč, s poradcem od 990 Kč, po 1. dubnu od 2 190 Kč. Výpočet vidíte před zaplacením.",
  "klady": [
-  "Cena od 199 Kč proti dvěma tisícům a víc u daňového poradce",
-  "Automatická kontrola formuláře a elektronické podání",
-  "Jednoduché přiznání zvládnete za pár minut"
+  "Pevná cena 290 Kč za vlastní podání",
+  "Výpočet daně je vidět před zaplacením",
+  "Přehledy pro ČSSZ a zdravotní pojišťovnu v ceně",
+  "Možnost předat přiznání ke kontrole poradci",
+  "Podpora zdarma u všech balíčků",
+  "Provozovatel v ARES od roku 2013"
  ],
  "zapory": [
-  "Cena roste až na 799 Kč a kritéria složitosti nejsou popsaná",
-  "Automatická kontrola neporadí, co všechno si lze odečíst",
-  "Odpovědnost za správnost přiznání zůstává na uživateli"
+  "Balíčky s poradcem mají cenu jen „od“",
+  "Po 25. březnu stojí podání s poradcem víc než dvojnásobek",
+  "Varianta za 290 Kč nezahrnuje kontrolu člověkem",
+  "Na portálu finanční správy jde přiznání podat zdarma"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 8,
-   "zduvodneni": "Od 199 Kč proti dvěma tisícům u poradce je to u jednoduchého přiznání výrazná úspora.",
-   "zdroj": "srovnávací tabulka v recenzi"
+   "hodnota": 7,
+   "zduvodneni": "290 Kč za průvodce a přehledy je rozumná cena, stát ale nabízí podání zdarma.",
+   "zdroj": "onlinepriznani.cz (ceník), 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 8,
-   "zduvodneni": "Vyplnění zabere podle recenze zhruba deset minut a podání proběhne elektronicky.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Výpočet je vidět při vyplňování a výstupem je PDF i XML. Přiznání jsme sami nepodávali.",
+   "zdroj": "onlinepriznani.cz, 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 5,
-   "zduvodneni": "Rozsah 199 až 799 Kč je uvedený, ale co určuje složitost a tedy cenu, recenze nevysvětluje.",
-   "zdroj": "text recenze"
+   "hodnota": 6,
+   "zduvodneni": "Základní cena je pevná, u balíčků s poradcem jen „od“ a po 25. 3. s doplatkem.",
+   "zdroj": "onlinepriznani.cz (ceník), 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 6,
-   "zduvodneni": "Recenze zmiňuje možnosti platby a refundace, konkrétní podmínky vrácení peněz ale chybí.",
-   "zdroj": "text recenze"
+   "hodnota": 8,
+   "zduvodneni": "Telefon, e-mail a poradenská firma zapsaná v ARES od roku 2013.",
+   "zdroj": "onlinepriznani.cz, ARES, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
    "hodnota": 7,
-   "zduvodneni": "Pro jednoduché přiznání zaměstnance nebo živnostníka. Ne pro příjmy z víc zdrojů nebo ze zahraničí.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Pro OSVČ s paušálem a zaměstnance s vedlejším příjmem.",
+   "zdroj": "onlinepriznani.cz, 23. 12. 2026"
   }
  ],
  "zdroj": "reserse",
  "odkaz": "https://app.onlinepriznani.cz/referral/NS7SUP",
  "toc": [
   [
-   "jak-funguje-onlinepriznani-cz",
-   "Jak funguje OnlinePřiznání.cz?"
+   "kolik-onlinepriznani-stoji-a-co-je-v-cene",
+   "Kolik OnlinePřiznání stojí a co je v ceně"
   ],
   [
-   "vyhody-sluzby-onlinepriznani-cz",
-   "Výhody služby OnlinePřiznání.cz"
+   "jak-to-probiha",
+   "Jak to probíhá"
   ],
   [
-   "co-je-v-podminkach-napsane-malym-pismem",
-   "Co je v podmínkách napsané malým písmem"
+   "dokdy-podat-priznani-za-rok-2026",
+   "Dokdy podat přiznání za rok 2026"
   ],
   [
-   "zkusenosti-uzivatelu",
-   "Zkušenosti uživatelů"
+   "co-znamena-garantovany-vypocet",
+   "Co znamená „garantovaný výpočet“"
   ],
   [
-   "srovnani-s-konkurenci",
-   "Srovnání s konkurencí"
+   "vyplati-se-kdyz-jde-priznani-podat-i-zdarma",
+   "Vyplatí se, když jde přiznání podat i zdarma?"
   ],
   [
-   "moznosti-platby-a-refundace",
-   "Možnosti platby a refundace"
-  ],
-  [
-   "mobilni-privetivost",
-   "Mobilní přívětivost"
-  ],
-  [
-   "cena-sluzby",
-   "Cena služby"
-  ],
-  [
-   "na-co-si-dat-u-onlinepriznani-cz-pozor",
-   "Na co si dát u OnlinePřiznání.cz pozor"
-  ],
-  [
-   "pro-koho-je-onlinepriznani-cz-a-pro-koho-ne",
-   "Pro koho je OnlinePřiznání.cz a pro koho ne"
-  ],
-  [
-   "secteno-a-podtrzeno",
-   "Sečteno a podtrženo"
+   "verdikt",
+   "Verdikt"
   ]
  ],
- "body": "<p>Podání daňového přiznání je pro mnoho lidí každoroční stresující povinností. Papírování, složité formuláře a obavy z chyb mohou být nepříjemné, zvlášť pro ty, kteří se v daních nevyznají. OnlinePřiznání.cz slibuje jednoduché a rychlé vyplnění daňového přiznání bez nutnosti návštěvy finančního úřadu. Jak služba funguje, jaké má výhody a nevýhody a vyplatí se ji využít?<br/>\n<iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/1WD1iUP0-c4?si=Cq-P3Wboghl-jMdk\" title=\"YouTube video player\"></iframe></p>\n<h2 id=\"jak-funguje-onlinepriznani-cz\">Jak funguje OnlinePřiznání.cz?</h2>\n<p>OnlinePřiznání.cz je webová aplikace, která pomáhá s vyplněním daňového přiznání pro zaměstnance, OSVČ, pronajímatele nemovitostí i osoby s příjmy ze zahraničí. Proces je navržen tak, aby byl co nejjednodušší i pro laiky.</p>\n<ol>\n<li>Vyplnění formuláře – Uživatel zadá základní údaje o příjmech, slevách na dani a dalších povinných položkách.</li>\n<li>Automatická kontrola – Systém ověří, zda nechybí žádné důležité údaje a upozorní na případné chyby.</li>\n<li><strong>Vygenerování daňového přiznání</strong> – Po kontrole se automaticky vytvoří PDF dokument s kompletním přiznáním.</li>\n<li>Podání přiznání – Hotové přiznání lze elektronicky odeslat přes datovou schránku nebo vytisknout a doručit úřadu osobně.</li>\n</ol>\n<p>Celý proces trvá jen několik minut a nevyžaduje žádné hlubší znalosti daňových zákonů.</p>\n<h2 id=\"vyhody-sluzby-onlinepriznani-cz\">Výhody služby OnlinePřiznání.cz</h2>\n<ul>\n<li>Jednoduchost a přehlednost – Služba je uživatelsky přívětivá, není nutné studovat daňové zákony.</li>\n<li>Úspora času – Vyplnění trvá jen několik minut, přiznání je připraveno okamžitě.</li>\n<li>Automatická kontrola chyb – Systém upozorní na chybějící nebo nesprávné údaje.</li>\n<li>Podpora různých typů přiznání – Lze zpracovat daňové přiznání nejen pro zaměstnance a OSVČ, ale také pro pronájmy, investice nebo příjmy ze zahraničí.</li>\n<li>Možnost elektronického podání – Přímé odeslání přes datovou schránku šetří čas a eliminuje nutnost osobní návštěvy úřadu.</li>\n<li>Bezpečnost a ochrana dat – Systém využívá šifrovanou komunikaci a chrání osobní údaje podle GDPR.</li>\n</ul>\n<h2 id=\"co-je-v-podminkach-napsane-malym-pismem\">Co je v podmínkách napsané malým písmem</h2>\n<ul>\n<li>Služba je placená – Základní výpočet je sice zdarma, ale za stažení a podání přiznání si služba účtuje poplatek.</li>\n<li>Nutnost správně zadat údaje – Systém sice kontroluje formální chyby, ale odpovědnost za správnost údajů zůstává na uživateli.</li>\n<li>Nedostatek individuálního daňového poradenství – Pokud má uživatel složitější daňovou situaci, například více různých příjmů nebo specifické odpočty, je lepší obrátit se na daňového poradce.</li>\n</ul>\n<h2 id=\"zkusenosti-uzivatelu\">Zkušenosti uživatelů</h2>\n<p>Hodnocení služby je většinou pozitivní. Uživatelé oceňují hlavně jednoduchost a rychlost.</p>\n<p>„Nečekal jsem, že to půjde tak snadno. Měl jsem přiznání hotové za 10 minut.“ – Jan K.<br/>\n„Za pár stovek mám hotové přiznání bez nervů. Velká úspora času.“ – Lenka V.<br/>\n„Super služba pro zaměstnance, ale jako OSVČ bych uvítal více možností pro složitější odpočty.“ – Marek P.</p>\n<p>Negativní recenze se objevují hlavně kvůli chybějící možnosti pokročilé daňové konzultace.</p>\n<h2 id=\"srovnani-s-konkurenci\">Srovnání s konkurencí</h2>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Funkce / Služba</th>\n<th>OnlinePřiznání.cz</th>\n<th>Daňovka.cz</th>\n<th>Účetní poradce</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Cena</td>\n<td>Od 199 Kč</td>\n<td>Od 250 Kč</td>\n<td>2 000 Kč+</td>\n</tr>\n<tr>\n<td>Automatická kontrola</td>\n<td>Ano</td>\n<td>Ano</td>\n<td>Ne</td>\n</tr>\n<tr>\n<td>Elektronické podání</td>\n<td>Ano</td>\n<td>Ano</td>\n<td>Ne</td>\n</tr>\n<tr>\n<td>Individuální poradenství</td>\n<td>Ne</td>\n<td>Ano (za příplatek)</td>\n<td>Ano</td>\n</tr>\n<tr>\n<td>Rychlost</td>\n<td>Okamžitě</td>\n<td>24 hodin+</td>\n<td>Dny až týdny</td>\n</tr>\n</tbody>\n</table></div>\n<p>OnlinePřiznání.cz je nejrychlejší a nejdostupnější varianta, ale pokud uživatel potřebuje individuální daňové poradenství, je lepší jiná služba.</p>\n<h2 id=\"moznosti-platby-a-refundace\">Možnosti platby a refundace</h2>\n<p>Za službu lze zaplatit platební kartou nebo bankovním převodem.</p>\n<p>V případě technických problémů lze požádat o vrácení peněz, ale služba nenabízí automatickou garanci vrácení při nespokojenosti.</p>\n<h2 id=\"mobilni-privetivost\">Mobilní přívětivost</h2>\n<p>Služba nemá mobilní aplikaci, ale web je plně optimalizovaný pro mobily a tablety, takže přiznání lze pohodlně vyplnit i na telefonu.</p>\n<h2 id=\"cena-sluzby\">Cena služby</h2>\n<p>Cena za podání přiznání se pohybuje od 199 Kč do 799 Kč podle složitosti přiznání. Ve srovnání s účetními poradci jde stále o cenově dostupné řešení.</p>\n<h2 id=\"na-co-si-dat-u-onlinepriznani-cz-pozor\">Na co si dát u OnlinePřiznání.cz pozor</h2>\n<p>Cena od 199 Kč platí pro nejjednodušší přiznání. Podle složitosti roste až na 799 Kč, a co přesně složitost znamená, se z recenze nedozvíte. Než začnete vyplňovat, ověřte si, do které kategorie spadáte.</p>\n<p>Automatická kontrola není totéž co daňový poradce. Odchytí chyby ve formuláři, ale neporadí vám, co všechno si můžete odečíst. U složitější situace je rozdíl mezi 799 Kč a dvěma tisíci za poradce často výhodný ve prospěch poradce.</p>\n<p>Odpovědnost za správnost přiznání zůstává na vás, ne na službě. To je rozdíl proti účetnímu, který za chybu ručí.</p>\n<h2 id=\"pro-koho-je-onlinepriznani-cz-a-pro-koho-ne\">Pro koho je OnlinePřiznání.cz a pro koho ne</h2>\n<p>Sedí zaměstnanci nebo živnostníkovi s jednoduchým přiznáním, kterému jde hlavně o to mít to za sebou. Deset minut a 199 Kč je proti dvěma tisícům za poradce jasná úspora.</p>\n<p>Nesedí tomu, kdo má příjmy z víc zdrojů, ze zahraničí nebo řeší odpisy. Tam se poradce vyplatí.</p>\n<h2 id=\"secteno-a-podtrzeno\">Sečteno a podtrženo</h2>\n<p>OnlinePřiznání.cz je solidní volba pro ty, kteří chtějí podat daňové přiznání rychle, jednoduše a bez zbytečných komplikací. Hodí se pro zaměstnance, OSVČ i lidi s příjmy z pronájmu. Největší výhodou je rychlost a automatická kontrola chyb. Nevýhodou je absence individuálního daňového poradenství.</p>\n<p>Když hledáte spolehlivý a snadný způsob, jak podat daňové přiznání, tato služba rozhodně stojí za vyzkoušení.</p>"
+ "body": "<p>OnlinePřiznání.cz stojí 290 Kč, když si přiznání vyplníte a podáte sami. Když ho má zkontrolovat a podat poradce, zaplatíte od 990 Kč, po 1. dubnu od 2 190 Kč. Výpočet daně uvidíte ještě před zaplacením.</p>\n<p>Za službou stojí daňová poradenská firma NeoTax. Ceny, obsah balíčků a termíny jsme přečetli na jejím webu 23. 12. 2026, firmu jsme ověřili v ARES. Přiznání jsme přes aplikaci nepodávali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Provozovatel</td><td>NeoTax s.r.o., Praha 4, IČO 02189909, v ARES od roku 2013</td></tr><tr><td>Podání vlastními silami</td><td>290 Kč</td></tr><tr><td>S poradcem do 1. 4. 2027</td><td>od 990 Kč</td></tr><tr><td>S poradcem do 1. 7. 2027</td><td>od 2 190 Kč</td></tr><tr><td>Výstup</td><td>PDF a XML, u OSVČ i přehledy pro ČSSZ a zdravotní pojišťovnu</td></tr><tr><td>Kdy se platí</td><td>až na konci, výpočet je vidět předem</td></tr><tr><td>Podpora</td><td>234 261 800, podpora@neotax.cz, zdarma ke všem balíčkům</td></tr></tbody></table><figcaption>OnlinePřiznání.cz na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<h2 id=\"kolik-onlinepriznani-stoji-a-co-je-v-cene\">Kolik OnlinePřiznání stojí a co je v ceně</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Balíček</th><th>Cena</th><th>Kdo přiznání podá</th><th>Do kdy dodat podklady</th></tr></thead><tbody><tr><td>Sami online</td><td>290 Kč</td><td>vy, elektronicky nebo datovou schránkou</td><td>řídíte se zákonnou lhůtou</td></tr><tr><td>S poradcem do 1. 4.</td><td>od 990 Kč</td><td>firma za vás</td><td>objednat do 20. 3., podklady do 25. 3.</td></tr><tr><td>S poradcem do 1. 7.</td><td>od 2 190 Kč</td><td>firma za vás</td><td>podklady do 20. 6.</td></tr></tbody></table><figcaption>Balíčky podle onlinepriznani.cz, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/onlinepriznani-cenik-2026-12.webp\" alt=\"Ceník OnlinePřiznání: sami online 290 Kč, s poradcem od 990 Kč a od 2 190 Kč\" loading=\"lazy\"><figcaption>Tři balíčky na onlinepriznani.cz, stav k 23. 12. 2026.</figcaption></figure>\n<p>Slovo „od“ u dražších balíčků je důležité. Web na stejném místě neříká, co cenu zvedne, takže si před objednávkou vyžádejte konečnou částku. U základní varianty je cena pevná.</p>\n<p>Zdražení po termínu je velké. Kdo nestihne poslat podklady do 25. března, přechází do balíčku za více než dvojnásobek. Rozdíl mezi oběma variantami je 1 200 Kč za stejnou práci, jen o pár týdnů později.</p>\n<h2 id=\"jak-to-probiha\">Jak to probíhá</h2>\n<ol><li>V aplikaci odpovídáte na otázky o příjmech, slevách a odpočtech. Průběžně vidíte, jak daň vychází.</li><li>Když výsledek sedí, vyberete balíček a zaplatíte.</li><li>U základní varianty dostanete PDF a XML a přiznání podáte sami.</li><li>S poradcem firma údaje zkontroluje, na nejasnosti se doptá a přiznání podá za vás. Doklad o podání najdete v účtu.</li></ol>\n<p>OSVČ mají výhodu, že aplikace vytvoří i přehledy pro sociální a zdravotní pojišťovnu. Není tak potřeba opisovat stejná čísla potřetí.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/onlinepriznani-uvod-2026-12.webp\" alt=\"Úvodní stránka OnlinePřiznání.cz s nabídkou přiznání za rok 2026 od 290 Kč\" loading=\"lazy\"><figcaption>Úvodní stránka nabízí přiznání za rok 2026, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"dokdy-podat-priznani-za-rok-2026\">Dokdy podat přiznání za rok 2026</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Způsob podání</th><th>Termín</th></tr></thead><tbody><tr><td>Na papíře</td><td>1. 4. 2027</td></tr><tr><td>Elektronicky</td><td>3. 5. 2027</td></tr><tr><td>Přes daňového poradce</td><td>1. 7. 2027</td></tr></tbody></table><figcaption>Termíny podle onlinepriznani.cz, stav k 23. 12. 2026</figcaption></figure>\n<p>Tady se dá ušetřit. Pokud přiznání podáte elektronicky sami, máte čas do 3. května a balíček za 2 190 Kč nepotřebujete jen proto, že vám utekl duben.</p>\n<p>Web připomíná i pravidla pokut. Za pozdní podání hrozí 0,05 % z daně za každý den, nejvýš 5 %, s tolerancí pěti pracovních dnů. Přeplatek stát vrací zpravidla do 30 dnů po skončení lhůty.</p>\n<h2 id=\"co-znamena-garantovany-vypocet\">Co znamená „garantovaný výpočet“</h2>\n<p>Firma uvádí, že za výpočtem stojí daňový poradce a že je členem Komory daňových poradců. Čtěte to přesně: ručí se za to, že aplikace z vašich údajů spočítá daň správně. Když zapomenete na příjem nebo si uplatníte slevu, na kterou nemáte nárok, u varianty za 290 Kč to nikdo neodhalí. Kontrola člověkem začíná až u balíčku od 990 Kč.</p>\n<h2 id=\"vyplati-se-kdyz-jde-priznani-podat-i-zdarma\">Vyplatí se, když jde přiznání podat i zdarma?</h2>\n<p>Finanční správa má vlastní portál MOJE daně, kde formulář vyplníte a odešlete bez poplatku. Za 290 Kč tedy neplatíte za samotné podání, ale za srozumitelné otázky, průběžný výpočet a přehledy pro pojišťovny.</p>\n<ul><li><strong>Zaměstnanec s jedním příjmem navíc:</strong> stačí portál zdarma nebo balíček za 290 Kč.</li><li><strong>OSVČ s výdajovým paušálem:</strong> 290 Kč dává smysl hlavně kvůli přehledům.</li><li><strong>Pronájem, prodej akcií nebo příjem ze zahraničí:</strong> kontrola za 990 Kč je levnější než oprava chyby.</li><li><strong>Podnikání s účetnictvím a DPH:</strong> hledejte stálého účetního, jednorázové přiznání nestačí.</li></ul>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Služba má jasnou základní cenu, ukáže výsledek předem a stojí za ní dohledatelná poradenská firma. Hodnocení snižuje neurčité „od“ u dražších balíčků a příplatek pro opozdilce. Kdo má jednoduché příjmy a nebojí se formulářů, zvládne to na státním portálu zadarmo.</p>",
+ "faq": [
+  [
+   "Kolik stojí OnlinePřiznání.cz?",
+   "Vlastní podání 290 Kč. S kontrolou a podáním přes poradce od 990 Kč do 1. dubna a od 2 190 Kč do 1. července."
+  ],
+  [
+   "Musím platit předem?",
+   "Ne. Výpočet daně vidíte při vyplňování a platí se až na konci."
+  ],
+  [
+   "Dokdy musím podat přiznání za rok 2026?",
+   "Na papíře do 1. 4. 2027, elektronicky do 3. 5. 2027 a přes daňového poradce do 1. 7. 2027."
+  ],
+  [
+   "Zvládne aplikace i přehledy pro OSVČ?",
+   "Ano, web uvádí přehledy pro ČSSZ i zdravotní pojišťovnu ve všech balíčcích."
+  ],
+  [
+   "Dá se přiznání podat zdarma?",
+   "Ano, přes portál MOJE daně finanční správy. Nedostanete tam ale průvodce ani kontrolu poradcem."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Balíčky, termíny a časté dotazy (23. 12. 2026)",
+   "https://onlinepriznani.cz/cs"
+  ],
+  [
+   "Dokumenty a podmínky NeoTax (23. 12. 2026)",
+   "https://neotax.eu/cs/dokumenty"
+  ],
+  [
+   "ARES: NeoTax s.r.o. (23. 12. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=02189909"
+  ],
+  [
+   "Portál MOJE daně finanční správy",
+   "https://adisspr.mfcr.cz/pmd/home"
+  ]
+ ],
+ "overeno": "2026-12-23"
 }

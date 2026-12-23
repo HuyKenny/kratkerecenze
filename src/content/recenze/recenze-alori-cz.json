@@ -1,9 +1,9 @@
 {
  "id": 4987,
  "path": "/recenze-alori-cz/",
- "title": "Alori recenze: doprava od 59 Kč, zdarma nad 1 500 Kč a vrácení do 14 dnů",
+ "title": "Alori recenze: ceny, doprava od 59 Kč a dobírka nově za 69 Kč",
  "date": "2026-10-11T10:17:12Z",
- "modified": "2026-10-11T16:44:01Z",
+ "modified": "2026-12-23T18:59:37Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/alori-homepage-2026-10.webp",
   "alt": "Alori: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,87 +15,138 @@
   120
  ],
  "tags": [],
- "skore": 6,
- "shrnuti": "Česká značka čisticích přípravků s ceníkem dopravy (59/89 Kč, zdarma nad 1 500 Kč), dobírkou za 49 Kč a reklamací online. Vrácení jde na náklady zákazníka a podpora běží jen v pracovní dny 9–15.",
+ "skore": 6.0,
+ "shrnuti": "Česká značka čističů na konkrétní povrchy. Doprava 59 nebo 89 Kč, od 1 500 Kč zdarma, dobírka zdražila na 69 Kč. Vrácení do 14 dnů na náklady zákazníka.",
  "klady": [
-  "Ceník dopravy přímo u produktu: Zásilkovna 59 Kč, GLS 89 Kč",
-  "Doprava zdarma při objednávce nad 1 500 Kč",
-  "Platba kartou i převodem zdarma, k dispozici i dobírka",
-  "Online reklamační formulář s nahráním fotografií a vyřízení do 30 dnů",
-  "Přípravky podle webu vyrábí česká firma, bezpečnostní listy na vyžádání",
-  "Provozovatel dohledatelný v ARES od roku 2022"
+  "Ceny dopravy a plateb přímo u produktu",
+  "Doprava zdarma od 1 500 Kč",
+  "Karta i převod bez poplatku",
+  "Sada na úklid o 322 Kč levnější než jednotlivé kusy",
+  "Formulář pro odstoupení i reklamaci na webu"
  ],
  "zapory": [
-  "Náklady na vrácení zboží nese zákazník",
-  "Dobírka stojí 49 Kč navíc",
-  "Podpora jen v pracovní dny 9:00–15:00",
-  "Web uvádí odeslání do 2 dnů, podmínky až 7 pracovních dnů",
-  "Ve formuláři pro odstoupení je adresát v Olomouci, sídlo je v Praze",
-  "Zobrazená hodnocení 5/5 a 97 % nejde nezávisle ověřit"
+  "Dobírka zdražila ze 49 na 69 Kč",
+  "Zpáteční poštovné platí zákazník",
+  "Podpora jen v pracovní dny 9–15",
+  "Účinek nedokládá nezávislý test",
+  "Sleva 15 % až od 4 000 Kč"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 6,
-   "zduvodneni": "Čistič 250 ml stojí kolem 270–290 Kč, doprava zdarma až od 1 500 Kč. Účinnost ani ceny konkurence jsme nesrovnávali.",
-   "zdroj": "alori.cz (produkty, doprava), 11. 10. 2026"
+   "zduvodneni": "Sada za 1 690 Kč s dopravou zdarma vychází lépe než jednotlivé čističe. S konkurencí jsme ceny nesrovnávali.",
+   "zdroj": "alori.cz (produkt, košík), 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 7,
-   "zduvodneni": "Přehledný e-shop, sledování objednávky podle čísla a e-mailu, doprava Zásilkovnou nebo GLS. Nákup jsme sami neobjednávali.",
-   "zdroj": "alori.cz (produkt, moje objednávka), 11. 10. 2026"
+   "zduvodneni": "Košík bez registrace a jasné ceny dopravy. Nic jsme neobjednali.",
+   "zdroj": "alori.cz (košík), 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 7,
-   "zduvodneni": "Ceny dopravy a dobírky jsou uvedeny předem; vrácení platí zákazník a doba odeslání se v textech liší (2 vs. 7 dnů).",
-   "zdroj": "alori.cz (dotazy, podmínky), 11. 10. 2026"
+   "hodnota": 6,
+   "zduvodneni": "Ceny jsou vidět předem, zpáteční poštovné ale platí zákazník a dobírka zdražila.",
+   "zdroj": "alori.cz (podmínky, doprava), 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 7,
-   "zduvodneni": "Telefon i e-mail, ale jen Po–Pá 9–15 a odpověď e-mailem do 2 pracovních dnů. Provozovatel v ARES od roku 2022.",
-   "zdroj": "alori.cz (kontakt), ARES, 11. 10. 2026"
+   "zduvodneni": "Telefon a e-mail, ale jen 9–15 v pracovní dny. Firma v ARES od roku 2022.",
+   "zdroj": "alori.cz, ARES, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
    "hodnota": 7,
-   "zduvodneni": "Pro hledající specializované přípravky na konkrétní povrchy od české značky.",
-   "zdroj": "alori.cz, 11. 10. 2026"
+   "zduvodneni": "Pro choulostivé povrchy, na které běžný čistič nechcete použít.",
+   "zdroj": "alori.cz, 23. 12. 2026"
   }
  ],
  "zdroj": "reserse",
  "odkaz": "https://www.alori.cz/",
  "toc": [
   [
-   "jak-nakup-funguje",
-   "Jak nákup funguje"
+   "kolik-nakup-vyjde",
+   "Kolik nákup vyjde"
   ],
   [
-   "doprava-a-platby",
-   "Doprava a platby"
+   "vyplati-se-sada",
+   "Vyplatí se sada?"
   ],
   [
-   "vraceni-zbozi",
-   "Vrácení zboží"
+   "sleva-na-alori",
+   "Sleva na Alori"
   ],
   [
-   "reklamace",
-   "Reklamace"
+   "jsou-nano-pripravky-lepsi-nez-bezny-cistic",
+   "Jsou „nano“ přípravky lepší než běžný čistič?"
   ],
   [
-   "podpora",
-   "Podpora"
+   "parfem-do-susicky-a-pracky",
+   "Parfém do sušičky a pračky"
   ],
   [
-   "pro-koho-je-alori-vhodne",
-   "Pro koho je Alori vhodné"
+   "jak-zbozi-vratit",
+   "Jak zboží vrátit"
+  ],
+  [
+   "pro-koho-se-alori-hodi",
+   "Pro koho se Alori hodí"
   ],
   [
    "verdikt",
    "Verdikt"
   ]
  ],
- "body": "<p>Alori je česká značka čisticích a ochranných přípravků pro domácnost, kuchyň, koupelnu, textil, kůži, okna, podlahy i auto. Prodává i sójové svíčky a parfémy do pračky nebo sušičky. Provozuje ji ALORI Czech Republic s.r.o. se sídlem na Smíchově v Praze 5 (IČO 14129949), v ARES zapsaná od 6. 1. 2022. Podle webu přípravky vyrábí v České republice a prodává je i přes partnery, mezi nimi Alzu a Mall.cz.</p>\n<p>Údaje níže jsme 11. 10. 2026 ověřili přímo na alori.cz (úvod, produktová stránka, nejčastější dotazy, obchodní podmínky, kontakt, reklamace) a v ARES. Nákup jsme sami neobjednávali a účinnost přípravků netestovali.</p>\n<h2 id=\"jak-nakup-funguje\">Jak nákup funguje</h2>\n<p>E-shop funguje klasicky: vyberete produkt, vložíte ho do košíku a objednáte. Stav objednávky lze zjistit na stránce Moje objednávka podle čísla a e-mailu. U produktů je napsáno „skladem“, v nejčastějších dotazech web uvádí, že zboží skladem odesílají zpravidla do 2 dnů. Obchodní podmínky ale mluví o odeslání do 7 pracovních dnů od připsání platby a o doručení nejpozději do 30 dnů, orientační doba se tedy může lišit.</p>\n<h2 id=\"doprava-a-platby\">Doprava a platby</h2>\n<p>U produktů je ceník dopravy: <strong>Zásilkovna 59 Kč</strong>, <strong>GLS 89 Kč</strong>. Doprava je <strong>zdarma při objednávce nad 1 500 Kč</strong>. Platit lze kartou online předem (zdarma, přes bránu ThePay), bankovním převodem (zdarma) nebo dobírkou za <strong>49 Kč</strong>. Převodem je částka splatná do 7 dnů od potvrzení objednávky. Zboží se doručuje jen v rámci České republiky.</p>\n<h2 id=\"vraceni-zbozi\">Vrácení zboží</h2>\n<p>Produktové stránky slibují 14denní garanci vrácení peněz. Podmínky se opírají o zákonnou lhůtu 14 dnů od doručení: odstoupit lze jakýmkoli prokazatelným způsobem, např. e-mailem, a zboží se posílá zpět do 14 dnů od odstoupení. <strong>Náklady na vrácení nese zákazník.</strong> Peníze včetně dopravy se vrací nejpozději do 14 dnů od odstoupení, ale ne dříve, než se zboží vrátí nebo zákazník prokáže jeho odeslání. Vrátit nelze zboží vyrobené na zakázku a zboží v zapečetěném obalu, které z hygienických důvodů nejde vracet po otevření. Vzorový formulář pro odstoupení je přílohou podmínek a jako adresát je v něm uvedena adresa v Olomouci (Pavlovická), zatímco sídlo je v Praze, před odesláním tedy raději napište na info@alori.cz.</p>\n<h2 id=\"reklamace\">Reklamace</h2>\n<p>Reklamaci lze poslat e-mailem či dopisem, nebo vyplnit online formulář na webu (s nahráním fotografií). Obchod do 3 dnů potvrdí přijetí a vyřídí ji nejpozději do 30 dnů. U oprávněné reklamace spotřebitel dostane náhradu prokázaných nákladů na poštovné nejvýše do výše ceny běžné přepravy.</p>\n<h2 id=\"podpora\">Podpora</h2>\n<p>Telefon +420 222 263 005 a e-mail info@alori.cz, podpora je k dispozici <strong>pondělí až pátek 9:00–15:00</strong>. E-mail se odpovídá do 2 pracovních dnů. Otevírací dobu provozovny web uvádí jen „dle dohody“. K přípravkům nabízí bezpečnostní listy na vyžádání e-mailem.</p>\n<h2 id=\"pro-koho-je-alori-vhodne\">Pro koho je Alori vhodné</h2>\n<p>Pro ty, kdo hledají specializovaný přípravek na konkrétní povrch (granitový dřez, kůže, spáry, textil) a chtějí kupovat od české značky. Kdo chce jen běžný čistič za pár korun, měl by si porovnat cenu, jeden 250ml čistič stojí kolem 270–290 Kč. Cenu má podle webu vyvažovat koncentrace přípravků. Toto tvrzení výrobce jsme nezkoušeli.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Alori má na webu přehledně ceny dopravy i plateb a rozumné reklamační lhůty. Za pozornost stojí tři věci: doprava zdarma až od 1 500 Kč, vrácení na náklady zákazníka a podpora jen v pracovní dny do 15:00. Hodnocení „5 / 5“ u produktů i uvedených 97 % či 4,9 / 5 jsou údaje, které web zobrazuje sám, a nemohli jsme je nezávisle ověřit.</p>"
+ "body": "<p>Alori prodává české čističe a ochranné přípravky na konkrétní povrchy, třeba na granitový dřez, kůži nebo spáry. Doprava stojí 59 nebo 89 Kč, od 1 500 Kč je zdarma. Vrátit jde zboží do 14 dnů, poštovné zpět ale platíte sami.</p>\n<p>Od naší říjnové kontroly zdražila dobírka ze 49 na 69 Kč. Ceny, podmínky i košík jsme ověřili 23. 12. 2026. Nic jsme neobjednali a účinnost přípravků jsme nezkoušeli, takže o tom, jak čistí, tu nic nenajdete.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Prodávající</td><td>ALORI Czech Republic s.r.o., Praha 5, IČO 14129949, v ARES od ledna 2022</td></tr><tr><td>Doprava</td><td>Zásilkovna 59 Kč, GLS 89 Kč, od 1 500 Kč zdarma</td></tr><tr><td>Platby</td><td>karta předem a převod zdarma, dobírka 69 Kč</td></tr><tr><td>Vrácení</td><td>14 dnů, zpáteční poštovné platí zákazník</td></tr><tr><td>Peníze zpět</td><td>do 14 dnů od odstoupení, ne dřív než zboží odešlete</td></tr><tr><td>Reklamace</td><td>online formulář na webu</td></tr><tr><td>Podpora</td><td>+420 222 263 005, info@alori.cz, Po–Pá 9–15</td></tr></tbody></table><figcaption>Alori na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<h2 id=\"kolik-nakup-vyjde\">Kolik nákup vyjde</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Zboží za</th><th>Zásilkovna, karta</th><th>GLS, karta</th><th>Zásilkovna, dobírka</th></tr></thead><tbody><tr><td>300 Kč</td><td>359 Kč</td><td>389 Kč</td><td>428 Kč</td></tr><tr><td>900 Kč</td><td>959 Kč</td><td>989 Kč</td><td>1 028 Kč</td></tr><tr><td>1 690 Kč (sada na úklid)</td><td>1 690 Kč</td><td>1 690 Kč</td><td>1 759 Kč</td></tr></tbody></table><figcaption>Výpočet podle ceníku dopravy na alori.cz, stav k 23. 12. 2026</figcaption></figure>\n<p>Jeden čistič s dobírkou se prodraží o 128 Kč, tedy skoro o polovinu. Pokud chcete značku jen zkusit, plaťte kartou a zvolte Zásilkovnu. Ušetříte tím 99 Kč proti GLS s dobírkou.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/alori-doprava-2026-12.webp\" alt=\"Ceník Alori: GLS 89 Kč, Zásilkovna 59 Kč, dobírka 69 Kč, karta a převod zdarma\" loading=\"lazy\"><figcaption>Doprava a platba u produktu, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"vyplati-se-sada\">Vyplatí se sada?</h2>\n<p>Akční balíček pro kompletní úklid stál 23. 12. 2026 1 690 Kč místo součtu 2 012 Kč, doprava byla v ceně. Úspora 322 Kč je skutečná jen tehdy, když využijete všechny přípravky. Kdo řeší jeden dřez, zaplatí za samostatný čistič méně.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/alori-balicek-2026-12.webp\" alt=\"Akční balíček Alori pro kompletní úklid za 1 690 Kč\" loading=\"lazy\"><figcaption>Sada za 1 690 Kč s dopravou zdarma, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"sleva-na-alori\">Sleva na Alori</h2>\n<p>Košík sám ukazuje další hranici: při nákupu za 4 000 Kč slíbil slevu 15 %. K sadě za 1 690 Kč nám navíc nabídl jednotlivé přípravky za sníženou cenu, například za 149, 199 nebo 349 Kč. Než budete hledat slevový kód, projděte si tyhle nabídky a kategorii Produkty v akci.</p>\n<p>Kvůli patnácti procentům ale nekupujte zásobu na roky. Tekuté přípravky mají omezenou trvanlivost a otevřené lahve se vrací těžko.</p>\n<h2 id=\"jsou-nano-pripravky-lepsi-nez-bezny-cistic\">Jsou „nano“ přípravky lepší než běžný čistič?</h2>\n<p>To z webu poznat nejde. Alori se představuje jako nano kosmetika pro domácnost a uvádí vlastní hodnocení zákazníků, nezávislý test jsme u produktů nenašli. Vyšší cenu berte jako platbu za přípravek určený na konkrétní povrch.</p>\n<p>U citlivých materiálů vyzkoušejte čistič nejdřív na skrytém místě. Bezpečnostní list vám firma pošle na vyžádání e-mailem.</p>\n<h2 id=\"parfem-do-susicky-a-pracky\">Parfém do sušičky a pračky</h2>\n<p>Parfém do sušičky stojí 459 Kč a podle webu vystačí až na 80 sušení, jedno tedy vyjde na necelých 6 Kč. Parfém do pračky je za 529 Kč. Dávku zkuste nejdřív menší, otevřené balení už nejspíš nevrátíte. Kdo má doma alergika, ať si předem vyžádá složení.</p>\n<h2 id=\"jak-zbozi-vratit\">Jak zboží vrátit</h2>\n<ol><li>Do 14 dnů od převzetí vyplňte na webu formulář Odstoupit od smlouvy.</li><li>Zboží pošlete do dalších 14 dnů. Adresu si nechte potvrdit e-mailem.</li><li>Zpáteční poštovné platíte vy.</li><li>Peníze přijdou do 14 dnů od odstoupení, ale až když balík dorazí nebo doložíte jeho odeslání.</li></ol>\n<p>Vrácená částka zahrnuje i původní dopravu, ovšem jen do výše nejlevnějšího způsobu. Kdo zvolil GLS za 89 Kč, může dostat zpět 59 Kč.</p>\n<h2 id=\"pro-koho-se-alori-hodi\">Pro koho se Alori hodí</h2>\n<p>Pro toho, kdo má doma granit, kůži nebo jiný choulostivý povrch a hledá přípravek přímo na něj. Na běžné mytí stačí levnější čistič z drogerie. Kosmetiku pro sebe od české značky popisujeme v recenzi <a href=\"/recenze-lobey-cz/\">Lobey</a>.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Obchod má jasný ceník, dohledatelnou firmu a slušnou nabídku na problémové povrchy. Body ztrácí za dražší dobírku, podporu jen do tří odpoledne a tvrzení o účinku bez nezávislého testu.</p>",
+ "faq": [
+  [
+   "Kolik stojí doprava na Alori?",
+   "Zásilkovna 59 Kč, GLS 89 Kč. Od 1 500 Kč je zdarma. Dobírka stojí 69 Kč navíc."
+  ],
+  [
+   "Má Alori slevu?",
+   "V košíku jsme viděli slevu 15 % při nákupu od 4 000 Kč a zlevněné doplňkové přípravky. Další zboží je v kategorii Produkty v akci."
+  ],
+  [
+   "Jde zboží z Alori vrátit?",
+   "Ano, do 14 dnů od převzetí. Zpáteční poštovné platí zákazník."
+  ],
+  [
+   "Je Alori česká firma?",
+   "Ano, prodává ALORI Czech Republic s.r.o. se sídlem v Praze 5, v ARES zapsaná od ledna 2022."
+  ],
+  [
+   "Kolik stojí parfém do sušičky Alori?",
+   "Parfém do sušičky stál 23. 12. 2026 459 Kč a podle webu vystačí až na 80 cyklů, to je necelých 6 Kč na jedno sušení."
+  ],
+  [
+   "Zkoušeli jste, jak přípravky čistí?",
+   "Ne. Hodnotíme nákup, ceny a podmínky, ne účinek."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Akční balíček, ceny a doprava (23. 12. 2026)",
+   "https://www.alori.cz/akcni-balicek-pro-kompletni-uklid"
+  ],
+  [
+   "Obchodní podmínky (23. 12. 2026)",
+   "https://www.alori.cz/obchodni-podminky"
+  ],
+  [
+   "Svíčky a vůně, ceny parfémů (23. 12. 2026)",
+   "https://www.alori.cz/svicky-a-vune"
+  ],
+  [
+   "Nejčastější dotazy (23. 12. 2026)",
+   "https://www.alori.cz/nejcastejsi-dotazy"
+  ],
+  [
+   "ARES: ALORI Czech Republic s.r.o. (23. 12. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=14129949"
+  ]
+ ],
+ "overeno": "2026-12-23"
 }

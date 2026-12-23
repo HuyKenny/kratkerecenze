@@ -59,7 +59,7 @@ for (const s of files.filter((f) => /sitemap\d?\.xml$/.test(f))) {
 	now.forEach((p) => vSitemape.add(p));
 }
 // Sites that refuse automated access: no screenshots possible, the review says so.
-const BEZ_SNIMKU = new Set(['creditea', 'answear']);
+const BEZ_SNIMKU = new Set(['creditea', 'answear', 'rich-meet-beautiful']);
 for (const f of readdirSync('src/content/recenze')) { const r = J('src/content/recenze/' + f); if (r.zdroj === 'test' && !r.dukaz) err('review labelled as own test without evidence (field "dukaz")', f); if (!r.overeno) continue;
 	if (r.overeno >= '2026-12-23' && (r.faq?.length || 0) < 4) err('re-checked review with fewer than 4 questions', f);
 	if (r.overeno >= '2026-12-24' && [...r.body.matchAll(/<img/g)].length < 2 && ![...BEZ_SNIMKU].some((x) => f.includes(x))) err('re-checked review with fewer than 2 pictures in the text', f); // re-checked reviews keep the agreed parts

@@ -1,9 +1,9 @@
 {
  "id": 4997,
  "path": "/recenze-odkarla-cz/",
- "title": "Od Karla recenze: bazar, ceník dopravy, vrácení a záruka",
+ "title": "Od Karla recenze: vrácení zboží, záruka a balné 49 Kč u malých objednávek",
  "date": "2026-10-11T10:17:26Z",
- "modified": "2026-10-11T16:44:18Z",
+ "modified": "2026-12-23T18:59:19Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/od-karla-homepage-2026-10.webp",
   "alt": "Od Karla: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,88 +15,132 @@
   122
  ],
  "tags": [],
- "skore": 7,
- "shrnuti": "Český bazar a outlet s ceníkem dopravy od 79 Kč (dobírka o 50 Kč víc), platbou kartou i převodem a 14 dny na vrácení. Nejasná je záruka: web slibuje zboží se zárukou, v dotazech ale uvádí, že Karel není prodejcem a záruku uplatňujete u prodejce z faktury.",
+ "skore": 5.0,
+ "shrnuti": "Bazar a outlet s vrácením do 14 dnů a dopravou od 79 Kč. U objednávek do 450 Kč účtuje balné 49 Kč a reklamace se řeší s prodejcem z faktury, ne přímo s Karlem.",
  "klady": [
-  "Přehledný ceník dopravy u každého dopravce, osobní odběr od 29 Kč",
-  "Platba převodem s QR kódem, kartou, Google Pay, Apple Pay i dobírkou",
-  "Bez nutnosti registrace při nákupu",
-  "14 dnů na vrácení a podpora přes Centrum podpory a Retino",
-  "Infolinka v pracovní dny 8–20 h a e-mail 24/7",
-  "Provozovatel dohledatelný v ARES od roku 2019"
+  "Doprava zdarma od 1 500 Kč",
+  "Prodloužení vrácení na 90 dnů za 29 Kč",
+  "Veřejný ceník dopravy a osobní odběr za 29 Kč",
+  "Fotky a popis stavu konkrétního kusu",
+  "Reklamace a vrácení přes přehledný formulář Retino",
+  "Příplatky v košíku nejsou předem zaškrtnuté"
  ],
  "zapory": [
-  "Dobírka je o 50 Kč dražší a jen pro maximálně 10 kusů",
+  "Balné 49 Kč u objednávek do 450 Kč se ukáže až v košíku",
+  "Záruku poskytuje prodejce z faktury, ne Karel",
+  "Dobírka je o 50 Kč dražší a jen do 10 kusů",
   "Poštovné se platí znovu za každých 15 položek",
-  "Záruka se uplatňuje u prodejce z faktury, ne u Karla, přestože web mluví o „zboží se zárukou“",
-  "Provozovatel nenabízí vlastní zboží a neručí za jeho kvalitu, jen zprostředkovává",
-  "Náklady na vrácení a lhůtu pro vrácení peněz web na prohlížených stránkách neuvádí",
-  "Reklamace a vrácení jdou jen přes formulář, ne telefonem ani e-mailem",
-  "Zboží „u partnera“ může být dodáno později a ve více balících"
+  "Kdo platí zpáteční poštovné, web v dotazech neuvádí"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 7,
-   "zduvodneni": "Doprava od 79 Kč, osobní odběr 29 Kč a dobírka o 50 Kč víc. Ceny zboží jsme nesrovnávali.",
-   "zdroj": "odkarla.cz (doprava a platba), 11. 10. 2026"
+   "hodnota": 6,
+   "zduvodneni": "Slevy jsou zajímavé, malý nákup ale zdraží balné 49 Kč a doprava od 79 Kč.",
+   "zdroj": "odkarla.cz (košík, doprava), 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 7,
-   "zduvodneni": "Nákup bez registrace, více způsobů platby a dopravy, položky u partnera se mohou doručit později. Nákup jsme sami neobjednávali.",
-   "zdroj": "odkarla.cz (vše o nákupu), 11. 10. 2026"
+   "zduvodneni": "Fotky konkrétního kusu a košík bez registrace. Nic jsme neobjednali.",
+   "zdroj": "odkarla.cz (produkt, košík), 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 5,
-   "zduvodneni": "Poštovné za každých 15 položek, limit dobírky, a hlavně nejasná záruka: web nabízí zboží se zárukou, ale Karel prý není prodejcem.",
-   "zdroj": "odkarla.cz (doprava, dotazy, VOP), 11. 10. 2026"
+   "hodnota": 4,
+   "zduvodneni": "Balné až v košíku a záruka u jiné firmy, než web naznačuje.",
+   "zdroj": "odkarla.cz (košík, dotazy), 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 7,
-   "zduvodneni": "Telefon 8–20 h, e-mail, Retino a dohledatelný provozovatel. Reklamace jdou jen přes formulář.",
-   "zdroj": "odkarla.cz (kontakt), ARES, 11. 10. 2026"
+   "zduvodneni": "Telefon, e-mail, Retino a firma v ARES od roku 2019.",
+   "zdroj": "odkarla.cz, ARES, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
    "hodnota": 7,
-   "zduvodneni": "Pro lovce slev, kterému nevadí použitý nebo rozbalený stav a nakupuje podle fotek.",
-   "zdroj": "odkarla.cz, 11. 10. 2026"
+   "zduvodneni": "Pro větší nákup použitých a rozbalených věcí.",
+   "zdroj": "odkarla.cz, 23. 12. 2026"
   }
  ],
  "zdroj": "reserse",
  "odkaz": "https://www.odkarla.cz/",
  "toc": [
   [
-   "jak-nakup-funguje",
-   "Jak nákup funguje"
+   "kolik-zaplatite-doopravdy",
+   "Kolik zaplatíte doopravdy"
   ],
   [
-   "doprava-a-platby",
-   "Doprava a platby"
+   "jak-vratit-zbozi-od-karla",
+   "Jak vrátit zboží Od Karla"
   ],
   [
-   "vraceni-zbozi",
-   "Vrácení zboží"
+   "reklamace-hledejte-jmeno-na-fakture",
+   "Reklamace: hledejte jméno na faktuře"
   ],
   [
-   "reklamace-a-zaruka",
-   "Reklamace a záruka"
+   "kolik-stoji-doprava",
+   "Kolik stojí doprava"
   ],
   [
-   "podpora",
-   "Podpora"
+   "sleva-od-karla",
+   "Sleva Od Karla"
   ],
   [
-   "pro-koho-je-od-karla-vhodny",
-   "Pro koho je Od Karla vhodný"
+   "pro-koho-se-od-karla-hodi",
+   "Pro koho se Od Karla hodí"
   ],
   [
    "verdikt",
    "Verdikt"
   ]
  ],
- "body": "<p>OdKarla.cz je český online bazar a outlet. Nabízí použité a rozbalené zboží z elektroniky, domácnosti, oblečení a dalších kategorií, navíc kategorii Opravím si sám se zbožím s drobnými závadami. Web provozuje AZ Retail s.r.o. z Prahy 7 (IČO 07881517), která je podle ARES v rejstříku od 8. 2. 2019. Zboží se podle stránky O Karlovi dodává od partnerů a dodavatelů.</p>\n<p>Údaje níže jsme 11. 10. 2026 ověřili na odkarla.cz (doprava a platba, kontakt, vše o nákupu, obchodní podmínky, bezproblémové reklamace, prodejny) a v ARES. Nákup jsme sami neobjednávali.</p>\n<h2 id=\"jak-nakup-funguje\">Jak nákup funguje</h2>\n<p>Většina kusů se prodává po jednom, často je u produktu uvedeno, v jakém je stavu, a přidány jsou fotky. Nakoupit jde bez registrace. Zboží označené jako skladem na centrálním skladě se expeduje obratem, položky „u partnera“ odcházejí ze skladu partnera a dodání může být delší. Kombinace obou typů může přijít ve více balících. Web také zmiňuje tlačítko Nabídni cenu a slevové kódy, které nelze kombinovat a na položky „u partnera“ neplatí.</p>\n<h2 id=\"doprava-a-platby\">Doprava a platby</h2>\n<p>Ceny dopravy jsou v tabulce na webu a liší se podle způsobu platby. Příklady při platbě předem: Balíkovna do výdejny 89 Kč, PPL do výdejny 79 Kč, Zásilkovna 99 Kč, GLS na adresu 139 Kč, osobní odběr 29 Kč. Na dobírku je to o 50 Kč víc a dobírku web nenabízí u osobního odběru ani u zásilek do zahraničí mimo Slovensko.</p>\n<figure><img alt=\"OdKarla.cz: ceník dopravy a platby předem nebo na dobírku, stav k 11. 10. 2026\" height=\"392\" src=\"/wp-content/uploads/2026/10/odkarla-doprava-2026-10.webp\" width=\"1100\"/><figcaption>Ceník dopravy OdKarla.cz, stav k 11. 10. 2026.</figcaption></figure>\n<p>Dobírka je podle webu možná nejvýše pro 10 kusů v objednávce a uvedená cena dopravy platí jen na prvních 15 položek, za každých dalších 15 se platí poštovné znovu. Doprava zdarma je na stránce Doprava a platba popsána jako štítek „Doprava zdarma“ u vybraných produktů a pro objednávku nad 1 500 Kč, v hlavičce webu byla v den ověření banner s hranicí 1 500 Kč a kódem. Neplatí pro GLS, nadrozměrné zásilky a doručení mimo ČR. Platit lze převodem (QR kód, splatnost 7 dní, poté se objednávka stornuje), kartou přes GP webpay včetně Google Pay a Apple Pay, nebo na dobírku. Zásilkovna i Balíkovna mají velikostní limity, při překročení pošle obchod balík Balíkovnou na fakturační adresu bez doplatku.</p>\n<h2 id=\"vraceni-zbozi\">Vrácení zboží</h2>\n<p>Web opakovaně uvádí 14 dnů na vrácení, během nichž si zboží můžete doma vyzkoušet a po vrácení dostanete peníze zpět. Kdo za dopravu vrácení platí a jak dlouho trvá vrácení peněz, jsme na prohlížených stránkách nenašli. Odstoupení se řeší přes Centrum podpory zákazníků, kam se nejdřív zakládá případ. Na adresu sídla se zboží ani odstoupení nezasílá, informace, kam zboží poslat, dostanete po založení případu. Kategorie Opravím si sám je jen pro podnikatele s IČO.</p>\n<h2 id=\"reklamace-a-zaruka\">Reklamace a záruka</h2>\n<p>Tady je potřeba číst pozorně. Úvodní strana slibuje „zboží se zárukou“ a v textu o Karlovi stojí, že na zboží dostanete záruku. Stránka Časté dotazy ale říká, že Karel není prodejcem zboží a záruku poskytnout nemůže, pomůže s jejím uplatněním. Obchodní podmínky doplňují, že provozovatel nenabízí vlastní zboží, jen zprostředkovává kontakt mezi kupujícím a prodejcem, a nenese odpovědnost za jeho kvalitu ani původ. Záruku uplatňujete u prodejce uvedeného na faktuře. Na nové zboží je zákonná záruka 24 měsíců, u použitého nebo zboží se sníženou hodnotou může být zkrácena na 12 měsíců. U bazarového zboží web neví, zda ještě platí záruka výrobce. Podání reklamace jde přes Retino a stejnou cestu web zmiňuje i pro odstoupení; certifikát Bezproblémové reklamace obchod získal prý za hodnocení vyřízení nad 90 % za poslední tři měsíce.</p>\n<h2 id=\"podpora\">Podpora</h2>\n<p>Infolinka +420 494 900 127 funguje v pracovní dny od 8 do 20 hodin, e-mail info@odkarla.cz podle webu nonstop. Reklamace a vrácení ale telefonem ani e-mailem neřeší, jen přes formulář Centra podpory. Fyzické prodejny jsou partnerské, v době ověření Praha 7 a Hradec Králové. Osobní odběr je možný až poté, co vás obchod e-mailem nebo SMS vyzve k vyzvednutí.</p>\n<h2 id=\"pro-koho-je-od-karla-vhodny\">Pro koho je Od Karla vhodný</h2>\n<p>Pro hledání zboží za zlomek ceny, kde nevadí použitý nebo rozbalený stav a nákup si prohlédnete jen na fotkách. Počítejte s tím, že prodejců je víc, doprava se platí za každou objednávku a o záruce rozhoduje konkrétní prodejce.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>OdKarla.cz má srozumitelný ceník dopravy, více způsobů platby a zveřejněnou podporu. Nejméně přehledná je otázka záruky a toho, kdo je prodejcem. Před objednávkou proto zkontrolujte u konkrétní položky, kdo prodává, v jakém je zboží stavu a jak dlouhá je záruka.</p>"
+ "body": "<p>Na OdKarla.cz se dá levně nakoupit bazarové i rozbalené zboží a do 14 dnů ho vrátit. Dvě věci ale překvapí až v košíku: u objednávky do 450 Kč se připočte balné 49 Kč a reklamaci neřešíte s Karlem, nýbrž s prodejcem uvedeným na faktuře.</p>\n<p>Ceník, dotazy i košík jsme prošli 23. 12. 2026. Do košíku jsme vložili zahradní postřikovač za 351 Kč a před vyplněním osobních údajů jsme skončili. Nic jsme neobjednali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Provozovatel</td><td>AZ Retail s.r.o., Praha 7, IČO 07881517</td></tr><tr><td>Doprava</td><td>box od 79 Kč, adresa od 99 Kč, osobní odběr 29 Kč</td></tr><tr><td>Doprava zdarma</td><td>od 1 500 Kč, ne pro GLS, nadrozměrné zásilky a zahraničí</td></tr><tr><td>Balné</td><td>49 Kč u objednávek do 450 Kč</td></tr><tr><td>Dobírka</td><td>o 50 Kč dražší, nejvýš 10 kusů</td></tr><tr><td>Vrácení</td><td>14 dnů; za 29 Kč lze v košíku přikoupit 90 dnů</td></tr><tr><td>Záruka</td><td>nové zboží 24 měsíců, použité může mít 12 měsíců</td></tr><tr><td>Kontakt</td><td>494 900 127, info@odkarla.cz</td></tr></tbody></table><figcaption>Od Karla na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<h2 id=\"kolik-zaplatite-doopravdy\">Kolik zaplatíte doopravdy</h2>\n<p>Postřikovač měl u sebe cenu 351 Kč, v košíku ale svítilo 400 Kč. Rozdíl je balné. A to ještě chybí doprava.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Položka</th><th>Cena</th></tr></thead><tbody><tr><td>Postřikovač po slevě s kódem</td><td>351 Kč</td></tr><tr><td>Balné do 450 Kč</td><td>49 Kč</td></tr><tr><td>PPL box, platba předem</td><td>79 Kč</td></tr><tr><td><strong>Celkem</strong></td><td><strong>479 Kč</strong></td></tr><tr><td>Totéž na dobírku</td><td>529 Kč</td></tr><tr><td>Totéž s osobním odběrem</td><td>429 Kč</td></tr></tbody></table><figcaption>Modelový nákup podle košíku a ceníku dopravy, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/odkarla-kosik-2026-12.webp\" alt=\"Košík Od Karla: zboží za 351 Kč, balné 49 Kč a možnost vrácení do 90 dnů za 29 Kč\" loading=\"lazy\"><figcaption>Balné se objeví až v košíku, stav k 23. 12. 2026.</figcaption></figure>\n<p>Levná věc se tak prodraží o třetinu. Jakmile objednávka přesáhne 450 Kč, balné zmizí, a od 1 500 Kč ubude i doprava. Vyplatí se proto nasbírat víc kusů najednou.</p>\n<h3>Příplatky, které si nemusíte brát</h3>\n<p>Pod zbožím košík nabízí čtyři volitelné položky: dýško pro Karlův tým za 10 Kč, příspěvek na EKO balení za 15 Kč, pojištění zásilky za 20 Kč a vrácení do 90 dnů za 29 Kč. Žádná nebyla předem zaškrtnutá. U oblečení nebo dárku má poslední z nich smysl, bez ostatních se obejdete.</p>\n<h2 id=\"jak-vratit-zbozi-od-karla\">Jak vrátit zboží Od Karla</h2>\n<ol><li>Do 14 dnů od převzetí založte případ na stránce Centrum podpory. Vrácení po telefonu obchod neřeší.</li><li>Počkejte na pokyny, kam zboží poslat. Neposílejte ho na adresu sídla firmy.</li><li>Zboží zabalte včetně příslušenství a uschovejte podací lístek.</li><li>Sledujte stav ve formuláři, běží přes systém Retino.</li></ol>\n<p>Kdo platí zpáteční poštovné, jsme ve veřejných dotazech nenašli. Zeptejte se na to hned při zakládání případu, u zboží za pár stovek to rozhoduje, jestli se vrácení vůbec vyplatí.</p>\n<h2 id=\"reklamace-hledejte-jmeno-na-fakture\">Reklamace: hledejte jméno na faktuře</h2>\n<p>Patička webu slibuje záruku na zakoupené zboží. V častých dotazech ale stojí, že Karel není prodejcem, záruku poskytnout nemůže a jen pomůže s jejím uplatněním. Reklamujete tedy u firmy z faktury. Jednou z nich je Auction Info s.r.o., pro kterou má web vlastní formulář.</p>\n<p>Nové zboží má záruku 24 měsíců, použité nebo zlevněné kvůli vadě může mít jen 12. Dřív než vložíte do košíku dražší elektroniku, podívejte se u ní na stav, délku záruky a prodejce.</p>\n<p>Obchod se chlubí certifikátem Retino „Bezproblémové reklamace“. Ten podle webu získá, kdo má za poslední tři měsíce spokojenost s vyřízením nad 90 %.</p>\n<h2 id=\"kolik-stoji-doprava\">Kolik stojí doprava</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Způsob</th><th>Předem</th><th>Na dobírku</th></tr></thead><tbody><tr><td>Osobní odběr</td><td>29 Kč</td><td>nejde</td></tr><tr><td>PPL box</td><td>79 Kč</td><td>129 Kč</td></tr><tr><td>GLS box</td><td>84 Kč</td><td>134 Kč</td></tr><tr><td>Balíkovna box</td><td>89 Kč</td><td>139 Kč</td></tr><tr><td>Zásilkovna</td><td>99 Kč</td><td>149 Kč</td></tr><tr><td>Balíkovna na adresu</td><td>99 Kč</td><td>149 Kč</td></tr><tr><td>PPL na adresu</td><td>109 Kč</td><td>159 Kč</td></tr><tr><td>GLS na adresu</td><td>139 Kč</td><td>189 Kč</td></tr></tbody></table><figcaption>Ceník dopravy OdKarla.cz, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/odkarla-doprava-2026-12.webp\" alt=\"Ceník dopravy Od Karla s termíny doručení\" loading=\"lazy\"><figcaption>Stránka Doprava a platba, stav k 23. 12. 2026.</figcaption></figure>\n<p>Cena platí pro prvních 15 položek, za každých dalších 15 se platí znovu. Zboží označené jako „u partnera“ může přijít později a v samostatném balíku. Převod je třeba poslat do 7 dnů, jinak se objednávka zruší.</p>\n<h2 id=\"sleva-od-karla\">Sleva Od Karla</h2>\n<p>V době kontroly platil kód SLE25NVK na 20 % z produktů se štítkem Novinka. U postřikovače se započítal sám, cena 351 Kč na stránce produktu už slevu obsahovala. Kód proto nečekejte jako další srážku.</p>\n<h2 id=\"pro-koho-se-od-karla-hodi\">Pro koho se Od Karla hodí</h2>\n<p>Pro lovce slev, kteří vezmou víc věcí naráz a nevadí jim poškozená krabice nebo stopy používání. Pro jednu drobnost za dvě stovky se obchod kvůli balnému nehodí.</p>\n<p>Kdo chce spíš nakupovat od lidí, najde srovnání v recenzi <a href=\"/recenze-aukro-cz/\">Aukra</a>. Nové levné zboží ze zahraničí popisujeme u <a href=\"/recenze-temu/\">Temu</a> a <a href=\"/recenze-aliexpress/\">AliExpressu</a>.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Od Karla má srozumitelné fotky, veřejný ceník dopravy a rozumnou možnost prodloužit si vrácení. Známku sráží balné, které se ukáže až v košíku, a rozpor mezi slibem záruky v patičce a skutečností, že ji poskytuje někdo jiný.</p>",
+ "faq": [
+  [
+   "Do kdy jde Od Karla vrátit zboží?",
+   "Do 14 dnů od převzetí. V košíku si můžete za 29 Kč přikoupit prodloužení na 90 dnů."
+  ],
+  [
+   "Jak Od Karla reklamovat?",
+   "Přes formulář v Centru podpory. Záruku poskytuje prodejce uvedený na faktuře, Karel s ní pomůže."
+  ],
+  [
+   "Proč mi v košíku přibylo 49 Kč?",
+   "Je to balné u objednávek do 450 Kč. U větší objednávky se neúčtuje."
+  ],
+  [
+   "Od kolika je doprava zdarma?",
+   "Od 1 500 Kč. Neplatí pro GLS, nadrozměrné zásilky a doručení do zahraničí."
+  ],
+  [
+   "Kdo Od Karla provozuje?",
+   "Společnost AZ Retail s.r.o. z Prahy 7, IČO 07881517, v ARES od února 2019."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Doprava a platba (23. 12. 2026)",
+   "https://www.odkarla.cz/doprava-platba~t46"
+  ],
+  [
+   "Vše o nákupu, dotazy a podmínky (23. 12. 2026)",
+   "https://www.odkarla.cz/vse-o-nakupu~t3"
+  ],
+  [
+   "Bezproblémové reklamace (23. 12. 2026)",
+   "https://www.odkarla.cz/bezproblemove-reklamace~t84"
+  ],
+  [
+   "ARES: AZ Retail s.r.o. (23. 12. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=07881517"
+  ]
+ ],
+ "porovnani": [
+  "recenze-aukro-cz",
+  "recenze-temu",
+  "recenze-aliexpress"
+ ],
+ "overeno": "2026-12-23"
 }
