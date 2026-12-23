@@ -43,6 +43,7 @@ for (const f of files.filter((x) => x.endsWith('.html'))) {
 	const h = readFileSync(D + f, 'utf8');
 	for (const [, u] of h.matchAll(/(?:href|src|content)="((?:https:\/\/kratkerecenze\.cz)?\/(?!\/)[^"#?]*)/g)) { const p = decodeURI(u.replace(B, '') || '/'); if (!je(p) && !R(p) && !p.startsWith('/_pagefind') && p !== '/404/') (dead.get(p) ?? dead.set(p, []).get(p)).push(f); else if (R(p)?.[1] === 301 && !p.endsWith('/feed/') && !/^\/(add-review)/.test(p)) err('internal link through 301', `${p} in ${f}`); }
 	for (const [t, u] of h.matchAll(/<a [^>]*href="(https?:\/\/[^"]+)"[^>]*>/g)) { const v = un(u); if (affiliate(v) !== v) err('plain link, we have a partner link', `${v} in ${f}`); if (/ class="tlacitko"/.test(t) && jePartner(v) !== /rel="[^"]*sponsored/.test(t)) err('rel of button', `${v} in ${f}`); }
+	if (/<\/(aside|div|section|p|header)>\s*(0|undefined|null|NaN|false)\s*</.test(h)) err('stray value in page', f);
 	if (/<(iframe|img)[^>]*src=""/.test(h)) err('empty src', f); if (/\[\/?(wpsm|rehub|vc_|su_|content-egg)/.test(h)) err('shortcode left', f);
 }
 for (const f of files.filter((x) => /\/index\.html$/.test(x) && !/^\/(sprava|hledat)\//.test(x))) { const od = f.replace('index.html', ''); for (const [, u] of readFileSync(D + f, 'utf8').matchAll(/<a [^>]*href="(\/[^"#?]*)/g)) if (u !== od) (odkazovane.get(u) ?? odkazovane.set(u, new Set()).get(u)).add(od); }

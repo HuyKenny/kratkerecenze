@@ -5,7 +5,7 @@ import { affiliate, rel } from '../lib/affil.mjs';
 const { r } = Astro.props as { r: Recenze };
 const puvod: Record<string, string> = { test: 'Hodnocení vychází z vlastního testu.', prehled: 'Netestovali jsme. Shrnuli jsme, co je o službě veřejně známo.', reserse: 'Netestovali jsme. Hodnocení vychází z podmínek a parametrů, které jsme prošli.' };
 const cta = /heureka\.cz/.test(r.odkaz) ? 'Porovnat ceny na Heurece' : 'Zobrazit aktuální nabídku';
-const maData = r.skore || r.klady.length || r.zapory.length;
+const maData = !!(r.skore || r.klady.length || r.zapory.length);
 const odhad = r.kriteria.some((k) => /^odhad/i.test(k.zdroj || ''));
 const odkaz = affiliate(r.odkaz.replace('https://kratkerecenze.cz', ''));
 ---

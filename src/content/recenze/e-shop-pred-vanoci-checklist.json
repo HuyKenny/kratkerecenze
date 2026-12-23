@@ -1,0 +1,64 @@
+{
+ "id": 5495,
+ "path": "/e-shop-pred-vanoci-checklist/",
+ "title": "E-shop před Vánoci: kontrola rychlosti, SSL a SEO za jedno odpoledne",
+ "date": "2026-12-23T11:32:18Z",
+ "modified": "2026-12-23T11:32:18Z",
+ "cover": {
+  "src": "/wp-content/uploads/2026/11/e-shop-pred-vanoci-checklist-pexels-7289732.webp",
+  "alt": "Majitelé e-shopu balí objednávky u notebooku",
+  "w": 1200,
+  "h": 800
+ },
+ "nazev": "Kontrola e-shopu před sezonou",
+ "cats": [
+  114
+ ],
+ "tags": [],
+ "skore": null,
+ "shrnuti": "",
+ "klady": [],
+ "zapory": [],
+ "kriteria": [],
+ "zdroj": "",
+ "odkaz": "",
+ "toc": [
+  [
+   "1-rychlost-na-mobilu-45-minut",
+   "1. Rychlost na mobilu (45 minut)"
+  ],
+  [
+   "2-certifikat-ssl-a-smiseny-obsah-15-minut",
+   "2. Certifikát SSL a smíšený obsah (15 minut)"
+  ],
+  [
+   "3-rozbite-stranky-odkazy-a-vyprodane-produkty-60-minut",
+   "3. Rozbité stránky, odkazy a vyprodané produkty (60 minut)"
+  ],
+  [
+   "4-google-vidi-co-prodavate-30-minut",
+   "4. Google vidí, co prodáváte? (30 minut)"
+  ],
+  [
+   "5-doruceni-a-vraceni-pred-vanoci-30-minut",
+   "5. Doručení a vrácení před Vánoci (30 minut)"
+  ],
+  [
+   "6-pokladna-a-platby-20-minut",
+   "6. Pokladna a platby (20 minut)"
+  ],
+  [
+   "odpoledni-plan-v-kostce",
+   "Odpolední plán v kostce"
+  ],
+  [
+   "modelovy-priklad-co-stoji-pomaly-kosik",
+   "Modelový příklad: co stojí pomalý košík"
+  ],
+  [
+   "caste-otazky",
+   "Časté otázky"
+  ]
+ ],
+ "body": "<p><strong>Za jedno odpoledne zkontrolujete na e-shopu to, co v prosinci stojí nejvíc peněz: rychlost na mobilu, platnost certifikátu SSL, rozbité stránky a odkazy, čitelnost termínů doručení a to, jestli Google vidí vaše nejprodávanější produkty. Stačí k tomu bezplatné nástroje a tenhle seznam.</strong></p>\n<p>Prosinec je pro většinu malých e-shopů nejsilnější měsíc roku a zároveň měsíc, kdy na opravy není čas. Majitelka obchodu s ručně vyráběnými svíčkami řeší balení, dopravce a dotazy zákazníků, a mezitím jí na mobilu načítá košík osm sekund, protože v říjnu přidala nový slider s fotkami. Nikdo si nestěžuje, zákazníci prostě odejdou. Tenhle checklist je seřazený podle toho, co má největší dopad, a u každého kroku je odhad času. Nejlíp poslouží v listopadu, dokud je klid. Kdo to letos nestihl, projde ho v lednu: stejné chyby stojí objednávky i při výprodejích.</p>\n<h2 id=\"1-rychlost-na-mobilu-45-minut\">1. Rychlost na mobilu (45 minut)</h2>\n<p>Otevřete PageSpeed Insights od Googlu a zadejte tři adresy: úvodní stránku, nejprodávanější kategorii a detail nejprodávanějšího produktu. Dívejte se na výsledky pro mobil a hlavně na sekci s daty skutečných uživatelů, pokud ji váš web má. Google hodnotí tři metriky Core Web Vitals:</p>\n<div class=\"tabulka\"><table>\n<thead><tr><th>Metrika</th><th>Co měří</th><th>Dobrá hodnota</th></tr></thead>\n<tbody>\n<tr><td>LCP (Largest Contentful Paint)</td><td>jak rychle se zobrazí hlavní obsah, typicky fotka produktu</td><td>do 2,5 s</td></tr>\n<tr><td>INP (Interaction to Next Paint)</td><td>jak rychle stránka zareaguje na klepnutí, třeba na „do košíku“</td><td>do 200 ms</td></tr>\n<tr><td>CLS (Cumulative Layout Shift)</td><td>jak moc obsah poskakuje při načítání</td><td>do 0,1</td></tr>\n</tbody>\n</table></div>\n<p>Nejčastější viníci u malých obchodů jsou tři: obrovské fotky nahrané rovnou z fotoaparátu, slider na úvodní stránce a vložené widgety (chat, recenze, sociální sítě), které se načítají jako první. Než budete cokoli kupovat, zkuste fotky zmenšit na šířku, ve které se opravdu zobrazují, a převést je do WebP. U slideru zvažte, jestli ho nenahradit jednou statickou fotkou s nabídkou. Klidně tím ušetříte víc než přechodem na dražší hosting.</p>\n<h2 id=\"2-certifikat-ssl-a-smiseny-obsah-15-minut\">2. Certifikát SSL a smíšený obsah (15 minut)</h2>\n<p>Klikněte na zámek v adresním řádku prohlížeče a podívejte se na datum platnosti certifikátu. Certifikáty Let's Encrypt, které používá většina hostingů, platí 90 dní a obnovují se automaticky. Automatika ale občas selže, typicky po změně DNS nebo po přesunu webu. Pokud certifikát vyprší v prosinci, prohlížeč zákazníkům ukáže celostránkové varování a nákup skončí.</p>\n<p>Zkontrolujte také, jestli se web nenačítá přes http bez zámku a jestli prohlížeč nehlásí smíšený obsah (obrázky nebo skripty načítané přes http na stránce s https). Stačí otevřít produkt, stisknout F12 a podívat se do konzole na varování „Mixed Content“.</p>\n<h2 id=\"3-rozbite-stranky-odkazy-a-vyprodane-produkty-60-minut\">3. Rozbité stránky, odkazy a vyprodané produkty (60 minut)</h2>\n<p>Před Vánoci se mění nabídka: přibývají sady, mizí vyprodané kusy. Každá smazaná stránka, na kterou vede odkaz z menu, z Googlu nebo z newsletteru, je ztracený zákazník. Projděte web nástrojem pro audit, který stránky proleze a seskupí chyby (404, přesměrování v řetězu, chybějící titulky). Bez placení to zvládnete například přes <a href=\"https://rankizo.com/cs\" rel=\"noopener\" target=\"_blank\">bezplatný SEO audit v Rankizu</a>, který ukáže rozbité stránky a technické chyby přehledně po skupinách. Upozornění: Rankizo patří do stejného portfolia webů jako Krátké recenze. Srovnání dalších nástrojů včetně Marketing Mineru a Collabimu najdete v článku <a href=\"/seo-nastroje-pro-male-weby-srovnani/\">SEO nástroje pro malé weby</a>.</p>\n<p>U vyprodaných produktů platí jednoduché pravidlo: pokud se zboží vrátí, nechte stránku živou s informací o naskladnění a možností hlídacího psa. Pokud se nevrátí, přesměrujte ji (301) na nejbližší podobný produkt nebo kategorii. Stránka 404 je až poslední možnost.</p>\n<h2 id=\"4-google-vidi-co-prodavate-30-minut\">4. Google vidí, co prodáváte? (30 minut)</h2>\n<p>V Google Search Console zadejte do kontroly URL adresu tří nejprodávanějších produktů. Ověříte, že jsou v indexu, že nemají omylem nastavené noindex a jak je Google naposledy viděl. V přehledu „Stránky“ pak zkontrolujte, jestli prudce nepřibylo stránek mimo index. Typická předvánoční chyba: nová filtrace v kategorii vytvoří tisíce adres s parametry a Google začne procházet je místo produktů.</p>\n<p>Pokud máte vánoční kategorii nebo landing (třeba „dárky do 500 Kč“), založte ji nejpozději v listopadu a nalinkujte z úvodní stránky. Stránka spuštěná 18. prosince už v Googlu nestihne nic.</p>\n<h2 id=\"5-doruceni-a-vraceni-pred-vanoci-30-minut\">5. Doručení a vrácení před Vánoci (30 minut)</h2>\n<p>Zákazník v prosinci řeší hlavně jednu otázku: přijde to do Štědrého dne? Napište na web, do košíku i do potvrzovacího e-mailu konkrétní datum, do kdy přijímáte objednávky s doručením před Vánoci, a to pro každého dopravce zvlášť. Termíny vycházejte z toho, co dopravci zveřejní, a nechte si den rezervu na vlastní expedici.</p>\n<p>U nákupu přes internet má spotřebitel ze zákona 14 dní na odstoupení od smlouvy bez udání důvodu. Řada obchodů tuto lhůtu u vánočních nákupů dobrovolně prodlužuje do ledna, aby se dárky daly vrátit i po svátcích. Pokud to děláte, napište to výrazně. Pro váhající zákazníky je to častý důvod, proč nakoupí u vás, a ne u konkurence.</p>\n<h2 id=\"6-pokladna-a-platby-20-minut\">6. Pokladna a platby (20 minut)</h2>\n<p>Udělejte si zkušební objednávku na mobilu, ideálně na cizím telefonu a přes mobilní data. Zkuste platbu kartou, převodem i dobírkou, pokud ji nabízíte. Zkontrolujte, že přijde potvrzovací e-mail, že nekončí ve spamu a že obsahuje správné údaje. Nejvíc objednávek se ztrácí na drobnostech: povinné pole „firma“ u soukromé osoby, kód pro dopravu, který nejde smazat, nebo chybová hláška v angličtině.</p>\n<h2 id=\"odpoledni-plan-v-kostce\">Odpolední plán v kostce</h2>\n<div class=\"tabulka\"><table>\n<thead><tr><th>Krok</th><th>Čas</th><th>Nástroj</th></tr></thead>\n<tbody>\n<tr><td>Rychlost na mobilu</td><td>45 min</td><td>PageSpeed Insights</td></tr>\n<tr><td>SSL a smíšený obsah</td><td>15 min</td><td>prohlížeč, konzole (F12)</td></tr>\n<tr><td>Rozbité stránky a odkazy</td><td>60 min</td><td>SEO audit (např. Rankizo zdarma)</td></tr>\n<tr><td>Index v Googlu</td><td>30 min</td><td>Google Search Console</td></tr>\n<tr><td>Doručení a vrácení</td><td>30 min</td><td>texty na webu a v e-mailech</td></tr>\n<tr><td>Pokladna</td><td>20 min</td><td>zkušební objednávka na mobilu</td></tr>\n</tbody>\n</table></div>\n<p>Dohromady něco přes tři hodiny. Odhady platí pro malý e-shop do pár set produktů; u velkého katalogu počítejte víc času na audit.</p>\n<h2 id=\"modelovy-priklad-co-stoji-pomaly-kosik\">Modelový příklad: co stojí pomalý košík</h2>\n<p>Obchod má v prosinci 3 000 návštěv denně, z toho 70 % z mobilu. Pokud zrychlení stránky produktu zvedne konverzi na mobilu z 1,0 % na 1,2 %, přibude denně zhruba 4 objednávky (2 100 mobilních návštěv × 0,2 procentního bodu). Při průměrné objednávce 800 Kč je to 3 200 Kč denně a zhruba 67 000 Kč za tři předvánoční týdny. Čísla jsou modelová, o kolik se konverze opravdu zvedne, ukáže až měření. Ukazují ale, proč se vyplatí věnovat rychlosti odpoledne v listopadu.</p>\n<h2 id=\"caste-otazky\">Časté otázky</h2>\n<h3>Musím kvůli rychlosti měnit hosting?</h3>\n<p>Většinou ne. U malých e-shopů zpomalují web nejčastěji velké obrázky a skripty třetích stran. Hosting řešte, až když server odpovídá pomalu i na jednoduchých stránkách.</p>\n<h3>Jak zjistím, kdy mi vyprší certifikát SSL?</h3>\n<p>Klikněte v prohlížeči na zámek vedle adresy a otevřete detail certifikátu. Najdete tam datum platnosti.</p>\n<h3>Mám mazat vyprodané vánoční produkty?</h3>\n<p>Pokud se vrátí, nechte stránku s informací o naskladnění. Pokud ne, přesměrujte ji na podobný produkt nebo kategorii.</p>\n<h3>Do kdy stihnu SEO úpravy před Vánoci?</h3>\n<p>Technické opravy se projeví rychle, nové stránky ale potřebují čas, než je Google najde a zařadí. Vánoční landingy proto zakládejte v listopadu.</p>\n<p><small>Úvodní fotografie: Kampus Production / Pexels.</small></p>"
+}

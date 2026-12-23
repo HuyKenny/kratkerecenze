@@ -1,9 +1,9 @@
 {
  "id": 3285,
  "path": "/recenze-pujcky-vistacredit/",
- "title": "VistaCredit recenze: RPSN 1571 %, za 4 000 Kč vrátíte 5 240",
+ "title": "VistaCredit recenze: úvěr jen pro živnostníky, RPSN 1 571 %",
  "date": "2024-03-21T21:35:18Z",
- "modified": "2026-10-11T16:45:15Z",
+ "modified": "2026-12-23T12:00:00Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/vistacredit-homepage-2026-10.webp",
   "alt": "VistaCredit: úvodní stránka webu, stav k 11. 10. 2026",
@@ -16,18 +16,17 @@
  ],
  "tags": [],
  "skore": 3.5,
- "shrnuti": "VistaCredit za 4 000 Kč na 35 dní chce poplatek 1 240 Kč — vrátíte 5 240 Kč, což dělá RPSN 1571 %. Přeplatek 31 % za pět týdnů je typický pro krátkodobé mikropůjčky. Plus je, že žádné další poplatky včetně předčasného splacení neúčtuje a nabízí i opakovaně bezplatné produkty.",
+ "shrnuti": "VistaCredit dnes půjčuje jen podnikatelům s aktivním živnostenským oprávněním, a to 3 000 až 25 000 Kč na 14 až 70 dní. Za 4 000 Kč na 35 dní zaplatíte poplatek 1 240 Kč a vrátíte 5 240 Kč (RPSN 1 571 %). Protože nejde o spotřebitelský úvěr, neplatí pro něj zákonná ochrana spotřebitele.",
  "klady": [
-  "Kromě poplatku za poskytnutí neúčtuje žádné další poplatky, ani za předčasné splacení",
-  "Inzeruje opakovaně bezplatný úvěr 3 000 Kč a VistaRENT 8 000 Kč na 14 dní",
-  "Reprezentativní příklad i vysvětlení, proč je RPSN tak vysoké, má přímo na webu",
-  "Schvaluje podle vlastního údaje 78 % žádostí denně"
+  "Cenu v korunách i RPSN ukáže kalkulačka hned na úvodní stránce",
+  "Splatnost jde podle webu později prodloužit až o 35 dní podle ceníku",
+  "Žádost je celá online a předschválení slibuje do minuty"
  ],
  "zapory": [
-  "RPSN 1571 % — za 4 000 Kč vrátíte 5 240 Kč",
-  "Poplatek 1 240 Kč je 31 % z půjčené částky za pět týdnů",
-  "Splatnost jen 35 dní a splácí se jednorázově, ne po splátkách",
-  "Vysoká míra schvalování je u krátkodobé půjčky spíš varovný signál"
+  "Jen pro živnostníky a jen na výdaje spojené s podnikáním",
+  "RPSN 1 571 %: za 4 000 Kč vrátíte 5 240 Kč",
+  "Splácí se jednorázově, ne po splátkách",
+  "Neplatí ochrana spotřebitele, například zákonný strop sankcí"
  ],
  "kriteria": [
   {
@@ -39,67 +38,55 @@
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 7,
-   "zduvodneni": "Žádost online, rychlé vyplacení, jednorázové splacení po 35 dnech.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Žádost online v osmi krocích, předschválení do minuty, jednorázové splacení.",
+   "zdroj": "web poskytovatele, 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
    "hodnota": 7,
-   "zduvodneni": "Poplatek, celková částka i důvod vysokého RPSN jsou vysvětlené přímo na webu, další poplatky nejsou.",
+   "zduvodneni": "Poplatek, celkovou částku i důvod vysokého RPSN ukazuje web předem. Že je úvěr jen pro podnikatele, je napsané až pod kalkulačkou.",
    "zdroj": "ceník poskytovatele"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 6,
-   "zduvodneni": "Licencovaný poskytovatel pod dohledem ČNB s dostupnými podmínkami.",
-   "zdroj": "text recenze"
+   "hodnota": 5,
+   "zduvodneni": "Podmínky a ceník jsou dostupné, u podnikatelského úvěru ale chybí ochrana, kterou má spotřebitel.",
+   "zdroj": "web poskytovatele, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
    "hodnota": 2,
-   "zduvodneni": "Na jednorázový výpadek pro toho, kdo si je jistý, že do 35 dnů zaplatí celou částku najednou.",
+   "zduvodneni": "Jen pro živnostníka, který má do několika týdnů jistý příjem na splacení celé částky.",
    "zdroj": "text recenze"
   }
  ],
- "zdroj": "test",
+ "zdroj": "reserse",
  "odkaz": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1229&aff_id=18313&source=kr-vistacredit",
  "toc": [
   [
-   "proc-si-vybrat-pujcku-od-vistacredit",
-   "Proč si vybrat půjčku od VistaCredit?"
+   "podminky-vistacredit-v-kostce",
+   "Podmínky VistaCredit v kostce"
   ],
   [
-   "hlavni-vyhody-pujcky-vistacredit",
-   "Hlavní výhody půjčky VistaCredit"
+   "proc-je-rpsn-tak-vysoke",
+   "Proč je RPSN tak vysoké"
   ],
   [
-   "jak-vistacredit-funguje",
-   "Jak VistaCredit funguje?"
+   "uver-na-podnikani-znamena-slabsi-ochranu",
+   "Úvěr na podnikání znamená slabší ochranu"
   ],
   [
-   "podminky-pro-ziskani-pujcky",
-   "Podmínky pro získání půjčky"
+   "jak-zadost-probiha",
+   "Jak žádost probíhá"
   ],
   [
-   "na-co-lze-pujcku-vyuzit",
-   "Na co lze půjčku využít?"
-  ],
-  [
-   "nase-zkusenost-s-vistacredit",
-   "Naše zkušenost s VistaCredit"
-  ],
-  [
-   "pro-koho-to-je-a-pro-koho-rozhodne-ne",
-   "Pro koho to je a pro koho rozhodně ne"
-  ],
-  [
-   "kolik-vistacredit-opravdu-stoji-a-na-co-si-dat-pozor",
-   "Kolik VistaCredit opravdu stojí a na co si dát pozor"
+   "komu-se-to-vyplati-a-komu-ne",
+   "Komu se to vyplatí a komu ne"
   ],
   [
    "zaverem",
    "Závěrem"
   ]
  ],
- "body": "<p><strong>Reprezentativní příklad, který VistaCredit uvádí: 4 000 Kč na 35 dní s poplatkem za poskytnutí 1 240 Kč — po 35 dnech vrátíte jednorázově 5 240 Kč. RPSN 1571 %.</strong> Za pět týdnů tedy zaplatíte navíc <strong>31 % z půjčené částky</strong>.</p>\n<p>Poskytovatel k tomu sám dodává, že vzorec RPSN počítá vždy s roční dobou, takže u pětitýdenní půjčky číslo vypadá extrémně. To je pravda — proto je užitečnější dívat se na tu tisícovku navíc než na procenta. Jiné poplatky, včetně předčasného splacení, si podle svých podmínek neúčtuje.</p>\n<p>VistaCredit zároveň inzeruje opakovaně bezplatné produkty: úvěr 3 000 Kč a pronájem hotovosti VistaRENT 8 000 Kč na 14 dní. Jako nebankovní poskytovatel spotřebitelského úvěru podléhá dohledu <strong>České národní banky</strong>. Údaje ověřeny 17. 9. 2026.</p>\n<p>Hlavní předností VistaCredit je rychlost – od žádosti až po schválení půjčky a připsání peněz na váš účet uběhne jen několik minut. Půjčka je dostupná bez zbytečné administrativy, složitých požadavků nebo nutnosti osobní návštěvy pobočky. Transparentní podmínky, možnost předčasného splacení a vysoká úroveň zákaznické podpory činí z VistaCredit jednoho z nejspolehlivějších hráčů na trhu nebankovních půjček.</p>\n<p>Když hledáte rychlé a flexibilní řešení svých finančních potřeb, VistaCredit je jasnou volbou. Níže se podíváme na všechny klíčové aspekty této půjčky, včetně jejích výhod, podmínek a zkušeností zákazníků.</p>\n<p><iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/eB489olXt90?si=L2vivymW1kGiv_bz\" title=\"YouTube video player\"></iframe></p>\n<h2 id=\"proc-si-vybrat-pujcku-od-vistacredit\">Proč si vybrat půjčku od VistaCredit?</h2>\n<p>VistaCredit představuje inovativní přístup ke krátkodobým půjčkám. Na rozdíl od klasických bankovních úvěrů je tato půjčka dostupná téměř okamžitě, a to bez zbytečné byrokracie. Je ideální pro všechny, kdo potřebují rychle vyřešit své finanční záležitosti. Mezi hlavní důvody, proč byste měli zvolit VistaCredit, patří:</p>\n<ol>\n<li>Rychlost: Peníze můžete mít na účtu do několika minut od schválení žádosti.</li>\n<li>Flexibilní výše půjčky: Možnost půjčit si přesně tolik, kolik potřebujete – od malých částek až po vyšší půjčky.</li>\n<li><strong>Variabilní doba splatnosti:</strong> Splatnost si můžete přizpůsobit svým možnostem, od několika dní po několik měsíců.</li>\n<li>Jednoduchost: Celý proces probíhá online, bez zbytečných dokumentů a návštěvy pobočky.</li>\n<li>Dostupnost: VistaCredit je vhodný i pro ty, kteří nemají dokonalou kreditní historii nebo pracují na dohodu, OSVČ či pobírají důchod.</li>\n<li>Transparentnost: Žádné skryté poplatky, všechny podmínky jsou jasně uvedeny už při podání žádosti.</li>\n<li>Možnost předčasného splacení: Můžete půjčku splatit kdykoliv dříve bez sankcí, což je u nebankovních poskytovatelů velká výhoda.</li>\n</ol>\n<h2 id=\"hlavni-vyhody-pujcky-vistacredit\">Hlavní výhody půjčky VistaCredit</h2>\n<ol>\n<li>Blesková rychlost schválení:<br/>\nPokud se ocitnete v nečekané situaci, kdy potřebujete peníze ihned, VistaCredit je rozumnou volbou. Po odeslání žádosti o půjčku získáte schválení během několika minut. Po schválení jsou prostředky okamžitě odeslány na váš bankovní účet.</li>\n<li>Flexibilní výše půjčky:<br/>\nVistaCredit umožňuje žádat o částky podle vašich aktuálních potřeb. Můžete si půjčit od menších částek v řádu tisíců korun až po větší sumy, které pokryjí větší finanční potřeby.</li>\n<li>Jednoduchost sjednání:<br/>\nCelý proces půjčky je plně online. Nemusíte vyplňovat složité papírové formuláře, navštěvovat pobočky ani hledat ručitele.</li>\n<li>Dostupnost pro široké spektrum klientů:<br/>\nVistaCredit je dostupný i pro ty, kteří mohou mít problém získat půjčku v bance – například OSVČ, matky na mateřské dovolené, senioři nebo studenti.</li>\n<li>Transparentnost:<br/>\nVšechny podmínky, včetně úrokových sazeb a dalších poplatků, jsou jasně uvedeny předem. Zákazníci mají vždy jasný přehled o tom, kolik budou splácet.</li>\n<li>Předčasné splacení:<br/>\nBez ohledu na to, kdy se rozhodnete půjčku splatit, nebudou vám účtovány žádné dodatečné poplatky.</li>\n<li>Možnost refinancování:<br/>\nPokud se dostanete do situace, kdy nejste schopni půjčku splatit včas, VistaCredit nabízí možnost refinancování a prodloužení splatnosti.</li>\n</ol>\n<h2 id=\"jak-vistacredit-funguje\">Jak VistaCredit funguje?</h2>\n<p>Sjednání půjčky od VistaCredit je rychlé a jednoduché. Celý proces lze shrnout do několika kroků:</p>\n<ol>\n<li>Vyplnění žádosti:<br/>\nNa webových stránkách VistaCredit vyplníte online formulář, kde uvedete požadovanou částku a dobu splatnosti.</li>\n<li>Ověření údajů:<br/>\nVistaCredit ověří vaše údaje a bonitu. Tento proces je rychlý a probíhá online, takže není třeba osobní návštěva ani telefonický hovor.</li>\n<li>Schválení půjčky:<br/>\nPokud splňujete podmínky, žádost je schválena během několika minut.</li>\n<li>Odeslání peněz:<br/>\nPeníze jsou okamžitě odeslány na váš bankovní účet a obvykle dorazí ještě tentýž den.</li>\n<li>Splacení půjčky:<br/>\nPůjčku můžete splatit buď jednorázově, nebo podle nastaveného splátkového kalendáře. V případě potřeby lze požádat o prodloužení splatnosti.</li>\n</ol>\n<h2 id=\"podminky-pro-ziskani-pujcky\">Podmínky pro získání půjčky</h2>\n<p>Půjčku od VistaCredit mohou získat osoby, které splňují následující podmínky:</p>\n<ul>\n<li>Věk minimálně 18 let.</li>\n<li>Trvalé bydliště v České republice.</li>\n<li>Platný občanský průkaz nebo jiný doklad totožnosti.</li>\n<li>Bankovní účet vedený na jméno žadatele.</li>\n<li>Stabilní příjem (z jakéhokoliv zdroje, včetně podnikání, brigád, mateřské nebo důchodu).</li>\n</ul>\n<h2 id=\"na-co-lze-pujcku-vyuzit\">Na co lze půjčku využít?</h2>\n<p>Půjčka od VistaCredit je neúčelová, což znamená, že ji můžete využít na cokoliv, například:</p>\n<ul>\n<li>Pokrytí nečekaných výdajů (oprava auta, nákup domácích spotřebičů apod.).</li>\n<li>Úhradu účtů nebo jiných finančních závazků.</li>\n<li>Dovolenou nebo jiné osobní potřeby.</li>\n<li>Investice do drobného podnikání.</li>\n</ul>\n<h2 id=\"nase-zkusenost-s-vistacredit\">Naše zkušenost s VistaCredit</h2>\n<p>Během testování jsme vyzkoušeli kompletní proces žádosti o půjčku od VistaCredit.</p>\n<ol>\n<li>Žádost:<br/>\nVyplnění formuláře bylo velmi snadné a zabralo mi jen několik minut. Potěšilo mě, že nebylo nutné dokládat rozsáhlou dokumentaci ani shánět ručitele.</li>\n<li>Schválení:<br/>\nŽádost byla schválena do deseti minut. Na e-mail jsme obdrželi potvrzení a podmínky půjčky, které byly jasně a přehledně uvedeny.</li>\n<li>Peníze na účtu:<br/>\nPeníze mi byly připsány na účet během půl hodiny od schválení, což je vynikající výsledek.</li>\n<li>Splacení:<br/>\nPůjčku jsme splatili dříve a nebyly mi účtovány žádné sankce, což mě mile překvapilo.</li>\n</ol>\n<h2 id=\"pro-koho-to-je-a-pro-koho-rozhodne-ne\">Pro koho to je a pro koho rozhodně ne</h2>\n<p>VistaCredit je vhodná pro:</p>\n<ul>\n<li>Lidi, kteří potřebují peníze ihned a nechtějí čekat na zdlouhavé schvalování v bance.</li>\n<li>Ty, kteří mají nižší bonitu nebo netradiční zdroje příjmů (OSVČ, matky na mateřské, senioři).</li>\n<li>Zákazníky, kteří ocení jednoduchost, rychlost a transparentnost nebankovní půjčky.</li>\n</ul>\n<h2 id=\"kolik-vistacredit-opravdu-stoji-a-na-co-si-dat-pozor\">Kolik VistaCredit opravdu stojí a na co si dát pozor</h2>\n<p>Recenze neuvádí ani rozsah částek, ani RPSN, ani žádnou konkrétní sazbu. Popisuje flexibilitu, ale žádné číslo, kterým by se dala s konkurencí porovnat.</p>\n<p>Splácí se v rozmezí podle dohody. Krátký konec téhle škály znamená jedinou výplatu mezi půjčením a vrácením, což je málo prostoru na nečekané výdaje.</p>\n<p>Poplatek za posunutí splatnosti v textu chybí. Zjistěte si ho předem, ne až ve chvíli, kdy peníze na splátku nemáte.</p>\n<p>Krátkodobá půjčka neřeší dlouhodobý nedostatek peněz. Když se splátka nestíhá, prodloužení problém jen odsune a prodraží. Levnější cestou bývá kontokorent u vlastní banky.</p>\n<h2 id=\"zaverem\">Závěrem</h2>\n<p>VistaCredit je spolehlivý a flexibilní poskytovatel nebankovních půjček, který dokáže uspokojit potřeby širokého spektra klientů. Díky rychlosti vyřízení, jasným podmínkám a snadnému online procesu je tato půjčka ideálním řešením pro každého, kdo potřebuje rychle získat peníze bez zbytečných komplikací.</p>"
+ "body": "<p><strong>VistaCredit už není půjčka pro každého. Podle svého webu dává úvěr jen podnikatelům s aktivním živnostenským oprávněním a jen na výdaje spojené s podnikáním.</strong> Oprávnění ověřuje hned v druhém kroku žádosti (ověřeno 23. 12. 2026).</p>\n<p>Příklad přímo z kalkulačky: půjčíte si 4 000 Kč na 35 dní, zaplatíte poplatek 1 240 Kč a jednorázově vrátíte <strong>5 240 Kč. RPSN je 1 571 %</strong>. Za pět týdnů tedy přeplatíte 31 % z půjčené částky.</p>\n<h2 id=\"podminky-vistacredit-v-kostce\">Podmínky VistaCredit v kostce</h2>\n<div class=\"tabulka\"><table>\n<thead><tr><th>Údaj</th><th>Hodnota</th></tr></thead>\n<tbody>\n<tr><td>Pro koho</td><td>podnikatelé s aktivním živnostenským oprávněním</td></tr>\n<tr><td>Výše úvěru</td><td>3 000 až 25 000 Kč</td></tr>\n<tr><td>Splatnost</td><td>14 až 70 dní</td></tr>\n<tr><td>Poplatek (4 000 Kč na 35 dní)</td><td>1 240 Kč</td></tr>\n<tr><td>Vrátíte</td><td>5 240 Kč jednou splátkou</td></tr>\n<tr><td>Prodloužení</td><td>až o 35 dní, podle ceníku za stejnou cenu</td></tr>\n</tbody>\n</table></div>\n<p>Když si tutéž částku vezmete rovnou na 70 dní, kalkulačka připočte dalších 1 040 Kč. Za 4 000 Kč tak vrátíte 6 280 Kč.</p>\n<h2 id=\"proc-je-rpsn-tak-vysoke\">Proč je RPSN tak vysoké</h2>\n<p>RPSN přepočítává náklady na celý rok, takže u pětitýdenní půjčky vychází extrémně. Poskytovatel to na webu vysvětluje sám a má pravdu. Užitečnější je proto dívat se na koruny: přes tisícovku navíc za každých 4 000 Kč na pět týdnů.</p>\n<h2 id=\"uver-na-podnikani-znamena-slabsi-ochranu\">Úvěr na podnikání znamená slabší ochranu</h2>\n<p>Zákon o spotřebitelském úvěru chrání lidi, kteří si půjčují mimo podnikání. U podnikatelského úvěru se na jeho pravidla spolehnout nemůžete:</p>\n<ul>\n<li>nemáte zákonné právo odstoupit od smlouvy do 14 dnů bez udání důvodu,</li>\n<li>neplatí zákonný strop pro smluvní pokuty u spotřebitelských úvěrů,</li>\n<li>poskytovatel nemusí posuzovat vaši schopnost splácet tak, jak to zákon ukládá u spotřebitelů.</li>\n</ul>\n<p>Rozhoduje tedy to, co stojí ve smlouvě a v ceníku. Před podpisem si v nich najděte poplatek za prodloužení a sankce za zpoždění. Kdo potřebuje peníze na domácnost, neměl by si brát úvěr na živnostenský list jen proto, že ho má.</p>\n<p><iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/eB489olXt90?si=L2vivymW1kGiv_bz\" title=\"YouTube video player\"></iframe></p>\n<h2 id=\"jak-zadost-probiha\">Jak žádost probíhá</h2>\n<ol>\n<li>V kalkulačce nastavíte částku a splatnost a hned vidíte celkovou cenu.</li>\n<li>Web ověří živnostenské oprávnění.</li>\n<li>Vyplníte zbývající kroky formuláře, celkem jich je osm.</li>\n<li>Předschválení slibuje VistaCredit do jedné minuty.</li>\n<li>Úvěr vrátíte jednorázově v den splatnosti. Přes klientský účet ho jde prodloužit.</li>\n</ol>\n<h2 id=\"komu-se-to-vyplati-a-komu-ne\">Komu se to vyplatí a komu ne</h2>\n<p>Smysl to dává jen živnostníkovi, který má jistou fakturu splatnou do několika týdnů a potřebuje překlenout malý výpadek. I tehdy zkuste nejdřív kontokorent k podnikatelskému účtu nebo domluvu s dodavatelem na pozdější splatnosti. Obojí bývá levnější.</p>\n<p>Pro zaměstnance, seniory, studenty nebo rodiče na rodičovské tahle nabídka není. Nabídky pro spotřebitele porovnáváme v článku <a href=\"/pujcka-na-obcanku-recenze/\">půjčka na občanku</a> a v přehledu <a href=\"/finance/pujcky/nebankovni-pujcky/\">nebankovních půjček</a>.</p>\n<h2 id=\"zaverem\">Závěrem</h2>\n<p>VistaCredit cenu neskrývá, jenže ta cena je vysoká a úvěr je určený jen podnikatelům. Berte ho jako krajní řešení na pár týdnů, a jen když víte, z čeho ho splatíte.</p>"
 }

@@ -6,6 +6,8 @@ from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlsplit
 import requests
 PL = {x['slug'].strip('/'): x['url'] for x in json.load(open('src/data/pretty-links.json'))}
+NAH = json.load(open('src/data/affil.json'))['nahrady']  # ended campaigns, replaced at build time
+PL = {k: NAH.get(u, u) for k, u in PL.items()}
 H = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/142.0 Safari/537.36', 'Accept-Language': 'cs'}
 NET = re.compile(r'(^|\.)(ehub\.cz|go2cloud\.org|affilmaster\.com|affiliateport\.eu|scaletrk\.com|dognet\.(com|sk)|awin1\.com|kqzyfj\.com|tkqlhce\.com|jdoqocy\.com|dpbolvw\.net|anrdoezrs\.net)$')
 L = {}

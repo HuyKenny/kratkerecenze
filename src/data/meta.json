@@ -6772,5 +6772,90 @@
 "Organization",
 "WebSite"
 ]
+},
+"/jazykove-aplikace-jako-vanocni-darek/": {
+"status": 200,
+"title": "Jazyková aplikace jako vánoční dárek: ceny a výběr",
+"desc": "Duolingo, Babbel, Busuu nebo Memrise pod stromeček? Ceny předplatného v českém App Store, jak aplikaci darovat a komu se která hodí.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/jazykove-aplikace-jako-vanocni-darek/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/11/jazykove-aplikace-jako-vanocni-darek-pexels-14814047.webp",
+"h1": "Jazyková aplikace jako vánoční dárek: kterou koupit a na kolik vyjde",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/pf-2027-vanocni-prani-s-qr-kodem/": {
+"status": 200,
+"title": "PF 2027 s QR kódem: video, fotky i platba na přání",
+"desc": "Jak dát na novoročenku PF 2027 QR kód s videem, fotkami nebo QR Platbou: statický kód zdarma, velikost pro tisk a chyby, kvůli kterým se nenačte.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/pf-2027-vanocni-prani-s-qr-kodem/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/11/pf-2027-vanocni-prani-s-qr-kodem-pexels-6149051.webp",
+"h1": "PF 2027 a vánoční přání s QR kódem: video, fotky i platba",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/e-shop-pred-vanoci-checklist/": {
+"status": 200,
+"title": "E-shop před Vánoci: checklist rychlosti, SSL a SEO",
+"desc": "Checklist pro malý e-shop před Vánoci: Core Web Vitals na mobilu, platnost SSL, rozbité stránky, index v Googlu, doručení a pokladna za tři hodiny.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/e-shop-pred-vanoci-checklist/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/11/e-shop-pred-vanoci-checklist-pexels-7289732.webp",
+"h1": "E-shop před Vánoci: kontrola rychlosti, SSL a SEO za jedno odpoledne",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/seznamky-recenze-2026/": {
+"status": 200,
+"title": "Seznamky 2026: kolik stojí, co je zdarma a na co pozor",
+"desc": "Ceny Tinderu, Bumble, Badoo, Hinge a českých seznamek v prosinci 2026, co umí zdarma, jak zrušit předplatné a jak poznat podvodníka.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/seznamky-recenze-2026/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/seznamky-recenze-2026-pexels-7339318.webp",
+"h1": "Seznamky 2026 v praxi: kolik stojí, co umí zdarma a na co si dát pozor",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/pujcka-na-obcanku-recenze/": {
+"status": 200,
+"title": "Půjčka na občanku: recenze 8 nabídek a skutečné RPSN",
+"desc": "Půjčky na občanku od 8 poskytovatelů: příklady z prosince 2026, kolik vrátíte, RPSN od 7,1 % do 9 055 %, vaše práva a kdy si nepůjčovat.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/pujcka-na-obcanku-recenze/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/pujcka-na-obcanku-recenze-pexels-8062357.webp",
+"h1": "Půjčka na občanku: recenze nabídek a skutečná cena (RPSN)",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }

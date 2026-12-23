@@ -1,0 +1,60 @@
+{
+ "id": 5493,
+ "path": "/pf-2027-vanocni-prani-s-qr-kodem/",
+ "title": "PF 2027 a vánoční přání s QR kódem: video, fotky i platba",
+ "date": "2026-12-23T11:39:18Z",
+ "modified": "2026-12-23T11:39:18Z",
+ "cover": {
+  "src": "/wp-content/uploads/2026/11/pf-2027-vanocni-prani-s-qr-kodem-pexels-6149051.webp",
+  "alt": "Vánoční a novoroční přání s kaligrafií",
+  "w": 1200,
+  "h": 800
+ },
+ "nazev": "PF 2027 s QR kódem",
+ "cats": [
+  114
+ ],
+ "tags": [],
+ "skore": null,
+ "shrnuti": "",
+ "klady": [],
+ "zapory": [],
+ "kriteria": [],
+ "zdroj": "",
+ "odkaz": "",
+ "toc": [
+  [
+   "co-muze-qr-kod-na-prani-skryvat",
+   "Co může QR kód na přání skrývat"
+  ],
+  [
+   "staticky-nebo-dynamicky-kod",
+   "Statický, nebo dynamický kód"
+  ],
+  [
+   "jak-vyrobit-kod-krok-za-krokem",
+   "Jak vyrobit kód krok za krokem"
+  ],
+  [
+   "velikost-a-design-kdy-se-kod-nenacte",
+   "Velikost a design: kdy se kód nenačte"
+  ],
+  [
+   "qr-platba-na-prani-prispevek-na-spolecny-darek",
+   "QR Platba na přání: příspěvek na společný dárek"
+  ],
+  [
+   "modelovy-priklad-rodinna-pf-2027-na-40-adres",
+   "Modelový příklad: rodinná PF 2027 na 40 adres"
+  ],
+  [
+   "firemni-novorocenky",
+   "Firemní novoročenky"
+  ],
+  [
+   "caste-otazky",
+   "Časté otázky"
+  ]
+ ],
+ "body": "<p><strong>QR kód na novoročence je nejjednodušší způsob, jak k papírovému přání přidat něco, co se do obálky nevejde: video od dětí, album fotek z celého roku nebo platbu příspěvku na společný dárek. Stačí statický kód zdarma, vektorový soubor pro tisk a test na dvou telefonech.</strong></p>\n<p>Klasická PF se za posledních deset let změnila. Lidé je pořád rádi dostávají, ale méně je čtou, protože jsou si podobné jako vejce vejci: zimní krajina, „hodně zdraví a štěstí“, podpis. Malý čtvereček v rohu přání přitom dokáže udělat z obyčejné novoročenky zážitek. Babička naskenuje kód a uvidí, jak vnučka zpívá koledu. Kolegové otevřou galerii z firemního výletu. Spolužáci z gymnázia najdou pozvánku na sraz s odkazem na mapu. V článku projdeme, co do kódu dát, jak ho vyrobit a vytisknout, a na co si dát pozor, aby se dal opravdu přečíst.</p>\n<h2 id=\"co-muze-qr-kod-na-prani-skryvat\">Co může QR kód na přání skrývat</h2>\n<p>QR kód je jen schránka na krátký text. Nejčastěji obsahuje webovou adresu, ale umí i kontakt, Wi-Fi nebo událost v kalendáři. Pro vánoční a novoroční přání se osvědčily tyhle varianty:</p>\n<ul>\n<li><strong>Video.</strong> Krátké přání nahrané na telefon, uložené na YouTube (jako neveřejné), Google Drive nebo iCloud s odkazem pro sdílení. Ideální pro prarodiče a vzdálenou rodinu.</li>\n<li><strong>Fotky z roku.</strong> Sdílené album s dvaceti nejlepšími fotkami. Funguje skvěle u rodinných PF, kde se na přední stranu vejde jen jedna fotka.</li>\n<li><strong>Playlist.</strong> Písničky, které vás letos provázely, nebo vánoční playlist pro firmu.</li>\n<li><strong>Pozvánka.</strong> Odkaz na formulář nebo událost do kalendáře, třeba na lednový sraz nebo firemní novoroční setkání.</li>\n<li><strong>Platba.</strong> Kód ve formátu QR Platba, který po naskenování v bankovní aplikaci předvyplní číslo účtu, částku a zprávu. Hodí se na sbírku na společný dárek nebo na dobrovolný příspěvek charitě.</li>\n</ul>\n<h2 id=\"staticky-nebo-dynamicky-kod\">Statický, nebo dynamický kód</h2>\n<p>Tohle rozhodnutí udělejte dřív, než pošlete přání do tisku. <strong>Statický kód</strong> nese obsah přímo v sobě. Nikdy nevyprší, nepotřebuje žádný server a je zdarma. Jeho nevýhoda: když se odkaz změní nebo video smažete, kód povede do prázdna. <strong>Dynamický kód</strong> obsahuje krátkou adresu na serveru poskytovatele, takže cíl můžete změnit i po vytištění a vidíte, kolikrát ho někdo naskenoval. Obvykle se za něj ale platí a závisíte na tom, co poskytovatel udělá po skončení předplatného.</p>\n<p>Pro rodinné přání stačí statický kód. Jen dbejte, aby odkaz vedl na místo, které nebudete mazat. Dynamický kód dává smysl u firemních novoročenek, kde chcete vědět, kolik lidí se na video podívalo, nebo kde se cíl může změnit.</p>\n<h2 id=\"jak-vyrobit-kod-krok-za-krokem\">Jak vyrobit kód krok za krokem</h2>\n<ol>\n<li><strong>Připravte cíl.</strong> Nahrajte video nebo vytvořte album a zkopírujte odkaz pro sdílení. Otevřete ho v anonymním okně prohlížeče, ať ověříte, že ho uvidí i člověk bez přihlášení.</li>\n<li><strong>Vygenerujte kód.</strong> Pro statický kód bez registrace a bez vodoznaku použijte například <a href=\"https://qrflowy.com/cs/qr-kod-generator\" rel=\"noopener\" target=\"_blank\">český generátor QR kódů QRFlowy</a>, který kód vytvoří přímo v prohlížeči a před stažením ho zkusí přečíst, takže hned poznáte, jestli logo nebo barvy nezhoršily čitelnost. Upozornění: QRFlowy patří do stejného portfolia webů jako Krátké recenze.</li>\n<li><strong>Stáhněte vektor.</strong> Do tiskárny posílejte PDF nebo SVG, ne obrázek PNG. Vektor zůstane ostrý v jakékoli velikosti.</li>\n<li><strong>Umístěte kód do návrhu.</strong> Nechte kolem něj bílý okraj, ideálně aspoň v šířce čtyř malých čtverečků kódu, a dejte k němu krátkou výzvu: „Naskenujte a pusťte si naše přání“.</li>\n<li><strong>Otestujte.</strong> Vytiskněte jeden kus na domácí tiskárně a naskenujte ho dvěma různými telefony, ideálně jedním starším. Teprve pak objednejte celý náklad.</li>\n</ol>\n<p>Srovnání čtyř bezplatných generátorů, včetně toho, které zobrazují po naskenování reklamu, najdete v našem článku <a href=\"/qr-kod-generator-zdarma-srovnani/\">QR kód zdarma: srovnání generátorů</a>.</p>\n<h2 id=\"velikost-a-design-kdy-se-kod-nenacte\">Velikost a design: kdy se kód nenačte</h2>\n<p>Kód na přání se čte z ruky, tedy z blízka, takže nemusí být velký. Většina telefonů bez problémů přečte kód o straně kolem 2 cm, pokud nese krátkou adresu. Čím delší odkaz, tím hustší mřížka a tím větší kód potřebujete. Dlouhé odkazy na sdílená alba proto stojí za to zkrátit, nebo kód prostě zvětšit.</p>\n<div class=\"tabulka\"><table>\n<thead><tr><th>Chyba</th><th>Proč vadí</th><th>Řešení</th></tr></thead>\n<tbody>\n<tr><td>světlý kód na světlém pozadí</td><td>čtečka nerozliší tmavé a světlé body</td><td>tmavý kód na světlém podkladu</td></tr>\n<tr><td>kód přes fotku nebo vzor</td><td>čtečka neodliší kód od pozadí</td><td>bílý rámeček kolem kódu</td></tr>\n<tr><td>velké logo uprostřed</td><td>překryje příliš mnoho dat</td><td>logo do zhruba pětiny šířky, vyšší korekce chyb</td></tr>\n<tr><td>lesklá laminace</td><td>odlesk ruší skenování pod lampou</td><td>matný papír nebo matná laminace</td></tr>\n<tr><td>kód na přehybu přání</td><td>zlom deformuje mřížku</td><td>kód na rovnou plochu</td></tr>\n</tbody>\n</table></div>\n<h2 id=\"qr-platba-na-prani-prispevek-na-spolecny-darek\">QR Platba na přání: příspěvek na společný dárek</h2>\n<p>V Česku funguje standard QR Platba, který podporují bankovní aplikace všech velkých bank. Kód obsahuje číslo účtu ve formátu IBAN, částku, měnu a zprávu pro příjemce. Po naskenování v bankovní aplikaci se platba předvyplní a stačí ji potvrdit. Na přání to dává smysl třeba takhle: „Letos se skládáme dědovi na elektrokolo, kdo chce přispět, naskenuje kód.“ Částku můžete nechat prázdnou, ať si každý zvolí sám.</p>\n<p>Pozor na jednu věc: kód s číslem účtu se dostane ke každému, kdo přání uvidí. Na veřejná místa (nástěnka, sociální sítě) ho nedávejte.</p>\n<h2 id=\"modelovy-priklad-rodinna-pf-2027-na-40-adres\">Modelový příklad: rodinná PF 2027 na 40 adres</h2>\n<p>Rodina posílá 40 přání. Na přední straně je jedna společná fotka, uvnitř text a QR kód o straně 2,5 cm s odkazem na neveřejné video, kde děti zpívají koledu. Kód je statický, vygenerovaný zdarma a stažený jako PDF. Tiskárna přání vytiskne podle svého ceníku, QR kód cenu nezvýší ani o korunu. Jediný čas navíc je natočení videa a test kódu. Výsledek: babička ve Znojmě a teta v Kanadě uvidí stejné přání, ale i živé děti, které se na fotce jen usmívají.</p>\n<h2 id=\"firemni-novorocenky\">Firemní novoročenky</h2>\n<p>U firmy se QR kód vyplatí ještě víc. Místo obecného „děkujeme za spolupráci“ může vést na krátké video od týmu, na přehled toho, co firma za rok udělala, nebo na stránku s novými kontakty. Pokud chcete měřit, kolik klientů přání otevřelo, nemusíte hned platit dynamický kód: stačí do odkazu přidat parametry UTM a návštěvy uvidíte v analytice webu. Dynamický kód se hodí, když se cíl může změnit, třeba u pozvánky, jejíž program ještě není hotový.</p>\n<h2 id=\"caste-otazky\">Časté otázky</h2>\n<h3>Vyprší QR kód na přání?</h3>\n<p>Statický kód nevyprší nikdy, obsah je přímo v jeho vzoru. Přestat fungovat může jen cíl, například smazané video. Dynamický kód závisí na poskytovateli.</p>\n<h3>Jak malý může QR kód na přání být?</h3>\n<p>U krátké adresy obvykle stačí strana kolem 2 cm. U dlouhých odkazů kód zvětšete a vždy ho před tiskem vyzkoušejte na dvou telefonech.</p>\n<h3>Můžu do kódu dát rovnou video?</h3>\n<p>Ne. Kód unese jen krátký text, video tedy nahrajte na úložiště nebo YouTube a do kódu dejte odkaz.</p>\n<h3>Funguje QR Platba ve všech bankách?</h3>\n<p>Standard QR Platba podporují bankovní aplikace velkých českých bank. Pokud si nejste jistí, vyzkoušejte kód nejdřív sami ve své aplikaci.</p>\n<p><small>Úvodní fotografie: olia danilevich / Pexels.</small></p>"
+}
