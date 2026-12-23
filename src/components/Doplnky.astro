@@ -1,0 +1,9 @@
+---
+/** Optional parts of a re-checked review: comparison with rivals (live scores), questions people search for, sources with the date of the check. */
+import { type Recenze, cislo, datum, recenze, telo } from '../lib/data';
+const { r } = Astro.props as { r: Recenze };
+const proti = (r.porovnani ?? []).map((s) => { const x = recenze.find((y) => y.slug === s); if (!x) throw new Error(`porovnani: ${r.slug} → ${s}`); return x; });
+---
+{proti.length > 0 && <section class="text"><h2 id="srovnani">{r.nazev} a konkurence</h2><div class="tabulka"><table><thead><tr><th>Název</th><th>Skóre</th><th>Hlavní plus</th><th>Hlavní minus</th></tr></thead><tbody>{[r, ...proti].map((x) => <tr><td>{x === r ? <b>{x.nazev}</b> : <a href={x.path}>{x.nazev}</a>}</td><td><b>{x.skore ? cislo(x.skore) : '–'}</b></td><td>{x.klady[0] ?? '–'}</td><td>{x.zapory[0] ?? '–'}</td></tr>)}</tbody></table></div></section>}
+{r.faq?.length && <section class="faq"><h2 id="caste-otazky">Časté otázky</h2>{r.faq.map(([q, a]) => <details><summary>{q}</summary><div class="text"><p set:html={telo(a)} /></div></details>)}</section>}
+{r.zdroje?.length && <section class="text"><h2 id="zdroje">Z čeho jsme vycházeli</h2><ul>{r.zdroje.map(([t, u]) => <li><a href={u} target="_blank" rel="nofollow noopener">{t}</a></li>)}</ul>{r.overeno && <p class="male">Poslední kontrola údajů: {datum(r.overeno)}. Podmínky se mění, před objednávkou je zkontrolujte přímo u obchodu nebo služby.</p>}</section>}

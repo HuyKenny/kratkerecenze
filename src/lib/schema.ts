@@ -27,7 +27,7 @@ function typ(r: Recenze) {
 }
 export function ldRecenze(r: Recenze, m: any) {
 	const k = hlavniKat(r), s = souhrn(r.id);
-	return graf([web, obrazek(r), drob(r.path, [...(k ? [...predci(k), k].map((x) => [x.name, x.path] as [string, string]) : []), [r.title, r.path]]), stranka(r.path, m.title, r), clanek(r.path, m.title, m.desc, r, 'BlogPosting', k?.name), ...((videa as any)[r.path] ?? []),
+	return graf([web, obrazek(r), drob(r.path, [...(k ? [...predci(k), k].map((x) => [x.name, x.path] as [string, string]) : []), [r.title, r.path]]), stranka(r.path, m.title, r), clanek(r.path, m.title, m.desc, r, 'BlogPosting', k?.name), r.faq?.length && { '@type': 'FAQPage', '@id': `${B}${r.path}#faq`, mainEntity: r.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a.replace(/<[^>]+>/g, '') } })) }, ...((videa as any)[r.path] ?? []),
 		r.skore && {
 			'@type': typ(r), '@id': `${B}${r.path}#produkt`, name: r.nazev, description: r.shrnuti || undefined, image: r.cover ? B + r.cover.src : undefined,
 			review: { '@type': 'Review', reviewRating: { '@type': 'Rating', ratingValue: r.skore, bestRating: 10, worstRating: 0 }, author: ORG, datePublished: r.date.slice(0, 10), dateModified: r.modified.slice(0, 10), reviewBody: r.shrnuti || undefined, positiveNotes: seznam(r.klady), negativeNotes: seznam(r.zapory) },

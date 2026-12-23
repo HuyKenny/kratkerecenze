@@ -42,7 +42,8 @@ const dead = new Map();
 for (const f of files.filter((x) => x.endsWith('.html'))) {
 	const h = readFileSync(D + f, 'utf8');
 	for (const [, u] of h.matchAll(/(?:href|src|content)="((?:https:\/\/kratkerecenze\.cz)?\/(?!\/)[^"#?]*)/g)) { const p = decodeURI(u.replace(B, '') || '/'); if (!je(p) && !R(p) && !p.startsWith('/_pagefind') && p !== '/404/') (dead.get(p) ?? dead.set(p, []).get(p)).push(f); else if (R(p)?.[1] === 301 && !p.endsWith('/feed/') && !/^\/(add-review)/.test(p)) err('internal link through 301', `${p} in ${f}`); }
-	for (const [t, u] of h.matchAll(/<a [^>]*href="(https?:\/\/[^"]+)"[^>]*>/g)) { const v = un(u); if (affiliate(v) !== v) err('plain link, we have a partner link', `${v} in ${f}`); if (/ class="tlacitko"/.test(t) && jePartner(v) !== /rel="[^"]*sponsored/.test(t)) err('rel of button', `${v} in ${f}`); }
+	const hz = h.replace(/<h2 id="zdroje">[\s\S]*?<\/section>/, ''); // sources link to the official pages directly
+	for (const [t, u] of hz.matchAll(/<a [^>]*href="(https?:\/\/[^"]+)"[^>]*>/g)) { const v = un(u); if (affiliate(v) !== v) err('plain link, we have a partner link', `${v} in ${f}`); if (/ class="tlacitko"/.test(t) && jePartner(v) !== /rel="[^"]*sponsored/.test(t)) err('rel of button', `${v} in ${f}`); }
 	if (/<\/(aside|div|section|p|header)>\s*(0|undefined|null|NaN|false)\s*</.test(h)) err('stray value in page', f);
 	if (/<(iframe|img)[^>]*src=""/.test(h)) err('empty src', f); if (/\[\/?(wpsm|rehub|vc_|su_|content-egg)/.test(h)) err('shortcode left', f);
 }
@@ -55,6 +56,8 @@ for (const s of files.filter((f) => /sitemap\d?\.xml$/.test(f))) {
 	for (const p of now) if (!je(p) || /noindex/.test(live[p]?.robots || '')) err('sitemap URL not indexable', p);
 	now.forEach((p) => vSitemape.add(p));
 }
+for (const f of readdirSync('src/content/recenze')) { const r = J('src/content/recenze/' + f); if (!r.overeno) continue; // re-checked reviews keep the agreed parts
+	if (!/<table/.test(r.body)) err('re-checked review without a table', f); if (!(r.faq?.length >= 3)) err('re-checked review without questions', f); if (!r.zdroje?.length) err('re-checked review without sources', f); if (r.modified.slice(0, 10) < r.overeno) err('re-checked review with an old date', f); }
 for (const f of readdirSync('seed').filter((x) => /sitemap/.test(x))) for (const [u] of J('seed/' + f)) if (!vSitemape.has(u.replace(B, ''))) err('gone from sitemap', `${f} ${u}`);
 if (files.length > 19000) err('limit', files.length); for (const f of files) if (statSync(D + f).size > 25e6) err('file over 25 MB', f);
 if (/[\w.]+@(?!kratkerecenze)[\w-]+\.\w+/.test(existsSync('src/data/komentare.local.json') ? readFileSync('src/data/komentare.local.json', 'utf8') : '')) err('e-mail in comments', '');

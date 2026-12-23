@@ -102,3 +102,5 @@ img{max-width:100%;height:auto;display:block}ul,ol{margin:0;padding:0}button,inp
 @media(prefers-reduced-motion:reduce){.karta *,.bubliny li{transition:none}}
 
 .sloupce{columns:4 13rem;column-gap:2rem;list-style:none;padding:0;margin:.75rem 0 0}.sloupce li{break-inside:avoid;padding:.3rem 0}.prehled h3{margin:1.75rem 0 0}
+
+.faq+.text,.text+.faq{margin-top:2.25rem}#srovnani+.tabulka table{min-width:36rem}

@@ -350,7 +350,7 @@
   "desc": "Kytary.cz dávají 90 dní na vrácení, což je mezi e-shopy nadstandard. Jak probíhá nákup nástroje, platby a co nás zarazilo."
  },
  "/recenze-e-shopu-olivie-cz/": {
-  "desc": "Na Olivie.cz stálý slevový kód není, ušetříte přes body Olivie⁺. Doprava zdarma od 3 000 Kč, vrácení do 30 dnů a naše zkušenost.",
+  "desc": "Na Olivie.cz stálý slevový kód není, ušetříte přes body Olivie⁺. Doprava zdarma od 3 000 Kč, vrácení do 30 dnů. Ověřeno 12/2026.",
   "title": "Olivie.cz recenze a slevový kód: jak ušetřit na šperku",
   "h1": "Olivie.cz recenze: slevový kód, body Olivie⁺ a podmínky"
  },
@@ -569,7 +569,9 @@
   "desc": "Star Casino: za registraci 100 Kč a 100 free spinů. Povolení má jen na technickou hru, ne na živou. 18+, hazard je rizikový."
  },
  "/recenze-stesti/": {
-  "desc": "Štěstí.cz: zdarma jeden nový kontakt denně, NAPLNO za 89 Kč na půl roku a bez automatické platby. Jak smazat profil a co chybí."
+  "desc": "Štěstí.cz: zdarma jeden nový kontakt denně, NAPLNO za 89 Kč na půl roku a bez automatické platby. Jak smazat profil a co chybí.",
+  "title": "Štěstí.cz recenze: cena, účet zdarma a smazání profilu",
+  "h1": "Štěstí.cz recenze: kolik stojí a jak funguje seznamka bez předplatného"
  },
  "/recenze-tipsport-cz-nejvetsi-sazkova-kancelar-v-ceske-republice/": {
   "desc": "Tipsport má nejširší nabídku sázek a živé přenosy, podmínky bonusů ale ukáže až po přihlášení. Co víme předem. 18+, hrajte zodpovědně."
@@ -686,5 +688,45 @@
  },
  "/nejvetsi-a-nejsilnejsi-iphone-15-pro-a-15-pro-max-se-predstavuji-na-trhu/": {
   "desc": "iPhone 15 Pro a Pro Max: ProMotion displej, titan, tlačítko činnosti a lepší zoom. Co je proti základnímu iPhonu 15 navíc a komu se vyplatí."
+ },
+ "/recenze-parfumdreams-cz/": {
+  "title": "Parfumdreams recenze 2026: je spolehlivý? Doprava a vrácení",
+  "desc": "Parfumdreams.cz není podvod, stojí za ním německá parfumerie. Doprava 79 Kč, od 599 Kč zdarma, vrácení do 180 dnů, dobírka 145 Kč.",
+  "h1": "Parfumdreams recenze: spolehlivost, doprava a vrácení do 180 dnů"
+ },
+ "/recenze-humanic-cz/": {
+  "title": "Humanic recenze 2026: vrácení zboží, poštovné a platby",
+  "desc": "Humanic: poštovné 99 Kč, do prodejny zdarma, vrácení do 14 dnů zdarma na prodejně. Jak vrátit boty a na co si dát pozor. Ověřeno 12/2026.",
+  "h1": "Humanic recenze: vrácení zboží, poštovné 99 Kč a výměna v prodejně"
+ },
+ "/recenze-joom/": {
+  "title": "Joom recenze 2026: je bezpečný? Clo, doprava a vrácení",
+  "desc": "Je Joom bezpečný? Peníze za nedoručené zboží vrací, ale čekáte 85 dní. Nově 5 € za položku z Číny, vrácení na vaše náklady. Ověřeno 12/2026.",
+  "h1": "Joom recenze: je bezpečný a kolik zaplatíte navíc"
+ },
+ "/recenze-libristo-cz/": {
+  "title": "Libristo recenze 2026: poštovné od 39 Kč a dodání knih",
+  "desc": "Libristo.cz: poštovné od 39 Kč, zdarma od 1 499 Kč, vrácení 14 dní, za příplatek až 90. Kdy knihy opravdu dorazí. Ověřeno 12/2026.",
+  "h1": "Libristo recenze: poštovné, dodací lhůty a vrácení knih"
+ },
+ "/recenze-pandora-cz/": {
+  "title": "Pandora recenze 2026: doprava, vrácení a reklamace",
+  "desc": "Pandora.cz: doprava 89 Kč, nad 1 500 Kč zdarma, vrácení do 30 dnů i na prodejně, reklamace 24 měsíců. Výměna velikosti jen v prodejně.",
+  "h1": "Pandora recenze: doprava, vrácení na prodejně a reklamace"
+ },
+ "/recenze-sephora-cz/": {
+  "title": "Sephora recenze 2026: doprava, vrácení a prodejny",
+  "desc": "Sephora.cz: doprava zdarma od 690 Kč, vrácení do 30 dnů i na prodejně, vyzvednutí za 2 hodiny. Co vrátit nejde. Ověřeno 12/2026.",
+  "h1": "Sephora recenze: doprava, podmínky vrácení a vyzvednutí v prodejně"
+ },
+ "/recenze-knihy-dobrovsky-cz/": {
+  "title": "Knihy Dobrovský recenze: spolehlivý e-shop? Doprava, vrácení",
+  "desc": "Jsou Knihy Dobrovský spolehlivé? Ano: prodejny po Česku, osobní odběr zdarma, dobírka 39 Kč, vrácení do 14 dní. Srovnání s konkurencí.",
+  "h1": "Knihy Dobrovský recenze: je to spolehlivý e-shop?"
+ },
+ "/recenze-bonprix-cz/": {
+  "title": "Bonprix recenze 2026: vrácení zboží, adresa a doprava 69 Kč",
+  "desc": "Bonprix.cz: doprava 69 Kč, dobírka 99 Kč, od 1 300 Kč zdarma. Jak vrátit zboží do 30 dnů, na jakou adresu a kolik to stojí. Ověřeno 12/2026.",
+  "h1": "Bonprix recenze: vrácení zboží, doprava 69 Kč a Klub Bonprix"
  }
 }

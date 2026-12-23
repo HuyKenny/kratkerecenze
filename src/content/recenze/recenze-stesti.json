@@ -1,9 +1,9 @@
 {
  "id": 5170,
  "path": "/recenze-stesti/",
- "title": "Štěstí.cz recenze: účet zdarma, NAPLNO od 89 Kč na půl roku a smazání profilu",
+ "title": "Štěstí.cz recenze: účet zdarma, NAPLNO od 89 Kč na půl roku a smazání profilu",
  "date": "2026-10-14T05:35:31Z",
- "modified": "2026-10-17T20:46:42Z",
+ "modified": "2026-12-23T13:44:43Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/stesti-platba-naplno-2026-10.webp",
   "alt": "Štěstí.cz: nápověda Platba za účet NAPLNO (89 Kč kartou, 99 Kč SMS na půl roku, bez automatického prodloužení), stav k 17. 10. 2026",
@@ -16,10 +16,10 @@
  ],
  "tags": [],
  "skore": 7.5,
- "shrnuti": "Zdarma 1 nový kontakt denně, NAPLNO 20 denně za 89 Kč kartou nebo 99 Kč SMS na půl roku, bez automatického prodloužení. VIP a TOP ceny veřejně chybí a při smazání profilu se platba nevrací.",
+ "shrnuti": "Zdarma 1 nový kontakt denně, NAPLNO 20 denně za 89 Kč kartou nebo 99 Kč SMS na půl roku, bez automatického prodloužení. VIP a TOP ceny veřejně chybí a při smazání profilu se platba nevrací.",
  "klady": [
   "Registrace i aktivace profilu je zdarma",
-  "NAPLNO za 89 Kč kartou nebo 99 Kč SMS na půl roku",
+  "NAPLNO za 89 Kč kartou nebo 99 Kč SMS na půl roku",
   "Nápověda tvrdí, že nikdy nedělá automaticky opakované platby",
   "Ověření profilu SMS a e-mailem proti smyšleným profilům",
   "Profil jde smazat okamžitě po přihlášení",
@@ -30,7 +30,7 @@
   "Cenu VIP členství a TOP bodů veřejný web neuvádí",
   "Zaplacené se při smazání profilu nevrací",
   "Ignorace uživatele funguje jen s VIP",
-  "Podmínky se rozcházejí ve věku 15 a 18 let",
+  "Podmínky se rozcházejí ve věku 15 a 18 let",
   "Telefonní podporu jsme nenašli, jen formulář a poštovní adresu"
  ],
  "kriteria": [
@@ -78,7 +78,7 @@
   ],
   [
    "cena-a-placene-funkce",
-   "Cena a placené funkce"
+   "Kolik stojí Štěstí.cz"
   ],
   [
    "bezpecnost-a-soukromi",
@@ -86,7 +86,7 @@
   ],
   [
    "podpora-a-zruseni-uctu",
-   "Podpora a zrušení účtu"
+   "Jak smazat profil a kontaktovat podporu"
   ],
   [
    "pro-koho-je-vhodna",
@@ -97,5 +97,39 @@
    "Verdikt"
   ]
  ],
- "body": "<p>Štěstí.cz je česká inzertní seznamka, která podle podmínek běží od 1. 6. 2006. Zdarma si zde založíte profil a můžete komunikovat s omezeným počtem nových lidí denně, placený typ účtu rozšiřuje limit. Služba je určená dospělým, 18+. Veřejné stránky nápovědy, podmínky a ceny jsme prošli 14. 10. 2026. Neregistrovali jsme se, nic neplatili a neviděli jsme prostředí po přihlášení, takže cenu VIP členství a některé placené služby veřejně popsat nemůžeme.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Podle webu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Provozovatel</td>\n<td>reklamace písemně na adrese Zásobování a.s., Štěstí.cz, Chloumecká 3376, 276 01 Mělník</td>\n</tr>\n<tr>\n<td>Minimální věk</td>\n<td>18+ (podmínky se v jednom místě rozcházejí a zmiňují 15 let)</td>\n</tr>\n<tr>\n<td>Cena</td>\n<td>zdarma; NAPLNO 89 Kč kartou nebo 99 Kč SMS na půl roku; ceny VIP a TOP bodů web neuvádí</td>\n</tr>\n<tr>\n<td>Automatické prodlužování</td>\n<td>ne, „nikdy nedělá automaticky opakované platby“</td>\n</tr>\n<tr>\n<td>Aktivace profilu</td>\n<td>zdarma, ověření telefonu SMS kódem a potvrzení e-mailu</td>\n</tr>\n<tr>\n<td>Smazání profilu</td>\n<td>po přihlášení odkaz Smazat můj profil se zadáním hesla; nevratné, poplatky se nevrací</td>\n</tr>\n<tr>\n<td>Podpora</td>\n<td>formulář v nápovědě; telefon web neuvádí</td>\n</tr>\n<tr>\n<td>Neaktivní profil</td>\n<td>po 6 měsících bez přihlášení může být smazán</td>\n</tr>\n</tbody>\n</table><figcaption>Přehled Štěstí.cz na jednu stránku, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"co-seznamka-nabizi\">Co seznamka nabízí</h2>\n<p>Úvodní strana ukazuje seznam profilů, inzeráty, fotoseznamku a filtry „kdo je nový“ a „právě online“. Podle údajů z 14. 10. 2026 uvádí provozovatel zhruba 64 tisíc lidí k seznámení, z toho přibližně 19,5 tisíce žen a 44,2 tisíce mužů; počet lidí online se během dne mění. Jsou to čísla provozovatele, nezávisle je neověřujeme. Poměr žen a mužů je tedy zhruba jedna ku dvěma. Nápověda uvádí také aplikaci pro Android a stránky pro mobil a tablet.</p>\n<h2 id=\"jak-funguje-registrace-a-profil\">Jak funguje registrace a profil</h2>\n<p>Po registraci je nutné profil aktivovat ve dvou krocích: ověřit telefonní číslo kódem z SMS a potvrdit e-mail odkazem. Aktivace je podle nápovědy zdarma a provozovatel ji zdůvodňuje snahou omezit množství smyšlených profilů. Jedno telefonní číslo lze použít jen u jednoho profilu a každý uživatel smí mít jen jeden profil. Podmínky dále zakazují reklamu a odkazy na weby, vulgární texty a fotografie, falešné profily a spam.</p>\n<h2 id=\"cena-a-placene-funkce\">Cena a placené funkce</h2>\n<ul>\n<li><strong>ZDARMA:</strong> po aktivaci můžete každý den oslovit jednu novou osobu. Počet lidí, kteří mohou kontaktovat vás, omezený není.</li>\n<li><strong>NAPLNO:</strong> až 20 nových osob denně, platba na půl roku. Nápověda uvádí 89 Kč při platbě kartou a 99 Kč při platbě SMS.</li>\n<li><strong>VIP členství:</strong> volitelná služba navíc, její cenu veřejná nápověda neuvádí. Funkce ignorace jiného uživatele funguje podle nápovědy jen při aktivním VIP.</li>\n<li><strong>TOP body:</strong> topování profilu na začátek seznamů, každý bod platí 24 hodin, nejdéle 7 dnů. Cena není na veřejných stránkách uvedená.</li>\n</ul>\n<p>Automatické prodlužování nenastává: nápověda tvrdí, že Štěstí.cz „nikdy nedělá automaticky opakované platby“. Po půl roce vás vyzve, zda chcete pokračovat v NAPLNO. Pokud ho neobnovíte, profil funguje dál s omezeními účtu zdarma.</p>\n<figure><img alt=\"Štěstí.cz: nápověda Platba za účet NAPLNO (89 Kč kartou, 99 Kč SMS na půl roku, bez automatického prodloužení), stav k 17. 10. 2026\" height=\"492\" src=\"/wp-content/uploads/2026/10/stesti-platba-naplno-2026-10.webp\" width=\"530\"/><figcaption>Nápověda Štěstí.cz, stránka Platba za účet NAPLNO, stav k 17. 10. 2026</figcaption></figure>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Typ účtu</th>\n<th>Nových kontaktů denně</th>\n<th>Cena podle webu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Zdarma</td>\n<td>1</td>\n<td>0 Kč</td>\n</tr>\n<tr>\n<td>NAPLNO</td>\n<td>až 20</td>\n<td>89 Kč kartou, 99 Kč SMS, na půl roku</td>\n</tr>\n<tr>\n<td>VIP členství</td>\n<td>web neuvádí</td>\n<td>web neuvádí</td>\n</tr>\n<tr>\n<td>TOP body</td>\n<td>web neuvádí (bod platí 24 hodin, nejdéle 7 dnů)</td>\n<td>web neuvádí</td>\n</tr>\n</tbody>\n</table><figcaption>Ceny Štěstí.cz, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"bezpecnost-a-soukromi\">Bezpečnost a soukromí</h2>\n<p>Obtěžující vzkaz lze označit a posoudí ho administrátor, při opakování podle pravidel následuje smazání profilu bez upozornění. Provozovatel si podmínkami vyhrazuje právo smazat profil bez udání důvodu a ostatním uživatelům se zobrazují údaje, které do profilu vložíte, včetně případných citlivých údajů, pokud je zveřejníte. Obecně dávejte pozor na falešné profily a žádosti o peníze nebo platby za komunikaci mimo web a první schůzku domluvte na veřejném místě. Rozpor v podmínkách: jedno místo říká, že seznamka je pro osoby od 15 let, jiné a nápověda o zakázaných aktivitách mluví o 18 letech. Pro nás platí 18+.</p>\n<h2 id=\"podpora-a-zruseni-uctu\">Podpora a zrušení účtu</h2>\n<p>Kontakt je přes formulář v nápovědě, reklamace jde uplatnit písemně na adrese Zásobování a.s., Štěstí.cz, Chloumecká 3376, 276 01 Mělník nebo formulářem. Telefon jsme nenašli. Profil smažete po přihlášení v přehledu odkazem Smazat můj profil, kde zadáte heslo. Smazání je nevratné a při smazání profilu nevzniká nárok na vrácení poplatku za NAPLNO, VIP ani TOP body. Neaktivní profil (6 měsíců bez přihlášení) může být smazán automaticky.</p>\n<h2 id=\"pro-koho-je-vhodna\">Pro koho je vhodná</h2>\n<p>Pro lidi, kteří chtějí české inzertní seznámení za malý poplatek bez předplatného, které se samo obnovuje, a nevadí jim denní limit nových kontaktů. Kdo chce psát často, potřebuje NAPLNO. Kdo čeká ověřené profily nebo telefonickou podporu, informace na veřejném webu nenajde.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Štěstí.cz je cenově jednoduché: zdarma s jedním novým kontaktem denně nebo 89 až 99 Kč na půl roku bez automatického prodloužení. Nevýhodou je neuvedená cena VIP a TOP, rozpor ve věku v podmínkách a to, že zaplacené se při smazání profilu nevrací. Před platbou zkontrolujte, co přesně kupujete.</p>"
+ "body": "<p>Štěstí.cz je levná česká seznamka bez předplatného. Zdarma oslovíte jednoho nového člověka denně, placený účet NAPLNO dovolí dvacet a stojí 89 Kč na půl roku. Sám se neobnovuje, takže odpadá nejčastější past placených seznamek.</p>\n<p>Veřejnou nápovědu, podmínky a ceny jsme prošli 14. 10. 2026. Neregistrovali jsme se a nic neplatili, prostředí po přihlášení proto nehodnotíme. Služba je pro dospělé, 18+.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Podle webu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Provozovatel</td>\n<td>reklamace písemně na adrese Zásobování a.s., Štěstí.cz, Chloumecká 3376, 276 01 Mělník</td>\n</tr>\n<tr>\n<td>Minimální věk</td>\n<td>18+ (podmínky se v jednom místě rozcházejí a zmiňují 15 let)</td>\n</tr>\n<tr>\n<td>Cena</td>\n<td>zdarma; NAPLNO 89 Kč kartou nebo 99 Kč SMS na půl roku; ceny VIP a TOP bodů web neuvádí</td>\n</tr>\n<tr>\n<td>Automatické prodlužování</td>\n<td>ne, „nikdy nedělá automaticky opakované platby“</td>\n</tr>\n<tr>\n<td>Aktivace profilu</td>\n<td>zdarma, ověření telefonu SMS kódem a potvrzení e-mailu</td>\n</tr>\n<tr>\n<td>Smazání profilu</td>\n<td>po přihlášení odkaz Smazat můj profil se zadáním hesla; nevratné, poplatky se nevrací</td>\n</tr>\n<tr>\n<td>Podpora</td>\n<td>formulář v nápovědě; telefon web neuvádí</td>\n</tr>\n<tr>\n<td>Neaktivní profil</td>\n<td>po 6 měsících bez přihlášení může být smazán</td>\n</tr>\n</tbody>\n</table><figcaption>Přehled Štěstí.cz na jednu stránku, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"co-seznamka-nabizi\">Co seznamka nabízí</h2>\n<p>Úvodní strana ukazuje seznam profilů, inzeráty, fotoseznamku a filtry „kdo je nový“ a „právě online“. Podle údajů z 14. 10. 2026 uvádí provozovatel zhruba 64 tisíc lidí k seznámení, z toho přibližně 19,5 tisíce žen a 44,2 tisíce mužů; počet lidí online se během dne mění. Jsou to čísla provozovatele, nezávisle je neověřujeme. Poměr žen a mužů je tedy zhruba jedna ku dvěma. Nápověda uvádí také aplikaci pro Android a stránky pro mobil a tablet.</p>\n<h2 id=\"jak-funguje-registrace-a-profil\">Jak funguje registrace a profil</h2>\n<p>Po registraci je nutné profil aktivovat ve dvou krocích: ověřit telefonní číslo kódem z SMS a potvrdit e-mail odkazem. Aktivace je podle nápovědy zdarma a provozovatel ji zdůvodňuje snahou omezit množství smyšlených profilů. Jedno telefonní číslo lze použít jen u jednoho profilu a každý uživatel smí mít jen jeden profil. Podmínky dále zakazují reklamu a odkazy na weby, vulgární texty a fotografie, falešné profily a spam.</p>\n<h2 id=\"cena-a-placene-funkce\">Kolik stojí Štěstí.cz</h2>\n<ul>\n<li><strong>ZDARMA:</strong> po aktivaci můžete každý den oslovit jednu novou osobu. Počet lidí, kteří mohou kontaktovat vás, omezený není.</li>\n<li><strong>NAPLNO:</strong> až 20 nových osob denně, platba na půl roku. Nápověda uvádí 89 Kč při platbě kartou a 99 Kč při platbě SMS.</li>\n<li><strong>VIP členství:</strong> volitelná služba navíc, její cenu veřejná nápověda neuvádí. Funkce ignorace jiného uživatele funguje podle nápovědy jen při aktivním VIP.</li>\n<li><strong>TOP body:</strong> topování profilu na začátek seznamů, každý bod platí 24 hodin, nejdéle 7 dnů. Cena není na veřejných stránkách uvedená.</li>\n</ul>\n<p>Automatické prodlužování nenastává: nápověda tvrdí, že Štěstí.cz „nikdy nedělá automaticky opakované platby“. Po půl roce vás vyzve, zda chcete pokračovat v NAPLNO. Pokud ho neobnovíte, profil funguje dál s omezeními účtu zdarma.</p>\n<figure><img alt=\"Štěstí.cz: nápověda Platba za účet NAPLNO (89 Kč kartou, 99 Kč SMS na půl roku, bez automatického prodloužení), stav k 17. 10. 2026\" height=\"492\" src=\"/wp-content/uploads/2026/10/stesti-platba-naplno-2026-10.webp\" width=\"530\"/><figcaption>Nápověda Štěstí.cz, stránka Platba za účet NAPLNO, stav k 17. 10. 2026</figcaption></figure>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Typ účtu</th>\n<th>Nových kontaktů denně</th>\n<th>Cena podle webu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Zdarma</td>\n<td>1</td>\n<td>0 Kč</td>\n</tr>\n<tr>\n<td>NAPLNO</td>\n<td>až 20</td>\n<td>89 Kč kartou, 99 Kč SMS, na půl roku</td>\n</tr>\n<tr>\n<td>VIP členství</td>\n<td>web neuvádí</td>\n<td>web neuvádí</td>\n</tr>\n<tr>\n<td>TOP body</td>\n<td>web neuvádí (bod platí 24 hodin, nejdéle 7 dnů)</td>\n<td>web neuvádí</td>\n</tr>\n</tbody>\n</table><figcaption>Ceny Štěstí.cz, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"bezpecnost-a-soukromi\">Bezpečnost a soukromí</h2>\n<p>Obtěžující vzkaz lze označit a posoudí ho administrátor, při opakování podle pravidel následuje smazání profilu bez upozornění. Provozovatel si podmínkami vyhrazuje právo smazat profil bez udání důvodu a ostatním uživatelům se zobrazují údaje, které do profilu vložíte, včetně případných citlivých údajů, pokud je zveřejníte. Obecně dávejte pozor na falešné profily a žádosti o peníze nebo platby za komunikaci mimo web a první schůzku domluvte na veřejném místě. Rozpor v podmínkách: jedno místo říká, že seznamka je pro osoby od 15 let, jiné a nápověda o zakázaných aktivitách mluví o 18 letech. Pro nás platí 18+.</p>\n<h2 id=\"podpora-a-zruseni-uctu\">Jak smazat profil a kontaktovat podporu</h2>\n<p>Kontakt je přes formulář v nápovědě, reklamace jde uplatnit písemně na adrese Zásobování a.s., Štěstí.cz, Chloumecká 3376, 276 01 Mělník nebo formulářem. Telefon jsme nenašli. Profil smažete po přihlášení v přehledu odkazem Smazat můj profil, kde zadáte heslo. Smazání je nevratné a při smazání profilu nevzniká nárok na vrácení poplatku za NAPLNO, VIP ani TOP body. Neaktivní profil (6 měsíců bez přihlášení) může být smazán automaticky.</p>\n<h2 id=\"pro-koho-je-vhodna\">Pro koho je vhodná</h2>\n<p>Pro lidi, kteří chtějí české inzertní seznámení za malý poplatek bez předplatného, které se samo obnovuje, a nevadí jim denní limit nových kontaktů. Kdo chce psát často, potřebuje NAPLNO. Kdo čeká ověřené profily nebo telefonickou podporu, informace na veřejném webu nenajde.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Štěstí.cz je cenově jednoduché: zdarma s jedním novým kontaktem denně nebo 89 až 99 Kč na půl roku bez automatického prodloužení. Nevýhodou je neuvedená cena VIP a TOP, rozpor ve věku v podmínkách a to, že zaplacené se při smazání profilu nevrací. Před platbou zkontrolujte, co přesně kupujete.</p>",
+ "faq": [
+  [
+   "Kolik Štěstí.cz stojí?",
+   "Základní účet je zdarma. NAPLNO vyjde na 89 Kč kartou nebo 99 Kč přes SMS a platí půl roku. Ceny VIP členství a TOP bodů web veřejně neuvádí."
+  ],
+  [
+   "Prodlužuje se placený účet automaticky?",
+   "Ne. Nápověda výslovně uvádí, že automaticky opakované platby nedělá. Po půl roce se vás web zeptá, jestli chcete pokračovat."
+  ],
+  [
+   "Jak smazat profil na Štěstí.cz?",
+   "Přihlaste se, v přehledu klikněte na Smazat můj profil a zadejte heslo. Smazání je okamžité a nevratné a peníze za placené služby se nevracejí."
+  ],
+  [
+   "Kolik je tam žen a mužů?",
+   "Provozovatel v říjnu 2026 uváděl zhruba 19,5 tisíce žen a 44,2 tisíce mužů, tedy přes dva muže na jednu ženu."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Nápověda Štěstí.cz",
+   "https://www.stesti.cz/napoveda/"
+  ],
+  [
+   "Pravidla seznamky",
+   "https://www.stesti.cz/napoveda/?pravidla"
+  ]
+ ],
+ "porovnani": [
+  "recenze-seznamky-flirtkontakt-cz",
+  "recenze-rande",
+  "recenze-badoo"
+ ],
+ "overeno": "2026-10-14"
 }

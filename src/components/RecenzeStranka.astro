@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Drobecky from './Drobecky.astro';
+import Doplnky from './Doplnky.astro';
 import Radky from './Radky.astro';
 import Verdikt from './Verdikt.astro';
 import Zkusenosti from './Zkusenosti.astro';
@@ -13,6 +14,7 @@ const cesta = k ? [...predci(k), k].map((x) => [x.name, x.path] as [string, stri
 // Two best of the category + four neighbours in the ranking (circular), so every review gets links, not only the top six.
 const z = k ? zebricek(k.id) : [], i = z.findIndex((x) => x.id === r.id);
 const dalsi = [...new Set([...z.slice(0, 2), ...[1, -1, 2, -2, 3, -3, 4, -4].map((d) => z[(i + d + z.length * 4) % z.length])])].filter((x) => x && x.id !== r.id).slice(0, 6);
+const obsah = [...r.toc, ...(r.porovnani?.length ? [['srovnani', 'Srovnání s konkurencí']] : []), ...(r.faq?.length ? [['caste-otazky', 'Časté otázky']] : []), ...(r.zdroje?.length ? [['zdroje', 'Z čeho jsme vycházeli']] : [])];
 const zmena = datum(r.modified) !== datum(r.date);
 ---
 <Base m={m} path={r.path} ld={ldRecenze(r, m)} typ="article" clanek={r}>
@@ -25,10 +27,11 @@ const zmena = datum(r.modified) !== datum(r.date);
 				<Verdikt r={r} />
 				{r.cover && c && <figure class="recenze__foto"><img src={r.cover.src} srcset={c.srcset} sizes="(max-width: 800px) 100vw, 760px" width={c.w} height={c.h} alt={r.cover.alt} fetchpriority="high" /></figure>}
 				<div class="text" set:html={telo(r.body)} />
+				<Doplnky r={r} />
 				<Zkusenosti r={r} />
 			</div>
 			<aside class="bok" data-pagefind-ignore>
-				{r.toc.length > 2 && <nav class="obsah" aria-label="Obsah recenze"><h2>Obsah</h2><ul>{r.toc.map(([i, t]) => <li><a href={`#${i}`}>{t}</a></li>)}<li><a href="#zkusenosti">Zkušenosti čtenářů</a></li></ul></nav>}
+				{obsah.length > 2 && <nav class="obsah" aria-label="Obsah recenze"><h2>Obsah</h2><ul>{obsah.map(([i, t]) => <li><a href={`#${i}`}>{t}</a></li>)}<li><a href="#zkusenosti">Zkušenosti čtenářů</a></li></ul></nav>}
 				{dalsi.length > 0 && k && <div class="bok__dalsi"><h2><a href={k.path}>{k.name}</a></h2><Radky polozky={dalsi} cislovat={false} /></div>}
 			</aside>
 		</div>

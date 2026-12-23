@@ -10,7 +10,7 @@ import { odkazyVTextu } from './affil.mjs';
 export type Obr = { src: string; alt: string; w: number; h: number };
 export type Kriterium = { nazev: string; hodnota: number | null; zduvodneni?: string; zdroj?: string };
 export type Clanek = { id: number; path: string; title: string; date: string; modified: string; cover: Obr | null; toc: [string, string][]; body: string };
-export type Recenze = Clanek & { slug: string; nazev: string; cats: number[]; tags: number[]; skore: number | null; shrnuti: string; klady: string[]; zapory: string[]; kriteria: Kriterium[]; zdroj: string; odkaz: string };
+export type Recenze = Clanek & { slug: string; nazev: string; cats: number[]; tags: number[]; skore: number | null; shrnuti: string; klady: string[]; zapory: string[]; kriteria: Kriterium[]; zdroj: string; odkaz: string; faq?: [string, string][]; zdroje?: [string, string][]; overeno?: string; porovnani?: string[] };
 export type Kat = (typeof kategorieRaw)[number];
 export type Komentar = { id: number; post: number; parent: number; jmeno: string; text: string; hvezdy: number | null; ano: number; ne: number; datum: string; redakce?: number };
 
