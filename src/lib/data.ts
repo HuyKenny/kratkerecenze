@@ -5,6 +5,7 @@ import over from '../data/seo-overrides.json';
 import obrazky from '../data/obrazky.json';
 import loga from '../data/loga.json';
 import { seo, ROK } from './meta.mjs';
+import { odkazyVTextu } from './affil.mjs';
 
 export type Obr = { src: string; alt: string; w: number; h: number };
 export type Kriterium = { nazev: string; hodnota: number | null; zduvodneni?: string; zdroj?: string };
@@ -57,8 +58,8 @@ export function obr(src: string) {
 }
 export const logo = (r: Recenze) => (loga as unknown as Record<string, [string, number, number]>)[r.slug];
 
-/** Body HTML: responsive images. */
-export const telo = (html: string) => html.replace(/<img ([^>]*?)src="([^"]+)"([^>]*?)\/?>/g, (m, a, src, b) => {
+/** Body HTML: partner links and responsive images. */
+export const telo = (html: string) => odkazyVTextu(html).replace(/<img ([^>]*?)src="([^"]+)"([^>]*?)\/?>/g, (m, a, src, b) => {
 	const o = obr(src);
 	if (!o.w) return m.replace('<img ', '<img loading="lazy" decoding="async" ');
 	const rest = (a + b).replace(/\s(width|height)="\d*"/g, '').trim();

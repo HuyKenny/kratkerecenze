@@ -1,6 +1,7 @@
 /** Post-build guard: every WordPress URL still answers, head parity (title/desc/robots/canonical/H1/JSON-LD), links, images, sitemaps, limits. --soft = report only. */
 import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { seo } from '../src/lib/meta.mjs';
+import { affiliate, jePartner } from '../src/lib/affil.mjs';
 const J = (f) => JSON.parse(readFileSync(f, 'utf8')), D = 'dist', B = 'https://kratkerecenze.cz', bad = {};
 const err = (k, m) => (bad[k] ??= []).push(m);
 const live = J('src/data/meta.json'), over = J('src/data/seo-overrides.json'), KAT = new Set(J('src/data/kategorie.json').map((k) => k.path));
@@ -25,7 +26,7 @@ for (const [p, v] of Object.entries(live)) {
 		const t = new Set([...h.matchAll(/"@type":"(\w+)"/g)].map((x) => x[1]));
 		for (const x of m.ld || []) if (!t.has(x) && !['WebPage', 'Article', 'BlogPosting', 'ImageObject', 'Person'].includes(x)) err('missing JSON-LD ' + x, p);
 	} else if (v.status >= 300 && v.status < 400) {
-		const r = R(p); if (!r) err('missing redirect', p); else { const a = new URL(v.to, B).href, b = new URL(r[0], B).href; if (a !== b) err('redirect target', `${p} ${a} → ${b}`); if (r[1] !== v.status) err('redirect code', `${p} ${v.status} → ${r[1]}`); }
+		const r = R(p); if (!r) err('missing redirect', p); else { const a = affiliate(new URL(v.to, B).href), b = new URL(r[0], B).href; if (a !== b) err('redirect target', `${p} ${a} → ${b}`); if (r[1] !== v.status) err('redirect code', `${p} ${v.status} → ${r[1]}`); }
 	}
 }
 for (const [a, [b, c]] of red) if (b.startsWith('/') && c !== 200 && !je(b) ) err('redirect to nowhere or chain', `${a} → ${b}`);
@@ -33,6 +34,7 @@ const dead = new Map();
 for (const f of files.filter((x) => x.endsWith('.html'))) {
 	const h = readFileSync(D + f, 'utf8');
 	for (const [, u] of h.matchAll(/(?:href|src|content)="((?:https:\/\/kratkerecenze\.cz)?\/(?!\/)[^"#?]*)/g)) { const p = decodeURI(u.replace(B, '') || '/'); if (!je(p) && !R(p) && !p.startsWith('/_pagefind') && p !== '/404/') (dead.get(p) ?? dead.set(p, []).get(p)).push(f); else if (R(p)?.[1] === 301 && !p.endsWith('/feed/') && !/^\/(add-review)/.test(p)) err('internal link through 301', `${p} in ${f}`); }
+	for (const [t, u] of h.matchAll(/<a [^>]*href="(https?:\/\/[^"]+)"[^>]*>/g)) { const v = un(u); if (affiliate(v) !== v) err('plain link, we have a partner link', `${v} in ${f}`); if (/ class="tlacitko"/.test(t) && jePartner(v) !== /rel="[^"]*sponsored/.test(t)) err('rel of button', `${v} in ${f}`); }
 	if (/<(iframe|img)[^>]*src=""/.test(h)) err('empty src', f); if (/\[\/?(wpsm|rehub|vc_|su_|content-egg)/.test(h)) err('shortcode left', f);
 }
 for (const [p, w] of dead) err('dead link or image', `${p} (${w.length}×, ${w[0]})`);

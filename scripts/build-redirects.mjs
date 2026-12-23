@@ -1,10 +1,11 @@
 // public/_redirects + public/_headers (prebuild). Order matters: first matching rule wins on Cloudflare Pages.
 import { readFileSync, writeFileSync } from 'node:fs';
+import { affiliate } from '../src/lib/affil.mjs';
 const J = (f) => JSON.parse(readFileSync(f, 'utf8'));
 const R = [], seen = new Set();
 const add = (a, b, c) => { if (!seen.has(a)) { seen.add(a); R.push(`${a} ${b} ${c}`); } };
-for (const l of J('src/data/pretty-links.json')) { const s = '/' + l.slug.replace(/^\/|\/$/g, ''); add(s, l.url, l.code); add(s + '/', l.url, l.code); }
-for (const [a, b] of Object.entries(J('src/data/redirects.json'))) { const c = b.startsWith('http') ? 302 : 301; add(a, b, c); if (a.endsWith('/')) add(a.slice(0, -1), b, c); }
+for (const l of J('src/data/pretty-links.json')) { const s = '/' + l.slug.replace(/^\/|\/$/g, ''); const u = affiliate(l.url); add(s, u, l.code); add(s + '/', u, l.code); }
+for (const [a, b] of Object.entries(J('src/data/redirects.json'))) { const c = b.startsWith('http') ? 302 : 301, u = b.startsWith('http') ? affiliate(b) : b; add(a, u, c); if (a.endsWith('/')) add(a.slice(0, -1), u, c); }
 for (const [p, v] of Object.entries(J('seed/live-meta.json'))) if (v.status === 301) add(p, v.to.replace('https://kratkerecenze.cz', ''), 301);
 // splats last
 for (const [a, b] of [['/testy/page/*', '/testy/'], ['/blog_category/*', '/blog/'], ['/blog/page/*', '/blog/'], ['/category/*', '/:splat'], ['/author/*', '/o-nas/'], ['/uncategorized/*', '/kategorie/'], ['/comments/feed/*', '/feed/'], ['/sitemap.xml', '/sitemap_index.xml'], ['/wp-sitemap.xml', '/sitemap_index.xml'], ['/post-sitemap.xml', '/post-sitemap1.xml'], ['/wp-login.php', '/'], ['/wp-admin/*', '/'], ['/add-review/*', '/']]) add(a, b, 301);

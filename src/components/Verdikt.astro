@@ -1,12 +1,13 @@
 ---
 import Skore from './Skore.astro';
 import { type Recenze, cislo, jeHazard, jePujcka, uroven } from '../lib/data';
+import { affiliate, rel } from '../lib/affil.mjs';
 const { r } = Astro.props as { r: Recenze };
 const puvod: Record<string, string> = { test: 'Hodnocení vychází z vlastního testu.', prehled: 'Netestovali jsme. Shrnuli jsme, co je o službě veřejně známo.', reserse: 'Netestovali jsme. Hodnocení vychází z podmínek a parametrů, které jsme prošli.' };
 const cta = /heureka\.cz/.test(r.odkaz) ? 'Porovnat ceny na Heurece' : 'Zobrazit aktuální nabídku';
 const maData = r.skore || r.klady.length || r.zapory.length;
 const odhad = r.kriteria.some((k) => /^odhad/i.test(k.zdroj || ''));
-const odkaz = r.odkaz.replace('https://kratkerecenze.cz', '');
+const odkaz = affiliate(r.odkaz.replace('https://kratkerecenze.cz', ''));
 ---
 {jeHazard(r) && <aside class="varovani" role="note" aria-label="Varování"><p><strong>Ministerstvo financí varuje: Účastí na hazardní hře může vzniknout závislost!</strong></p><p>Účast na hazardní hře je zakázaná osobám mladším 18 let. Hraní není způsob, jak si vydělat peníze. Pokud cítíte, že hraní přerůstá přes hlavu, zdarma pomůže <a href="https://www.chciodvykat.cz/odvykani-hrani" target="_blank" rel="noopener nofollow">Národní linka pro odvykání</a> (800 350 000), a do <a href="https://mf.gov.cz/cs/kontrola-a-regulace/hazardni-hry/rejstrik-vyloucenych-osob-rvo/pro-verejnost" target="_blank" rel="noopener nofollow">rejstříku vyloučených osob</a> se můžete nechat zapsat sami.</p></aside>}
 {jePujcka(r) && <aside class="pomoc" role="note" aria-label="Pomoc při potížích se splácením"><p><strong>Nezvládáte splácet?</strong> Zdarma a nezávisle poradí <a href="https://www.financnitisen.cz/" target="_blank" rel="noopener nofollow">Poradna při finanční tísni</a> na bezplatné lince 800 722 722. Praktický návod i mapu poraden najdete na webu <a href="https://jakprezitdluhy.cz/" target="_blank" rel="noopener nofollow">Jak přežít dluhy</a> od Člověka v tísni.</p></aside>}
@@ -14,7 +15,7 @@ const odkaz = r.odkaz.replace('https://kratkerecenze.cz', '');
 	<div class="verdikt__hlava">
 		<Skore n={r.skore} velke />
 		<div><h2 id="verdikt">Verdikt</h2><p>{r.shrnuti}</p></div>
-		{odkaz && <a class="tlacitko" href={odkaz} target="_blank" rel="sponsored nofollow noopener">{cta}</a>}
+		{odkaz && <a class="tlacitko" href={odkaz} target="_blank" rel={rel(odkaz)}>{cta}</a>}
 	</div>
 	<div class="proti">
 		{r.klady.length > 0 && <div class="klady"><h3>Klady</h3><ul>{r.klady.map((x) => <li>{x}</li>)}</ul></div>}
@@ -26,5 +27,5 @@ const odkaz = r.odkaz.replace('https://kratkerecenze.cz', '');
 	</details>}
 	{puvod[r.zdroj] && <p class="male verdikt__puvod">{puvod[r.zdroj]}</p>}
 </section>}
-{!maData && odkaz && <p><a class="tlacitko" href={odkaz} target="_blank" rel="sponsored nofollow noopener">{cta}</a></p>}
+{!maData && odkaz && <p><a class="tlacitko" href={odkaz} target="_blank" rel={rel(odkaz)}>{cta}</a></p>}
 <p class="male provize">Část odkazů je partnerská. Když přes ně nakoupíte, můžeme získat provizi. Cenu vám to nezvýší a hodnocení to neovlivňuje. <a href="/jak-hodnotime/">Jak hodnotíme</a></p>
