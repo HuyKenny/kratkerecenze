@@ -1,0 +1,12 @@
+---
+/** Homepage card: brand logo on a colour field, or a product photo; score in a speech bubble (the shape comes from the logo). */
+import Skore from './Skore.astro';
+import { type Recenze, hlavniKat, logo, obr } from '../lib/data';
+const { r, barva } = Astro.props as { r: Recenze; barva: number };
+const l = logo(r), o = !l && r.cover ? obr(r.cover.src) : null;
+---
+<li class="karta" data-b={barva % 6}><a href={r.path}>
+	<span class="karta__obr">{l ? <img class="karta__logo" src={l[0]} width={l[1]} height={l[2]} alt="" /> : o && <img class="karta__foto" src={o.maly} width="480" height="300" alt="" />}</span>
+	<Skore n={r.skore} />
+	<span class="karta__text"><small>{hlavniKat(r)?.name}</small><strong>{r.nazev}</strong><span class="plus">{r.klady[0]}</span><span class="minus">{r.zapory[0]}</span></span>
+</a></li>

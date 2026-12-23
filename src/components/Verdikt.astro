@@ -10,7 +10,7 @@ const odkaz = r.odkaz.replace('https://kratkerecenze.cz', '');
 ---
 {jeHazard(r) && <aside class="varovani" role="note" aria-label="Varování"><p><strong>Ministerstvo financí varuje: Účastí na hazardní hře může vzniknout závislost!</strong></p><p>Účast na hazardní hře je zakázaná osobám mladším 18 let. Hraní není způsob, jak si vydělat peníze. Pokud cítíte, že hraní přerůstá přes hlavu, zdarma pomůže <a href="https://www.chciodvykat.cz/odvykani-hrani" target="_blank" rel="noopener nofollow">Národní linka pro odvykání</a> (800 350 000), a do <a href="https://mf.gov.cz/cs/kontrola-a-regulace/hazardni-hry/rejstrik-vyloucenych-osob-rvo/pro-verejnost" target="_blank" rel="noopener nofollow">rejstříku vyloučených osob</a> se můžete nechat zapsat sami.</p></aside>}
 {jePujcka(r) && <aside class="pomoc" role="note" aria-label="Pomoc při potížích se splácením"><p><strong>Nezvládáte splácet?</strong> Zdarma a nezávisle poradí <a href="https://www.financnitisen.cz/" target="_blank" rel="noopener nofollow">Poradna při finanční tísni</a> na bezplatné lince 800 722 722. Praktický návod i mapu poraden najdete na webu <a href="https://jakprezitdluhy.cz/" target="_blank" rel="noopener nofollow">Jak přežít dluhy</a> od Člověka v tísni.</p></aside>}
-{maData && <section class="verdikt" aria-label="Hodnocení redakce">
+{maData && <section class="verdikt" data-u={uroven(r.skore)} aria-label="Hodnocení redakce">
 	<div class="verdikt__hlava">
 		<Skore n={r.skore} velke />
 		<div><h2 id="verdikt">Verdikt</h2><p>{r.shrnuti}</p></div>

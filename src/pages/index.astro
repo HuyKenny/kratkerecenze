@@ -1,7 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import Radky from '../components/Radky.astro';
-import { blog, datum, head, hlavniKat, jeHazard, kategorie, recenze, vsechnyKomentare, zebricek } from '../lib/data';
+import Karta from '../components/Karta.astro';
+import { blog, datum, head, hlavniKat, jeHazard, jeVyrobek, kategorie, logo, predci, recenze, vsechnyKomentare, zebricek } from '../lib/data';
 import { ldHome } from '../lib/schema';
 const m = head('/');
 const K = (p: string) => kategorie.find((k) => k.path === p)!;
@@ -13,23 +14,31 @@ const sekce = [
 	{ nazev: 'Elektronika', vse: '/elektronika/', sloupce: [['Mobily a tablety', '/elektronika/mobil/'], ['Robotické vysavače', '/elektronika/roboticke-vysavace/'], ['Domácí spotřebiče', '/elektronika/domaci-spotrebice/']], casto: [['Audio a video', '/elektronika/audio-a-video/'], ['Chytré hodinky', '/elektronika/chytre-hodinky/'], ['Počítače', '/elektronika/pocitace/'], ['Foto a drony', '/elektronika/foto-a-drony/'], ['Herní hardware', '/elektronika/herni-hardware/']] },
 	{ nazev: 'Služby a volný čas', vse: '/sluzby/', sloupce: [['Streamování', '/sluzby/streamovani/'], ['Seznamky', '/sluzby/seznamky/'], ['Hry', '/zabava/hry/']], casto: [['VPN', '/sluzby/vpn/'], ['Bydlení a reality', '/sluzby/reality/'], ['Audioknihy', '/zabava/audioknihy/'], ['Cestování', '/cestovani/'], ['Zdraví', '/zdravi/']] },
 ] as { nazev: string; vse: string; sloupce: [string, string][]; casto: [string, string][] }[];
-const nove = recenze.filter((r) => r.skore && !jeHazard(r)).slice(0, 6);
+// Six newest reviews, each from a different main field.
+const obor = (r: any) => { const k = hlavniKat(r)!; return (predci(k)[0] ?? k).id; };
+const videno: Record<number, number> = {};
+const sest = recenze.filter((r) => r.skore && r.zapory[0] && !jeHazard(r) && hlavniKat(r) && (logo(r) || (jeVyrobek(r) && r.cover)) && (videno[obor(r)] = (videno[obor(r)] ?? 0) + 1) <= 1).slice(0, 6);
+// Real cons quoted in the hero bubbles.
+const citace = ['Zonky', 'Sinsay', 'Revolut'].map((n) => recenze.find((r) => r.nazev === n)).filter((r) => r?.zapory[0]).slice(0, 3) as typeof recenze;
+const nejhur = recenze.filter((r) => r.skore && !jeHazard(r)).sort((a, b) => a.skore! - b.skore!).slice(0, 6);
 const nazor = vsechnyKomentare.filter((k) => !k.parent && !k.redakce).sort((a, b) => (a.datum < b.datum ? 1 : -1)).map((k) => ({ k, r: recenze.find((r) => r.id === k.post)! })).filter((x) => x.r && !jeHazard(x.r)).slice(0, 3);
 ---
 <Base m={m} path="/" ld={ldHome(m.title)}>
-	<div class="obal uvod">
-		<h1>{m.h1}</h1>
-		<p>U každé recenze najdete skóre z 10, klady i zápory. A také pro koho se to nehodí.</p>
-	</div>
-	{sekce.map((s) => (
-		<section class="obal obor">
+	<div class="uvod"><div class="obal uvod__in">
+		<div><h1>{m.h1}</h1>
+			<p>U každé recenze najdete skóre z 10, klady i zápory. A také pro koho se to nehodí.</p></div>
+		<ul class="bubliny">{citace.map((r) => <li><a href={r.path}><b>{r.nazev}</b>{r.zapory[0]}</a></li>)}</ul>
+	</div></div>
+	<section class="obal sest"><h2>Čerstvě z redakce</h2><ul class="karty">{sest.map((r, i) => <Karta r={r} barva={i} />)}</ul></section>
+	{sekce.map((s, i) => (
+		<section class="obal obor" data-b={i}>
 			<div class="obor__hlava"><h2>{s.nazev}</h2><a href={s.vse}>Všechny recenze</a></div>
 			<div class="obor__sloupce">{s.sloupce.map(([n, p]) => <div><h3><a href={p}>{n}</a></h3><Radky polozky={top(p)} /></div>)}</div>
 			<p class="casto"><strong>Často hledáte</strong>{s.casto.filter(([, p]) => K(p)).map(([n, p]) => <a href={p}>{n}</a>)}</p>
 		</section>
 	))}
 	<section class="seda"><div class="obal dvojice">
-		<div><h2>Nejnovější recenze</h2><ul class="nove">{nove.map((r) => <li><a href={r.path}>{r.nazev}</a><span>{hlavniKat(r)?.name}, {datum(r.date)}</span><p>{r.zapory[0] && <><b>Hlavní zápor:</b> {r.zapory[0]}</>}</p></li>)}</ul></div>
+		<div><h2>Tady to skřípalo</h2><p class="male">Šest nejníž hodnocených recenzí.</p><Radky polozky={nejhur} cislovat={false} /></div>
 		<div>
 			{nazor.length > 0 && <><h2>Co píšou čtenáři</h2><ul class="nazory">{nazor.map(({ k, r }) => <li><blockquote>{k.text.length > 170 ? k.text.slice(0, 170).replace(/\s\S*$/, '') + '…' : k.text}</blockquote><span>{k.jmeno} k recenzi <a href={r.path + '#zkusenosti'}>{r.nazev}</a></span></li>)}</ul></>}
 			<h2>Z blogu</h2><ul class="nove">{blog.slice(0, 4).map((b) => <li><a href={b.path}>{b.title}</a><span>{datum(b.date)}</span></li>)}</ul>
