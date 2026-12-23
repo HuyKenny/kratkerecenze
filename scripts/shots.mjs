@@ -2,7 +2,7 @@
 import { chromium } from '../../zlevnilo/node_modules/playwright-core/index.mjs';
 import { mkdirSync } from 'node:fs';
 const B = process.argv[2] || 'http://127.0.0.1:8766', O = process.argv[3] || 'shots'; mkdirSync(O, { recursive: true });
-const P = { home: '/', recenze: '/recenze-sinsay/', kat: '/finance/pujcky/nebankovni-pujcky/', sekce: '/elektronika/', blog: '/blog/', kategorie: '/kategorie/', diskuse: '/recenze-bezrealitky-cz/' };
+const P = { home: '/', recenze: '/recenze-sinsay/', kat: '/finance/pujcky/nebankovni-pujcky/', sekce: '/elektronika/', blog: '/blog/', kategorie: '/kategorie/', diskuse: '/blog/vyhodny-raiffeisenbank-ucet-bonus-s-moznosti-ziskat-az-3-000-kc/' };
 const only = (process.argv[4] || '').split(',').filter(Boolean);
 const b = await chromium.launch({ executablePath: '/usr/bin/chromium', args: ['--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--hide-scrollbars'] });
 for (const [n, w] of [['pc', 1440], ['tab', 768], ['mob', 390]]) {
