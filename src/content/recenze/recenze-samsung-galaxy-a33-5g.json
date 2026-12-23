@@ -1,9 +1,9 @@
 {
  "id": 1850,
  "path": "/recenze-samsung-galaxy-a33-5g/",
- "title": "Recenze Samsung Galaxy A33 5G",
+ "title": "Samsung Galaxy A33 5G recenze: podpora končí na jaře 2027",
  "date": "2022-12-02T23:02:31Z",
- "modified": "2026-10-11T16:44:34Z",
+ "modified": "2026-12-23T20:07:12Z",
  "cover": {
   "src": "/wp-content/uploads/2022/12/7_samsung_galaxy_a33.jpg",
   "alt": "Samsung Galaxy A33 5G",
@@ -17,82 +17,130 @@
  "tags": [
   66
  ],
- "skore": 7.0,
- "shrnuti": "Za zhruba 7299 Kč Super AMOLED displej, 5G a odolnost do jednoho metru na třicet minut. Obnovovací frekvence ale zůstala na 90 Hz jako u předchůdce, zatímco konkurence nabízí plynulejší displeje.",
+ "skore": 5.0,
+ "shrnuti": "Telefon z roku 2022 s displejem AMOLED a odolností IP67. V testu vydržel 12 h 51 min na Wi-Fi. Opravy ale končí kolem dubna 2027, použitý kupujte jen do 2 000 Kč.",
  "klady": [
-  "Cena kolem 7299 Kč za telefon s 5G",
-  "Super AMOLED displej",
-  "Odolnost do hloubky jeden metr na 30 minut",
-  "Nový 5nm procesor"
+  "Displej Super AMOLED",
+  "Odolnost IP67",
+  "V testu 12 h 51 min na Wi-Fi",
+  "Slot na microSD",
+  "6 GB paměti v základu"
  ],
  "zapory": [
-  "Obnovovací frekvence zůstala na 90 Hz jako u předchůdce",
-  "V akcích se cena blíží segmentu, kde má silnější konkurenci",
-  "Odolnost platí pro sladkou vodu, ne pro plavání"
+  "Opravy končí kolem dubna 2027",
+  "Obnovovací frekvence jen 90 Hz",
+  "Občas se zasekne",
+  "Nabíječka není v balení",
+  "Nový se už běžně neprodává"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 7,
-   "zduvodneni": "Za 7299 Kč 5G, Super AMOLED a odolnost. V akčních cenách ale naráží na silnější konkurenci.",
-   "zdroj": "text recenze"
+   "hodnota": 5,
+   "zduvodneni": "Má smysl jen použitý do 2 000 Kč, nový A17 začíná na 4 490 Kč.",
+   "zdroj": "Zboží.cz, 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 7,
-   "zduvodneni": "Displej i procesor odpovídají třídě.",
-   "zdroj": "parametry výrobce"
+   "zduvodneni": "Solidní výdrž a displej, výkon průměrný.",
+   "zdroj": "Notebookcheck, 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 5,
-   "zduvodneni": "Odolnost platí pro sladkou vodu, ne pro plavání. Tenhle rozdíl se v inzerátech neuvádí.",
-   "zdroj": "odhad redakce"
+   "hodnota": 6,
+   "zduvodneni": "Přesný konec oprav Samsung neuvádí.",
+   "zdroj": "Samsung, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 7,
-   "zduvodneni": "Samsung drží u řady A několik let aktualizací a má nejhustší servisní síť v Česku.",
-   "zdroj": "odhad redakce"
+   "hodnota": 5,
+   "zduvodneni": "Pět let oprav vyprší kolem dubna 2027.",
+   "zdroj": "Samsung a endoflife.date, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
-   "hodnota": 7,
-   "zduvodneni": "Pro 5G a odolnost za sedm tisíc. Ne pro toho, kdo si potrpí na plynulost.",
-   "zdroj": "text recenze"
+   "hodnota": 6,
+   "zduvodneni": "Pro současné majitele nebo jako záložní telefon.",
+   "zdroj": "posouzení redakce"
   }
  ],
  "zdroj": "reserse",
  "odkaz": "https://mobilni-telefony.heureka.cz/samsung-galaxy-a33-5g-a336-6gb-128gb/#prehled/?haff=175236&utm_medium=affiliate",
  "toc": [
   [
-   "jak-hodnotime-design",
-   "Jak hodnotíme design?"
+   "jak-je-to-s-aktualizacemi",
+   "Jak je to s aktualizacemi"
   ],
   [
-   "co-si-myslime-o-displeji",
-   "Co si myslíme o displeji?"
+   "kolik-dat-za-pouzity",
+   "Kolik dát za použitý"
   ],
   [
-   "specifikace-a-operacni-system",
-   "Specifikace a operační systém"
+   "galaxy-a33-a53-nebo-novejsi",
+   "Galaxy A33, A53, nebo novější?"
   ],
   [
-   "jake-fotografie-porizuje-a-jaka-videa-nahrava",
-   "Jaké fotografie pořizuje a jaká videa nahrává?"
+   "co-na-telefonu-dnes-potesi-a-co-zklame",
+   "Co na telefonu dnes potěší a co zklame"
   ],
   [
-   "jak-dlouho-vydrzi-baterie",
-   "Jak dlouho vydrží baterie?"
+   "jak-ho-udrzet-v-provozu",
+   "Jak ho udržet v provozu"
   ],
   [
-   "na-co-si-dat-u-galaxy-a33-5g-pozor",
-   "Na co si dát u Galaxy A33 5G pozor"
-  ],
-  [
-   "pro-koho-je-galaxy-a33-5g-a-pro-koho-ne",
-   "Pro koho je Galaxy A33 5G a pro koho ne"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p>Galaxy A33 je v Evropě jedním z nejlevnějších zařízení 5G a v bohatších zemích je pravděpodobně již prodejním hitem. V Česku je cenovka okolo 7299 Kč v akcích je to bohužel již téměř prémiový segment a cena může být docela brzdou jeho popularity. Ve Vodafone je nejčastěji kupovaným smartphonem s 5G stále loňský model A22. Model A33 5G je naopak přímým nástupcem řady A32 ve verzích 4G i 5G. Nyní máme k dispozici pouze verzi 5G s novým 5nm procesorem Samsung. Letošní model A33 se od loňského výrazně liší – je tedy zcela odlišný od srovnání Samsungu A53 a A52, protože tyto telefony jsou bohužel téměř identické. Proti tomu je zde poměrně dost rozdílů.</p>\n<h2 id=\"jak-hodnotime-design\">Jak hodnotíme design?</h2>\n<p>Design modelu A33 odpovídá všem loňským a letošním modelům řady A. Jeho poznávacím znamením jsou výrazné barvy a originálně řešený ostrůvek fotoaparátu. Model A53 má také otvor v displeji a model A33 má slzu s fotoaparátem pro selfie. Oproti modelu A32 zmizel z pouzdra konektor pro sluchátka. Celé „tělo“ je vyrobeno z plastu – stejně jako u dražšího modelu A53. Telefon v matné pastelově modré barvě vypadá skvěle a může se tvářit jako mnohem dražší zařízení. Poprvé v řadě A3X je také k dispozici norma odolnosti proti vodě a prachu IP67. Telefon se dokáže potápět 30 minut v hloubce až jeden metr.</p>\n<p><img alt=\"Samsung Galaxy A33 5G: jak hodnotíme design\" height=\"750\" src=\"/wp-content/uploads/2022/12/7_samsung_galaxy_a33.jpg\" width=\"1000\"/></p>\n<h2 id=\"co-si-myslime-o-displeji\">Co si myslíme o displeji?</h2>\n<p>Co se týče displeje, moc se toho nezměnilo, protože stále používáme technologii Super AMOLED. Obnovovací frekvence se také nezměnila a je 90 Hz. Bohužel u modelu A33 není k dispozici režim Always on display, což je velmi velká výhoda displejů AMOLED. Displej je chráněn sklem Gorilla Glass verze 5 (jako dříve), ale má stejnou velikost 6,4 a stejné rozlišení FHD+. Selfie kamera je ukrytá ve tvaru slzy (Infinity-U). Bohužel, jak se na střední třídu sluší, rámečky kolem displeje jsou poměrně široké – zejména ten spodní.</p>\n<p><img alt=\"Samsung Galaxy A33 5G\" height=\"750\" src=\"/wp-content/uploads/2022/12/8_samsung_galaxy_a33-1.jpg\" width=\"1000\"/></p>\n<h2 id=\"specifikace-a-operacni-system\">Specifikace a operační systém</h2>\n<p>Specifikace modelu A33 skrývá několik překvapení, protože nový model bude vybaven zcela novým procesorem. Model A32 byl vybaven dvěma čipy MediaTek – řadou Helio a Dimensity. Výhodou nového čipu Exynos je 5nm technologie. Z hlediska výkonu je pravděpodobně stále lepší volbou koupit staré A52 se Snapdragonem 778G. Potlesk si však zaslouží nejnovější Android a téměř dokonalá nadstavba One UI 4.1. Používání A33 připomíná používání systému v nejdražších smartphonech korejského výrobce. Animace se samozřejmě někdy mírně zadrhávají a kamera se spouští pomaleji, ale to je pravděpodobně způsobeno spíše nedostatečným výkonem procesoru než překryvem. K výkonu má přispět virtuální paměť RAM Plus, která zdvojnásobuje 6 GB skutečné operační paměti.</p>\n<p><img alt=\"Samsung Galaxy A33 5G: specifikace a operační systém\" height=\"1000\" src=\"/wp-content/uploads/2022/12/benchmark.jpg\" width=\"450\"/></p>\n<h2 id=\"jake-fotografie-porizuje-a-jaka-videa-nahrava\">Jaké fotografie pořizuje a jaká videa nahrává?</h2>\n\n<p><img alt=\"Samsung Galaxy A33 5G: Jaké fotografie pořizuje a jaká videa nahrává\" height=\"750\" src=\"/wp-content/uploads/2022/12/6_samsung_galaxy_a33_2.jpg\" width=\"1000\"/></p>\n\n<h2 id=\"jak-dlouho-vydrzi-baterie\">Jak dlouho vydrží baterie?</h2>\n<p>Výdrž baterie v chytrých telefonech je pro zákazníky stále klíčová – to vyplývá ze všech studií. A33 5G vydrží bez nabíječky den až dva dny, což by mělo všem uživatelům stačit. Aby to nebylo tak růžové, výrobci generují nové problémy – u řady A je to absence nabíječky v krabici. A33 podporuje „rychlé“ nabíjení s výkonem 25 W, ale musíme si ho koupit sami, protože v balení je pouze kabel USB-C. Samotné nabíjení není příliš rychlé a k nabití telefonu na 100 % budeme určitě potřebovat více než hodinu. Konkurenti již nabízejí vyšší výkon ve střední třídě. Samotná baterie má již na trhu standardní kapacitu 5000 mAh.</p>\n<div class=\"heureka\" data-id=\"1031683961\" data-pozice=\"175237\" data-typ=\"graf\"></div>\n<h2 id=\"na-co-si-dat-u-galaxy-a33-5g-pozor\">Na co si dát u Galaxy A33 5G pozor</h2>\n\n<p>Obnovovací frekvence zůstala na 90 Hz, stejně jako u předchůdce. Konkurence v téhle ceně už běžně nabízí plynulejší displeje.</p>\n<p>Odolnost do jednoho metru na třicet minut je příjemná, ale neznamená, že s telefonem můžete plavat. Krytí platí pro sladkou vodu a po namočení se s telefonem zachází jinak než s nepromokavým.</p>\n<h2 id=\"pro-koho-je-galaxy-a33-5g-a-pro-koho-ne\">Pro koho je Galaxy A33 5G a pro koho ne</h2>\n<p>Sedí tomu, kdo chce 5G a odolnost za sedm tisíc a nepotřebuje k tomu nejvyšší výkon. Super AMOLED displej je v téhle třídě pořád argument.</p>\n<p>Nesedí tomu, kdo si potrpí na plynulost. Devadesát hertzů je dnes v této ceně podprůměr.</p>\n"
+ "body": "<p>Samsung Galaxy A33 5G je pořád použitelný telefon, ale nový ani drahý bazarový už nekupujte. Pět let slíbených oprav mu vyprší kolem dubna 2027. Kdo ho má, může být v klidu do jara. Potom přesuňte bankovnictví na novější telefon.</p>\n<p>Údaje jsme ověřili 23. 12. 2026, výsledky měření pocházejí z nezávislých testů. Sami jsme ho netestovali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Parametr</th><th>Samsung Galaxy A33 5G</th></tr></thead><tbody><tr><td>Displej</td><td>6,4\" Super AMOLED, 90 Hz</td></tr><tr><td>Jas v testu</td><td>průměrně 695 nitů</td></tr><tr><td>Procesor</td><td>Exynos 1280</td></tr><tr><td>Paměť</td><td>6 GB RAM, 128 GB a microSD</td></tr><tr><td>Výdrž v testu</td><td>12 h 51 min na Wi-Fi, 19 h video</td></tr><tr><td>Nabíjení</td><td>25 W, nabíječka není v balení</td></tr><tr><td>Hmotnost</td><td>186 g</td></tr><tr><td>Odolnost</td><td>IP67</td></tr><tr><td>Podpora</td><td>opravy zhruba do dubna 2027</td></tr></tbody></table><figcaption>Parametry a výsledky testu Notebookcheck, stav k 23. 12. 2026</figcaption></figure>\n<p><img alt=\"Samsung Galaxy A33 5G: jak hodnotíme design\" height=\"750\" src=\"/wp-content/uploads/2022/12/7_samsung_galaxy_a33.jpg\" width=\"1000\"/></p>\n<h2 id=\"jak-je-to-s-aktualizacemi\">Jak je to s aktualizacemi</h2>\n<p>Samsung u A33 slíbil čtyři nové verze Androidu a pět let bezpečnostních oprav. Telefon vyšel na jaře 2022, takže opravy končí kolem dubna 2027. Přesný den Samsung nezveřejnil, datum jsme dopočítali. V prosinci 2026 je telefon ještě na seznamu se čtvrtletními opravami.</p>\n<h2 id=\"kolik-dat-za-pouzity\">Kolik dát za použitý</h2>\n<p>Nový Galaxy A17 5G stojí od 4 490 Kč. Za A33 proto podle nás dejte nejvýš 2 000 Kč, a jen když má zdravou baterii. Proti A17 nabízí víc paměti v základu a odolnost proti ponoření, oprav už ale moc nedostane.</p>\n<p><img alt=\"Samsung Galaxy A33 5G\" height=\"750\" src=\"/wp-content/uploads/2022/12/8_samsung_galaxy_a33-1.jpg\" width=\"1000\"/></p>\n<h2 id=\"galaxy-a33-a53-nebo-novejsi\">Galaxy A33, A53, nebo novější?</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Telefon</th><th>Cena</th><th>Pro koho</th></tr></thead><tbody><tr><td>Galaxy A33 5G</td><td>použitý do 2 000 Kč</td><td>dočasné řešení nebo záloha</td></tr><tr><td>Galaxy A17 5G</td><td>od 4 490 Kč</td><td>nejlevnější nový Samsung s 5G</td></tr><tr><td>Galaxy A36 5G</td><td>od 7 400 Kč</td><td>přímá náhrada na několik let</td></tr></tbody></table><figcaption>Ceny nových telefonů na Zboží.cz, stav k 23. 12. 2026</figcaption></figure>\n<p><a href=\"/samsung-galaxy-a53-5g-s-velkym-displejem-amoled-recenze/\">Galaxy A53</a> je ze stejného roku, takže v bazaru řeší stejný problém s koncem podpory.</p>\n<h2 id=\"co-na-telefonu-dnes-potesi-a-co-zklame\">Co na telefonu dnes potěší a co zklame</h2>\n<ul><li><strong>Potěší:</strong> displej OLED, odolnost IP67, slot na kartu, stabilizovaný hlavní fotoaparát.</li><li><strong>Zklame:</strong> občasné zaseknutí, 90 Hz místo 120 Hz, široký rámeček pod displejem.</li></ul>\n<h2 id=\"jak-ho-udrzet-v-provozu\">Jak ho udržet v provozu</h2>\n<ol><li>Nainstalujte všechny dostupné aktualizace.</li><li>Uvolněte aspoň 20 GB místa, telefon se zrychlí.</li><li>Zvažte novou baterii, po čtyřech letech je to nejlevnější oprava.</li><li>Po skončení oprav z něj odeberte banku a hlavní e-mail.</li></ol>\n<p><img alt=\"Samsung Galaxy A33 5G: Jaké fotografie pořizuje a jaká videa nahrává\" height=\"750\" src=\"/wp-content/uploads/2022/12/6_samsung_galaxy_a33_2.jpg\" width=\"1000\"/></p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Svým majitelům ještě pár měsíců dobře poslouží. Kdo vybírá telefon teď, ať sáhne po novějším.</p>",
+ "faq": [
+  [
+   "Do kdy bude mít Samsung A33 5G aktualizace?",
+   "Zhruba do dubna 2027, kdy vyprší pět let slíbených oprav."
+  ],
+  [
+   "Jaký procesor má Galaxy A33 5G?",
+   "Exynos 1280 a 6 GB paměti."
+  ],
+  [
+   "Je Samsung A33 vodotěsný?",
+   "Má IP67, vydrží krátké ponoření do sladké vody. Na plavání není."
+  ],
+  [
+   "Jaká je výdrž baterie?",
+   "V testu 12 h 51 min na Wi-Fi a 19 hodin videa."
+  ],
+  [
+   "Čím nahradit Galaxy A33?",
+   "Galaxy A36 5G od 7 400 Kč, levněji A17 5G od 4 490 Kč."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Notebookcheck: test Samsung Galaxy A33 5G (23. 12. 2026)",
+   "https://www.notebookcheck.net/Samsung-Galaxy-A33-5G-review-Better-than-its-predecessor-in-almost-every-area.632504.0.html"
+  ],
+  [
+   "Samsung: slib aktualizací pro A33 a A53 (23. 12. 2026)",
+   "https://www.samsung.com/sg/news/local/galaxy-a53-5g-and-galaxy-a33-5g-awesome-mobile-experiences-open-to-everyone"
+  ],
+  [
+   "Samsung: seznam telefonů s opravami (23. 12. 2026)",
+   "https://security.samsungmobile.com/workScope.smsb"
+  ],
+  [
+   "endoflife.date: podpora telefonů Samsung (23. 12. 2026)",
+   "https://endoflife.date/samsung-mobile"
+  ],
+  [
+   "Zboží.cz: Samsung Galaxy A36 (23. 12. 2026)",
+   "https://www.zbozi.cz/hledej/?q=samsung+galaxy+a36+5g"
+  ]
+ ],
+ "porovnani": [
+  "samsung-galaxy-a53-5g-s-velkym-displejem-amoled-recenze",
+  "samsung-galaxy-s24-recenze-zvladne-to-exynos"
+ ],
+ "overeno": "2026-12-23"
 }

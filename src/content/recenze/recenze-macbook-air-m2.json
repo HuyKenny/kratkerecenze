@@ -1,9 +1,9 @@
 {
  "id": 1858,
  "path": "/recenze-macbook-air-m2/",
- "title": "Recenze MacBook Air M2",
+ "title": "MacBook Air M2 recenze: repasovaný od 16 790 Kč, nebo nový M5?",
  "date": "2022-07-16T09:39:25Z",
- "modified": "2026-09-16T19:23:51Z",
+ "modified": "2026-12-23T20:07:12Z",
  "cover": {
   "src": "/wp-content/uploads/2022/07/macbookairm2.jpg",
   "alt": "Apple MacBook Air M2",
@@ -15,86 +15,128 @@
   83
  ],
  "tags": [],
- "skore": 7,
- "shrnuti": "Základní konfigurace stojí od 31 999 Kč a podle Applu je čip M2 až o 18 procent výkonnější než předchůdce. Recenze ale slibuje v nadpisu chyby, které nikde nepojmenuje, a dva porty Thunderbolt jsou málo.",
+ "skore": 7.0,
+ "shrnuti": "Lehký notebook s výdrží kolem 17 hodin v testech, repasovaný od 16 790 Kč. Základní verze má jen 8 GB paměti a pomalejší disk. Nový Air M5 stojí od 30 529 Kč.",
  "klady": [
-  "Cena základní konfigurace od 31 999 Kč",
-  "Podle Applu až o 18 % vyšší vícejádrový výkon než u předchůdce",
-  "Zachovaný 3,5mm jack s podporou sluchátek s vysokou impedancí",
-  "Pro většinu lidí lepší volba než 13palcový MacBook Pro M2"
+  "V testech kolem 17 hodin výdrže",
+  "Hmotnost 1,24 kg a tichý provoz",
+  "Podporuje macOS 27",
+  "Repasovaný od 16 790 Kč"
  ],
  "zapory": [
-  "Recenze slibuje v nadpisu chyby, ale žádnou nepojmenuje",
-  "Jen dva porty Thunderbolt, z toho jeden zabere nabíječka",
-  "Paměť v základní konfiguraci nejde později rozšířit"
+  "Starší kusy mají jen 8 GB paměti",
+  "Disk 256 GB je pomalejší",
+  "Jen jeden externí monitor",
+  "Paměť ani disk nejde rozšířit",
+  "Bez ventilátoru při dlouhé zátěži zpomalí"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 7,
-   "zduvodneni": "Za 31 999 Kč je to v téhle třídě rozumná nabídka, ale paměť v základu je hraniční a nejde rozšířit.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Repasovaný od 16 790 Kč, o 13 700 Kč méně než nový M5.",
+   "zdroj": "Macbookárna a Zboží.cz, 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
-   "hodnota": 7,
-   "zduvodneni": "Podle recenze i výrobce je výkon vyšší než u předchůdce a pro většinu uživatelů dostatečný.",
-   "zdroj": "text recenze"
+   "hodnota": 8,
+   "zduvodneni": "V testech kolem 17 hodin výdrže.",
+   "zdroj": "Reviewed a Macworld, 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 5,
-   "zduvodneni": "Paměť ani úložiště nejdou později rozšířit, což recenze nezmiňuje.",
-   "zdroj": "text recenze"
+   "hodnota": 6,
+   "zduvodneni": "Pomalejší disk v základní verzi Apple v popisu nezdůrazňuje.",
+   "zdroj": "MacRumors, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 8,
-   "zduvodneni": "Apple má v Česku hustý autorizovaný servis a notebooky podporuje řadu let.",
-   "zdroj": "odhad redakce"
+   "zduvodneni": "Dostal macOS 27, délku podpory Apple neuvádí.",
+   "zdroj": "Apple, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
-   "hodnota": 7,
-   "zduvodneni": "Pro běžnou práci, psaní a fotky. Ne pro náročnou práci a ne pro toho, kdo potřebuje víc portů.",
-   "zdroj": "text recenze"
+   "hodnota": 8,
+   "zduvodneni": "Pro školu, kancelář a cestování.",
+   "zdroj": "posouzení redakce"
   }
  ],
  "zdroj": "reserse",
  "odkaz": "https://notebooky.heureka.cz/apple-macbook-air-mly33cz-a/#prehled/?haff=175236&utm_medium=affiliate",
  "toc": [
   [
-   "macbook-air-m2-ma-chyby-temer-vsechny-recenze-to-potvrzuji",
-   "MacBook Air M2 má chyby. Téměř všechny recenze to potvrzují."
+   "jake-ma-macbook-air-m2-chyby",
+   "Jaké má MacBook Air M2 chyby"
   ],
   [
-   "celkovy-dojem",
-   "Celkový dojem"
+   "kterou-verzi-koupit",
+   "Kterou verzi koupit"
   ],
   [
-   "vykon",
-   "Výkon"
+   "na-co-se-ptat-u-repasovaneho-kusu",
+   "Na co se ptát u repasovaného kusu"
   ],
   [
-   "projekt",
-   "Projekt"
+   "jak-dlouho-jeste-vydrzi",
+   "Jak dlouho ještě vydrží"
   ],
   [
-   "kolik-stoji-macbook-air-m2-v-cesku",
-   "Kolik stojí MacBook Air M2 v Česku?"
-  ],
-  [
-   "na-co-si-dat-u-macbooku-air-m2-pozor",
-   "Na co si dát u MacBooku Air M2 pozor"
-  ],
-  [
-   "pro-koho-je-macbook-air-m2-a-pro-koho-ne",
-   "Pro koho je MacBook Air M2 a pro koho ne"
-  ],
-  [
-   "secteno-a-podtrzeno",
-   "Sečteno a podtrženo"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<h2 id=\"macbook-air-m2-ma-chyby-temer-vsechny-recenze-to-potvrzuji\">MacBook Air M2 má chyby. Téměř všechny recenze to potvrzují.</h2>\n<p>Mezi hlavní přednosti nového MacBooku Air M2 patří nejnovější čip Apple M2, nový design s ploššími okraji, o něco větší 13,6palcový displej s výřezem pro kameru, nabíjení MagSafe, aktualizovaná kamera s rozlišením 1080p a nové barevné varianty Starlight a Midnight, které doplňují stříbrná a vesmírně šedá. Notebook je také vybaven dvěma porty Thunderbolt 3 a 3,5mm jackem s podporou sluchátek s vysokou impedancí.</p>\n<div class=\"heureka\" data-id=\"1053624988\" data-pozice=\"175238\" data-typ=\"nabidky\"></div>\n<h2 id=\"celkovy-dojem\">Celkový dojem</h2>\n<p>Engadget uvedl, že nový MacBook Air je „téměř dokonalý Mac od Applu:</p>\n<div class=\"promo\"><i></i>\r\n\t\t\tAir je pozoruhodně tenký a lehký, ale má také větší a lepší obrazovku, skvělou sadu reproduktorů a stylový napájecí zdroj MagSafe. A díky čipu Apple M2 je také výrazně rychlejší než předchozí model, který jsem ještě před rokem a půl označoval za „neuvěřitelně rychlý“. Společnost Apple opět nastavila nový standard pro ultrapřenosné počítače.<br/>\n</div>\n<p>Dan Seifert z The Verge uvedl, že nový MacBook Air je „úspěšný prakticky na všech úrovních“, ale dodal, že zákazníci, kteří chtějí přejít ze staršího notebooku, by měli zvážit předchozí model s čipem M1, který je navíc levnější:</p>\n<div class=\"promo\"><i></i>\r\n\t\t\t„Nový MacBook Air je úspěšný prakticky ve všech ohledech. Má lepší displej, tenčí a lehčí konstrukci, lepší reproduktory, lepší webovou kameru, lepší klávesnici a trackpad, pohodlnější nabíjení a vynikající kvalitu provedení.<br/>\n</div>\n<p>Za to všechno se však platí, a to doslova, a zlepšení výkonu oproti modelu M1 není tak zřejmé jako zlepšení vzhledu a funkcí. Verze M2 je pro naprostou většinu lidí lepší volbou než 13palcový MacBook Pro M2, i když verze Pro má o něco vyšší výkon a delší výdrž baterie.</p>\n<h2 id=\"vykon\">Výkon</h2>\n<p>Jason Snell ze Six Colors se podělil o sérii benchmarků nového MacBooku Air. Jak tvrdí Apple, výsledky testu Geekbench 5 ukazují, že čip M2 nabízí až o 18 % vyšší vícejádrový výkon než model M1, zatímco výkon jednoho jádra je až o 11 % vyšší.</p>\n<p><img alt=\"Apple MacBook Air M2: výkon\" height=\"623\" src=\"/wp-content/uploads/2022/07/m2.jpg\" width=\"800\"/></p>\n<h2 id=\"projekt\">Projekt</h2>\n<p>Nový MacBook Air opouští ikonický klínovitý tvar předchozího modelu a přechází na plošší design. Dan Seifert z The Verge uvedl, že je „fanouškem tohoto nového designu“, který popsal jako pozoruhodně tenký a extrémně přenosný:</p>\n<div class=\"promo\"><i></i>\r\n\t\t\tPřesto je pozoruhodně tenký a tato tenkost je okamžitě patrná, když otevřete víko a začnete na něj psát. Je také patrný pokaždé, když si ho dáte do tašky nebo ho přenášíte. Zužující se tvar starého MacBooku Air měl menší vizuální hmotnost a možná vypadal tenčí, ale nový model je ve skutečnosti tenčí než jeho předchůdce.<br/>\n</div>\n<p>Zde je několik „skutečných“ fotografií nového MacBooku Air M2. Jako malou zajímavost uvádíme, že součástí balení jsou samolepky s logem Apple v barvě MacBooku Air podle vašeho výběru.</p>\n<p><img alt=\"Apple MacBook Air M2: Projekt\" height=\"618\" src=\"/wp-content/uploads/2022/07/m2-2.jpg\" width=\"800\"/></p>\n<p><img alt=\"Apple MacBook Air M2: Projekt, foto 2\" height=\"618\" src=\"/wp-content/uploads/2022/07/m2-3.jpg\" width=\"800\"/></p>\n<p><img alt=\"Apple MacBook Air M2: Projekt, foto 3\" height=\"768\" src=\"/wp-content/uploads/2022/07/m2-1.jpg\" width=\"1536\"/></p>\n<p><img alt=\"Apple MacBook Air M2: Projekt, foto 4\" height=\"618\" src=\"/wp-content/uploads/2022/07/m2-4.jpg\" width=\"800\"/></p>\n<p>Totéž platí pro nabíjecí kabel.</p>\n<p><img alt=\"Apple MacBook Air M2: Projekt, foto 5\" height=\"864\" src=\"/wp-content/uploads/2022/07/m2-5.jpg\" width=\"1536\"/></p>\n<h2 id=\"kolik-stoji-macbook-air-m2-v-cesku\">Kolik stojí MacBook Air M2 v Česku?</h2>\n<p>Základní konfigurace MacBooku Air s čipem M2 a 8/256 GB paměti stojí na <a href=\"https://notebooky.heureka.cz/apple-macbook-air-mly33cz-a/?haff=175236#prehled/\" rel=\"nofollow noopener sponsored\" target=\"_blank\">Heurece</a> od 31999 Kč. Další informace o MacBooku Air M2 (2022) najdete na <a href=\"https://notebooky.heureka.cz/apple-macbook-air-mly33cz-a/?haff=175236#prehled/\" rel=\"nofollow noopener sponsored\" target=\"_blank\">Heureka.cz</a>.</p>\n<div class=\"heureka\" data-id=\"1053624988\" data-pozice=\"175237\" data-typ=\"graf\"></div>\n<h2 id=\"na-co-si-dat-u-macbooku-air-m2-pozor\">Na co si dát u MacBooku Air M2 pozor</h2>\n<p>Recenze má v nadpisu, že MacBook Air M2 má chyby, ale konkrétně žádnou nepojmenuje. Odkazuje na to, že je potvrzují ostatní recenze, což čtenáři nepomůže. Jestli vás tenhle model zajímá, vyhledejte si konkrétní výhrady sami.</p>\n<p>Dva porty Thunderbolt jsou málo. Když do jednoho zapojíte nabíječku, zbude vám jediný, a redukce se u téhle ceny nepřibaluje.</p>\n<p>Základní konfigurace za 31 999 Kč má paměti právě tolik, kolik je dnes spodní hranice. U Applu se navíc nedá dokoupit později, takže na tomhle rozhodnutí záleží víc než u jiných notebooků.</p>\n<h2 id=\"pro-koho-je-macbook-air-m2-a-pro-koho-ne\">Pro koho je MacBook Air M2 a pro koho ne</h2>\n<p>Sedí většině lidí, kteří na notebooku píšou, surfují a zpracovávají fotky. Recenze uzavírá, že je pro ně lepší volbou než třináctipalcový MacBook Pro M2, i když ten má o kousek vyšší výkon.</p>\n<p>Nesedí tomu, kdo potřebuje víc portů nebo počítá s náročnou prací na dlouhé roky. Tam je paměť v základní konfiguraci riziko.</p>\n<h2 id=\"secteno-a-podtrzeno\">Sečteno a podtrženo</h2>\n<p>Za 31 999 Kč v základní konfiguraci dostanete tichý a lehký notebook s čipem, který podle Applu nabízí až o 18 procent vyšší vícejádrový výkon než předchůdce.</p>\n<p>Dva porty a osm gigabajtů paměti jsou hranice, se kterými je potřeba počítat předem. A recenze slibuje chyby, které nepojmenuje.</p>"
+ "body": "<p>MacBook Air M2 se pořád vyplatí na školu a kancelář, a to repasovaný. Stojí od 16 790 Kč, nový Air s čipem M5 od 30 529 Kč. Hledejte verzi s 16 GB paměti. Základních 8 GB později nerozšíříte a disk 256 GB je pomalejší.</p>\n<p>Údaje a ceny jsme ověřili 23. 12. 2026, výsledky měření pocházejí z nezávislých testů. Notebook jsme sami netestovali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Parametr</th><th>MacBook Air 13\" M2</th></tr></thead><tbody><tr><td>Displej</td><td>13,6\"</td></tr><tr><td>Paměť</td><td>8 GB, od října 2024 v základu 16 GB</td></tr><tr><td>Disk</td><td>od 256 GB</td></tr><tr><td>Výdrž v testech</td><td>17 h na webu, 17,5 h video</td></tr><tr><td>Hmotnost</td><td>1,24 kg</td></tr><tr><td>Externí monitor</td><td>jeden, až 6K</td></tr><tr><td>Konektory</td><td>2× Thunderbolt, MagSafe, sluchátka</td></tr><tr><td>Systém</td><td>dostal macOS 27</td></tr><tr><td>Repasovaný</td><td>8/256 GB od 16 790 Kč</td></tr></tbody></table><figcaption>Parametry a ceny, stav k 23. 12. 2026</figcaption></figure>\n<p><img alt=\"Apple MacBook Air M2: Projekt\" height=\"618\" src=\"/wp-content/uploads/2022/07/m2-2.jpg\" width=\"800\"/></p>\n<h2 id=\"jake-ma-macbook-air-m2-chyby\">Jaké má MacBook Air M2 chyby</h2>\n<ul><li><strong>Pomalejší disk ve verzi 256 GB.</strong> Apple v ní použil jen jeden paměťový čip. Testy se v dopadu liší, od 15 do 50 procent. Pozná se to hlavně při kopírování velkých souborů.</li><li><strong>Málo paměti.</strong> 8 GB stačí na web a dokumenty, ne na desítky karet a úpravu fotek.</li><li><strong>Jediný externí monitor.</strong> Na práci se dvěma je to špatná volba.</li><li><strong>Bez ventilátoru.</strong> Je tichý, při dlouhé zátěži ale zpomalí.</li></ul>\n<h2 id=\"kterou-verzi-koupit\">Kterou verzi koupit</h2>\n<p>Za 1 200 Kč navíc proti základu dostanete v Macbookárně 512 GB, tedy i rychlejší disk. To je nejlepší příplatek.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Použití</th><th>Paměť a disk</th><th>Cena</th></tr></thead><tbody><tr><td>Web, dokumenty, škola</td><td>8/256 GB</td><td>repasovaný od 16 790 Kč</td></tr><tr><td>Víc místa</td><td>8/512 GB</td><td>repasovaný 17 990 až 22 190 Kč</td></tr><tr><td>Práce na 4 roky a déle</td><td>16 GB, nebo rovnou nový M5</td><td>M5 od 30 529 Kč</td></tr></tbody></table><figcaption>Ceny z Macbookárny, Swappie a Zboží.cz, stav k 23. 12. 2026</figcaption></figure>\n<p>Nový M5 má v základu 16 GB paměti a 512 GB disk. Když se cena repasovaného Airu s M2 přiblíží 24 000 Kč, připlaťte si na nový se zárukou.</p>\n<p><img alt=\"Apple MacBook Air M2: Projekt, foto 4\" height=\"618\" src=\"/wp-content/uploads/2022/07/m2-4.jpg\" width=\"800\"/></p>\n<h2 id=\"na-co-se-ptat-u-repasovaneho-kusu\">Na co se ptát u repasovaného kusu</h2>\n<ol><li>Jaká je kondice baterie v procentech?</li><li>Je odhlášený z účtu Apple a bez firemní správy?</li><li>Kolik měsíců záruky dostanu?</li><li>Je klávesnice česká?</li></ol>\n<p>Jak funguje nákup repasované elektroniky, popisujeme v recenzi <a href=\"/recenze-swappie/\">Swappie</a>.</p>\n<h2 id=\"jak-dlouho-jeste-vydrzi\">Jak dlouho ještě vydrží</h2>\n<p>Aktuální macOS 27 na něm běží. Kdy podpora skončí, Apple předem neříká. U notebooku z roku 2022 počítáme s několika dalšími lety, záruka to ale není.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Lehký, tichý a s výdrží na celý den. Verzi s 8 GB kupte jen na nenáročnou práci a za rozumnou cenu.</p>",
+ "faq": [
+  [
+   "Vyplatí se MacBook Air M2 v roce 2027?",
+   "Ano, repasovaný na školu a kancelář. Na náročnou práci připlaťte na nový M5."
+  ],
+  [
+   "Stačí 8 GB paměti?",
+   "Na web a dokumenty ano, na víc programů najednou berte 16 GB."
+  ],
+  [
+   "Je disk 256 GB opravdu pomalejší?",
+   "Ano, má jeden čip místo dvou. Testy uvádějí zpomalení 15 až 50 procent."
+  ],
+  [
+   "Kolik monitorů připojím?",
+   "Jeden externí s rozlišením až 6K."
+  ],
+  [
+   "Kolik stojí repasovaný MacBook Air M2?",
+   "Verze 8/256 GB od 16 790 Kč, 8/512 GB od 17 990 Kč."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Apple: technické údaje MacBook Air M2 (23. 12. 2026)",
+   "https://support.apple.com/en-ug/111867"
+  ],
+  [
+   "Macworld: test MacBook Air M2 (23. 12. 2026)",
+   "https://www.macworld.com/article/807892/m2-macbook-air-review.html"
+  ],
+  [
+   "Reviewed: test MacBook Air M2 (23. 12. 2026)",
+   "https://reviewed.com/laptops/content/apple-macbook-air-m2-2022-review"
+  ],
+  [
+   "MacRumors: jeden paměťový čip ve verzi 256 GB (23. 12. 2026)",
+   "https://www.macrumors.com/review/m2-macbook-air/"
+  ],
+  [
+   "Macbookárna: repasované MacBooky Air 13 (23. 12. 2026)",
+   "https://www.macbookarna.cz/macbook-air-13"
+  ],
+  [
+   "Swappie: MacBook Air M2 (23. 12. 2026)",
+   "https://swappie.com/cz/model/macbook-air-m2-13/"
+  ]
+ ],
+ "porovnani": [
+  "recenze-swappie"
+ ],
+ "overeno": "2026-12-23"
 }

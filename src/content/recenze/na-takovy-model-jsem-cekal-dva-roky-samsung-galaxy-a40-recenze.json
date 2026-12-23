@@ -1,9 +1,9 @@
 {
  "id": 2068,
  "path": "/na-takovy-model-jsem-cekal-dva-roky-samsung-galaxy-a40-recenze/",
- "title": "Samsung Galaxy A40 recenze: malý telefon s OLED displejem",
+ "title": "Samsung Galaxy A40 recenze: vyplatí se ještě v roce 2027?",
  "date": "2019-05-30T15:09:48Z",
- "modified": "2026-10-11T16:44:41Z",
+ "modified": "2026-12-23T20:07:12Z",
  "cover": {
   "src": "/wp-content/uploads/2023/01/samsung-galaxy-a40-2.jpg",
   "alt": "Samsung Galaxy A40",
@@ -17,102 +17,125 @@
  "tags": [
   66
  ],
- "skore": 5,
- "shrnuti": "Malý a lehký telefon: 140 gramů, tloušťka 7,9 mm a přitom displej 5,9 palce. Omezují ho 4 GB operační paměti, baterie 3100 mAh a to, že z 64 GB úložiště zbude uživateli asi 49 GB. Cenu recenze neuvádí.",
+ "skore": 2.5,
+ "shrnuti": "Malý a lehký telefon z roku 2019 skončil na Androidu 11 a bezpečnostní opravy nedostává. Jako záloha poslouží, na banku a e-mail ho nepoužívejte. Náhrada začíná na 4 490 Kč.",
  "klady": [
-  "Hmotnost 140 gramů a tloušťka 7,9 mm při úhlopříčce 5,9 palce",
-  "Zachovaný 3,5mm konektor pro sluchátka",
-  "Plynulé ovládání a zpracování odpovídající značce"
+  "Hmotnost jen 140 gramů",
+  "Displej Super AMOLED",
+  "Slot na microSD a sluchátkový konektor",
+  "NFC a čtečka otisků"
  ],
  "zapory": [
-  "Jen 4 GB operační paměti a omezený multitasking",
-  "Z 64 GB úložiště zbývá uživateli přibližně 49 GB",
-  "Baterie 3100 mAh je na tuhle úhlopříčku skromná",
-  "Cena v recenzi není uvedená"
+  "Bezpečnostní opravy skončily",
+  "Nejvýš Android 11",
+  "Jen 4 GB operační paměti",
+  "Baterie 3 100 mAh je po letech opotřebená",
+  "Nový se už běžně neprodává"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 5,
-   "zduvodneni": "Kompaktní tělo je jediná výhoda navíc. Čtyři giga paměti a baterie 3100 mAh jsou i na starší model málo.",
-   "zdroj": "odhad redakce"
+   "hodnota": 3,
+   "zduvodneni": "Bez bezpečnostních oprav má smysl jen jako záloha za stokoruny.",
+   "zdroj": "endoflife.date a Zboží.cz, 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
-   "hodnota": 6,
-   "zduvodneni": "Ovládání je plynulé a benchmarky odpovídají třídě, ale 4 GB paměti omezují multitasking a baterie 3100 mAh vydrží jen den.",
-   "zdroj": "měření v recenzi"
+   "hodnota": 5,
+   "zduvodneni": "Výdrž 73 hodin v testu GSMArena platila pro nový kus, 4 GB paměti dnes brzdí.",
+   "zdroj": "GSMArena, 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 5,
-   "zduvodneni": "Z 64 GB úložiště zbude uživateli asi 49 GB, což na obalu nenajdete.",
-   "zdroj": "odhad redakce"
+   "hodnota": 3,
+   "zduvodneni": "Android skončil na verzi 11, opravy už nechodí.",
+   "zdroj": "GSMArena, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 4,
-   "zduvodneni": "Jde o starší model a délku aktualizací recenze neřeší.",
-   "zdroj": "odhad redakce"
+   "hodnota": 3,
+   "zduvodneni": "Telefon není na seznamu Samsungu pro bezpečnostní aktualizace.",
+   "zdroj": "Samsung Mobile Security, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
-   "hodnota": 7,
-   "zduvodneni": "Pro toho, kdo chce malý a lehký telefon do kapsy. Ne pro náročný multitasking ani pro dlouhou výdrž.",
-   "zdroj": "text recenze"
+   "hodnota": 5,
+   "zduvodneni": "Pro toho, kdo hledá malý záložní telefon.",
+   "zdroj": "posouzení redakce"
   }
  ],
  "zdroj": "reserse",
  "odkaz": "https://mobilni-telefony.heureka.cz/samsung-galaxy-a40-a405f-dual-sim/#prehled/?haff=175236&utm_medium=affiliate",
  "toc": [
   [
-   "specifikace-telefonu-samsung-galaxy-a40",
-   "Specifikace telefonu Samsung Galaxy A40:"
+   "proc-na-nem-nemit-banku",
+   "Proč na něm nemít banku"
   ],
   [
-   "vzhled-kvalita-zpracovani",
-   "Vzhled, kvalita zpracování"
+   "k-cemu-se-galaxy-a40-jeste-hodi",
+   "K čemu se Galaxy A40 ještě hodí"
   ],
   [
-   "zobrazit",
-   "Zobrazit"
+   "co-na-nem-bylo-dobre",
+   "Co na něm bylo dobré"
   ],
   [
-   "vykon-provoz",
-   "Výkon, provoz"
+   "kolik-dat-za-bazarovy-kus",
+   "Kolik dát za bazarový kus"
   ],
   [
-   "benchmarki",
-   "Benchmarki:"
+   "cim-galaxy-a40-nahradit",
+   "Čím Galaxy A40 nahradit"
   ],
   [
-   "software",
-   "Software"
-  ],
-  [
-   "biometricke-zabezpeceni",
-   "Biometrické zabezpečení"
-  ],
-  [
-   "kvalita-zvuku",
-   "Kvalita zvuku"
-  ],
-  [
-   "fotoaparat",
-   "Fotoaparát"
-  ],
-  [
-   "na-co-si-dat-u-galaxy-a40-pozor",
-   "Na co si dát u Galaxy A40 pozor"
-  ],
-  [
-   "pro-koho-je-galaxy-a40-a-pro-koho-ne",
-   "Pro koho je Galaxy A40 a pro koho ne"
-  ],
-  [
-   "shrnuti-na-zaver",
-   "Shrnutí na závěr"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p>V podstatě od uvedení Samsungu Galaxy A5 2016 nebo J5 2017 chyběl Korejcům v jejich nabídce slušný smartphone střední třídy. Naštěstí se osvěžené řadě A konečně podařilo splnit naděje, které do ní byly vkládány. Čím Samsung Galaxy A40 vyniká?</p>\n<h2 id=\"specifikace-telefonu-samsung-galaxy-a40\">Specifikace telefonu Samsung Galaxy A40:</h2>\n<ul>\n<li>5,9palcový displej Super AMOLED s rozlišením Full HD+ (2340 x 1080 pixelů),</li>\n<li>Samsung Exynos 7904 (2 x ARM Cortex A73 1,8 GHz a 6 x ARM Cortex A53 1,6 GHz) s grafikou ARM Mali G71 MP2,</li>\n<li>4 GB RAM,</li>\n<li>64 GB vestavěné paměti,</li>\n<li>Slot pro kartu microSD,</li>\n<li>pohotovostní režim dvou SIM karet,</li>\n<li>LTE,</li>\n<li>Port USB 2.0 typu C,</li>\n<li>3,5mm konektor pro sluchátka,</li>\n<li>WiFi 802.11 a/b/g/n/ac,</li>\n<li>Bluetooth 5.0,</li>\n<li>NFC,</li>\n<li>Android 9 Pie s uživatelským rozhraním Samsung One UI,</li>\n<li>hlavní fotoaparát: 16 Mpix se světelností f/1,7 a 5 Mpix se světelností f/2,2,</li>\n<li>fotoaparát: 25 Mpix se světelností f/2.0,</li>\n<li>Baterie s kapacitou 3100 mAh,</li>\n<li>rozměry: 144,4 x 69,2 x 7,9 mm,</li>\n<li>hmotnost: 140 gramů.</li>\n</ul>\n<h2 id=\"vzhled-kvalita-zpracovani\">Vzhled, kvalita zpracování</h2>\n\n<p><img alt=\"Samsung Galaxy A40: Vzhled, kvalita zpracování\" height=\"1080\" src=\"/wp-content/uploads/2023/01/samsung-galaxy-a40-2.jpg\" width=\"1920\"/></p>\n<p>Výrobce se však rozhodl přistupovat k samotným povrchovým materiálům jinak než v minulosti. Tentokrát se rozhodli pro tzv. 3D Glasstic. Ano, máme tu prostě plast. Je škoda, že zadní strana trochu klouže po prstech a zařízení rádo vyklouzává z ruky. Co zbývá k utření slz, je vynikající celkový střih.</p>\n<p><img alt=\"Samsung Galaxy A40: Vzhled, kvalita zpracování, foto 2\" height=\"538\" src=\"/wp-content/uploads/2023/01/samsung-galaxy-a40-1-2.webp\" width=\"957\"/></p>\n<p>Samsung Galaxy A40 se skvěle drží v ruce. V zásadě ji zvládne používat každá osoba jednou rukou a za to si zaslouží slova chvály. Mínusem je absence notifikační diody nebo mírně vystupující modul fotoaparátu.</p>\n<h2 id=\"zobrazit\">Zobrazit</h2>\n<p>Panel Infinity-U má dostatečnou úhlopříčku 5,9 palce a malou slzu v horní části. Skvěle se hodí k prohlížení internetu, čtení elektronických knih nebo sledování videí, zejména díky kombinaci s rozlišením Full HD+. Poměr hustoty pixelů více než 400 pixelů na palec zajišťuje skvělou ostrost obrazu.</p>\n<p>Obrazovka je zase vyrobena technologií Super AMOLED. To je nepochybně důležitá výhoda telefonu Samsung Galaxy A40. Důležitější je, že displej nabízí oku lahodící barvy, které se nijak neodchylují od těch skutečných, a celkově může kvalita displeje konkurovat mnohem dražším modelům. Maximální jas panelu je 400 nitů v manuálním režimu, zatímco v automatickém režimu může dosáhnout až 530. Viditelnost za všech podmínek je vynikající, stejně jako citlivost na dotyk.</p>\n<p>K tomu všemu byla k dispozici také možnost změny teploty barev displeje a čtyři přednastavené režimy: Adaptivní, AMOLED Cinema, AMOLED Photo a základní.</p>\n<div class=\"heureka\" data-id=\"736459199\" data-pozice=\"175238\" data-typ=\"nabidky\"></div>\n<h2 id=\"vykon-provoz\">Výkon, provoz</h2>\n\n<p>Ve své cenové třídě nabízí smartphone překvapivě dobrý výkon. V nejoblíbenějších hrách telefon bezproblémově zajistil plynulé hraní, i když u několika titulů můžete stále zaznamenat problémy s kompatibilitou SoC. To se však časem napravilo.</p>\n<h2 id=\"benchmarki\">Benchmarki:</h2>\n\n<p>Jak si naopak Samsung Galaxy A40 vede při každodenním používání? Po většinu času běží smartphone plynule a stabilně, ale při rychlém přepínání mezi aplikacemi se objevily slabé chvilky. Nicméně 4 GB zde znamenají omezený multitasking.</p>\n<p>Pro data uživateli zbývá přibližně 49 z 64 GB vestavěné paměti. To je dostatečné množství, zejména proto, že hardware podporuje karty microSD.</p>\n<h2 id=\"software\">Software</h2>\n\n<p>Když už mluvíme o frontendu, je třeba zmínit dostupné možnosti. Máme možnost rozsáhlé úpravy vzhledu úvodní obrazovky (bohužel většina témat se stala placenými) a v nastavení se objevilo mnoho dalších funkcí, které usnadňují a urychlují používání telefonu.</p>\n<h3>Dostupné funkce:</h3>\n<ul>\n<li>Prvky FaceWdiegt – další widgety na zamykací obrazovce, které nevyžadují odemknutí telefonu,</li>\n<li>Samsung Pass – uzamčení přístupu například k aplikacím pomocí biometrického zabezpečení,</li>\n\n<li>Pohyby a gesta – funkce Smart Stay (obrazovka nezhasne, dokud se na ni díváte), ovládání oznamovací lišty pomocí snímače otisků prstů; probuzení dvojitým poklepáním na obrazovku; telefon zavibruje, když zvednete nepřečtená oznámení;</li>\n<li>Režim ovládání jednou rukou,</li>\n<li>Game Launcher – speciální režim pro hraní her,</li>\n<li>Dual Messenger – klon komunikačních aplikací, včetně aplikací Messenger a Skype,</li>\n<li>Péče o zařízení – kontrola stavu paměti, služeb spuštěných na pozadí.</li>\n</ul>\n<h2 id=\"biometricke-zabezpeceni\">Biometrické zabezpečení</h2>\n<p><img alt=\"Samsung Galaxy A40: Biometrické zabezpečení\" height=\"963\" src=\"/wp-content/uploads/2023/01/samsung-galaxy-a40-3.webp\" width=\"1712\"/></p>\n<p>Samsung Galaxy A40 zde představuje čtečku otisků prstů na zadní straně a systém rozpoznávání obličeje. Samotný skener funguje bezchybně a jedinou nevýhodou je, že pod prstem zůstává velmi slabý a chvíli trvá, než si na něj zvyknete. Jenže odemykání telefonu obličejem funguje bez větších problémů, ale rozhodně to není nejbezpečnější řešení. Nicméně je založen především na předním fotoaparátu.</p>\n<h2 id=\"kvalita-zvuku\">Kvalita zvuku</h2>\n<p><img alt=\"Samsung Galaxy A40: kvalita zvuku\" height=\"538\" src=\"/wp-content/uploads/2023/01/samsung-galaxy-a40-1-2.webp\" width=\"957\"/></p>\n<p>Jediný multimediální reproduktor nezní nijak zvlášť hrdě. Přesto Samsung Galaxy A40 poskytuje na takovou konstrukci docela dobrou kvalitu zvuku, i když rozhodně není lepší než konkurence. Na sluchátkách je to již lepší a zde korejský model vypadá dokonce lépe než jeho konkurenti.</p>\n<h2 id=\"fotoaparat\">Fotoaparát</h2>\n<p>V souladu se současnou módou je Samsung Galaxy A40 vybaven duálním fotoaparátem: 16 Mpix se světelností f/1,7 a 5 Mpix se světelností f/2,2 a širokoúhlým objektivem. Na přední straně je 25 Mpix fotoaparát se světelností f/2.0.</p>\n<p>Aplikace fotoaparátu se snadno používá. To však vůbec neznamená, že by postrádal vyhrazené režimy. Můžeme snadno přepnout do širokoúhlého režimu, automaticky aktivovat HDR nebo použít optimalizátor scény. Dále je tu možnost pořídit panorama, přepnout do omezeného profesionálního režimu nebo si pohrát se zaostřovacím bodem.</p>\n<p>Za dobrých světelných podmínek pořizuje Samsung Galaxy A40 velmi kvalitní fotografie. Fotografie jsou plné detailů, dobře vykreslují barvy a není jim co vytknout. V této cenové třídě si vede opravdu slušně. Po setmění se naopak optimalizace scény ukáže jako velmi užitečná a umožní vám pořídit poměrně dobré snímky, i když na snímku snadno objevíte šum.</p>\n<p>Třešničkou na dortu je širokoúhlý režim. Chybí mu automatické ostření, ale pro výlety se zdá být skvělým řešením, alespoň pokud chcete takovou fotografii pořídit ve dne. K plusům počítám i kvalitu autoportrétů.</p>\n<p><img alt=\"Samsung Galaxy A40: fotoaparát\" height=\"980\" src=\"/wp-content/uploads/2023/01/samsung-galaxy-a40-13.jpg\" width=\"1743\"/></p>\n<p>Videa lze nahrávat v rozlišení Full HD při 30 snímcích za sekundu. Video nabízí dostatek detailů, dobrý tonální rozsah a málo šumu a v podstatě mu chybí jen plná optická stabilizace obrazu a kvalitnější nahrávaný zvuk.</p>\n<h2 id=\"na-co-si-dat-u-galaxy-a40-pozor\">Na co si dát u Galaxy A40 pozor</h2>\n<p>Čtyři gigabajty operační paměti znamenají omezený multitasking a recenze to říká rovnou. Při přepínání mezi několika aplikacemi se na to narazí dřív než na hranice procesoru.</p>\n<p>Z vestavěné paměti 64 GB zbývá uživateli přibližně 49 GB. Systém si vezme svoje a u telefonu, který nemusí mít slot na kartu, je dobré s tím počítat předem.</p>\n\n<p>A cena. Recenze ji neuvádí nikde, přestože u telefonu střední třídy rozhoduje o všem ostatním.</p>\n<h2 id=\"pro-koho-je-galaxy-a40-a-pro-koho-ne\">Pro koho je Galaxy A40 a pro koho ne</h2>\n<p>Sedí tomu, kdo chce malý telefon. Rozměry 144,4 x 69,2 mm, tloušťka 7,9 mm a hmotnost 140 gramů dnes skoro nemají konkurenci a displej 5,9 palce se přesto vejde do kapsy.</p>\n<p>Nesedí tomu, kdo má na telefonu puštěno všechno naráz nebo od něj čeká dvoudenní výdrž. Na to jsou 4 GB paměti a 3100 mAh málo.</p>\n<h2 id=\"shrnuti-na-zaver\">Shrnutí na závěr</h2>\n<p>Samsung Galaxy A40 dokazuje, že se výrobce vrátil k vytváření vybroušených zařízení střední třídy bez slabin. Přesně to se od lídra na trhu očekává. Mezi silné stránky přístroje patří design, displej, plynulost ovládání, softwarová a telekomunikační výbava, mezi nevýhody lze naopak zařadit plastové provedení nebo omezené možnosti záznamu videa a chybějící optickou stabilizaci obrazu.</p>\n<p><img alt=\"Samsung Galaxy A40: Shrnutí na závěr\" height=\"556\" src=\"/wp-content/uploads/2023/01/samsung-galaxy-a40.jpg\" width=\"1011\"/></p>\n<div class=\"heureka\" data-id=\"736459199\" data-pozice=\"175237\" data-typ=\"graf\"></div>"
+ "body": "<p>Samsung Galaxy A40 už nekupujte jako hlavní telefon. Skončil na Androidu 11 a bezpečnostní opravy nedostává. Pokud ho máte, poslouží na volání, hudbu nebo jako záloha. Na bankovnictví si pořiďte novější, Galaxy A17 začíná na 4 490 Kč.</p>\n<p>Parametry, podporu a ceny náhrad jsme ověřili 23. 12. 2026. Telefon jsme sami netestovali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Parametr</th><th>Samsung Galaxy A40</th></tr></thead><tbody><tr><td>Uvedení</td><td>duben 2019</td></tr><tr><td>Displej</td><td>5,9\" Super AMOLED, 2340 × 1080</td></tr><tr><td>Procesor a paměť</td><td>Exynos 7904, 4 GB RAM</td></tr><tr><td>Úložiště</td><td>64 GB a karta microSD</td></tr><tr><td>Baterie</td><td>3 100 mAh, nabíjení 15 W</td></tr><tr><td>Výdrž v testu</td><td>známka 73 hodin (GSMArena)</td></tr><tr><td>Systém</td><td>Android 9, nejvýš Android 11</td></tr><tr><td>Bezpečnostní opravy</td><td>skončily</td></tr><tr><td>Hmotnost</td><td>140 g</td></tr><tr><td>Navíc</td><td>sluchátkový konektor, NFC, čtečka otisků</td></tr></tbody></table><figcaption>Parametry Samsung Galaxy A40, stav k 23. 12. 2026</figcaption></figure>\n<p><img alt=\"Samsung Galaxy A40: Vzhled, kvalita zpracování\" height=\"1080\" src=\"/wp-content/uploads/2023/01/samsung-galaxy-a40-2.jpg\" width=\"1920\"/></p>\n<h2 id=\"proc-na-nem-nemit-banku\">Proč na něm nemít banku</h2>\n<p>Telefon bez oprav je zranitelnější, když v systému najdou chybu. Bankovní aplikace navíc časem přestávají starší Android podporovat. Pokud telefon ještě používáte, přesuňte pryč aspoň banku a hlavní e-mail.</p>\n<h2 id=\"k-cemu-se-galaxy-a40-jeste-hodi\">K čemu se Galaxy A40 ještě hodí</h2>\n<ul><li>jako záložní telefon do šuplíku nebo na dovolenou,</li><li>jako přehrávač hudby se sluchátky na kabel,</li><li>jako navigace do auta se staženou mapou,</li><li>jako kamera nebo dálkové ovládání doma.</li></ul>\n<p><img alt=\"Samsung Galaxy A40: Vzhled, kvalita zpracování, foto 2\" height=\"538\" src=\"/wp-content/uploads/2023/01/samsung-galaxy-a40-1-2.webp\" width=\"957\"/></p>\n<h2 id=\"co-na-nem-bylo-dobre\">Co na něm bylo dobré</h2>\n<p>Hlavně velikost. Se 140 gramy a šířkou pod 7 cm padne do ruky líp než většina dnešních telefonů. Displej OLED má pořád pěkné barvy a uvnitř je místo na dvě SIM karty i kartu microSD zároveň.</p>\n<h2 id=\"kolik-dat-za-bazarovy-kus\">Kolik dát za bazarový kus</h2>\n<p>Nový telefon se zárukou stojí od 4 490 Kč. Za sedm let starý A40 proto dávejte jen stokoruny. Počítejte s výměnou baterie a před placením zkuste volání, nabíjení, čtečku otisků a odhlášený účet Google.</p>\n<h2 id=\"cim-galaxy-a40-nahradit\">Čím Galaxy A40 nahradit</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Telefon</th><th>Cena</th><th>Proč</th></tr></thead><tbody><tr><td>Samsung Galaxy A17 5G</td><td>od 4 490 Kč</td><td>levný Samsung s velkým displejem 6,7\"</td></tr><tr><td>Samsung Galaxy A36 5G</td><td>od 7 400 Kč</td><td>vyšší výkon a lepší displej</td></tr><tr><td>Samsung Galaxy S25</td><td>od 13 188 Kč</td><td>nejmenší z trojice, displej 6,2\"</td></tr></tbody></table><figcaption>Nejnižší ceny na Zboží.cz, stav k 23. 12. 2026</figcaption></figure>\n<p>Tak malý telefon jako A40 dnes mezi levnými nenajdete. Nejblíž je řada S. Podrobnosti k ní píšeme v recenzi <a href=\"/samsung-galaxy-s24-recenze-zvladne-to-exynos/\">Galaxy S24</a>.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Svého času povedený malý telefon, dnes už jen záloha. Peníze za bazarový kus radši přidejte k novému.</p>",
+ "faq": [
+  [
+   "Dostává Samsung Galaxy A40 aktualizace?",
+   "Ne. Poslední velká verze je Android 11 a bezpečnostní opravy skončily."
+  ],
+  [
+   "Jaké má Samsung A40 parametry?",
+   "5,9\" Super AMOLED, Exynos 7904, 4 GB RAM, 64 GB úložiště, baterii 3 100 mAh a hmotnost 140 g."
+  ],
+  [
+   "Dá se na něm používat bankovnictví?",
+   "Nedoporučujeme to, telefon nemá bezpečnostní opravy."
+  ],
+  [
+   "Jaký je nástupce Galaxy A40?",
+   "Stejně malý přímý nástupce v dnešní nabídce není. Levný je Galaxy A17, menší rozměry má Galaxy S25."
+  ],
+  [
+   "Má Galaxy A40 slot na paměťovou kartu?",
+   "Ano, na microSD vedle dvou SIM karet."
+  ]
+ ],
+ "zdroje": [
+  [
+   "GSMArena: Samsung Galaxy A40 (23. 12. 2026)",
+   "https://www.gsmarena.com/samsung_galaxy_a40-9642.php"
+  ],
+  [
+   "Samsung: seznam telefonů s bezpečnostními aktualizacemi (23. 12. 2026)",
+   "https://security.samsungmobile.com/workScope.smsb"
+  ],
+  [
+   "endoflife.date: podpora telefonů Samsung (23. 12. 2026)",
+   "https://endoflife.date/samsung-mobile"
+  ],
+  [
+   "Zboží.cz: Samsung Galaxy A17 (23. 12. 2026)",
+   "https://www.zbozi.cz/hledej/?q=samsung+galaxy+a17"
+  ]
+ ],
+ "porovnani": [
+  "samsung-galaxy-s24-recenze-zvladne-to-exynos",
+  "recenze-samsung-galaxy-a33-5g"
+ ],
+ "overeno": "2026-12-23"
 }

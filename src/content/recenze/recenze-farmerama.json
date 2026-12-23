@@ -1,9 +1,9 @@
 {
  "id": 5166,
  "path": "/recenze-farmerama/",
- "title": "Farmerama recenze: hra zdarma, platby a podpora jen anglicky",
+ "title": "Farmerama recenze: jde hrát v mobilu a kolik stojí?",
  "date": "2026-10-14T05:34:27Z",
- "modified": "2026-10-17T20:20:44Z",
+ "modified": "2026-12-23T20:07:12Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/farmerama-homepage-2026-10.webp",
   "alt": "Farmerama: úvodní stránka webu, stav k 14. 10. 2026",
@@ -16,22 +16,19 @@
  ],
  "tags": [],
  "skore": 6,
- "shrnuti": "Farmářská hra zdarma v prohlížeči od Bigpointu s českou úvodní stránkou a živým fórem. Ceny prémiových balíčků web nezveřejňuje, oficiální aplikace není a podpora ze hry je jen anglicky nebo německy.",
+ "shrnuti": "Farmářská hra zdarma a česky, jen do prohlížeče. Oficiální aplikaci nemá, hra ale žije a akce přibývají. Ceny balíčků uvidíte až po přihlášení a podpora odpovídá anglicky a německy.",
  "klady": [
-  "Hra je zdarma a česky",
-  "Aktivní české a slovenské fórum s moderátory",
-  "Provozovatel a obchodní rejstřík zveřejněné",
-  "Platební metody včetně karty a PayPalu popsané v FAQ",
-  "Prémiové balíčky lze ve hře vypovědět",
-  "Hra je provozovaná, fórum oznamuje akci na 14. až 15. 10. 2026"
+  "Zdarma a česky",
+  "Akce přibývaly ještě 23. 12. 2026",
+  "České a slovenské fórum s moderátory",
+  "Bonusové kódy na oficiálním fóru"
  ],
  "zapory": [
-  "Ceny prémiových balíčků se na veřejných stránkách nezobrazují",
-  "Oficiální mobilní aplikaci jsme nenašli",
-  "Herní a platební podpora jen v angličtině a němčině",
-  "Platební FAQ je z roku 2016",
-  "PEGI hodnocení a technické požadavky web neuvádí",
-  "Podmínky: plný rozsah služeb od 18 let a dostupnost jen 90 %"
+  "Chybí oficiální mobilní aplikace",
+  "Ceny balíčků jsou vidět až po přihlášení",
+  "Podpora ze hry jen anglicky a německy",
+  "Podmínky: plný rozsah služeb od 18 let",
+  "Zaručená dostupnost jen 90 % v roce"
  ],
  "kriteria": [
   {
@@ -69,33 +66,70 @@
  "odkaz": "https://www.farmerama.com/",
  "toc": [
   [
-   "o-cem-hra-je-a-jak-se-hraje",
-   "O čem hra je a jak se hraje"
+   "jde-farmerama-hrat-v-mobilu",
+   "Jde Farmerama hrát v mobilu?"
   ],
   [
-   "platformy-a-pozadavky",
-   "Platformy a požadavky"
+   "o-cem-hra-je",
+   "O čem hra je"
   ],
   [
-   "penize-a-mikrotransakce",
-   "Peníze a mikrotransakce"
+   "kolik-farmerama-stoji",
+   "Kolik Farmerama stojí"
   ],
   [
-   "komunita-a-podpora",
-   "Komunita a podpora"
+   "bonusove-kody",
+   "Bonusové kódy"
   ],
   [
-   "podminky-ktere-stoji-za-precteni",
-   "Podmínky, které stojí za přečtení"
+   "kdyz-neco-nefunguje",
+   "Když něco nefunguje"
   ],
   [
-   "pro-koho-je-vhodna",
-   "Pro koho je vhodná"
+   "farmerama-nebo-neco-jineho",
+   "Farmerama, nebo něco jiného?"
   ],
   [
-   "verdikt",
-   "Verdikt"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p>Farmerama je farmářská hra zdarma pro prohlížeč, kterou provozuje německá společnost Bigpoint GmbH. Hra není od InnoGames, jak by se mohlo zdát podle zaměření, ale od Bigpointu. Pro tuto recenzi jsme 14. 10. 2026 prošli českou úvodní stránku hry, všeobecné obchodní podmínky a právní upozornění Bigpointu, české fórum Farmerama CZ &amp; SK, jeho platební FAQ a formulář podpory. Hru jsme sami nehráli, popisujeme jen to, co je veřejně vidět.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Podle webu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Provozovatel</td>\n<td>Bigpoint GmbH, Admiralitätstr. 59, 20459 Hamburk, rejstřík Hamburk B 94148</td>\n</tr>\n<tr>\n<td>Cena hraní</td>\n<td>zdarma; prémiové příslušenství za poplatek, ceny web veřejně neuvádí (ukážou se ve hře po přihlášení)</td>\n</tr>\n<tr>\n<td>Věk</td>\n<td>podmínky: plný rozsah od 18 let; PEGI web neuvádí, na úvodní stránce je značka USK 0</td>\n</tr>\n<tr>\n<td>Platební metody</td>\n<td>Paysafecard, Visa a MasterCard, PayPal, Skrill, Bigpoint GC (FAQ z roku 2016); limit Paysafecard 1 200 Kč na transakci</td>\n</tr>\n<tr>\n<td>Odstoupení</td>\n<td>14 dní na odvolání souhlasu, e-mailem nebo poštou</td>\n</tr>\n<tr>\n<td>Podpora</td>\n<td>ze hry jen anglicky a německy; česky a slovensky moderátoři na fóru</td>\n</tr>\n<tr>\n<td>Dostupnost služby</td>\n<td>90 % v ročním průměru</td>\n</tr>\n</tbody>\n</table><figcaption>Přehled Farmerama na jednu stránku, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"o-cem-hra-je-a-jak-se-hraje\">O čem hra je a jak se hraje</h2>\n<p>Úvodní stránka popisuje osévání polí, sklizeň ze stromů, chov zvířat, mise, obchodování na tržišti a denní kolo štěstí. Registrovat se lze přezdívkou (4 až 20 znaků), e-mailem a heslem nebo přes Facebook. Úvodní stránka uvádí počet registrovaných účtů 58 108 637 (stav 14. 10. 2026) a nabízí 25 jazykových verzí včetně češtiny a slovenštiny. Česká část má vlastní fórum (board-cs.farmerama.com), kde je poslední oznámení akce Ovocný trh 14. až 15. 10. 2026, takže hra je v době ověření provozovaná.</p>\n<h2 id=\"platformy-a-pozadavky\">Platformy a požadavky</h2>\n<p>Web nabízí hru jen v prohlížeči. V českém App Storu ani v Google Play jsme oficiální aplikaci Farmerama nenašli, výsledky vyhledávání ukazovaly jiné farmářské hry. Požadavky na prohlížeč nebo zařízení Bigpoint na úvodní stránce neuvádí a podle podmínek nese náklady na software, prohlížeč a internet hráč. PEGI hodnocení jsme na veřejných stránkách nenašli. Podle podmínek Bigpointu je plný rozsah her a služeb určen osobám od 18 let.</p>\n<figure><img alt=\"Farmerama: úvodní stránka s registrací zdarma, počtem účtů a značkou USK 0, stav k 17. 10. 2026\" height=\"640\" src=\"/wp-content/uploads/2026/10/farmerama-uvod-2026-10.webp\" width=\"1000\"/><figcaption>Úvodní stránka hry Farmerama, stav k 17. 10. 2026</figcaption></figure>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Platforma</th>\n<th>Cena</th>\n<th>Věk</th>\n<th>Požadavky a jazyk</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Prohlížeč (farmerama.com)</td>\n<td>zdarma</td>\n<td>podmínky 18+, USK 0</td>\n<td>požadavky web neuvádí; 25 jazykových verzí včetně češtiny a slovenštiny</td>\n</tr>\n<tr>\n<td>Android a iOS</td>\n<td>oficiální aplikaci jsme nenašli</td>\n<td>–</td>\n<td>–</td>\n</tr>\n</tbody>\n</table><figcaption>Platformy, věk a požadavky Farmerama, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"penize-a-mikrotransakce\">Peníze a mikrotransakce</h2>\n<p>Hra je zdarma, za poplatek lze podle podmínek získat takzvané prémiové příslušenství, tedy pokročilé herní funkce nebo dodatečné virtuální zboží. Konkrétní ceny a balíčky se na veřejných stránkách nezobrazují a ukážou se až ve hře po přihlášení, proto je tu neuvádíme. Platební FAQ českého fóra (psané roku 2016, tedy bez záruky aktuálnosti) vyjmenovává platební metody Paysafecard, kreditní karta Visa a MasterCard, PayPal, Skrill a Bigpoint GC a uvádí limit 1 200 Kč na jednu transakci Paysafecard. FAQ také popisuje balíčky a prémiové členství s automatickou aktivací, které lze ve hře vypovědět tlačítkem, aniž by hráč přišel o bonusy za již koupenou měnu. Na úvodní stránce jsou odkazy na zrušení členství a odstoupení od smlouvy.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Položka</th>\n<th>Podle webu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ceny balíčků a prémiového příslušenství</td>\n<td>web veřejně neuvádí, uvidíte je až ve hře</td>\n</tr>\n<tr>\n<td>Limit Paysafecard</td>\n<td>1 200 Kč na jednu transakci (FAQ českého fóra z roku 2016)</td>\n</tr>\n</tbody>\n</table><figcaption>Ceny balíčků Farmerama, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"komunita-a-podpora\">Komunita a podpora</h2>\n<p>Z oznámení moderátorů z 10. 12. 2025 vyplývá, že herní a platební podpora bude poskytována přímo ze hry jen v angličtině a němčině; formulář podpory na accountcenter.bpsecure.com to potvrzuje větou „We support only German and English“. Česky a slovensky pomáhají moderátoři na fóru v sekcích Technické dotazy a Dotazy k platbám. Provozovatel: Bigpoint GmbH, Admiralitätstr. 59, 20459 Hamburk, Německo, rejstřík Hamburk B 94148, jednatelka Chunxia Zhang, e-mail info@bigpoint.net.</p>\n<h2 id=\"podminky-ktere-stoji-za-precteni\">Podmínky, které stojí za přečtení</h2>\n<p>Bigpoint podle podmínek zaručuje dostupnost her 90 % v ročním průměru. Spotřebitel má 14 dní na odvolání souhlasu s uzavřením smlouvy, odvolání se podává e-mailem nebo poštou na adresu Bigpointu. Provozovatel si vyhrazuje právo ukončit provoz her. Podmínky uvádějí, že Bigpoint se nepodílí na mimosoudním řešení spotřebitelských sporů v Německu.</p>\n<h2 id=\"pro-koho-je-vhodna\">Pro koho je vhodná</h2>\n<p>Pro hráče, které baví klidná farmářská hra v prohlížeči s českým rozhraním a českým fórem. Kdo hledá mobilní aplikaci, ji u oficiálního provozovatele nenajde. Před nákupem je potřeba počítat s tím, že ceny uvidíte až po přihlášení a podpora jde česky jen přes fórum.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Farmerama je stále provozovaná, zdarma hratelná a česky lokalizovaná hra s aktivním fórem. Slabší stránkou veřejných informací je, že ceny, PEGI ani požadavky nejsou na webu vidět a podpora ze hry je jen anglicky nebo německy. Hodnotíme jen ověřitelné údaje: dostupnost, jazyk, podporu a podmínky. Herní zážitek nehodnotíme.</p>"
+ "body": "<p>Farmerama je farmářská hra do prohlížeče, zdarma a v češtině. Oficiální mobilní aplikaci nemá. Hra pořád žije: na českém fóru přibývaly nové akce ještě 23. prosince 2026. Slabé místo je podpora, ze hry odpovídá jen anglicky a německy.</p>\n<p>Úvodní stránku a české fórum jsme ověřili 23. 12. 2026, podmínky a obchody s aplikacemi 14. 10. 2026. Hru jsme nehráli.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co je veřejně uvedeno</th></tr></thead><tbody><tr><td>Cena</td><td>zdarma, prémiové věci za peníze</td></tr><tr><td>Ceny balíčků</td><td>uvidíte je až po přihlášení</td></tr><tr><td>Kde hrát</td><td>jen v prohlížeči</td></tr><tr><td>Čeština</td><td>ano, hra i fórum</td></tr><tr><td>Věk</td><td>plný rozsah podle podmínek od 18 let, na webu značka USK 0</td></tr><tr><td>Podpora ze hry</td><td>anglicky a německy</td></tr><tr><td>Provozovatel</td><td>Bigpoint GmbH, Hamburk</td></tr></tbody></table><figcaption>Farmerama na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/farmerama-forum-2026-12.webp\" alt=\"České a slovenské fórum hry Farmerama se seznamem prosincových akcí\" loading=\"lazy\"><figcaption>České fórum s prosincovými akcemi, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"jde-farmerama-hrat-v-mobilu\">Jde Farmerama hrát v mobilu?</h2>\n<p>Aplikaci od Bigpointu jsme v Google Play ani v App Storu nenašli. Farmářské hry s podobným názvem od jiných firem s vaším účtem nefungují. Do nich a na stránky slibující „Farmerama APK“ své heslo nezadávejte. Webovou verzi můžete zkusit otevřít v prohlížeči tabletu, ale provozovatel ji pro mobil neslibuje.</p>\n<h2 id=\"o-cem-hra-je\">O čem hra je</h2>\n<p>Sejete a sklízíte, chováte zvířata, plníte úkoly a prodáváte na tržišti. K tomu se točí denní kolo štěstí a střídají se sezonní akce. Teď v zimě běží na fóru například Zimní kalendář do 2. ledna a Lyžařská sezóna do 17. ledna.</p>\n<figure><img alt=\"Farmerama: úvodní stránka s registrací zdarma, počtem účtů a značkou USK 0, stav k 17. 10. 2026\" height=\"640\" src=\"/wp-content/uploads/2026/10/farmerama-uvod-2026-10.webp\" width=\"1000\"/><figcaption>Úvodní stránka hry Farmerama, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"kolik-farmerama-stoji\">Kolik Farmerama stojí</h2>\n<p>Základ je zdarma. Ceník prémiových balíčků web veřejně neukazuje, a to je mínus. Než zaplatíte, zkontrolujte tři věci:</p>\n<ul><li>jestli jde o jednorázový nákup, nebo o členství, které se samo prodlužuje,</li><li>kde se členství ve hře ruší,</li><li>jestli stejnou věc nedostanete v běžící akci zdarma.</li></ul>\n<h2 id=\"bonusove-kody\">Bonusové kódy</h2>\n<p>Moderátoři občas zveřejní kód přímo na českém fóru, naposledy v sérii od 17. do 23. prosince. Kódy hledejte tam, ne na cizích stránkách, které po vás chtějí přihlášení.</p>\n<h2 id=\"kdyz-neco-nefunguje\">Když něco nefunguje</h2>\n<p>Technické a platební potíže řeší podpora ze hry, a to jen anglicky nebo německy. Pošlete krátkou zprávu, číslo platby a snímek obrazovky. S hraním česky a slovensky poradí moderátoři na fóru.</p>\n<h2 id=\"farmerama-nebo-neco-jineho\">Farmerama, nebo něco jiného?</h2>\n<p>Kdo chce stavět město i v mobilu a česky, ať zkusí <a href=\"/recenze-forge-of-empires/\">Forge of Empires</a>. Pohádkovější je <a href=\"/recenze-elvenar/\">Elvenar</a>. Farmerama zůstává volbou pro klid, zvířata a hraní u počítače.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Milá a stále živá hra na počítač. Na cesty se nehodí a kvůli neveřejnému ceníku si hlídejte každou platbu.</p>",
+ "faq": [
+  [
+   "Je Farmerama zdarma?",
+   "Ano. Za peníze jsou jen prémiové věci a členství."
+  ],
+  [
+   "Existuje Farmerama do mobilu?",
+   "Oficiální aplikaci jsme nenašli, hraje se v prohlížeči."
+  ],
+  [
+   "Funguje Farmerama ještě?",
+   "Ano, české fórum oznámilo nové akce 23. prosince 2026."
+  ],
+  [
+   "Je Farmerama česky?",
+   "Ano, hra i fórum. Podpora ze hry ale odpovídá jen anglicky a německy."
+  ],
+  [
+   "Kde najdu bonusové kódy?",
+   "Na oficiálním fóru board-cs.farmerama.com."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Farmerama: úvodní stránka (23. 12. 2026)",
+   "https://www.farmerama.com/"
+  ],
+  [
+   "Farmerama: české a slovenské fórum (23. 12. 2026)",
+   "https://board-cs.farmerama.com/"
+  ]
+ ],
+ "porovnani": [
+  "recenze-forge-of-empires",
+  "recenze-elvenar"
+ ],
+ "overeno": "2026-12-23"
 }

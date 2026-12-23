@@ -1,9 +1,9 @@
 {
  "id": 3703,
  "path": "/recenze-lenovo-tab-m11-tablet-s-perem-pro-celou-rodinu/",
- "title": "Recenze Lenovo Tab M11 – tablet s perem pro celou rodinu",
+ "title": "Lenovo Tab M11 recenze: vyplatí se tablet s perem do 5 000 Kč?",
  "date": "2025-07-08T07:56:26Z",
- "modified": "2026-09-16T19:25:46Z",
+ "modified": "2026-12-23T20:07:12Z",
  "cover": {
   "src": "/wp-content/uploads/2025/07/Lenovo-Tab-M11.jpg",
   "alt": "Lenovo Tab M11",
@@ -15,114 +15,118 @@
   40
  ],
  "tags": [],
- "skore": 6.0,
- "shrnuti": "Jedenáctipalcový displej s rozlišením 1920 × 1200, stylus v balení a čtyři reproduktory dělají dobrý rodinný tablet na video, čtení a poznámky. Jen 4 GB paměti, a jas 400 nitů ale ukazují hranice, a cenu recenze neuvádí.",
+ "skore": 7.0,
+ "shrnuti": "Tablet na poznámky a video za 4 990 Kč. V testu vydržel skoro 15 hodin, opravy má mít do ledna 2028. Pero není v každém balení a 4 GB paměti brzdí.",
  "klady": [
-  "Jedenáctipalcový displej s rozlišením 1920 × 1200",
-  "Stylus v balení a použitelný režim čtení",
-  "Čtyři reproduktory místo obvyklých dvou"
+  "V testu 14 h 56 min na Wi-Fi",
+  "Podpora pera",
+  "Slot na microSD",
+  "Existuje i verze s LTE",
+  "Hmotnost 465 g"
  ],
  "zapory": [
-  "Cena v recenzi není uvedená",
-  "Jen 4 GB operační paměti",
-  "Jas 400 nitů na čtení venku nestačí",
-  "Jas 400 nitů nestačí na přímé slunce"
+  "Pero není v každém balení",
+  "Základní verze má jen 4 GB paměti",
+  "Nejvýš Android 15",
+  "Nabíjení jen 15 W",
+  "Na slunci hůř čitelný displej"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 6,
-   "zduvodneni": "Stylus a čtyři reproduktory v balení jsou plus, ale 4 GB paměti drží tablet u základního použití. Cena v textu chybí.",
-   "zdroj": "odhad redakce"
+   "hodnota": 7,
+   "zduvodneni": "Do 5 000 Kč s perem dobrá koupě, bez pera ne.",
+   "zdroj": "Zboží.cz a Notebookcheck, 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 6,
-   "zduvodneni": "Displej, zvuk i stylus fungují dobře, ale 4 GB paměti a výdrž 5,5 až 6 hodin jsou znát.",
-   "zdroj": "měření v recenzi"
+   "zduvodneni": "Výdrž skoro 15 hodin, procesor Helio G88 ale stačí jen na základní práci.",
+   "zdroj": "Notebookcheck, 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
    "hodnota": 5,
-   "zduvodneni": "Jas 400 nitů nestačí na přímé slunce a základ má jen 4 GB paměti.",
-   "zdroj": "parametry výrobce"
+   "zduvodneni": "Obsah balení se liší, pero ani nabíječka nejsou jisté.",
+   "zdroj": "Lenovo PSREF, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 6,
-   "zduvodneni": "Lenovo má v Česku běžný servis, délku aktualizací ale recenze neuvádí.",
-   "zdroj": "odhad redakce"
+   "zduvodneni": "Android 15 je poslední, opravy do ledna 2028.",
+   "zdroj": "Lenovo PSREF, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
    "hodnota": 7,
-   "zduvodneni": "Jako společný tablet do domácnosti na video, čtení a poznámky. Ne na práci ani na hry.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Pro studenta na poznámky a rodinu na video.",
+   "zdroj": "posouzení redakce"
   }
  ],
  "zdroj": "reserse",
  "odkaz": "https://tablety.heureka.cz/lenovo-tab-m11-zada0308cz/#prehled/?haff=175236&utm_medium=affiliate",
  "toc": [
   [
-   "tablet-ktery-se-hodi-do-kazde-domacnosti",
-   "Tablet, který se hodí do každé domácnosti"
+   "kterou-verzi-koupit",
+   "Kterou verzi koupit"
   ],
   [
-   "zpracovani-a-design-lenovo-tab-m11",
-   "Zpracování a design Lenovo Tab M11"
+   "pero-zkontrolujte-baleni",
+   "Pero: zkontrolujte balení"
   ],
   [
-   "kvalitni-zpracovani-pusobi-premiove",
-   "Kvalitní zpracování – působí prémiově"
+   "student-s-rozpoctem-do-5-000-kc",
+   "Student s rozpočtem do 5 000 Kč"
   ],
   [
-   "displej-pro-uceni-i-zabavu",
-   "Displej pro učení i zábavu"
+   "co-tabletu-jde-a-co-ne",
+   "Co tabletu jde a co ne"
   ],
   [
-   "tablet-nebo-ctecka-rezim-cteni",
-   "Tablet nebo čtečka? Režim čtení"
+   "jak-dlouho-jeste-bude-bezpecny",
+   "Jak dlouho ještě bude bezpečný"
   ],
   [
-   "stylus-skutecny-gamechanger",
-   "Stylus – skutečný gamechanger"
-  ],
-  [
-   "vykon-lenovo-tab-m11",
-   "Výkon Lenovo Tab M11"
-  ],
-  [
-   "system-to-nejlepsi-z-obou-svetu",
-   "Systém – to nejlepší z obou světů"
-  ],
-  [
-   "zajimave-funkce-od-lenova",
-   "Zajímavé funkce od Lenova"
-  ],
-  [
-   "zvuk-ze-ctyr-reproduktoru",
-   "Zvuk ze čtyř reproduktorů"
-  ],
-  [
-   "vydrz-baterie",
-   "Výdrž baterie"
-  ],
-  [
-   "fotoaparat-proste-tam-je",
-   "Fotoaparát – prostě tam je"
-  ],
-  [
-   "na-co-si-dat-u-lenovo-tab-m11-pozor",
-   "Na co si dát u Lenovo Tab M11 pozor"
-  ],
-  [
-   "pro-koho-je-lenovo-tab-m11-a-pro-koho-ne",
-   "Pro koho je Lenovo Tab M11 a pro koho ne"
-  ],
-  [
-   "co-si-z-toho-odnest",
-   "Co si z toho odnést"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p>Lenovo Tab M11 je levnější jedenáctipalcový tablet, ke kterému dostanete v balení i stylus. Na video, čtení a poznámky stačí, 4 GB paměti v základní verzi jsou ale málo na víc aplikací najednou.</p>\n<h2 id=\"tablet-ktery-se-hodi-do-kazde-domacnosti\">Tablet, který se hodí do každé domácnosti</h2>\n<p>Tento tablet se skvěle hodí do každé domácnosti, kde běžně není potřeba notebook, ale občas by se hodila větší obrazovka než ta na smartphonu. Stylus v balení zvyšuje komfort při prohlížení internetu a celkově rozšiřuje možnosti zařízení.</p>\n<h2 id=\"zpracovani-a-design-lenovo-tab-m11\">Zpracování a design Lenovo Tab M11</h2>\n<h4>Obsah balení</h4>\n<p>Než se pustíme do samotného provedení tabletu Lenovo Tab M11 (v této recenzi verze se 4 GB RAM, ale existuje i verze s 8 GB RAM), shrňme si, co vše najdete v balení. Kromě zmíněného stylusu, ke kterému se ještě vrátím, je uvnitř:</p>\n<ul>\n<li>tablet,</li>\n<li>USB-C kabel,</li>\n<li>jehla pro vysunutí slotu na paměťovou kartu,</li>\n<li>dokumentace,</li>\n<li>stylus s baterií.</li>\n</ul>\n<div class=\"heureka\" data-id=\"1258793646\" data-pozice=\"175238\" data-typ=\"nabidky\"></div>\n<h2 id=\"kvalitni-zpracovani-pusobi-premiove\">Kvalitní zpracování – působí prémiově</h2>\n\n<p>Elegantní jemný gradient, který přechází přes asi čtvrtinu zadní strany, také působí hezky. Ve spodní části je decentně vyryté logo Lenovo, nahoře najdeme jednoduchý fotoaparát na skleněném ostrůvku. Výrobce se chlubí logem Dolby Atmos, což vytváří dojem zařízení vyšší třídy. Upřímně – na pohled působí tablet jako model z dražší kategorie.</p>\n<p><img alt=\"Lenovo Tab M11: Kvalitní zpracování – působí prémiově\" height=\"1500\" src=\"/wp-content/uploads/2025/07/Recenze-Lenovo-Tab-M11-2.webp\" width=\"1125\"/></p>\n<p>Trochu horší dojem zanechávají rámečky, které nezapřou plastový původ – zejména pak tlačítka hlasitosti a zapnutí. Celkově ale konstrukce působí solidně a atraktivně.</p>\n<p><img alt=\"Lenovo Tab M11: Kvalitní zpracování – působí prémiově, foto 2\" height=\"1500\" src=\"/wp-content/uploads/2025/07/Recenze-Lenovo-Tab-M11-3.webp\" width=\"1125\"/></p>\n<h2 id=\"displej-pro-uceni-i-zabavu\">Displej pro učení i zábavu</h2>\n<p>Tablet je vybaven 11palcovým IPS displejem s rozlišením 1920 × 1200 a jasem 400 nitů – což je v této třídě standard. Pokud jej používáte doma a sami, budete spokojeni.</p>\n<p>Barvy jsou hezké, živé, ale nepřesaturované. Hustota pixelů není nijak oslnivá – na menších ikonách je patrná pixelizace, ale při běžném používání to nijak nevadí. Důležitější je dobrá odezva – tablet reaguje plynule na dotyky prstem i stylusem.</p>\n<p>Nevýhodou jsou horší pozorovací úhly. Pokud jste zvyklí na AMOLED obrazovky, tady si hned všimnete rozdílu – při pohledu z úhlu barvy blednou a ztrácejí kontrast.</p>\n\n<h2 id=\"tablet-nebo-ctecka-rezim-cteni\">Tablet nebo čtečka? Režim čtení</h2>\n<p>Tablet je vhodný i pro učení, a to díky režimu čtení. Ten přepne obrazovku do monochromatického režimu, čímž připomíná klasickou čtečku e-knih. Zároveň se sníží modré světlo, což uleví očím – třeba při třetím díle seriálu v řadě.</p>\n<h2 id=\"stylus-skutecny-gamechanger\">Stylus – skutečný gamechanger</h2>\n<p>Možná vás zarazilo: stylus evokuje profesionální použití, ale tablet je určen pro domácnost. Ale jedno nevylučuje druhé.</p>\n\n<p><img alt=\"Lenovo Tab M11: Stylus – skutečný gamechanger\" height=\"1024\" src=\"/wp-content/uploads/2025/07/Recenze-Lenovo-Tab-M11-4.webp\" width=\"768\"/></p>\n\n<p>Výhodou je i to, že si můžete opřít ruku o displej jako na papír – tablet rozpoznává jen dotyky stylusu, takže nedojde k nechtěnému kliknutí.</p>\n<p>Stylus je ideální i pro výuku – například zlomků. Aplikace <strong>MyScript Calculator 2</strong>, která je běžně placená v Play Storu, zde výborně spolupracuje se stylusem.</p>\n<p>Stylus ale není nijak pokročilý – nenakreslíte s ním detailní ilustrace, nemá zkratky ani tlačítka. Ale v této ceně je to opravdu výrazné plus.</p>\n<h2 id=\"vykon-lenovo-tab-m11\">Výkon Lenovo Tab M11</h2>\n<p>Tablet pohání procesor MediaTek Helio G88, grafika Mali-G52 MC2 a 4 GB RAM. Jak ukazuje benchmark – výkon není zázračný. Náročné aplikace nebo 3D hry nejsou pro tento tablet to pravé.</p>\n<p>Při běžném používání si všimnete záseků a zpomalení animací. Výkon zkrátka zaostává za solidním zpracováním. Naproti tomu – není to nic, co by úplně zkazilo dojem z tabletu.</p>\n<p>Pro prohlížení internetu, sledování videí nebo aplikace VoD je výkon dostačující. Navíc některé problémy s plynulostí může vyřešit budoucí aktualizace systému. Hlavní je, že aplikace běží stabilně.</p>\n<h2 id=\"system-to-nejlepsi-z-obou-svetu\">Systém – to nejlepší z obou světů</h2>\n<p>Tablet běží na Androidu 13 s nadstavbou Lenovo ZUI 15.1. Fanoušci čistého Androidu budou spokojeni – Lenovo přidalo jen pár vlastních aplikací, zbytek nechalo Googlu.</p>\n<p>Zároveň ale přebírá některé prvky z iPadOS – např. spodní lištu s oblíbenými aplikacemi, jednoúrovňové menu či ovládací panel inspirovaný Apple. Přesto vše působí přehledně a uživatelsky přívětivě.</p>\n<p>Lenovo umožňuje personalizaci – barva rozhraní se přizpůsobuje tapetě. K dispozici jsou i přednastavené motivy, včetně jednoho s „jablečným“ stylem (i když Google aplikace zůstávají nezměněné).</p>\n<h2 id=\"zajimave-funkce-od-lenova\">Zajímavé funkce od Lenova</h2>\n<p>Tablet nabízí i pár neobvyklých funkcí:</p>\n<ul>\n<li><strong>relaxační zvuky na pozadí</strong> – spustitelné přímo z oznamovací lišty, pomáhají se soustředěním nebo usnutím;</li>\n<li><strong>multitasking One Vision</strong> – podpora plovoucích oken, dělené obrazovky a režim PC (rozhraní ve stylu Windows s okny a lepší podporou myši a klávesnice);</li>\n<li><strong>funkce Freestyle</strong> – možnost použít tablet jako druhý displej k notebooku (bezdrátově).</li>\n</ul>\n<h2 id=\"zvuk-ze-ctyr-reproduktoru\">Zvuk ze čtyř reproduktorů</h2>\n<p>Tablet má čtyři reproduktory (2 nahoře, 2 dole) a podporuje Dolby Atmos – lze nastavit režim film, hudba nebo dynamický. Zvuk je čistý, vyvážený a dostatečně hlasitý, ideální pro filmy, seriály i hudbu. I tiché dialogy jsou dobře slyšitelné.</p>\n<h2 id=\"vydrz-baterie\">Výdrž baterie</h2>\n\n<p>Tablet nabízí režimy úspory energie i optimalizaci nabíjení, což prodlužuje životnost baterie.</p>\n<h2 id=\"fotoaparat-proste-tam-je\">Fotoaparát – prostě tam je</h2>\n<p>O fotoaparátu nemá smysl dlouze mluvit – na focení tablet není. Má ale pár praktických funkcí: skenování objektů a automatické rozpoznání textu. Využijete je možná zřídka, ale alespoň se Lenovo snažilo, aby fotoaparát měl nějaký smysl.</p>\n<p>Přední i zadní kamera mají 8 Mpx.</p>\n<div class=\"heureka\" data-id=\"1258793646\" data-pozice=\"175237\" data-typ=\"graf\"></div>\n<h2 id=\"na-co-si-dat-u-lenovo-tab-m11-pozor\">Na co si dát u Lenovo Tab M11 pozor</h2>\n<p>Cena v recenzi není. U tabletu, který má být rodinným kusem do domácnosti, je to hlavní údaj, protože v téhle kategorii jde o rozdíly v tisícikorunách.</p>\n<p>Čtyři gigabajty operační paměti jsou na tablet, který má sloužit celé rodině, málo. Při přepínání mezi videem, prohlížečem a poznámkami to bude znát.</p>\n<p>Jas 400 nitů stačí do místnosti, ne na terasu. Kdo chce číst venku, narazí.</p>\n<p>A výdrž 5,5 až 6 hodin aktivního displeje není na kapacitu 7040 mAh nijak oslnivá. Na celý den mimo zásuvku to není.</p>\n<h2 id=\"pro-koho-je-lenovo-tab-m11-a-pro-koho-ne\">Pro koho je Lenovo Tab M11 a pro koho ne</h2>\n<p>Sedí do domácnosti jako společný tablet na video, čtení a poznámky. Stylus v balení a režim čtení z něj dělají použitelnou čtečku a čtyři reproduktory jsou na filmy lepší než obvyklé dva.</p>\n<p>Nesedí tomu, kdo na tabletu pracuje nebo hraje. Helio G88 a 4 GB paměti mají jasné hranice.</p>\n<h2 id=\"co-si-z-toho-odnest\">Co si z toho odnést</h2>\n<p>Jedenáctipalcový displej s rozlišením 1920 × 1200, stylus a čtyři reproduktory dělají z Tabu M11 slušný rodinný tablet na zábavu a psaní poznámek.</p>\n<p>Chybí cena, paměti mohlo být víc a na slunci displej nestačí. Kdo to ví dopředu, zklamaný nebude.</p>"
+ "body": "<p>Lenovo Tab M11 se vyplatí na poznámky, čtení a video, když ho seženete do 5 000 Kč i s perem. V testu vydržel skoro 15 hodin a bezpečnostní opravy má podle Lenova dostávat do ledna 2028. Na náročné hry a hodně aplikací najednou nestačí.</p>\n<p>Údaje jsme ověřili 23. 12. 2026, výsledky měření pocházejí z nezávislých testů. Sami jsme ho netestovali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Parametr</th><th>Lenovo Tab M11</th></tr></thead><tbody><tr><td>Displej</td><td>11\" IPS, 1920 × 1200, 90 Hz</td></tr><tr><td>Jas v testu</td><td>průměrně 405 nitů</td></tr><tr><td>Procesor</td><td>MediaTek Helio G88</td></tr><tr><td>Paměť</td><td>4 nebo 8 GB, úložiště s kartou microSD</td></tr><tr><td>Výdrž v testu</td><td>14 h 56 min na Wi-Fi</td></tr><tr><td>Nabíjení</td><td>15 W, nabíječka nemusí být v balení</td></tr><tr><td>Hmotnost</td><td>465 g</td></tr><tr><td>LTE</td><td>jen verze se slotem na nano-SIM</td></tr><tr><td>Systém</td><td>nejvýš Android 15, opravy do ledna 2028</td></tr><tr><td>Cena</td><td>4 990 Kč za 4/128 GB</td></tr></tbody></table><figcaption>Parametry a cena, stav k 23. 12. 2026</figcaption></figure>\n<p><img alt=\"Lenovo Tab M11: Kvalitní zpracování – působí prémiově\" height=\"1500\" src=\"/wp-content/uploads/2025/07/Recenze-Lenovo-Tab-M11-2.webp\" width=\"1125\"/></p>\n<h2 id=\"kterou-verzi-koupit\">Kterou verzi koupit</h2>\n<ul><li><strong>Pro studenta na poznámky:</strong> 8 GB paměti a pero v balení.</li><li><strong>Na cesty bez Wi-Fi:</strong> verze s LTE. Poznáte ji podle označení TB330XU.</li><li><strong>Dětem na video:</strong> stačí 4 GB a Wi-Fi.</li></ul>\n<p>Paměť později nerozšíříte. Příplatek za 8 GB se proto vyplatí víc než větší úložiště, na soubory stačí karta microSD.</p>\n<h2 id=\"pero-zkontrolujte-baleni\">Pero: zkontrolujte balení</h2>\n<p>Lenovo prodává tablet s perem Tab Pen, s lepším Tab Pen Plus i úplně bez pera. Název modelu to neprozradí. Najděte v popisu obchodu přesný obsah balení, dokoupené pero by rozpočet snadno překročilo.</p>\n<p><img alt=\"Lenovo Tab M11: Stylus – skutečný gamechanger\" height=\"1024\" src=\"/wp-content/uploads/2025/07/Recenze-Lenovo-Tab-M11-4.webp\" width=\"768\"/></p>\n<h2 id=\"student-s-rozpoctem-do-5-000-kc\">Student s rozpočtem do 5 000 Kč</h2>\n<p>Verzi s LTE, perem a 8 GB za tuhle částku nejspíš nenajdete. Rozumný kompromis je Wi-Fi verze s perem a internet sdílený z telefonu. Na Zboží.cz teď jeden obchod nabízí 4/128 GB za 4 990 Kč. Než zaplatíte, zeptejte se na pero.</p>\n<h2 id=\"co-tabletu-jde-a-co-ne\">Co tabletu jde a co ne</h2>\n<ul><li><strong>Jde:</strong> poznámky, PDF, prohlížeč, filmy, videohovory, režim čtení.</li><li><strong>Nejde:</strong> náročné hry, střih videa, práce venku na přímém slunci.</li></ul>\n<h2 id=\"jak-dlouho-jeste-bude-bezpecny\">Jak dlouho ještě bude bezpečný</h2>\n<p>Údaj o opravách do ledna 2028 je ve starší verzi specifikací Lenova. V novější z letošního srpna už datum není a výrobce odkazuje na web podpory. Počítejte tedy zhruba s rokem, déle spíš ne. Kdo chce tablet na čtyři roky, ať hledá novější model.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Dobrý levný tablet na školu, když je pero v balení. Za víc než 5 000 Kč už se poohlédněte po novějším.</p>",
+ "faq": [
+  [
+   "Je u Lenovo Tab M11 pero v balení?",
+   "Jen u některých verzí. Ověřte obsah balení u konkrétní nabídky."
+  ],
+  [
+   "Jaká je výdrž Lenovo Tab M11?",
+   "V testu Notebookcheck 14 hodin a 56 minut na Wi-Fi."
+  ],
+  [
+   "Má Tab M11 slot na SIM?",
+   "Jen verze s LTE. Ostatní potřebují Wi-Fi nebo internet z telefonu."
+  ],
+  [
+   "Stačí 4 GB, nebo chtít 8 GB?",
+   "Na video stačí 4 GB, na poznámky a víc aplikací berte 8 GB."
+  ],
+  [
+   "Do kdy dostane Tab M11 aktualizace?",
+   "Poslední systém je Android 15, opravy podle Lenova do ledna 2028."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Notebookcheck: test Lenovo Tab M11 (23. 12. 2026)",
+   "https://www.notebookcheck.net/Lenovo-Tab-M11-Tablet-review-11-inch-tablet-with-pen-support-for-school-and-multimedia.836743.0.html"
+  ],
+  [
+   "Lenovo PSREF: specifikace Tab M11 (23. 12. 2026)",
+   "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Tablets/Tab_M11/Tab_M11_Spec.html"
+  ],
+  [
+   "Zboží.cz: Lenovo Tab M11 (23. 12. 2026)",
+   "https://www.zbozi.cz/hledej/?q=lenovo+tab+m11"
+  ]
+ ],
+ "overeno": "2026-12-23"
 }

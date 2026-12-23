@@ -1,9 +1,9 @@
 {
  "id": 2837,
  "path": "/recenze-nanoleaf-shapes-modularni-osvetleni-ktere-zanechava-dojem/",
- "title": "Recenze Nanoleaf Shapes. Modulární osvětlení, které zanechává dojem",
+ "title": "Nanoleaf Shapes recenze: cena, spotřeba a co udělá se zdí",
  "date": "2023-11-10T09:06:34Z",
- "modified": "2026-09-16T19:25:09Z",
+ "modified": "2026-12-23T20:07:12Z",
  "cover": {
   "src": "/wp-content/uploads/2023/11/nanoleaf-shapes-11-1.webp",
   "alt": "Nanoleaf Shapes",
@@ -15,85 +15,113 @@
   60
  ],
  "tags": [],
- "skore": 5,
- "shrnuti": "Modulární světelné panely, ze kterých se dá složit vlastní tvar na stěnu, startovací sada patnácti trojúhelníků odhadem za dva tisíce. Recenze ale neuvádí spotřebu, neřeší lepicí montáž a nezmiňuje, že rozšiřování sestavy cenu rychle násobí.",
+ "skore": 5.0,
+ "shrnuti": "Světelné panely na zeď od 143,99 € za devět šestihranů. Spotřeba je asi 2 W na panel, ovládání přes aplikaci i Apple Home a Google Home. Lepicí pásky můžou poškodit malbu.",
  "klady": [
-  "Startovací sada patnácti trojúhelníků odhadem za 2000 Kč",
-  "Skládání vlastních tvarů a pozdější úpravy sestavy",
-  "Srozumitelná aplikace na konfiguraci"
+  "Vlastní tvar, který jde rozšířit",
+  "Nízká spotřeba, asi 2 W na panel",
+  "Apple Home, Google Home i Alexa",
+  "Ovládání dotykem a podle hudby",
+  "Panely jdou z držáku snadno odcvaknout"
  ],
  "zapory": [
-  "Spotřeba v recenzi není uvedená",
-  "Montáž na lepicí pásky může při demontáži poškodit stěnu",
-  "Rozšiřování sestavy rychle násobí celkovou cenu"
+  "Lepicí páska může strhnout malbu",
+  "Devět panelů i ve slevě za 143,99 €",
+  "Jako hlavní světlo nestačí",
+  "Nad 21 šestihranů potřebujete další zdroj"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 6,
-   "zduvodneni": "Startovací sada za dva tisíce je dostupná, ale modulární systém vede k dalším nákupům, které recenze nevyčísluje.",
-   "zdroj": "text recenze"
+   "hodnota": 5,
+   "zduvodneni": "Devět panelů za 143,99 € ve slevě je hodně za dekoraci s 900 lumeny.",
+   "zdroj": "nanoleaf.me, 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 7,
-   "zduvodneni": "Montáž i konfigurace v aplikaci jsou podle recenze bezproblémové.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Snadné skládání a dobré napojení na chytrou domácnost. Panely jsme netestovali.",
+   "zdroj": "iMore a nanoleaf.me, 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 4,
-   "zduvodneni": "Spotřeba chybí a lepicí montáž recenze neřeší, přestože u pronajatého bytu na tom záleží.",
-   "zdroj": "text recenze"
+   "hodnota": 5,
+   "zduvodneni": "Riziko poškození zdi a cena rozšíření se v popisu snadno přehlédnou.",
+   "zdroj": "iMore, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 5,
-   "zduvodneni": "Panely drží na lepicích páskách a jejich demontáž může poškodit stěnu. Záruku recenze neřeší.",
-   "zdroj": "odhad redakce"
+   "hodnota": 7,
+   "zduvodneni": "Záruka 2 roky, sklad v EU.",
+   "zdroj": "nanoleaf.me, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
    "hodnota": 7,
-   "zduvodneni": "Pro dekoraci stěny a pro toho, koho baví skládat tvary. Ne jako hlavní osvětlení místnosti.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Pro herní kout, pracovnu nebo dětský pokoj.",
+   "zdroj": "posouzení redakce"
   }
  ],
  "zdroj": "reserse",
  "odkaz": "https://svitidla.heureka.cz/nanoleaf-nl47-0002tw-9pk/#prehled/?haff=175236&utm_medium=affiliate",
  "toc": [
   [
-   "nanoleaf-shapes-co-to-je",
-   "Nanoleaf Shapes – co to je?"
+   "kolik-panelu-potrebujete",
+   "Kolik panelů potřebujete"
   ],
   [
-   "obsah-baleni",
-   "Obsah balení"
+   "kolik-stoji-provoz",
+   "Kolik stojí provoz"
   ],
   [
-   "montaz-na-stene",
-   "Montáž na stěně"
+   "jak-panely-nalepit-aby-zed-prezila",
+   "Jak panely nalepit, aby zeď přežila"
   ],
   [
-   "konfigurace-v-aplikaci-nanoleaf",
-   "Konfigurace v aplikaci Nanoleaf"
+   "osviti-nanoleaf-pokoj",
+   "Osvítí Nanoleaf pokoj?"
   ],
   [
-   "nanoleaf-shapes-konecny-dojem",
-   "Nanoleaf Shapes – konečný dojem"
+   "shapes-nebo-lines",
+   "Shapes, nebo Lines?"
   ],
   [
-   "na-co-si-dat-u-nanoleaf-shapes-pozor",
-   "Na co si dát u Nanoleaf Shapes pozor"
-  ],
-  [
-   "pro-koho-je-nanoleaf-shapes-a-pro-koho-ne",
-   "Pro koho je Nanoleaf Shapes a pro koho ne"
-  ],
-  [
-   "shrnuti-na-zaver",
-   "Shrnutí na závěr"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p>Na trhu je stále více řešení umožňujících kreativní osvětlení prostoru, ať už jde o herní koutek, ložnici nebo jiný kout bytu (nebo kanceláře). Jedním z nich jsou světelné panely Nanoleaf Shapes.</p>\n<div class=\"heureka\" data-id=\"937954421,916813943\" data-pozice=\"175238\" data-typ=\"nabidky\"></div>\n<h2 id=\"nanoleaf-shapes-co-to-je\">Nanoleaf Shapes – co to je?</h2>\n<p>Nanoleaf Shapes jsou modulární osvětlovací panely, které umožňují spojovat panely různých tvarů do zajímavých vzorů a montovat je na stěnu, aby osvětlily prostor v zajímavém stylu. Tyto panely mohou svítit ve 16 milionech barev a co je nejdůležitější, podporují řadu inteligentních funkcí a spolupracují s takovými systémy chytrého domu jako Apple Home, Amazon Alexa, Google Home, Razer Synapse, SmartThings a další.</p>\n<p>Panely Nanoleaf Shapes mohou dokonce měnit barvy podle hudby nebo se přizpůsobovat obrazům zobrazeným na počítačovém monitoru. Lze je také ovládat dotykem.<br/>\n<iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/0iEoJM9DCpA?si=Te9d_gJ7rHhQuVRU\" title=\"YouTube video player\"></iframe><br/>\nTeď Nanoleaf nabízí své panely ve tvaru hexagonů, malých trojúhelníků a velkých trojúhelníků. Řada produktů Nanoleaf však nekončí u Shapes, zahrnuje také Nanoleaf Lines, což jsou sady modulárního osvětlení ve formě linek, Nanoleaf Elements, což jsou panely hexagonů s povrchem podobným dřevu, Nanoleaf Canvas, což jsou panely ve tvaru čtverců a mnoho dalšího.</p>\n\n<h2 id=\"obsah-baleni\">Obsah balení</h2>\n<p>Sady panelů Nanoleaf Shapes dorazily ve dvou malých, barevných krabičkách. Na první pohled by se mohlo zdát, že obsahují hračky pro děti, ale to není pravda. Součástí startovací sady s velkými trojúhelníky byl také síťový adaptér o výkonu 42 W a ovladač, který se připevňuje k jednomu z panelů.</p>\n<p><img alt=\"Nanoleaf Shapes: obsah balení\" height=\"800\" src=\"/wp-content/uploads/2023/11/nanoleaf-shapes-2.webp\" width=\"1200\"/></p>\n<p><img alt=\"Nanoleaf Shapes: obsah balení, foto 2\" height=\"800\" src=\"/wp-content/uploads/2023/11/nanoleaf-shapes-4.webp\" width=\"1200\"/></p>\n\n<p><img alt=\"Nanoleaf Shapes: obsah balení, foto 3\" height=\"1335\" src=\"/wp-content/uploads/2023/11/nanoleaf-1.webp\" width=\"1200\"/></p>\n<h2 id=\"montaz-na-stene\">Montáž na stěně</h2>\n\n<p><img alt=\"Nanoleaf Shapes: Montáž na stěně\" height=\"800\" src=\"/wp-content/uploads/2023/11/nanoleaf-shapes-6.webp\" width=\"1200\"/></p>\n\n<p><img alt=\"Nanoleaf Shapes: Montáž na stěně, foto 2\" height=\"800\" src=\"/wp-content/uploads/2023/11/nanoleaf-shapes-8-1.webp\" width=\"1200\"/></p>\n<h2 id=\"konfigurace-v-aplikaci-nanoleaf\">Konfigurace v aplikaci Nanoleaf</h2>\n\n<p><img alt=\"Konfigurace v aplikaci Nanoleaf\" height=\"800\" src=\"/wp-content/uploads/2023/11/nanoleaf-shapes-14.webp\" width=\"1200\"/></p>\n\n<p><img alt=\"Konfigurace v aplikaci Nanoleaf, foto 2\" height=\"800\" src=\"/wp-content/uploads/2023/11/nanoleaf-shapes-13-1.webp\" width=\"1200\"/></p>\n<p>Po spárování zařízení aplikace Nanoleaf umožňuje aktualizovat firmwarový software panelů Nanoleaf Shapes. Můžeme také vybrat, jaký světelný efekt mají panely zobrazovat, a jaká má být jejich jasnost (je k dispozici také konfigurovatelná volba automatické jasnosti). Můžeme také využívat seznamu efektů.</p>\n<p><img alt=\"Konfigurace v aplikaci Nanoleaf, foto 3\" height=\"533\" src=\"/wp-content/uploads/2023/11/nanoleaf-2.webp\" width=\"1200\"/></p>\n<p>V aplikaci Nanoleaf máme také možnost nakonfigurovat dotykové gesta. Díky nim stačí třeba přejet rukou po panelech nahoru, abychom zvýšili jejich jasnost. Můžeme také zajistit, že přejetím rukou doprava zapneme další světelný efekt. Máme k dispozici 4 gesta, kterým můžeme přiřadit každé z 9 akcí.</p>\n<p>Mobilní aplikace Nanoleaf je k dispozici jak pro zařízení s Androidem, tak pro iOS. Výrobce však nabízí také desktopovou aplikaci pro počítače s Windows nebo Mac. Desktopová aplikace navíc nabízí možnost zrcadlení panelů toho, co je zobrazeno na monitoru počítače, a to v jednom ze čtyř dostupných režimů. Můžeme také synchronizovat panely s efekty Razer Chroma a událostmi ve hrách spolu s aplikací Overwolf.</p>\n<p><img alt=\"Konfigurace v aplikaci Nanoleaf, foto 4\" height=\"674\" src=\"/wp-content/uploads/2023/11/nanoleaf-3.webp\" width=\"1200\"/></p>\n<h2 id=\"nanoleaf-shapes-konecny-dojem\">Nanoleaf Shapes – konečný dojem</h2>\n<p>Zatímco neosvětlené panely nevypadají nijak ohromující, po zapnutí vypadají skvěle. Dodávají místnosti, ve které jsou umístěny, zajímavou atmosféru. Jsou také skvělým doplňkem na večírky. Díky vestavěnému mikrofonu mohou detekovat hudbu v okolí a měnit osvětlení podle rytmu. Stačí zapnout v aplikaci Nanoleaf jeden z rytmických efektů označených ikonou noty.</p>\n<p><img alt=\"Nanoleaf Shapes – konečný dojem\" height=\"800\" src=\"/wp-content/uploads/2023/11/nanoleaf-shapes-10-1.webp\" width=\"1200\"/></p>\n<p><img alt=\"Nanoleaf Shapes – konečný dojem, foto 2\" height=\"800\" src=\"/wp-content/uploads/2023/11/nanoleaf-shapes-9-1.webp\" width=\"1200\"/></p>\n<p>Jinými slovy, panely Nanoleaf Shapes jsou doporučeníhodné řešení, zejména proto, že možnosti jejich personalizace a konfigurace jsou obrovské. Nicméně náklady na jejich nákup jsou trochu příliš vysoké ve srovnání s tím, co nabízejí.</p>\n<div class=\"heureka\" data-id=\"916813943\" data-pozice=\"175237\" data-typ=\"graf\"></div>\n<h2 id=\"na-co-si-dat-u-nanoleaf-shapes-pozor\">Na co si dát u Nanoleaf Shapes pozor</h2>\n<p>Startovací sada patnácti velkých trojúhelníků vyjde odhadem na dva tisíce korun, ale to je jen začátek. Modulární systém svádí k rozšiřování a každý další panel stojí peníze, takže výsledná sestava bývá násobně dražší než ta první.</p>\n<p>Spotřebu recenze neuvádí. U osvětlení, které svítí každý večer, je to údaj, který se za rok promítne do účtu za elektřinu.</p>\n<p>Montáž je na lepicí pásky. Znamená to, že při stěhování nebo přeskupení panelů budete řešit stržený nátěr, a recenze tuhle praktickou stránku neřeší.</p>\n<h2 id=\"pro-koho-je-nanoleaf-shapes-a-pro-koho-ne\">Pro koho je Nanoleaf Shapes a pro koho ne</h2>\n<p>Sedí tomu, kdo chce ze stěny udělat výzdobu a baví ho skládat vlastní tvary. Aplikace na konfiguraci je popsaná jako srozumitelná a sestava se dá časem měnit.</p>\n<p>Nesedí tomu, kdo hledá praktické osvětlení místnosti. Tohle je dekorace, ne lampa.</p>\n<h2 id=\"shrnuti-na-zaver\">Shrnutí na závěr</h2>\n<p>Panely vypadají dobře, aplikace funguje a skládání vlastních tvarů je přesně to, proč si je člověk pořídí. Startovací sada vyjde odhadem na dva tisíce.</p>\n<p>Počítejte s tím, že to bude první nákup z několika. A spotřebu ani vliv lepicích pásek na stěnu recenze neřeší.</p>"
+ "body": "<p>Nanoleaf Shapes jsou barevné světelné panely na zeď, které skládáte do vlastních tvarů. Sada devíti šestihranů stojí v e-shopu výrobce 143,99 € (sleva ze 179,99 €). Spotřeba je nízká, asi 2 W na panel. Největší riziko je lepicí páska, při sundávání může vzít i malbu.</p>\n<p>Cenu a funkce jsme ověřili na webu Nanoleaf 23. 12. 2026, spotřebu a lepení v recenzi iMore. Panely jsme sami netestovali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Nanoleaf Shapes, šestihrany</th></tr></thead><tbody><tr><td>Sada 9 panelů</td><td>143,99 € ve slevě, běžně 179,99 €</td></tr><tr><td>Spotřeba</td><td>asi 2 W na panel, 9 panelů 18 W</td></tr><tr><td>Svítivost</td><td>100 lumenů na panel</td></tr><tr><td>Životnost</td><td>až 25 000 hodin</td></tr><tr><td>Barvy</td><td>16 milionů a bílá</td></tr><tr><td>Chytrá domácnost</td><td>Apple Home, Google Home, Alexa, SmartThings</td></tr><tr><td>Montáž</td><td>lepicí pásky, díly na šroubky nejsou v balení</td></tr><tr><td>Záruka</td><td>2 roky</td></tr></tbody></table><figcaption>Parametry a cena, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/nanoleaf-shapes-web-2026-12.webp\" alt=\"Nanoleaf Shapes v e-shopu výrobce: sada devíti šestihranů za 143,99 eura\" loading=\"lazy\"><figcaption>Sada devíti šestihranů na nanoleaf.me, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"kolik-panelu-potrebujete\">Kolik panelů potřebujete</h2>\n<p>Devět šestihranů pokryje místo zhruba nad monitor nebo menší komodu. Nad pohovku počítejte s patnácti a víc. Tvar si nejdřív poskládejte v aplikaci, případně z papíru přímo na zdi. Ušetříte si přelepování.</p>\n<h2 id=\"kolik-stoji-provoz\">Kolik stojí provoz</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Sestava</th><th>Příkon</th><th>4 hodiny denně za rok</th><th>Cena při 6 Kč za kWh</th></tr></thead><tbody><tr><td>9 panelů</td><td>18 W</td><td>26 kWh</td><td>158 Kč</td></tr><tr><td>15 panelů</td><td>30 W</td><td>44 kWh</td><td>263 Kč</td></tr><tr><td>21 panelů</td><td>42 W</td><td>61 kWh</td><td>368 Kč</td></tr></tbody></table><figcaption>Modelový výpočet při plném jasu</figcaption></figure>\n<p>Jeden zdroj 42 W utáhne nejvýš 21 šestihranů. Na větší obrazec potřebujete další.</p>\n<p><img alt=\"Nanoleaf Shapes: Montáž na stěně\" height=\"800\" src=\"/wp-content/uploads/2023/11/nanoleaf-shapes-6.webp\" width=\"1200\"/></p>\n<h2 id=\"jak-panely-nalepit-aby-zed-prezila\">Jak panely nalepit, aby zeď přežila</h2>\n<ol><li>Zeď otřete a nechte vyschnout. Na strukturovanou omítku pásky nelepte.</li><li>Konec pásky nechte vyčnívat, za něj budete při sundávání tahat.</li><li>Nejdřív odcvakněte panel, teprve pak pomalu stahujte pásku podél zdi.</li><li>Na čerstvou nebo špatně držící malbu použijte šroubky.</li></ol>\n<p>Recenzent iMore varuje, že povolená páska může poškodit zeď i samotný panel. V nájmu to berte v úvahu.</p>\n<p><img alt=\"Konfigurace v aplikaci Nanoleaf\" height=\"800\" src=\"/wp-content/uploads/2023/11/nanoleaf-shapes-14.webp\" width=\"1200\"/></p>\n<h2 id=\"osviti-nanoleaf-pokoj\">Osvítí Nanoleaf pokoj?</h2>\n<p>Na náladu a pozadí za monitorem ano, místo stropního světla ne. Devět panelů dá dohromady 900 lumenů, to je zhruba jedna slušná žárovka. Počítejte s nimi jako s dekorací, ne jako s hlavním světlem.</p>\n<h2 id=\"shapes-nebo-lines\">Shapes, nebo Lines?</h2>\n<p>Lines jsou tenké světelné tyče, které svítí proti zdi. Devět kusů stojí u výrobce také 143,99 €. Shapes jsou nápadnější a jdou ovládat dotykem, Lines působí střídměji.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Hezká dekorace k hernímu stolu, když vás nezaskočí cena. Začněte devíti panely a rozšiřujte až ve slevě.</p>",
+ "faq": [
+  [
+   "Kolik stojí Nanoleaf Shapes?",
+   "Sada devíti šestihranů 143,99 € ve slevě, běžně 179,99 €."
+  ],
+  [
+   "Jakou má Nanoleaf spotřebu?",
+   "Asi 2 W na šestihran. Devět panelů svítících 4 hodiny denně spotřebuje za rok zhruba 26 kWh."
+  ],
+  [
+   "Poškodí Nanoleaf zeď?",
+   "Může. Páska někdy vezme malbu, bezpečnější jsou šroubky."
+  ],
+  [
+   "Funguje Nanoleaf bez telefonu?",
+   "Ano, základní změny jdou dotykem nebo ovladačem na panelu. První nastavení potřebuje aplikaci."
+  ],
+  [
+   "Kolik panelů utáhne jeden zdroj?",
+   "Zdroj 42 W nejvýš 21 šestihranů."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Nanoleaf: Shapes, šestihrany (23. 12. 2026)",
+   "https://nanoleaf.me/en-eu/products/nanoleaf-shapes/hexagons"
+  ],
+  [
+   "iMore: recenze Nanoleaf Hexagons (23. 12. 2026)",
+   "https://www.imore.com/nanoleaf-hexagons-review"
+  ]
+ ],
+ "overeno": "2026-12-23"
 }

@@ -1,9 +1,9 @@
 {
  "id": 1962,
  "path": "/recenze-oculus-quest-2-nejlepsi-prilezitost-zacit-dobrodruzstvi-ve-vr-doopravdy/",
- "title": "Recenze Oculus Quest 2: nejlepší příležitost začít dobrodružství ve VR „doopravdy“",
+ "title": "Oculus Quest 2 recenze: poslední systém v březnu 2027, vyplatí se?",
  "date": "2022-12-14T11:50:50Z",
- "modified": "2026-09-16T19:23:54Z",
+ "modified": "2026-12-23T20:07:12Z",
  "cover": {
   "src": "/wp-content/uploads/2022/12/ocolus-quest-2_1.webp",
   "alt": "Oculus Quest 2",
@@ -15,77 +15,124 @@
   63
  ],
  "tags": [],
- "skore": 7,
- "shrnuti": "Za 12 000 Kč samostatné VR brýle, se kterými se dá začít bez výkonného počítače. Výdrž něco přes dvě hodiny a obnovovací frekvence 75 Hz ve výchozím režimu jsou ale znát, a uvnitř je jen jedna obrazovka pro obě oči.",
+ "skore": 4.0,
+ "shrnuti": "Starší VR brýle bez počítače. Poslední systém dostanou do března 2027, opravy do konce roku 2027. Kupujte je jen levně z bazaru, nový Quest 3S stojí od 8 989 Kč.",
  "klady": [
-  "Cena 12 000 Kč proti několikanásobku u Valve Indexu",
-  "Brýle fungují samostatně, bez připojení k počítači",
-  "Obnovovací frekvence 90 Hz jde zapnout"
+  "Fungují bez počítače",
+  "Koupené hry a obchod zůstanou dostupné",
+  "Obnovovací frekvence až 120 Hz",
+  "Stejné rozlišení jako Quest 3S"
  ],
  "zapory": [
-  "Výdrž na jedno nabití něco přes dvě hodiny",
-  "Výchozí obnovovací frekvence 75 Hz, konkurence nabízí 120 Hz",
-  "Uvnitř je jediná obrazovka pro obě oči"
+  "Poslední verze systému do března 2027",
+  "Bezpečnostní opravy končí s rokem 2027",
+  "Výdrž jen 1,5 až 2,5 hodiny",
+  "Černobílý pohled na okolí",
+  "Nové se už běžně neprodávají"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 8,
-   "zduvodneni": "Za 12 000 Kč samostatné VR brýle, zatímco Valve Index stojí několikanásobek a potřebuje k tomu počítač.",
-   "zdroj": "text recenze"
+   "hodnota": 4,
+   "zduvodneni": "Quest 3S stojí od 8 989 Kč, starší model má smysl jen za zlomek ceny.",
+   "zdroj": "Zboží.cz, 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 6,
-   "zduvodneni": "Nastavení je jednoduché a hraní funguje, ale dvě hodiny výdrže a 75 Hz jsou znát.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Hry fungují dál, výdrž je ale 1,5 až 2,5 hodiny.",
+   "zdroj": "Road to VR, 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 4,
-   "zduvodneni": "Sedmdesát pět hertzů ve výchozím režimu a jediná obrazovka pro obě oči se z letáku nedozvíte.",
-   "zdroj": "odhad redakce"
+   "hodnota": 5,
+   "zduvodneni": "Podpora končí, tvůrci mohou hry přestat vydávat.",
+   "zdroj": "Meta, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 5,
-   "zduvodneni": "Jak dlouho bude výrobce brýle podporovat, recenze neuvádí, a u starší generace je to podstatné.",
-   "zdroj": "odhad redakce"
+   "hodnota": 4,
+   "zduvodneni": "Poslední systém do března 2027, opravy do konce roku.",
+   "zdroj": "Meta, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
-   "hodnota": 8,
-   "zduvodneni": "Pro první seznámení s VR a pro pohyb. Ne pro nejlepší obraz ani pro dlouhé sezení.",
-   "zdroj": "text recenze"
+   "hodnota": 6,
+   "zduvodneni": "Na levné vyzkoušení VR.",
+   "zdroj": "posouzení redakce"
   }
  ],
  "zdroj": "reserse",
  "odkaz": "https://bryle-pro-virtualni-realitu.heureka.cz/oculus-quest-2-128-gb/#prehled/?haff=175236&utm_medium=affiliate",
  "toc": [
   [
-   "zacina-to-dobre",
-   "Začíná to dobře"
+   "co-presne-konci",
+   "Co přesně končí"
   ],
   [
-   "jak-jednoduche-a-jak-nadherne",
-   "Jak jednoduché a jak nádherné"
+   "kolik-dat-za-pouzity-quest-2",
+   "Kolik dát za použitý Quest 2"
   ],
   [
-   "nejvetsi-problemy-bryli",
-   "Největší problémy brýlí?"
+   "pro-koho-quest-2-jeste-je",
+   "Pro koho Quest 2 ještě je"
   ],
   [
-   "na-co-si-dat-u-oculusu-quest-2-pozor",
-   "Na co si dát u Oculusu Quest 2 pozor"
+   "na-co-ve-vr-nezapomenout",
+   "Na co ve VR nezapomenout"
   ],
   [
-   "pro-koho-je-oculus-quest-2-a-pro-koho-ne",
-   "Pro koho je Oculus Quest 2 a pro koho ne"
+   "quest-3s-nebo-quest-3",
+   "Quest 3S, nebo Quest 3?"
   ],
   [
-   "co-si-z-toho-odnest",
-   "Co si z toho odnést"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p>Oculus Quest 2 nejsou nejlepší brýle pro virtuální realitu na trhu. Nejsou ani nejúčinnější nebo nejlépe vyrobené. Avšak jsou všestranné, vysoce funkční a relativně levné. Pokud jste si někdy chtěli vyzkoušet technologii virtuální reality, můžete tak bez obav učinit právě teď.</p>\n<div class=\"promo\"><i></i>\r\n\t\t\tOculus Quest 2 jsou zcela samostatné brýle pro virtuální realitu od společnosti Facebook – s vlastním procesorem a operačním systémem. Navíc jsou mezi herními brýlemi nejlevnější.<br/>\n</div>\n<div class=\"promo\"><i></i>\r\n\t\t\tLze je používat k přehrávání bez jakýchkoli kabelů a bez nutnosti připojení k počítači.<br/>\n</div>\n<div class=\"promo\"><i></i>\r\n\t\t\tBrýle sice neohromí kvalitou zpracování, ale vynahrazují to špičkovou funkčností. Stačí si je nasadit na hlavu a hrát bez jakýchkoli potíží.<br/>\n</div>\n\n<p>Oculus Quest 2 ale všechny tyto překážky překonává. Nevyžaduje počítač, protože má vlastní procesor a systém. Pokud je potřeba, lze jej připojit i k počítači, což otevírá nové možnosti. Žádné kabely nejsou nutné, protože vše funguje bezdrátově. Navíc stojí pouhých 12 000 Kč, což je několikanásobně méně než špičkový Valve Index určený pro hraní na PC.</p>\n<div class=\"heureka\" data-id=\"978118895\" data-pozice=\"175237\" data-typ=\"graf\"></div>\n<h2 id=\"zacina-to-dobre\">Začíná to dobře</h2>\n<p><img alt=\"Oculus Quest 2: Začíná to dobře\" height=\"591\" src=\"/wp-content/uploads/2022/12/ocolus-quest-2_2.webp\" width=\"788\"/></p>\n\n<p>Další úspora spočívá v tom, že uvnitř je pouze jedna obrazovka s obnovovací frekvencí 75/90 Hz). To znamená, že zde můžeme čočky nastavit pouze na tři pevné úrovně – 1, 2, 3. Ty jsou průměrem nejběžnějších hodnot vzdálenosti očí u lidí. Stoprocentně zaručit vám to ale nemůžu.</p>\n<p><img alt=\"Oculus Quest 2: Začíná to dobře, foto 2\" height=\"591\" src=\"/wp-content/uploads/2022/12/ocolus-quest-2_3.webp\" width=\"788\"/></p>\n<p>Celkově lze říci, že silnou stránkou samotných brýlí je to, že se jedná o modulární hardware. Základní řemínek je průměrný, ale můžete jej odepnout a nahradit řemínkem Elite Strap, který přenáší tlak na čelo. Nevyhovuje vám houbovitá maska? Najdete zde koženou alternativu. Nosíte brýle? Můžete si koupit krytky objektivů se správným dioptrickým nastavením.</p>\n\n<p><img alt=\"Oculus Quest 2: Začíná to dobře, foto 3\" height=\"591\" src=\"/wp-content/uploads/2022/12/ocolus-quest-2_4.webp\" width=\"788\"/></p>\n\n<p><img alt=\"Oculus Quest 2: Začíná to dobře, foto 4\" height=\"591\" src=\"/wp-content/uploads/2022/12/ocolus-quest-2_5.webp\" width=\"788\"/></p>\n<p>Co se týče ovladačů – v některých okamžicích je můžete úplně odložit, a to z toho důvodu, že Quest 2 dokáže rozpoznat pohyby rukou! A dělá to velmi přesně – pozná, jestli ohýbáte a které prsty ohýbáte. Funkce je v posledních letech ve fázi beta, ale už teď je působivá. Najdete také hry, které tuto funkci používají, ale těch je jen hrstka. Skvělá věc!</p>\n<h2 id=\"jak-jednoduche-a-jak-nadherne\">Jak jednoduché a jak nádherné</h2>\n<p><img alt=\"Oculus Quest 2: jak jednoduché a jak nádherné\" height=\"443\" src=\"/wp-content/uploads/2022/12/ocolus-quest-2_6.webp\" width=\"788\"/></p>\n<p>Výkon od výkonu, ale nejdůležitější je, jak brýle fungují. A to je na něm to nejdůležitější – funkčnost Questa 2 je rozhodně jeho nejsilnější stránkou. No, jen si to představte – nasadíte si ho na hlavu a hrajete. Nemusíte ani mačkat tlačítko, protože když brýle odložíte, přejdou do režimu spánku a probudíte je opětovným nasazením na hlavu. A ovladače? I když před sebou nic nevidíte, úkol 2 vám ukáže, kde leží. A pokud si chcete prohlédnout okolí, stačí dvakrát klepnout na boční stranu brýlí a kamery se zapnou. Funguje to skvěle.</p>\n<p><img alt=\"Oculus Quest 2: jak jednoduché a jak nádherné, foto 2\" height=\"443\" src=\"/wp-content/uploads/2022/12/ocolus-quest-2_7.webp\" width=\"788\"/></p>\n\n<p>Přesně tak, zážitek. Brýle se zapínají velmi rychle a také velmi rychle fungují. Ve výchozím režimu podporují obnovovací frekvenci 75 Hz, což není vrchol (PlayStation VR má 120 Hz), ale brýle podporují i 90 Hz. Zatím se jedná o experimentální režim, ale vývojáři potvrdili, že bychom se měli brzy dočkat vyšší obnovovací frekvence v mnohem širším měřítku.</p>\n\n<p><iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/1m_EAM7Zuhs?feature=oembed\" title=\"SUPERHOT VR | Quest 2\"></iframe></p>\n\n<p><iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/vL39Sg2AqWg?feature=oembed\" title=\"Release Trailer | Beat Saber\"></iframe></p>\n<p>Další příklady – Beat Saber a FitXR. První z nich je jakýmsi „prodejcem VR“, tedy hrou, která se vám vybaví jako první, když se mluví o virtuální realitě. Nabízí sbírku písní, do jejichž rytmu stříháme čtverce. Díky různým úrovním obtížnosti, různým režimům (např. 360 stupňů, které hře dodávají hloubku!), balíčkům písní a multi se k ní budete chtít vracet každý den.</p>\n<p><iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/6DEbnbjqHlM?feature=oembed\" title=\"FitXR Launch Trailer\"></iframe></p>\n<p>FitXR se naopak stal naším každodenním tréninkovým nástrojem. V této hře můžete pomocí pěstí srážet přicházející dlaždice, ale také provádět dřepy ohýbáním se pod překážkami. Hra rozpoznává rychlost úderu a sílu, takže nemůžete podvádět tím, že jednoduše natáhnete ruce před sebe. Ujišťuji vás, že po 30 minutách takovéto zábavy si vzpomenete, o čem je fitness. A nedávno byl představen také taneční režim…</p>\n<p>A takových nápaditých příkladů je ve VR skutečně dost. Znáte polskou hru House Flipper, která se věnuje renovaci? Je na Oculusu. Máte chuť bojovat v boxerském ringu? Super – Creed nebo Thrill of the Fight jsou pro vás. Nebo si chcete zahrát online? Podívejte se na realistickou hru Onward, která byla oživena po svém vydání na serveru Quest.</p>\n<p><img alt=\"Oculus Quest 2: jak jednoduché a jak nádherné, foto 3\" height=\"433\" src=\"/wp-content/uploads/2022/12/ocolus-quest-2_8.webp\" width=\"788\"/></p>\n\n<p>Obecně je Quest 2 hardwarem určeným především pro herní fanoušky. Naštěstí si to můžete vyzkoušet i vy ostatní, protože na platformě Oculus najdete také celou řadu sociálních aplikací, jako je například virtuální kino, kde si uživatelé mohou pouštět své filmy, zatímco my, sedící na normálních sedadlech, předstíráme, že svačíme popcorn. Existuje YouTube, Netflix, Amazon Prime Video. K dispozici je VR Chat, nejoblíbenější virtuální místo pro diskuse a setkávání. K dispozici je prohlížeč a celá řada dalších aplikací.</p>\n<h2 id=\"nejvetsi-problemy-bryli\">Největší problémy brýlí?</h2>\n<p><img alt=\"Oculus Quest 2: Největší problémy brýlí\" height=\"591\" src=\"/wp-content/uploads/2022/12/ocolus-quest-2_9.webp\" width=\"788\"/></p>\n<p>Celkově se jedná o opravdu velmi dobrý kus hardwaru vzhledem k jeho ceně – hardware, který by mohl zpopularizovat stále nenáročnou technologii VR. Někteří z vás si mohou stěžovat, že Quest 2 postrádá větší hry. A skutečně, většina produkce jsou menší tituly zaměřené na opakované hraní, tedy síťové hry, rytmické hry, ale najdou se i dobrodružné nebo akční hry na několik hodin. Proto zde nejsou žádné hry za klasických 60 dolarů. Když si koupíte Quest 2, připravíte se na skvělý zážitek ve VR, ale s hrami, které jsou trochu víc výklenkové.</p>\n<p><img alt=\"Oculus Quest 2: Největší problémy brýlí, foto 2\" height=\"591\" src=\"/wp-content/uploads/2022/12/ocolus-quest-2_10.webp\" width=\"788\"/></p>\n<p>Kromě toho je těžké se s hardwarem sžít. Jistě, pokud přecházíte z Valve Index, určitě pocítíte kolosální rozdíl v pohodlí, době provozu nebo samotném výkonu. Pokud si ale chcete začít hrát s VR, je to naprosto nejlepší řešení.</p>\n\n<div class=\"heureka\" data-id=\"978118895\" data-pozice=\"175238\" data-typ=\"nabidky\"></div>\n<h2 id=\"na-co-si-dat-u-oculusu-quest-2-pozor\">Na co si dát u Oculusu Quest 2 pozor</h2>\n\n<p>Obnovovací frekvence 75 Hz ve výchozím nastavení není špička. Devadesátka jde zapnout, ale ne ve všech hrách, a konkurenční PlayStation VR nabízí 120 Hz.</p>\n<p>Uvnitř je jediná obrazovka pro obě oči. Je to důvod nízké ceny a zároveň důvod, proč se obraz nedá porovnávat s dražšími brýlemi.</p>\n<p>Za 12 000 Kč je to ale několikanásobně méně než Valve Index, a to je poměr, který těžko někdo překoná.</p>\n<h2 id=\"pro-koho-je-oculus-quest-2-a-pro-koho-ne\">Pro koho je Oculus Quest 2 a pro koho ne</h2>\n<p>Sedí tomu, kdo si chce VR poprvé vyzkoušet bez počítače za sto tisíc. Brýle fungují samostatně a cena 12 000 Kč je vstupenka, ne investice.</p>\n<p>Sedí i tomu, kdo hledá pohyb. Recenze popisuje, že po půlhodině ve VR fitness si člověk vzpomene, o čem cvičení je.</p>\n<p>Nesedí tomu, kdo chce nejlepší obraz a dlouhé sezení. Tam narazí na jednu obrazovku a na dvě hodiny výdrže.</p>\n<h2 id=\"co-si-z-toho-odnest\">Co si z toho odnést</h2>\n<p>Za 12 000 Kč nejlepší způsob, jak zjistit, jestli vás virtuální realita baví. Brýle fungují samy, bez počítače a bez kabelů.</p>\n<p>Dvě hodiny výdrže a 75 Hz jsou hranice, se kterými je potřeba počítat. Kdo pak přejde na dražší model, rozdíl pozná okamžitě.</p>"
+ "body": "<p>Oculus Quest 2, dnes Meta Quest 2, už nekupujte jako hlavní brýle na roky dopředu. Meta oznámila, že poslední verzi systému dostanou do března 2027 a bezpečnostní opravy do konce roku 2027. Smysl mají jen levně z bazaru. Nový Quest 3S stojí od 8 989 Kč.</p>\n<p>Termíny jsme ověřili 23. 12. 2026 přímo u Mety, parametry na webu Road to VR a ceny na Zboží.cz. Brýle jsme sami netestovali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th></th><th>Quest 2</th><th>Quest 3S</th></tr></thead><tbody><tr><td>Cena</td><td>jen použité</td><td>od 8 989 Kč</td></tr><tr><td>Procesor</td><td>Snapdragon XR2 1. generace</td><td>Snapdragon XR2 2. generace</td></tr><tr><td>Rozlišení na oko</td><td>stejné</td><td>stejné</td></tr><tr><td>Obnovovací frekvence</td><td>až 120 Hz</td><td>až 120 Hz</td></tr><tr><td>Pohled na okolí</td><td>černobílý</td><td>barevný a ostřejší</td></tr><tr><td>Výdrž</td><td>1,5 až 2,5 h</td><td>2,5 h</td></tr><tr><td>Hmotnost</td><td>503 g</td><td>514 g</td></tr><tr><td>Nové verze systému</td><td>poslední do března 2027</td><td>ano</td></tr></tbody></table><figcaption>Quest 2 a Quest 3S, stav k 23. 12. 2026</figcaption></figure>\n<p><img alt=\"Oculus Quest 2: Začíná to dobře\" height=\"591\" src=\"/wp-content/uploads/2022/12/ocolus-quest-2_2.webp\" width=\"788\"/></p>\n<h2 id=\"co-presne-konci\">Co přesně končí</h2>\n<ul><li><strong>Do března 2027:</strong> poslední verze systému v2.13 na všech brýlích.</li><li><strong>Do konce roku 2027:</strong> bezpečnostní opravy a opravy vážných chyb.</li><li><strong>Po prosinci 2027:</strong> obchod nepřijme nové aplikace pro Quest 2.</li></ul>\n<p>Koupené hry vám zůstanou a obchod poběží dál. Tvůrci her ale mohou podporu Questu 2 postupně ukončovat.</p>\n<h2 id=\"kolik-dat-za-pouzity-quest-2\">Kolik dát za použitý Quest 2</h2>\n<p>Quest 3S je nový, se zárukou a rychlejší. Bazarový Quest 2 proto dává smysl jen za zlomek jeho ceny, podle nás zhruba do 3 000 Kč. Před koupí zkontrolujte:</p>\n<ol><li>čočky bez škrábanců, poškodí je i slunce,</li><li>oba ovladače a jejich páčky,</li><li>že prodávající brýle odebral ze svého účtu a vrátil do továrního nastavení,</li><li>výdrž při čtvrthodině hraní.</li></ol>\n<p><img alt=\"Oculus Quest 2: jak jednoduché a jak nádherné\" height=\"443\" src=\"/wp-content/uploads/2022/12/ocolus-quest-2_6.webp\" width=\"788\"/></p>\n<h2 id=\"pro-koho-quest-2-jeste-je\">Pro koho Quest 2 ještě je</h2>\n<ul><li>Chcete zjistit, jestli vám ve VR nebude špatně.</li><li>Hrajete Beat Saber nebo cvičíte.</li><li>Připojíte je k počítači a hry poběží na něm.</li></ul>\n<h2 id=\"na-co-ve-vr-nezapomenout\">Na co ve VR nezapomenout</h2>\n<p>Udělejte si volno aspoň 2 × 2 metry, začněte deseti minutami a při nevolnosti přestaňte. K brýlím potřebujete účet Meta. S dioptriemi použijte vložku z balení, jinak brýle čočky poškrábou.</p>\n<p><img alt=\"Oculus Quest 2: Největší problémy brýlí\" height=\"591\" src=\"/wp-content/uploads/2022/12/ocolus-quest-2_9.webp\" width=\"788\"/></p>\n<h2 id=\"quest-3s-nebo-quest-3\">Quest 3S, nebo Quest 3?</h2>\n<p><a href=\"/meta-quest-3-recenze-vr-bryli-ktere-prinaseji-smisenou-realitu-nastala-nova-uroven-virtualniho-hrani/\">Quest 3</a> má lepší čočky a ostřejší obraz, stojí ale od 16 405 Kč. Pro první brýle stačí Quest 3S.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Quest 2 otevřel VR běžným lidem, dnes ale dosluhuje. Kdo kupuje nové, ať vezme Quest 3S.</p>",
+ "faq": [
+  [
+   "Do kdy bude Meta Quest 2 podporovaný?",
+   "Poslední systém dostane do března 2027, bezpečnostní opravy do konce roku 2027."
+  ],
+  [
+   "Přestane Quest 2 fungovat?",
+   "Ne. Brýle, koupené hry i obchod fungují dál, jen nepřibudou nové funkce."
+  ],
+  [
+   "Je Oculus Quest 2 totéž co Meta Quest 2?",
+   "Ano, firma jen změnila název."
+  ],
+  [
+   "Potřebuje Quest 2 počítač?",
+   "Ne. K počítači ho ale můžete připojit a hrát i náročnější hry."
+  ],
+  [
+   "Quest 2, nebo Quest 3S?",
+   "Quest 3S. Je rychlejší, má barevný pohled na okolí a dál dostává nové verze systému."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Meta: konec vývoje pro Quest 2 a Quest Pro (23. 12. 2026)",
+   "https://developers.meta.com/vr/blog/meta-quest-2-quest-pro-end-of-feature-development-what-to-know/"
+  ],
+  [
+   "UploadVR: konec podpory Quest 2 (23. 12. 2026)",
+   "https://uploadvr.com/meta-is-winding-down-quest-2-quest-pro-support-next-year"
+  ],
+  [
+   "Road to VR: srovnání Quest 3S a Quest 2 (23. 12. 2026)",
+   "https://roadtovr.com/quest-3s-quest-3-quest-2-specs-compared/"
+  ],
+  [
+   "Zboží.cz: Meta Quest 3S (23. 12. 2026)",
+   "https://www.zbozi.cz/hledej/?q=meta+quest+3s+128gb"
+  ]
+ ],
+ "porovnani": [
+  "meta-quest-3-recenze-vr-bryli-ktere-prinaseji-smisenou-realitu-nastala-nova-uroven-virtualniho-hrani"
+ ],
+ "overeno": "2026-12-23"
 }

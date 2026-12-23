@@ -1,9 +1,9 @@
 {
  "id": 2953,
  "path": "/samsung-galaxy-s24-recenze-zvladne-to-exynos/",
- "title": "Samsung Galaxy S24 – recenze. Zvládne to Exynos?",
+ "title": "Samsung Galaxy S24 recenze: má ho v roce 2027 ještě smysl koupit?",
  "date": "2024-02-10T13:37:57Z",
- "modified": "2026-10-11T16:44:30Z",
+ "modified": "2026-12-23T20:07:12Z",
  "cover": {
   "src": "/wp-content/uploads/2024/02/samsung-galaxy-s24-3.webp",
   "alt": "Samsung Galaxy S24",
@@ -15,95 +15,125 @@
   132
  ],
  "tags": [],
- "skore": 7,
- "shrnuti": "Kompaktní vlajková loď s šestipalcovým Dynamic AMOLED 2X, verze se 128 GB za 19 500 Kč. Na českém trhu je ale Exynos 2400 místo Snapdragonu, baterie má jen 4000 mAh a drátové nabíjení zvládá pouze 25 W.",
+ "skore": 7.0,
+ "shrnuti": "Malý telefon s podporou do ledna 2031. V testu vydržel 14 h 40 min na Wi-Fi, při zátěži se ale zahřívá. S nástupcem S25 od 13 188 Kč má smysl jen zhruba do 10 000 Kč.",
  "klady": [
-  "Kompaktní rozměry s 6,2palcovým displejem Dynamic AMOLED 2X",
-  "Cena 19 500 Kč za verzi se 128 GB",
-  "8 GB paměti LPDDR5x a úložiště UFS",
-  "Podpora nejnovějších bezdrátových standardů"
+  "Bezpečnostní opravy do ledna 2031",
+  "Hmotnost 167 g",
+  "Jasný displej, v testu 1 387 nitů",
+  "Odolnost IP68"
  ],
  "zapory": [
-  "Na českém trhu Exynos 2400 místo Snapdragonu",
-  "Baterie jen 4000 mAh",
-  "Drátové nabíjení jen 25 W, konkurence nabízí násobky",
-  "128 GB bez možnosti rozšíření"
+  "Při zátěži se zahřívá a zpomaluje",
+  "Nabití do plna trvá 85 minut",
+  "Jen 8 GB paměti, S25 má 12 GB",
+  "Bez slotu na kartu",
+  "Verze 128 GB má pomalejší úložiště"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 7,
-   "zduvodneni": "Za 19 500 Kč kompaktní vlajková loď, ale s pomalým nabíjením a menší baterií než konkurence.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Výhodný jen se slevou, S25 začíná na 13 188 Kč.",
+   "zdroj": "Zboží.cz, 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 7,
-   "zduvodneni": "Displej i výkon odpovídají třídě, baterie 4000 mAh a nabíjení 25 W jsou ale v provozu znát.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Dobrá výdrž a displej, při zátěži se zahřívá.",
+   "zdroj": "Notebookcheck, 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 5,
-   "zduvodneni": "Rozdíl mezi Exynosem na českém trhu a Snapdragonem jinde není z nabídky patrný.",
-   "zdroj": "text recenze"
+   "hodnota": 6,
+   "zduvodneni": "V Evropě jen Exynos, menší verze má pomalejší úložiště.",
+   "zdroj": "Notebookcheck, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 8,
-   "zduvodneni": "Samsung slibuje u řady S dlouhé aktualizace a servis má po celé republice.",
-   "zdroj": "odhad redakce"
+   "hodnota": 9,
+   "zduvodneni": "Opravy do ledna 2031.",
+   "zdroj": "endoflife.date, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
-   "hodnota": 7,
-   "zduvodneni": "Pro toho, kdo chce menší vlajkovou loď. Ne pro rychlé nabíjení.",
-   "zdroj": "text recenze"
+   "hodnota": 8,
+   "zduvodneni": "Pro toho, kdo chce malý telefon s dlouhou podporou.",
+   "zdroj": "posouzení redakce"
   }
  ],
  "zdroj": "reserse",
  "odkaz": "https://mobilni-telefony.heureka.cz/samsung-galaxy-s24-s921b-8gb-256gb/#prehled/?haff=175236&utm_medium=affiliate",
  "toc": [
   [
-   "specifikace",
-   "Specifikace"
+   "zvladne-to-exynos",
+   "Zvládne to Exynos?"
   ],
   [
-   "design-a-kvalita-zpracovani",
-   "Design a kvalita zpracování"
+   "s24-s25-nebo-s26",
+   "S24, S25, nebo S26?"
   ],
   [
-   "displej",
-   "Displej"
+   "verze-128-nebo-256-gb",
+   "Verze 128, nebo 256 GB?"
   ],
   [
-   "software",
-   "Software"
+   "kdo-by-mel-s24-vynechat",
+   "Kdo by měl S24 vynechat"
   ],
   [
-   "vykon",
-   "Výkon"
+   "jak-koupit-pouzity-kus",
+   "Jak koupit použitý kus"
   ],
   [
-   "fotografie",
-   "Fotografie"
+   "co-model-s24-ultra",
+   "Co model S24 Ultra"
   ],
   [
-   "baterie",
-   "Baterie"
-  ],
-  [
-   "na-co-si-dat-u-galaxy-s24-pozor",
-   "Na co si dát u Galaxy S24 pozor"
-  ],
-  [
-   "pro-koho-je-galaxy-s24-a-pro-koho-ne",
-   "Pro koho je Galaxy S24 a pro koho ne"
-  ],
-  [
-   "shrnuti-na-zaver",
-   "Shrnutí na závěr"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p>Samsung Galaxy S24 je kompaktní vlajkový telefon se sedmi lety aktualizací. V Evropě se prodává s čipem Exynos 2400 místo Snapdragonu. Za loňský S23 ho měnit nemá smysl, při přechodu ze staršího telefonu ano.</p>\n<h2 id=\"specifikace\">Specifikace</h2>\n<p>Samsung Galaxy S24 je telefon nabízený na českém trhu s procesorem Exynos 2400 (namísto Snapdragonu 8 Gen 3), 8 GB RAM a 128 nebo 256 GB interní paměti. Disponuje také baterií o kapacitě 4000 mAh.</p>\n<div class=\"heureka\" data-id=\"1229691348,1229691352,1229691365\" data-pozice=\"175238\" data-typ=\"nabidky\"></div>\n<p>Nejmenší letošní vlajková loď Samsungu má také 6,2palcový displej Dynamic AMOLED 2X a běží na systému Android 14 s nadstavbou OneUI 6, jejíž důležitou součástí jsou nové funkce AI.</p>\n<h3>Samsung Galaxy S24 – specifikace:</h3>\n<ul>\n<li>Procesor: Exynos 2400</li>\n<li>RAM: 8 GB LPDDR5x</li>\n<li>Úložiště: 128 GB UFS 3.1</li>\n<li>Možnost rozšíření paměti: Ne</li>\n<li>Displej: 6,2”, Dynamic AMOLED 2X, rozlišení 2340 x 1080 pixelů (FHD+), obnovovací frekvence až 120 Hz, Gorilla Glass Victus 2, maximální jas 2600 nitů, HDR10+, hloubka barev – 16M</li>\n<li>Bezpečnost: čtečka otisků prstů, rozpoznávání obličeje</li>\n<li>Baterie: 4000 mAh, kabelové nabíjení 25 W, bezdrátové nabíjení 15 W, reverzní bezdrátové nabíjení 4,5 W</li>\n<li>Fotoaparát:<br/>\n<strong>Zadní:</strong><br/>\n50 MP, f/1.8, 1/1,56”, 1,0 µm, FOV 85º, OIS, Dual Pixel AF, Adaptive Pixel<br/>\n12 MP (ultraširokoúhlý), f/2.2, 1/2,55”, 1,4 µm, FOV 120º<br/>\n10 MP (teleobjektiv), f/2.4, 1/3,94”, 1,0 µm, FOV 36º, OIS, PDAF, 3x optický zoom<br/>\n<strong>Přední:</strong><br/>\n12 MP, f/2.2, 1/3,2”, 1,12 µm, FOV 80º, Dual Pixel AF</li>\n<li>Operační systém: Android 14, One UI 6</li>\n<li>Přenos dat: 5G</li>\n<li>Konektivita a lokalizace: 802.11a/b/g/n/ac/ax 2,4 GHz + 5 GHz + 6 GHz, HE160, MIMO, 1024-QAM, Bluetooth 5.3, GPS,</li>\n<li>Beidou, GLONASS, Galileo, QZSS, NFC</li>\n<li>Porty: USB-C 3.2 Gen 1 s OTG</li>\n<li>Typ SIM karty: Dual SIM (nano SIM + nano SIM)/Dual eSIM</li>\n<li>Krytí: IP68</li>\n<li>Rozměry: 147 x 70,6 x 7,6 mm</li>\n<li>Hmotnost: 168 g</li>\n</ul>\n<h2 id=\"design-a-kvalita-zpracovani\">Design a kvalita zpracování</h2>\n<p>Z hlediska designu se Samsung Galaxy S24 neliší od svého předchůdce téměř ničím. Jediné, čeho si všimnou pozorní, je trochu větší a umístěná trochu níže LED dioda na zadní straně. Telefon je také k dispozici v jiných barvách než model S23, ale zda jsou tyto barvy hezčí, je otázkou vkusu. Celkový vzhled telefonu je stále stejně minimalistický – rámečky jsou ploché a zadní fotoaparáty nejsou spojeny společnou „ostrovem“. Samsung stále více ztrácí svou originalitu.</p>\n<p><img alt=\"Samsung Galaxy S24: design a kvalita zpracování\" height=\"800\" src=\"/wp-content/uploads/2024/02/samsung-galaxy-s24-2.webp\" width=\"1200\"/></p>\n<p>Na těle recenzovaného telefonu najdeme pouze dva tlačítka – tlačítko napájení a tlačítko pro změnu hlasitosti na pravém rámu. Na spodním rámu je umístěna zásuvka pro SIM karty, port USB-C, a také otvory pro reproduktor a mikrofon. Na horním rámu jsou vidět dva otvory pro druhý mikrofon, a druhý reproduktor je umístěn právě pod tímto rámem, nad displejem.</p>\n<p><img alt=\"Samsung Galaxy S24: design a kvalita zpracování, foto 2\" height=\"800\" src=\"/wp-content/uploads/2024/02/samsung-galaxy-s24-18.jpg\" width=\"1200\"/></p>\n<p>Samsung Galaxy S24 má samozřejmě zadní stranu ze skla a jak jeho přední, tak zadní panel jsou chráněny sklem Gorilla Glass Victus 2. Jeho rámečky bohužel nejsou titanové jako u modelu Ultra, ale stále hliníkové. Výrobce nicméně tvrdí, že použité hliník je o 10 procent odolnější než u loňských zařízení. Všechny části telefonu jsou dokonale sladěné. Přidám, že telefon je voděodolný podle standardu IP68.</p>\n<p><img alt=\"Samsung Galaxy S24: design a kvalita zpracování, foto 3\" height=\"800\" src=\"/wp-content/uploads/2024/02/samsung-galaxy-s24-20.jpg\" width=\"1200\"/></p>\n<p>Je třeba připomenout, že Samsung Galaxy S24 je jeden z mála dostupných vlajkových lodí, které spadají do kategorie kompaktních. Jelikož jeho displej má pouze 6,2 palce, perfektně pasuje do malých rukou a je v nich velmi pohodlný díky jemně zaobleným hranám. Tak malá velikost také znamená, že ovládání telefonu jednou rukou je velmi pohodlné. Musíme si však pamatovat, že ovládání i tak malého telefonu pouze jednou rukou není vždy možné.<img alt=\"Samsung Galaxy S24: design a kvalita zpracování, foto 4\" height=\"800\" src=\"/wp-content/uploads/2024/02/samsung-galaxy-s24-19.jpg\" width=\"1200\"/></p>\n<h2 id=\"displej\">Displej</h2>\n\n<p><img alt=\"Samsung Galaxy S24: displej\" height=\"800\" src=\"/wp-content/uploads/2024/02/0c4754a4-44f3-4282-95b6-0aaa55547643.jpg\" width=\"1200\"/></p>\n<p>Displej modelu S24 je také ještě jasnější než u loňského modelu. Jeho maximální jas dosahuje 2600 nitů, zatímco maximální jas displeje Galaxy S23 dosahoval 1750 nitů.</p>\n\n\n<h2 id=\"software\">Software</h2>\n\n\n<p>Zůstává ještě otázka, jak všechny tyto funkce fungují a zda je vůbec stojí za to je používat? Stačí totiž podržet prst na spodní části obrazovky a pak zakreslit vybraný objekt na fotografii, abyste vyhledali informace o něm na Google. Toto vyhledávání probíhá bleskově a výsledky vyhledávání jsou obvykle velmi přesné. Navíc funguje jak v galerii fotografií, tak v jakémkoli internetovém prohlížeči. Užitečný je také asistent poznámek, který efektivně a účinně formátuje, shrnuje, překládá a/nebo opravuje pravopis textů, které píšeme.</p>\n\n<p>Co se týče funkce překladu hovorů v reálném čase, domnívám se, že z ní bude těžit úzká skupina uživatelů. Ti málo, kdo se rozhodnou ji vyzkoušet, narazí na dlouhé časy generování překladů. Kromě toho kvalita překladu je někdy prostě špatná. Co se týče funkce překladu chatů, která je součástí klávesnice Samsung, je to přesně to samé, co klávesnice Google nabízí již dlouho, a funkce okamžité změny tónu textového projevu na chatu je jen zajímavostí.</p>\n<p>Zbývá ještě téma úpravy fotografií s využitím AI. Díky AI editoru fotografií lze bleskově označit objekt na fotografii a přesunout ho, vytvořit na jeho původním místě výplň a upravit úhel náklonu obrazu a doplnit jeho pozadí. Tyto funkce fungují dobře (i když ne vždy). Musíte ale přiznat, že to jsou hlavně zajímavosti. Zkuste si vzpomenout, jak často jste se pustili do úpravy fotografií pořízených vaším smartphonem.</p>\n<p><img alt=\"Samsung Galaxy S24: Software\" height=\"800\" src=\"/wp-content/uploads/2024/02/samsung-galaxy-s24-12.jpg\" width=\"1200\"/></p>\n<p>Dobrou zprávou je, že v případě Samsungu Galaxy S24 výrobce nabízí až 7 let aktualizací softwaru a 7 let oprav bezpečnostních záplat.</p>\n<h2 id=\"vykon\">Výkon</h2>\n\n<p><img alt=\"Samsung Galaxy S24: výkon\" height=\"2340\" src=\"/wp-content/uploads/2024/02/samsung-galaxy-s24-zdj-benchmark-1.webp\" width=\"1080\"/><img alt=\"Samsung Galaxy S24: výkon, foto 2\" height=\"2340\" src=\"/wp-content/uploads/2024/02/samsung-galaxy-s24-zdj-benchmark-2.webp\" width=\"1080\"/></p>\n\n\n<h2 id=\"fotografie\">Fotografie</h2>\n<p>Samsung Galaxy S24 využívá na zadní straně senzor 50 MP s OIS a Dual Pixel AF, senzor 10 MP s OIS a PDAF a teleobjektiv s 3x optickým zoomem, a také senzor 12 MP s ultraširokoúhlým objektivem. Na přední straně zařízení máme senzor 12 MP.</p>\n<p><img alt=\"Samsung Galaxy S24: Fotografie\" height=\"800\" src=\"/wp-content/uploads/2024/02/samsung-galaxy-s24-5.jpg\" width=\"1200\"/></p>\n\n<h3>Denní fotografie</h3>\n<p>Na fotografie pořízené Samsungem Galaxy S24 se dívá příjemně, i na obrazovce počítače. Tyto fotografie se vyznačují vysokou detailností a širokým tonálním rozsahem. Jak už je u Samsungu zvykem, mají vysoký kontrast a někdy dokonce trochu přesycené barvy.</p>\n<p><img alt=\"Samsung Galaxy S24: Denní fotografie\" height=\"900\" src=\"/wp-content/uploads/2024/02/samsung-galaxy-s24-zdj-10.webp\" width=\"1200\"/></p>\n<p>Fotografie pořízené teleobjektivem s 3x optickým zoomem vypadají dobře, ale na nich je vidět efekt měkkosti. Co je zajímavé, při zoomu 2x fotoaparát využívá ne senzor s teleobjektivem, ale hlavní senzor, dělá crop fotografie v plném rozlišení. Naopak fotografie ze senzoru s teleobjektivem jsou ukládány v rozlišení 12 MP místo nativních 10 MP senzoru, takže v jejich případě Samsung používá upscaling.</p>\n<p><img alt=\"Samsung Galaxy S24: Denní fotografie, foto 2\" height=\"900\" src=\"/wp-content/uploads/2024/02/samsung-galaxy-s24-zdj-5.webp\" width=\"1200\"/></p>\n<p>I když senzor s ultraširokoúhlým objektivem nabízí podstatně nižší rozlišení než hlavní senzor, dělá také velmi detailní a kontrastní fotografie. Jejich barvy jsou méně syté, ale zároveň bližší realitě.</p>\n<h3>Noční fotografie</h3>\n<p>V noci se zadní fotoaparát telefonu také výborně osvědčí. Fotografie pořízené v základním režimu jsou blíže realitě, ale zato více šuměné. Ty pořízené v nočním režimu jsou výrazněji osvětlené, přičemž téměř vůbec na nich není vidět šum. Samozřejmě v nočním režimu můžeme fotografovat jak hlavním senzorem, tak oběma ostatními – a v případě těchto ostatních dvou se to opravdu vyplatí.</p>\n<p><img alt=\"Samsung Galaxy S24: Noční fotografie\" height=\"900\" src=\"/wp-content/uploads/2024/02/samsung-galaxy-s24-zdj-33.webp\" width=\"1200\"/></p>\n<h3>Přední fotoaparát</h3>\n<p>Přední fotoaparát Samsung Galaxy S24 je další senzor, který nezklame. Zvláště dobrý dojem dělají fotografie pořízené v portrétním režimu. Telefon si skvěle poradí s oddělením hlavního subjektu od pozadí.</p>\n<h3>Možnosti videa</h3>\n<p>Všechny senzory Samsungu Galaxy S24 mohou natáčet ve 4K rozlišení při 60 nebo 30 FPS. Kromě toho hlavní senzor zadního fotoaparátu může natáčet ve rozlišení 8K při 30 FPS. Bez ohledu na rozlišení a počet snímků za sekundu jsou videa stabilizována, ale funkce Super Steady funguje pouze v rozlišeních QHD a FHD. Přidám také, že Samsung Galaxy S24 umožňuje natáčet video HDR10+.</p>\n<h2 id=\"baterie\">Baterie</h2>\n<p>Samsung Galaxy S24 využívá baterii o 100 mAh větší než loňský model. Její kapacita je tedy 4000 mAh. Jelikož v novějším telefonu máme větší displej, obě zařízení by měla nabízet podobnou dobu provozu na baterii. Tato doba provozu je uspokojivá.</p>\n<p>Nejnovější základní vlajková loď podporuje jak kabelové, tak bezdrátové nabíjení. Škoda, že kabelové nabíjení stále probíhá maximálně s výkonem 25 W. Ve srovnání s tím, co nabízí konkurence, je to hodnota doslova směšná. Ba co víc, větší výkon nabíjení dnes nabízejí i střední třídy, a dokonce některé smartfony z nízké cenové kategorie. Navíc Samsung stále do balení svých telefonů nezařazuje nabíječky.</p>\n<p><img alt=\"Samsung Galaxy S24: baterie\" height=\"800\" src=\"/wp-content/uploads/2024/02/samsung-galaxy-s24-22.jpg\" width=\"1200\"/></p>\n<div class=\"heureka\" data-id=\"1229691348\" data-pozice=\"175237\" data-typ=\"graf\"></div>\n<h2 id=\"na-co-si-dat-u-galaxy-s24-pozor\">Na co si dát u Galaxy S24 pozor</h2>\n<p>Na českém trhu je Exynos 2400, ne Snapdragon. Titulek recenze se na to ptá a je to legitimní otázka: verze s Exynosem se historicky lišily výdrží i zahříváním, a kdo srovnává recenze ze zahraničí, může číst o jiném telefonu, než si koupí.</p>\n\n<p>Za 19 500 Kč dostanete 128 GB úložiště bez možnosti rozšíření. U telefonu, který má vydržet roky, je to hranice, na kterou narazíte.</p>\n<h2 id=\"pro-koho-je-galaxy-s24-a-pro-koho-ne\">Pro koho je Galaxy S24 a pro koho ne</h2>\n<p>Sedí tomu, kdo chce menší vlajkovou loď. Šestipalcový Dynamic AMOLED 2X je v době obřích telefonů vzácnost a kompaktní rozměry jsou hlavní argument.</p>\n<p>Nesedí tomu, kdo nabíjí telefon narychlo. Pětadvacet wattů znamená, že rychlé dobití před odchodem z domu nestihnete.</p>\n<h2 id=\"shrnuti-na-zaver\">Shrnutí na závěr</h2>\n<p>Kompaktní vlajková loď za 19 500 Kč s šestipalcovým Dynamic AMOLED 2X a čipem, který na běžné použití stačí.</p>\n<p>Baterie 4000 mAh a nabíjení 25 W jsou ale u telefonu za dvacet tisíc v roce jeho vydání slabina, kterou konkurence nemá.</p>"
+ "body": "<p>Samsung Galaxy S24 je pořád dobrý malý telefon, ale jen když je citelně levnější než jeho nástupce. Galaxy S25 začíná na 13 188 Kč a má o polovinu víc paměti. Za S24 proto nedávejte víc než zhruba 10 000 Kč. Opravy má do ledna 2031.</p>\n<p>Údaje jsme ověřili 23. 12. 2026, výsledky měření pocházejí z nezávislých testů. Sami jsme ho netestovali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Parametr</th><th>Samsung Galaxy S24</th></tr></thead><tbody><tr><td>Displej</td><td>6,2\" AMOLED, 120 Hz</td></tr><tr><td>Jas v testu</td><td>1 387 nitů, v HDR 2 885</td></tr><tr><td>Procesor v Evropě</td><td>Exynos 2400</td></tr><tr><td>Paměť</td><td>8 GB RAM, 128 nebo 256 GB</td></tr><tr><td>Výdrž v testu</td><td>14 h 40 min na Wi-Fi, 20 h 27 min video</td></tr><tr><td>Nabíjení v testu</td><td>na 50 % za 30 min, do plna 85 min</td></tr><tr><td>Hmotnost</td><td>167 g</td></tr><tr><td>Odolnost</td><td>IP68</td></tr><tr><td>Podpora</td><td>do ledna 2031</td></tr></tbody></table><figcaption>Parametry a výsledky testu Notebookcheck, stav k 23. 12. 2026</figcaption></figure>\n<p><img alt=\"Samsung Galaxy S24: design a kvalita zpracování\" height=\"800\" src=\"/wp-content/uploads/2024/02/samsung-galaxy-s24-2.webp\" width=\"1200\"/></p>\n<h2 id=\"zvladne-to-exynos\">Zvládne to Exynos?</h2>\n<p>V běžném používání ano. Při delší zátěži se ale podle testu telefon zahřívá, zpomaluje a víc bere z baterie. Poznáte to při hraní náročných her nebo dlouhém natáčení. Pro zprávy, fotky a navigaci je výkonu dost.</p>\n<h2 id=\"s24-s25-nebo-s26\">S24, S25, nebo S26?</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Telefon</th><th>Nejnižší cena</th><th>Paměť</th><th>Proč</th></tr></thead><tbody><tr><td>Galaxy S24</td><td>hledejte do 10 000 Kč</td><td>8 GB</td><td>jen jako výhodná nabídka</td></tr><tr><td>Galaxy S25</td><td>13 188 Kč</td><td>12 GB</td><td>nejlepší poměr ceny a výbavy</td></tr><tr><td>Galaxy S26</td><td>16 990 Kč</td><td>12 GB</td><td>větší baterie 4 300 mAh</td></tr><tr><td>Galaxy S24 FE</td><td>11 840 Kč</td><td>8 GB</td><td>větší displej 6,7\"</td></tr></tbody></table><figcaption>Nejnižší ceny na Zboží.cz, stav k 23. 12. 2026</figcaption></figure>\n<p>Nový S24 jsme v prosincovém výpisu Zboží.cz nenašli, zbyly na něj hlavně bazary a repasované kusy. Hranice 10 000 Kč je náš odhad podle ceny S25.</p>\n<p><img alt=\"Samsung Galaxy S24: displej\" height=\"800\" src=\"/wp-content/uploads/2024/02/0c4754a4-44f3-4282-95b6-0aaa55547643.jpg\" width=\"1200\"/></p>\n<h2 id=\"verze-128-nebo-256-gb\">Verze 128, nebo 256 GB?</h2>\n<p>Berte 256 GB. Kartu do telefonu nedáte a menší verze má i pomalejší úložiště. Rozdíl v bazaru bývá malý.</p>\n<h2 id=\"kdo-by-mel-s24-vynechat\">Kdo by měl S24 vynechat</h2>\n<ul><li>Majitel S23: rozdíl je příliš malý.</li><li>Hráč: vadit bude zahřívání.</li><li>Kdo nabíjí na poslední chvíli: 25 W je málo.</li></ul>\n<p><img alt=\"Samsung Galaxy S24: baterie\" height=\"800\" src=\"/wp-content/uploads/2024/02/samsung-galaxy-s24-22.jpg\" width=\"1200\"/></p>\n<h2 id=\"jak-koupit-pouzity-kus\">Jak koupit použitý kus</h2>\n<ol><li>Zkontrolujte, že je telefon odhlášený z účtu Google i Samsung.</li><li>V nabídce *#06# porovnejte IMEI s krabicí.</li><li>Na bílé ploše hledejte vypálený obraz.</li><li>Chtějte doklad. Zbývající záruka má cenu.</li></ol>\n<h2 id=\"co-model-s24-ultra\">Co model S24 Ultra</h2>\n<p>Galaxy S24 Ultra je jiný telefon s větším displejem a perem S Pen. Tahle recenze se týká základního modelu S24.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Malý, lehký a s dlouhou podporou. Kupte ho se slevou, za plnou cenu vezměte S25.</p>",
+ "faq": [
+  [
+   "Vyplatí se Samsung Galaxy S24 v roce 2027?",
+   "Ano, pokud ho koupíte zhruba do 10 000 Kč. Jinak připlaťte na S25."
+  ],
+  [
+   "Do kdy bude mít Galaxy S24 aktualizace?",
+   "Sedm let od uvedení, tedy do ledna 2031."
+  ],
+  [
+   "Jaký má Galaxy S24 procesor?",
+   "V Evropě Exynos 2400."
+  ],
+  [
+   "Jak dlouho vydrží baterie?",
+   "V testu 14 h 40 min na Wi-Fi a 20 h 27 min při videu."
+  ],
+  [
+   "Je lepší S24, nebo S25?",
+   "S25 má 12 GB paměti a stojí od 13 188 Kč. S24 vyberte jen kvůli výrazně nižší ceně."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Notebookcheck: test Samsung Galaxy S24 (23. 12. 2026)",
+   "https://www.notebookcheck.net/Samsung-Galaxy-S24-review-The-best-small-Android-smartphone-gets-cheaper-but-not-better.809474.0.html"
+  ],
+  [
+   "endoflife.date: podpora telefonů Samsung (23. 12. 2026)",
+   "https://endoflife.date/samsung-mobile"
+  ],
+  [
+   "Zboží.cz: ceny Galaxy S25 (23. 12. 2026)",
+   "https://www.zbozi.cz/hledej/?q=samsung+galaxy+s25"
+  ]
+ ],
+ "porovnani": [
+  "samsung-galaxy-a53-5g-s-velkym-displejem-amoled-recenze",
+  "recenze-samsung-galaxy-a33-5g"
+ ],
+ "overeno": "2026-12-23"
 }

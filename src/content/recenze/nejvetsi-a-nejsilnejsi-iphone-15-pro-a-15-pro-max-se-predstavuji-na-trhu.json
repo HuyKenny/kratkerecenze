@@ -1,9 +1,9 @@
 {
  "id": 2121,
  "path": "/nejvetsi-a-nejsilnejsi-iphone-15-pro-a-15-pro-max-se-predstavuji-na-trhu/",
- "title": "Největší a nejsilnější – iPhone 15 Pro a 15 Pro Max se představují na trhu",
+ "title": "iPhone 15 Pro a 15 Pro Max recenze: který vybrat repasovaný",
  "date": "2023-09-24T09:48:22Z",
- "modified": "2026-12-16T14:02:36Z",
+ "modified": "2026-12-23T20:07:12Z",
  "cover": {
   "src": "/wp-content/uploads/2023/09/ipho15.jpg",
   "alt": "Apple iPhone 15 Pro",
@@ -20,81 +20,137 @@
   78,
   79
  ],
- "skore": 5,
- "shrnuti": "Displej s ProMotion a adaptivní obnovovací frekvencí až 120 Hz je hlavní rozdíl proti základním modelům, spolu s fotoaparátem a novým tlačítkem činnosti. U modelu Pro Max ale nabídka nezačíná na 128 GB, takže vstupní cena je vyšší. Pro focení a natáčení ano, jinak zvažte základní modely.",
+ "skore": 7.0,
+ "shrnuti": "Repasovaný iPhone 15 Pro stojí od 13 190 Kč, 15 Pro Max od 13 990 Kč a má dvojnásobné úložiště. V testu vydržel Pro Max 33 hodin videa, menší Pro 25 hodin. Oba se nabíjejí pomalu.",
  "klady": [
-  "Displej s technologií ProMotion a adaptivní frekvencí až 120 Hz",
-  "Úhlopříčky 6,1 a 6,7 palce s vysokým rozlišením",
-  "Tlačítko činnosti místo přepínače zvonění"
+  "Pro Max: v testu 33 h 33 min videa",
+  "Displej se 120 Hz a rychlé USB-C",
+  "Podpora nejnovějšího systému iOS",
+  "Repasovaný Pro od 13 190 Kč"
  ],
  "zapory": [
-  "U modelu Pro Max nejnižší dostupná kapacita nezačíná na 128 GB",
-  "Konkrétní české ceny recenze neuvádí číslem",
-  "Proti základním modelům je rozdíl v běžném provozu menší, než napovídá cena"
+  "Nabití do plna trvá 100 až 114 minut",
+  "Pro Max váží 221 g",
+  "Apple Intelligence bez češtiny",
+  "V balení jen pomalý kabel USB 2.0",
+  "Pro Max při dlouhé zátěži zpomaluje"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 5,
-   "zduvodneni": "České ceny v textu nejsou a rozdíl proti základním modelům je v běžném provozu menší, než se slibuje.",
-   "zdroj": "odhad redakce"
+   "hodnota": 7,
+   "zduvodneni": "Repasovaný od 13 190 Kč, o 7 600 Kč méně než 17 Pro.",
+   "zdroj": "repasovanyiphone.cz, 19. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 8,
-   "zduvodneni": "ProMotion se 120 Hz, výkon i fotoaparát patří k tomu nejlepšímu, co se v telefonech dá koupit.",
-   "zdroj": "odhad redakce"
+   "zduvodneni": "Výborná výdrž u Pro Max, pomalé nabíjení.",
+   "zdroj": "Notebookcheck, 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 5,
-   "zduvodneni": "U Pro Max nezačíná nabídka na nejnižší kapacitě, takže vstupní cena je vyšší, než čekáte.",
-   "zdroj": "odhad redakce"
+   "hodnota": 6,
+   "zduvodneni": "Pomalý kabel v balení a Apple Intelligence bez češtiny.",
+   "zdroj": "Apple, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 8,
-   "zduvodneni": "Apple drží dlouhé aktualizace a servisní síť v Česku je hustá.",
-   "zdroj": "odhad redakce"
+   "zduvodneni": "Podporuje nejnovější iOS 27, délku podpory Apple neuvádí.",
+   "zdroj": "endoflife.date, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
-   "hodnota": 7,
-   "zduvodneni": "Pro focení a natáčení a pro toho, kdo ocení ProMotion. Ne pro toho, komu stačí základní model.",
-   "zdroj": "text recenze"
+   "hodnota": 8,
+   "zduvodneni": "Pro toho, kdo chce model Pro za rozumnou cenu.",
+   "zdroj": "posouzení redakce"
   }
  ],
- "zdroj": "prehled",
+ "zdroj": "reserse",
  "odkaz": "https://mobilni-telefony.heureka.cz/apple-iphone-15-pro-256gb/#prehled/?haff=175236&utm_medium=affiliate",
  "toc": [
   [
-   "iphone-15-pro-a-iphone-15-pro-max-wow-to-je-jen-zacatek",
-   "iPhone 15 Pro a iPhone 15 Pro Max – wow, to je jen začátek"
+   "ktery-z-nich-vybrat",
+   "Který z nich vybrat"
   ],
   [
-   "iphone-15-pro-a-iphone-15-pro-max-specifikace",
-   "iPhone 15 Pro a iPhone 15 Pro Max – specifikace"
+   "iphone-15-pro-max-se-128-gb-neexistuje",
+   "iPhone 15 Pro Max se 128 GB neexistuje"
   ],
   [
-   "iphone-15-pro-a-iphone-15-pro-max-barvy",
-   "iPhone 15 Pro a iPhone 15 Pro Max – barvy"
+   "vyplati-se-kdyz-jsou-venku-novejsi-iphony",
+   "Vyplatí se, když jsou venku novější iPhony?"
   ],
   [
-   "iphone-15-pro-cena-v-cesku",
-   "iPhone 15 Pro – cena v Česku"
+   "umi-apple-intelligence",
+   "Umí Apple Intelligence?"
   ],
   [
-   "na-co-si-dat-u-iphonu-15-pro-pozor",
-   "Na co si dát u iPhonů 15 Pro pozor"
+   "co-se-na-nich-povedlo-a-co-ne",
+   "Co se na nich povedlo a co ne"
   ],
   [
-   "pro-koho-jsou-iphony-15-pro-a-pro-koho-ne",
-   "Pro koho jsou iPhony 15 Pro a pro koho ne"
+   "na-co-se-divat-u-repasovaneho-kusu",
+   "Na co se dívat u repasovaného kusu"
   ],
   [
-   "zaverem",
-   "Závěrem"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p>Společnost Apple nás zvykla na to, že iPhony řady Pro jsou jejím zlatým dítětem. iPhone 15 Pro a iPhone 15 Pro Max jsou v současnosti nejvýkonnějšími smartphony na trhu, ale to není všechno. Stojí za to vědět, že mezi nimi existuje významný rozdíl.</p>\n<h2 id=\"iphone-15-pro-a-iphone-15-pro-max-wow-to-je-jen-zacatek\">iPhone 15 Pro a iPhone 15 Pro Max – wow, to je jen začátek</h2>\n<p>První věc, která vám padne do očí, když poprvé uvidíte a dotknete se iPhone 15 Pro nebo iPhone 15 Pro Max, je jejich tělo. Apple poprvé použil titan. Tento materiál byl použit pro výrobu rámečku těla, který tvoří boky telefonu. Titan vypadá velmi elegantně a je příjemný na dotek. Co víc, je mnohem odolnější a lehčí než nerezová ocel používaná v předchozí generaci těchto telefonů. Nový vzhled je také důsledkem mírně zaoblených hran a užších rámečků kolem displeje. Naživo to vypadá ohromujícím dojmem.</p>\n<div id=\"attachment_2123-2\"><img alt=\"Apple iPhone 15 Pro: iPhone 15 Pro a iPhone 15 Pro Max – wow, to je jen začátek\" height=\"1000\" src=\"/wp-content/uploads/2023/09/15provs14pro-2.jpg\" width=\"1620\"/><p id=\"caption-attachment-2123-2\">Na levo iPhone 15 vs vpravo iPhone 14</p></div>\n<h2 id=\"iphone-15-pro-a-iphone-15-pro-max-specifikace\">iPhone 15 Pro a iPhone 15 Pro Max – specifikace</h2>\n<p>Pojďme nyní na specifikace obou smartphonů. Oba modely mají Super Retina XDR displej. iPhone 15 Pro má 6,1palcový displej s rozlišením 2556 x 1179 pixelů a v případě iPhone 15 Pro Max je to 6,7 palce a 2796 x 1290 pixelů. Maximální jas je 2000 nitů.</p>\n<p>V loňském roce byla také představena technologie Dynamic Island, což je dynamické pole na horní straně displeje, které usnadňuje navigaci v systému iOS 17.</p>\n<p>To, co mimo jiné odlišuje modely Pro od standardních, je technologie ProMotion, adaptivní obnovovací frekvence až 120 Hz, která zajišťuje plynulý obraz během dynamických scén. Druhou funkcí je neustále aktivní displej. Umožňuje trvalé zobrazení vybraných informací na obrazovce, například aktuálního data a času, takže k jejich zjištění není třeba aktivovat displej nebo odemknout telefon.</p>\n<p>Stejně jako u základních modelů je zde také port USB-C. Stojí za to poznamenat, že se nejedná o stejný konektor jako u levnějších iPhoneů. V modelech Pro podporuje USB 3, což zaručuje mnohem rychlejší přenos dat. Velkou výhodou je, že díky rychlému portu je možné natáčet video ve formátu ProRes přímo na externí paměť. To eliminuje potřebu zakoupit iPhone s velkou pamětí, a je třeba poznamenat, že video ve formátu ProRes 4K zabírá hodně místa.</p>\n<div id=\"attachment_2124-2\"><img alt=\"Apple iPhone 15 Pro: iPhone 15 Pro a iPhone 15 Pro Max – specifikace\" height=\"1000\" src=\"/wp-content/uploads/2023/09/15pro-usb.jpg\" width=\"1620\"/><p id=\"caption-attachment-2124-2\">USB-C u iPhone 15 PRO Max</p></div>\n<p>Apple také pracoval na zvýšení výkonu. Použil čip A17 Pro – první dostupný čip v smartphonu, který je vyráběn v 3-nanometrovém litografickém procesu. Má 6jádrový CPU, 6jádrový GPU a 16jádrový Neural Engine. Průlomovou funkcí je grafický čip, který podporuje technologii Ray Tracing, známou z top grafických karet pro stolní a mobilní počítače. Apple tvrdí, že to revolučně změní mobilní hraní.</p>\n<p>Společnost také dbala na to, aby nové iPhony řady Pro zůstaly jedním z povedenějších smartphonů pro focení a natáčení videí. Díky použití nového procesoru byla značně zlepšena kvalita fotografií. Novinkou jsou například zdokonalené portréty s funkcí kontroly bodu a hloubky ostrosti. Po vyfotografování můžete změnit bod, na který se ostří zaměří. Stačí jít do editačních možností a prstem posunout bod ostrosti. To vypadá a zní velmi jednoduše, ale za tím stojí velmi pokročilá technologie. Další novinkou je režim Noční, který umožňuje výrazně lepší fotografování při špatném osvětlení.</p>\n<p>Oba telefony mají na zadní straně tři objektivy: hlavní (48 Mpx), ultraširokoúhlý (12 Mpx) a teleobjektiv (12 Mpx), a jeden na přední straně (12 Mpx).</p>\n<p>Poslední věc, kterou za pozornost stojí, je tlačítko činnosti. Nahradilo to původní přepínač vyzvánění/tiché režimy, který byl znám od začátku historie Apple smartphoneů. Tlačítko se nachází na levém boku a na rozdíl od zmíněného přepínače lze nastavit, jakou akci bude vykonávat. Můžete si vybrat z následujících možností:</p>\n<ul>\n<li>Režim ticho,</li>\n<li>Režim focus,</li>\n<li>Fotoaparát,</li>\n<li>Baterka,</li>\n<li>Hlasová poznámka,</li>\n<li>Překladatel,</li>\n<li>Lupa,</li>\n<li>Zkratka,</li>\n<li>Dostupnost.</li>\n</ul>\n<p>Nové tlačítko je tedy mnohem více užitečné.</p>\n<div id=\"attachment_2125-2\"><img alt=\"Apple iPhone 15 Pro: iPhone 15 Pro a iPhone 15 Pro Max – specifikace, foto 2\" height=\"1000\" src=\"/wp-content/uploads/2023/09/akcnitlacitko.jpg\" width=\"1620\"/><p id=\"caption-attachment-2125-2\">Akční tlačítko u iPhone 14 PRO vs iPhone 15 PRO</p></div>\n<p>Pár slov o rozdílech. Mimo velikost, velikost displeje a dobu výdrže baterie (iPhone 15 Pro Max má delší výdrž) existuje ještě jedna důležitá věc. Větší tělo u iPhone 15 Pro Max umožnilo použití jiného typu teleobjektivu s pětinásobným optickým zoomem. V případě iPhone 15 Pro je maximální optický zoom 3x. Rozdíl je značný.</p>\n<h2 id=\"iphone-15-pro-a-iphone-15-pro-max-barvy\">iPhone 15 Pro a iPhone 15 Pro Max – barvy</h2>\n<p>Jak již bylo zmíněno, v případě letošních modelů iPhone 15 Pro a iPhone 15 Pro Max byl použit titanový obal. Z tohoto důvodu jsou tyto telefony dostupné v úplně odlišných barevných variantách než iPhone 15 nebo iPhone 15 Plus. Modely Pro jsou k dispozici v následujících barvách:</p>\n<ul>\n<li>Přírodní titan,</li>\n<li>Modrý titan,</li>\n<li>Bílý titan,</li>\n<li>Černý titan.</li>\n</ul>\n<p>Zadní strana obalu je vyrobena z matného skla, jehož barva odpovídá barvě titanových prvků. Obal má odolnostní třídu IP68 podle normy IEC 60529.</p>\n<h2 id=\"iphone-15-pro-cena-v-cesku\">iPhone 15 Pro – cena v Česku</h2>\n<p>Cena iPhone 15 Pro a iPhone 15 Pro Max závisí na velikosti interní paměti.</p>\n<h3>iPhone 15 Pro:</h3>\n<div class=\"heureka\" data-id=\"937954421,1187320206,1187320226,1187320043,1187320214\" data-pozice=\"175238\" data-typ=\"nabidky\"></div>\n<h3>iPhone 15 Pro Max:</h3>\n<div class=\"heureka\" data-id=\"937954421,1187319959,1187320208,1187319955\" data-pozice=\"175238\" data-typ=\"nabidky\"></div>\n<p>Musím vás upozornit, že v případě iPhone 15 Pro Max není nejnižší dostupnou kapacitou 128 GB, ale 256 GB.</p>\n<p>Uvedené ceny platily pro nové kusy v době uvedení. Za kolik se iPhone 15 Pro prodává dnes, když je repasovaný, porovnává <a href=\"https://repasovanyiphone.cz/iphone-15-pro/\" rel=\"nofollow noopener\" target=\"_blank\">přehled nabídek repasovaného iPhonu 15 Pro</a>.</p>\n<h2 id=\"na-co-si-dat-u-iphonu-15-pro-pozor\">Na co si dát u iPhonů 15 Pro pozor</h2>\n<p>U modelu Pro Max nezačíná nabídka na 128 GB jako u menšího Pro. Kdo chce ten největší, začíná na vyšší paměti a tedy i na vyšší ceně, což při rozhodování mezi oběma modely mění výpočet.</p>\n<p>Tlačítko činnosti nahradilo přepínač zvonění. Je to užitečná změna, ale znamená, že zvyk z předchozích iPhonů si budete muset přeučit.</p>\n<p>A jedna věc o tomhle textu: telefony jsme neměli v ruce. Vycházíme z veřejně dostupných specifikací a z toho, co o novinkách zveřejnil výrobce, ne z vlastního měření.</p>\n<h2 id=\"pro-koho-jsou-iphony-15-pro-a-pro-koho-ne\">Pro koho jsou iPhony 15 Pro a pro koho ne</h2>\n<p>Sedí tomu, kdo telefonem točí videa nebo fotí a chce k tomu displej s adaptivní obnovovací frekvencí až 120 Hz. Technologie ProMotion je hlavní rozdíl proti základním modelům a při běžném používání ji poznáte okamžitě.</p>\n<p>Nesedí tomu, kdo si chce jen pořídit nový iPhone. Na to jsou základní modely levnější a rozdíl v běžném provozu je menší, než se z ceny zdá.</p>\n<h2 id=\"zaverem\">Závěrem</h2>\n<p>Můžeme říci, že jsou v mnoha ohledech momentálně nejlepšími smartphony na trhu. Nicméně ne každý potřebuje takový telefon. iPhone 15 Pro a iPhone 15 Pro Max jsou zařízeními pro ty, kteří přesně vědí, že je potřebují.</p>\n<div id=\"attachment_2129-2\"><img alt=\"Apple iPhone 15 Pro\" height=\"1000\" src=\"/wp-content/uploads/2023/09/15provs14pro.jpg\" width=\"1620\"/><p id=\"caption-attachment-2129-2\">iPhone 15 PRO MAX vs iPhone 14 PRO MAX</p></div>\n<p>Pokud váháte, zda jsou tyto modely pro vás a hledáte argumenty pro jejich koupi nebo ne, rozhodně více doporučujeme standardní modely – iPhone 15 a iPhone 15 Plus. Tyto telefony letos získaly mnoho vylepšení, která je ve skutečnosti přibližují modelům řady Pro, a i když jsou levnější, vynikající si v každodenním použití.</p>"
+ "body": "<p>iPhone 15 Pro Max je lepší volba na baterii a focení z dálky, iPhone 15 Pro do kapsy. Repasovaný Pro stojí od 13 190 Kč, Pro Max od 13 990 Kč. Rozdíl je tedy jen 800 Kč a Pro Max má v základu dvojnásobné úložiště 256 GB.</p>\n<p>Parametry jsme ověřili 23. 12. 2026 u Applu, výdrž v testech Notebookcheck. Ceny jsou z 19. 12. 2026. Telefony jsme sami netestovali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th></th><th>iPhone 15 Pro</th><th>iPhone 15 Pro Max</th></tr></thead><tbody><tr><td>Displej</td><td>6,1\"</td><td>6,7\"</td></tr><tr><td>Hmotnost</td><td>187 g</td><td>221 g</td></tr><tr><td>Základní úložiště</td><td>128 GB</td><td>256 GB</td></tr><tr><td>Výdrž na Wi-Fi v testu</td><td>13 h 52 min</td><td>19 h 23 min</td></tr><tr><td>Výdrž při videu v testu</td><td>25 h 22 min</td><td>33 h 33 min</td></tr><tr><td>Nabití do plna</td><td>asi 100 min</td><td>asi 114 min</td></tr><tr><td>Optické přiblížení</td><td>3×</td><td>5×</td></tr><tr><td>Repasovaný od</td><td>13 190 Kč</td><td>13 990 Kč</td></tr><tr><td>Verze 256 GB</td><td>14 041 Kč</td><td>13 990 Kč</td></tr></tbody></table><figcaption>Parametry podle Applu, výdrž podle Notebookcheck, ceny k 19. 12. 2026</figcaption></figure>\n<p>Při stejném úložišti 256 GB vychází větší Pro Max dokonce o 51 Kč levněji.</p>\n<p><img alt=\"Apple iPhone 15 Pro: iPhone 15 Pro a iPhone 15 Pro Max – wow, to je jen začátek\" height=\"1000\" src=\"/wp-content/uploads/2023/09/15provs14pro-2.jpg\" width=\"1620\"/></p>\n<h2 id=\"ktery-z-nich-vybrat\">Který z nich vybrat</h2>\n<ul><li><strong>iPhone 15 Pro:</strong> chcete telefon do jedné ruky a do kapsy.</li><li><strong>iPhone 15 Pro Max:</strong> jste celý den mimo zásuvku, hodně natáčíte nebo fotíte koncerty a děti na hřišti.</li></ul>\n<h2 id=\"iphone-15-pro-max-se-128-gb-neexistuje\">iPhone 15 Pro Max se 128 GB neexistuje</h2>\n<p>Apple ho prodával jen od 256 GB. Nabídku „15 Pro Max 128 GB“ proto berte jako varování: buď jde o překlep, nebo o jiný model, případně podvod.</p>\n<p><img alt=\"Apple iPhone 15 Pro: iPhone 15 Pro a iPhone 15 Pro Max – specifikace\" height=\"1000\" src=\"/wp-content/uploads/2023/09/15pro-usb.jpg\" width=\"1620\"/></p>\n<h2 id=\"vyplati-se-kdyz-jsou-venku-novejsi-iphony\">Vyplatí se, když jsou venku novější iPhony?</h2>\n<p>Ano, pokud chcete ušetřit. Repasovaný iPhone 17 Pro začíná na 20 790 Kč, tedy o 7 600 Kč výš než 15 Pro. Patnáctka Pro má displej se 120 Hz, rychlé USB-C a dostala i nejnovější systém. Mezi výdrží obou modelů je větší rozdíl než mezi jejich výkonem.</p>\n<h2 id=\"umi-apple-intelligence\">Umí Apple Intelligence?</h2>\n<p>Ano, oba telefony ji podporují. Čeština ale podle Applu mezi jazyky zatím není. Kvůli umělé inteligenci je tedy v Česku nekupujte.</p>\n<h2 id=\"co-se-na-nich-povedlo-a-co-ne\">Co se na nich povedlo a co ne</h2>\n<ul><li>Titanový rám je lehčí než ocel u předchůdců.</li><li>Tlačítko akce jde nastavit na svítilnu nebo fotoaparát.</li><li>Nabíjejí se pomalu, do plna přes hodinu a půl.</li><li>V balení je jen pomalý kabel USB 2.0. Na rychlé kopírování videa si kupte lepší.</li><li>Pro Max při dlouhé zátěži podle testu výrazně zpomaluje.</li></ul>\n<p><img alt=\"Apple iPhone 15 Pro: iPhone 15 Pro a iPhone 15 Pro Max – specifikace, foto 2\" height=\"1000\" src=\"/wp-content/uploads/2023/09/akcnitlacitko.jpg\" width=\"1620\"/></p>\n<h2 id=\"na-co-se-divat-u-repasovaneho-kusu\">Na co se dívat u repasovaného kusu</h2>\n<ol><li>Kondice baterie aspoň 85 procent, nebo nová baterie.</li><li>Záruka v měsících a možnost vrácení.</li><li>Díly v Nastavení, Obecné, Informace. Neoriginální displej tam telefon ukáže.</li><li>Vypnutá funkce Najít iPhone.</li></ol>\n<p>Zkušenosti s jedním z velkých prodejců popisujeme v recenzi <a href=\"/recenze-swappie/\">Swappie</a>. Aktuální ceny všech verzí najdete v <a href=\"https://repasovanyiphone.cz/iphone-15-pro-max/\">přehledu repasovaných iPhonů 15 Pro Max</a>, který patří stejnému provozovateli jako tento web.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Při dnešních cenách bychom vybrali Pro Max s 256 GB, pokud vám nevadí 221 gramů. Jinak je menší Pro pořád výborný telefon.</p>",
+ "faq": [
+  [
+   "Jaký je rozdíl mezi iPhonem 15 Pro a 15 Pro Max?",
+   "Pro Max má větší displej, delší výdrž, 5× přiblížení a úložiště od 256 GB. Pro je menší a o 34 g lehčí."
+  ],
+  [
+   "Existuje iPhone 15 Pro Max se 128 GB?",
+   "Ne, Apple ho prodával od 256 GB."
+  ],
+  [
+   "Kolik stojí repasovaný iPhone 15 Pro Max?",
+   "K 19. prosinci 2026 od 13 990 Kč."
+  ],
+  [
+   "Vydrží iPhone 15 Pro celý den?",
+   "Podle testu ano, 13 h 52 min na Wi-Fi. Pro Max 19 h 23 min."
+  ],
+  [
+   "Podporuje iPhone 15 Pro Apple Intelligence?",
+   "Ano, ale zatím ne v češtině."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Notebookcheck: test iPhone 15 Pro (23. 12. 2026)",
+   "https://www.notebookcheck.net/Apple-iPhone-15-Pro-smartphone-in-review-High-end-phone-as-a-replacement-for-the-PlayStation.761070.0.html"
+  ],
+  [
+   "Notebookcheck: test iPhone 15 Pro Max (23. 12. 2026)",
+   "https://www.notebookcheck.net/Apple-iPhone-15-Pro-Max-review-More-camera-power-and-titanium-for-Apple-s-biggest-smartphone.756855.0.html"
+  ],
+  [
+   "Apple: technické údaje iPhone 15 Pro (23. 12. 2026)",
+   "https://support.apple.com/en-us/111829"
+  ],
+  [
+   "Apple: technické údaje iPhone 15 Pro Max (23. 12. 2026)",
+   "https://support.apple.com/en-us/111828"
+  ],
+  [
+   "Apple: jazyky Apple Intelligence (23. 12. 2026)",
+   "https://support.apple.com/en-us/121115"
+  ],
+  [
+   "endoflife.date: podpora iPhonů (23. 12. 2026)",
+   "https://endoflife.date/iphone"
+  ]
+ ],
+ "porovnani": [
+  "recenze-iphone-14-pro-max-oblibi-si-dlouholety-uzivatel-androidu-apple",
+  "samsung-galaxy-s24-recenze-zvladne-to-exynos"
+ ],
+ "overeno": "2026-12-23"
 }

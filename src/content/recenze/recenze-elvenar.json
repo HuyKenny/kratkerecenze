@@ -1,9 +1,9 @@
 {
  "id": 5164,
  "path": "/recenze-elvenar/",
- "title": "Elvenar recenze: ceny diamantů, jazyk a náhodné balíčky",
+ "title": "Elvenar recenze: česky jen v prohlížeči, balíčky až za 2 790 Kč",
  "date": "2026-10-14T05:34:21Z",
- "modified": "2026-10-17T20:20:42Z",
+ "modified": "2026-12-23T20:07:12Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/elvenar-homepage-2026-10.webp",
   "alt": "Elvenar: úvodní stránka webu, stav k 14. 10. 2026",
@@ -16,22 +16,20 @@
  ],
  "tags": [],
  "skore": 7,
- "shrnuti": "Fantasy budovatelská hra zdarma s českou prohlížečovou verzí. Diamantové balíčky stojí v App Storu od 129 do 1 990 Kč, hra obsahuje náhodné předměty a App Store uvádí jen angličtinu.",
+ "shrnuti": "Pohádková budovatelská hra zdarma. Česky v prohlížeči, App Store uvádí jen angličtinu. Balíčky stojí 29 až 2 790 Kč a některé mají náhodný obsah. Podmínky vyžadují věk 16 let.",
  "klady": [
-  "Hra je zdarma ke stažení i ke hraní",
-  "Česká vstupní stránka a prohlížečová verze",
-  "Hraje se v prohlížeči i v mobilu se stejným účtem",
-  "PEGI 7 v Google Play a aktualizace z 30. 9. 2026",
-  "Ceny balíčků jsou veřejně vidět v obchodě",
-  "Provozovatel zveřejněný v rejstříku a podpora s českou volbou"
+  "Zdarma v prohlížeči i v mobilu",
+  "Česká verze v prohlížeči",
+  "Stejný účet na všech zařízeních",
+  "Google Play 4,6 ze 172 tisíc recenzí"
  ],
  "zapory": [
-  "Nejdražší balíček diamantů stojí 1 990 Kč",
-  "Nákupy obsahují náhodné předměty (loot boxy)",
-  "App Store uvádí jako jazyk jen angličtinu",
-  "Podmínky vyžadují věk 16 let, obchody uvádějí PEGI 7 a 16+",
-  "České fórum jsme nenašli, funguje jen mezinárodní",
-  "Provozovatel může hru ukončit bez udání důvodu"
+  "Nejdražší balíček stojí 2 790 Kč",
+  "Některé nákupy mají náhodný obsah",
+  "App Store uvádí jen angličtinu",
+  "Podmínky i Google Play: od 16 let",
+  "České fórum jsme nenašli",
+  "Bez placení pomalý postup"
  ],
  "kriteria": [
   {
@@ -69,33 +67,70 @@
  "odkaz": "https://cz-play.elvenar.com/",
  "toc": [
   [
-   "o-cem-hra-je-a-jak-se-hraje",
-   "O čem hra je a jak se hraje"
+   "jak-se-elvenar-hraje",
+   "Jak se Elvenar hraje"
   ],
   [
-   "platformy-a-pozadavky",
-   "Platformy a požadavky"
+   "kolik-stoji-balicky",
+   "Kolik stojí balíčky"
   ],
   [
-   "penize-a-mikrotransakce",
-   "Peníze a mikrotransakce"
+   "jak-nenaletet-na-nahodne-balicky",
+   "Jak nenaletět na náhodné balíčky"
   ],
   [
-   "komunita-a-podpora",
-   "Komunita a podpora"
+   "hodi-se-elvenar-pro-deti",
+   "Hodí se Elvenar pro děti?"
   ],
   [
-   "podminky-ktere-stoji-za-precteni",
-   "Podmínky, které stojí za přečtení"
+   "elvenar-nebo-forge-of-empires",
+   "Elvenar, nebo Forge of Empires?"
   ],
   [
-   "pro-koho-je-vhodna",
-   "Pro koho je vhodná"
-  ],
-  [
-   "verdikt",
-   "Verdikt"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p>Elvenar je fantasy budovatelská hra od německé InnoGames GmbH, hratelná v prohlížeči i v mobilní aplikaci. Pro tuto recenzi jsme 14. 10. 2026 prošli českou vstupní stránku hry, obchody Google Play a App Store, všeobecné obchodní podmínky InnoGames a rozcestník podpory. Hru jsme sami nehráli, popisujeme jen veřejně dostupné informace.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Podle webu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Provozovatel</td>\n<td>InnoGames GmbH, Friesenstraße 13, 20097 Hamburk, HRB 108973</td>\n</tr>\n<tr>\n<td>Cena hraní</td>\n<td>zdarma; diamanty se kupují za peníze, od 49 Kč (časově omezené nabídky) do 1 990 Kč (Legendary Diamond Chest)</td>\n</tr>\n<tr>\n<td>Věk</td>\n<td>podmínky: starší 16 let; Google Play PEGI 7; App Store 16+</td>\n</tr>\n<tr>\n<td>Jazyk aplikace</td>\n<td>App Store uvádí jen angličtinu; prohlížečová verze má českou vstupní stránku</td>\n</tr>\n<tr>\n<td>Platby a odstoupení</td>\n<td>14denní právo odstoupit zaniká, pokud se plnění začne se souhlasem hráče; poplatek 4 eur při stornu platby</td>\n</tr>\n<tr>\n<td>Podpora</td>\n<td>support.innogames.com; české fórum web nenabízí, funguje mezinárodní forum.elvenar.com</td>\n</tr>\n<tr>\n<td>Dostupnost služby</td>\n<td>98 % v ročním průměru</td>\n</tr>\n</tbody>\n</table><figcaption>Přehled Elvenar na jednu stránku, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"o-cem-hra-je-a-jak-se-hraje\">O čem hra je a jak se hraje</h2>\n<p>Podle popisu v Google Play si hráč zvolí, zda bude město budovat za elfy, nebo za lidi, stavíte budovy, sbíráte suroviny, obchodujete s ostatními hráči na tržišti, zkoumáte technologie a objevujete nové provincie. Později přibývají další fantasy rasy, jako trpaslíci, víly nebo draci. Popis také uvádí, že stejný účet funguje v prohlížeči i v mobilní aplikaci. Česká vstupní stránka (cz-play.elvenar.com) má jazykové nastavení cs_CZ a herní svět je na adrese cz0.elvenar.com.</p>\n<h2 id=\"platformy-a-pozadavky\">Platformy a požadavky</h2>\n<p>Hra je zdarma a vyžaduje internet. Google Play uvádí poslední aktualizaci z 30. 9. 2026, hodnocení 4,6 z 171 tisíc recenzí (stav 14. 10. 2026), více než 5 milionů stažení a PEGI 7 (násilí v mírné míře, interakce uživatelů, nákupy ve hře obsahující náhodné předměty). V české verzi App Storu je hra zdarma s nákupy v aplikaci, vyžaduje iOS 13.0 nebo novější, zabírá 320,2 MB a obchod ukazuje hodnocení 4,7 z 2,2 tisíce hodnocení. Důležité: App Store u Elvenaru uvádí jako jazyk jen angličtinu, zatímco prohlížečová verze má českou vstupní stránku. Počítejte tedy s tím, že mobilní rozhraní nemusí být česky. Věkové hodnocení je v App Storu 16+, v Google Play PEGI 7. Požadavky na verzi Androidu a prohlížeč jsme nenašli.</p>\n<figure><img alt=\"Elvenar v českém App Storu: zdarma s nákupy v aplikaci, hodnocení 4,7, věk 16+, stav k 17. 10. 2026\" height=\"300\" src=\"/wp-content/uploads/2026/10/elvenar-app-store-2026-10.webp\" width=\"638\"/><figcaption>Elvenar v českém App Storu, stav k 17. 10. 2026</figcaption></figure>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Platforma</th>\n<th>Cena</th>\n<th>Věk</th>\n<th>Požadavky a jazyk</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Prohlížeč (cz-play.elvenar.com)</td>\n<td>zdarma</td>\n<td>podmínky 16+</td>\n<td>požadavky na prohlížeč web neuvádí; česká vstupní stránka</td>\n</tr>\n<tr>\n<td>Android (Google Play)</td>\n<td>zdarma, nákupy s náhodnými předměty</td>\n<td>PEGI 7</td>\n<td>minimální verzi Androidu web neuvádí; aktualizace 30. 9. 2026</td>\n</tr>\n<tr>\n<td>iPhone a iPad (App Store)</td>\n<td>zdarma, nákupy v aplikaci</td>\n<td>16+</td>\n<td>iOS 13.0 nebo novější, 320,2 MB, jazyk: angličtina</td>\n</tr>\n</tbody>\n</table><figcaption>Platformy, věk a požadavky Elvenar, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"penize-a-mikrotransakce\">Peníze a mikrotransakce</h2>\n<p>Hra je zdarma, platí se prémiovou měnou diamanty. V české verzi App Storu jsme 14. 10. 2026 viděli: Small Diamond Chest 129 Kč, Common Diamond Chest 249 Kč, Large Diamond Chest 499 Kč, Legendary Diamond Chest 1 990 Kč, Diamond Bundle 3 za 249 Kč, Diamond Bundle 4 za 499 Kč a časově omezené nabídky (Special Offer) od 49 Kč do 499 Kč, jedna za 399 Kč. Obchod ukazuje jen část nabídky. Apple u hry uvádí „loot boxes“, tedy balíčky s náhodným obsahem, a Google Play výslovně uvádí „nákupy ve hře obsahují náhodné předměty“. Podle podmínek InnoGames jsou prémiové body službou, ne penězi, a zpětná výměna za peníze je možná jen při úplném a trvalém vypnutí her. Prémiové služby se platí předem.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Balíček</th>\n<th>Cena v českém App Storu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Small Diamond Chest</td>\n<td>129 Kč</td>\n</tr>\n<tr>\n<td>Common Diamond Chest</td>\n<td>249 Kč</td>\n</tr>\n<tr>\n<td>Large Diamond Chest</td>\n<td>499 Kč</td>\n</tr>\n<tr>\n<td>Legendary Diamond Chest</td>\n<td>1 990 Kč</td>\n</tr>\n<tr>\n<td>Diamond Bundle 3</td>\n<td>249 Kč</td>\n</tr>\n<tr>\n<td>Diamond Bundle 4</td>\n<td>499 Kč</td>\n</tr>\n<tr>\n<td>Special Offer (časově omezené)</td>\n<td>od 49 Kč do 499 Kč, jedna za 399 Kč</td>\n</tr>\n</tbody>\n</table><figcaption>Ceny balíčků Elvenar, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"komunita-a-podpora\">Komunita a podpora</h2>\n<p>Herní podpora běží na support.innogames.com a Elvenar je v české verzi výběru her. Samostatné české fórum jsme nenašli; funguje mezinárodní fórum na forum.elvenar.com. Provozovatel: InnoGames GmbH, Friesenstraße 13, 20097 Hamburk, Německo, obchodní rejstřík Hamburk HRB 108973. Na stránce s právním upozorněním uvádí, že obecný e-mail není určen pro herní podporu a komunikuje se tam jen anglicky nebo německy. Všeobecné obchodní podmínky jsou z 10. června 2025.</p>\n<h2 id=\"podminky-ktere-stoji-za-precteni\">Podmínky, které stojí za přečtení</h2>\n<p>InnoGames podle podmínek poskytuje hry jen osobám starším 16 let. Spotřebitel má u prémiových služeb 14denní právo odstoupit od smlouvy, které ale zaniká, pokud se plnění začne se souhlasem hráče dříve. Provozovatel si vyhrazuje právo hru nebo její části ukončit bez udání důvodu, zaručuje dostupnost 98 % v ročním průměru a při stornu platby může účtovat poplatek 4 eur.</p>\n<h2 id=\"pro-koho-je-vhodna\">Pro koho je vhodná</h2>\n<p>Pro hráče, které baví fantasy budování města a hrají hlavně v prohlížeči, kde je k dispozici česká verze. Kdo chce hrát v mobilu česky, měl by si předem ověřit jazyk aplikace. Nákupy v aplikaci i náhodné balíčky je vhodné omezit nastavením zařízení.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Elvenar je zdarma s českou prohlížečovou verzí, ale za měnu se platí od 49 Kč a nejdražší balíček stojí 1 990 Kč. Z veřejných informací je potřeba zdůraznit anglický App Store a náhodné předměty. Hodnotíme jen ověřitelné údaje: cenu, jazyk, dostupnost, věkové hodnocení a podporu. Herní zážitek nehodnotíme.</p>"
+ "body": "<p>Elvenar je klidná hra o stavbě pohádkového města elfů nebo lidí. Hrajete ji zdarma a česky v prohlížeči, aplikace pro iPhone uvádí jen angličtinu. Postup je pomalý a hra ho nabízí zrychlit za peníze. Nejdražší balíček diamantů stojí 2 790 Kč.</p>\n<p>Obchody a ceny jsme ověřili 23. 12. 2026, obchodní podmínky 14. 10. 2026. Hru jsme nehráli.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co je veřejně uvedeno</th></tr></thead><tbody><tr><td>Cena</td><td>zdarma, nákupy v aplikaci</td></tr><tr><td>Balíčky</td><td>29 až 2 790 Kč</td></tr><tr><td>Čeština</td><td>v prohlížeči ano, App Store uvádí jen angličtinu</td></tr><tr><td>Věk</td><td>podmínky 16 let, Google Play PEGI 16, App Store 16+</td></tr><tr><td>iPhone</td><td>iOS 13 a novější, 330 MB</td></tr><tr><td>Hodnocení</td><td>Google Play 4,6 ze 172 tisíc, App Store 4,7</td></tr><tr><td>Provozovatel</td><td>InnoGames GmbH, Hamburk</td></tr></tbody></table><figcaption>Elvenar na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/elvenar-uvod-2026-12.webp\" alt=\"Česká přihlašovací stránka hry Elvenar\" loading=\"lazy\"><figcaption>Česká stránka hry v prohlížeči, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"jak-se-elvenar-hraje\">Jak se Elvenar hraje</h2>\n<p>Na začátku si vyberete elfy, nebo lidi. Stavíte dílny a domy, sbíráte suroviny, vyměňujete je na tržišti a objevujete nové provincie. Později přibudou trpaslíci, víly a draci. Stejný účet funguje v prohlížeči i v mobilu.</p>\n<h2 id=\"kolik-stoji-balicky\">Kolik stojí balíčky</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Nabídka v App Storu</th><th>Cena</th></tr></thead><tbody><tr><td>Nejlevnější časově omezená nabídka</td><td>29 Kč</td></tr><tr><td>Special Offer 2</td><td>129 Kč</td></tr><tr><td>Special Offer 130</td><td>799 Kč</td></tr><tr><td>Diamond Bundle 6</td><td>1 990 Kč</td></tr><tr><td>Diamond Bundle 7 a Gigantic Diamond Chest</td><td>2 790 Kč</td></tr></tbody></table><figcaption>Příklady z českého App Storu, stav k 23. 12. 2026</figcaption></figure>\n<p>V říjnu byl nejdražší viditelný balíček za 1 990 Kč. Názvy samy neřeknou, kolik diamantů dostanete. Počet zkontrolujte ve hře a přepočítejte si cenu za sto kusů.</p>\n<figure><img alt=\"Elvenar v českém App Storu: zdarma s nákupy v aplikaci, hodnocení 4,7, věk 16+, stav k 17. 10. 2026\" height=\"300\" src=\"/wp-content/uploads/2026/10/elvenar-app-store-2026-10.webp\" width=\"638\"/><figcaption>Elvenar v českém App Storu, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"jak-nenaletet-na-nahodne-balicky\">Jak nenaletět na náhodné balíčky</h2>\n<p>Google Play výslovně uvádí nákupy s náhodnými předměty. Neplaťte tedy za naději na konkrétní budovu. Berte jen nabídky, u kterých předem vidíte přesný obsah, a určete si měsíční strop.</p>\n<h2 id=\"hodi-se-elvenar-pro-deti\">Hodí se Elvenar pro děti?</h2>\n<p>Vypadá dětsky, ale podmínky vyžadují věk 16 let a Google Play má nově PEGI 16 místo říjnového PEGI 7. Pokud hrají mladší děti, zakažte nákupy a chat s cizími lidmi mějte pod dohledem.</p>\n<h2 id=\"elvenar-nebo-forge-of-empires\">Elvenar, nebo Forge of Empires?</h2>\n<p>Obě hry jsou od stejné firmy. <a href=\"/recenze-forge-of-empires/\">Forge of Empires</a> má češtinu i v mobilní aplikaci a víc bojů. Elvenar vyberte kvůli pohádkovému prostředí a klidnějšímu tempu.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Pěkná odpočinková hra do prohlížeče. Trpělivým hráčům stačí verze zdarma, netrpělivým může přijít draho.</p>",
+ "faq": [
+  [
+   "Je Elvenar zdarma?",
+   "Ano. Platí se dobrovolně za diamanty a časově omezené nabídky."
+  ],
+  [
+   "Je Elvenar česky?",
+   "V prohlížeči ano. App Store uvádí jen angličtinu."
+  ],
+  [
+   "Od kolika let je Elvenar?",
+   "Podmínky vyžadují 16 let, Google Play uvádí PEGI 16 a App Store 16+."
+  ],
+  [
+   "Kolik stojí diamanty v Elvenaru?",
+   "Nabídky v českém App Storu začínají na 29 Kč, nejdražší stojí 2 790 Kč."
+  ],
+  [
+   "Kdo hru provozuje?",
+   "InnoGames GmbH z Hamburku."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Google Play: Elvenar (23. 12. 2026)",
+   "https://play.google.com/store/apps/details?id=com.innogames.elvenar&hl=cs"
+  ],
+  [
+   "App Store: Elvenar (23. 12. 2026)",
+   "https://apps.apple.com/cz/app/elvenar-fantasy-kingdom/id1163240549"
+  ],
+  [
+   "Elvenar: česká stránka hry (23. 12. 2026)",
+   "https://cz-play.elvenar.com/"
+  ]
+ ],
+ "porovnani": [
+  "recenze-forge-of-empires",
+  "recenze-divoke-kmeny"
+ ],
+ "overeno": "2026-12-23"
 }
