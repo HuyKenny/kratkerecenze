@@ -100,3 +100,5 @@ img{max-width:100%;height:auto;display:block}ul,ol{margin:0;padding:0}button,inp
 @media(max-width:1000px){.karty{grid-template-columns:1fr 1fr}.uvod__in{grid-template-columns:1fr;gap:30px;padding-block:40px 48px}}
 @media(max-width:640px){.uvod{padding-top:0}.uvod__in{padding-block:30px 40px}.bubliny li:nth-child(3){display:none}.karty{grid-template-columns:1fr;gap:16px}.karta__obr{height:140px}.karta .skore{top:110px}.zebricek>li:nth-child(n){padding-inline:12px}}
 @media(prefers-reduced-motion:reduce){.karta *,.bubliny li{transition:none}}
+
+.sloupce{columns:4 13rem;column-gap:2rem;list-style:none;padding:0;margin:.75rem 0 0}.sloupce li{break-inside:avoid;padding:.3rem 0}.prehled h3{margin:1.75rem 0 0}

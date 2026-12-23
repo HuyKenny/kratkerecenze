@@ -1,12 +1,16 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Drobecky from '../../components/Drobecky.astro';
-import { deti, head, kategorie, pocetV, stranky, type Kat } from '../../lib/data';
+import { deti, head, kategorie, pocetV, recenze, stranky, zebricek, type Kat } from '../../lib/data';
 import { ldClanek } from '../../lib/schema';
 const m = head('/kategorie/'), s = stranky.find((x) => x.slug === 'kategorie')!;
 const kor = kategorie.filter((k) => !k.parent && pocetV(k.id)).sort((a, b) => pocetV(b.id) - pocetV(a.id));
+const abc = (a: { nazev: string }, b: { nazev: string }) => a.nazev.localeCompare(b.nazev, 'cs');
+const idx = new Set(recenze.filter((r) => !/noindex/.test(head(r.path).robots || '')).map((r) => r.id));
 ---
 <Base m={m} path="/kategorie/" ld={ldClanek('/kategorie/', m, s, 'Article', [['Kategorie', '/kategorie/']])}>
 	<div class="obal kat"><Drobecky cesta={[]} /><h1>{m.h1}</h1>
-		<div class="strom">{kor.map((k: Kat) => <section><h2><a href={k.path}>{k.name}</a> <span>{pocetV(k.id)}</span></h2><ul>{deti(k.id).map((d) => <li><a href={d.path}>{d.name}</a> <span>{pocetV(d.id)}</span>{deti(d.id).length > 0 && <ul>{deti(d.id).map((x) => <li><a href={x.path}>{x.name}</a> <span>{pocetV(x.id)}</span></li>)}</ul>}</li>)}</ul></section>)}</div></div>
+		<div class="strom">{kor.map((k: Kat) => <section><h2><a href={k.path}>{k.name}</a> <span>{pocetV(k.id)}</span></h2><ul>{deti(k.id).map((d) => <li><a href={d.path}>{d.name}</a> <span>{pocetV(d.id)}</span>{deti(d.id).length > 0 && <ul>{deti(d.id).map((x) => <li><a href={x.path}>{x.name}</a> <span>{pocetV(x.id)}</span></li>)}</ul>}</li>)}</ul></section>)}</div>
+		<h2 id="vsechny-recenze">Všechny recenze podle oboru</h2>
+		{kor.map((k: Kat) => <section class="prehled"><h3>{k.name}</h3><ul class="sloupce">{zebricek(k.id).filter((r) => idx.has(r.id)).sort(abc).map((r) => <li><a href={r.path}>{r.nazev}</a></li>)}</ul></section>)}</div>
 </Base>

@@ -21,6 +21,8 @@ const sest = recenze.filter((r) => r.skore && r.zapory[0] && !jeHazard(r) && hla
 // Real cons quoted in the hero bubbles.
 const citace = ['Zonky', 'Sinsay', 'Revolut'].map((n) => recenze.find((r) => r.nazev === n)).filter((r) => r?.zapory[0]).slice(0, 3) as typeof recenze;
 const nejhur = recenze.filter((r) => r.skore && !jeHazard(r)).sort((a, b) => a.skore! - b.skore!).slice(0, 6);
+// Recently re-checked reviews: strong links from the homepage help Google come back to them.
+const overene = recenze.filter((r) => !jeHazard(r) && r.modified.slice(0, 10) > r.date.slice(0, 10) && !sest.includes(r) && !/noindex/.test(head(r.path).robots || '')).sort((a, b) => (a.modified < b.modified ? 1 : -1)).slice(0, 24);
 const nazor = vsechnyKomentare.filter((k) => !k.parent && !k.redakce).sort((a, b) => (a.datum < b.datum ? 1 : -1)).map((k) => ({ k, r: recenze.find((r) => r.id === k.post)! })).filter((x, i, a) => x.r && !jeHazard(x.r) && a.findIndex((y) => y.k.post === x.k.post) === i).slice(0, 4);
 ---
 <Base m={m} path="/" ld={ldHome(m.title)}>
@@ -30,6 +32,8 @@ const nazor = vsechnyKomentare.filter((k) => !k.parent && !k.redakce).sort((a, b
 		<ul class="bubliny">{citace.map((r) => <li><a href={r.path}><b>{r.nazev}</b>{r.zapory[0]}</a></li>)}</ul>
 	</div></div>
 	<section class="obal sest"><h2>Čerstvě z redakce</h2><ul class="karty">{sest.map((r, i) => <Karta r={r} barva={i} />)}</ul></section>
+	<section class="obal obor prehled"><div class="obor__hlava"><h2>Nedávno aktualizované recenze</h2><a href="/kategorie/">Přehled všech recenzí</a></div>
+		<ul class="sloupce">{overene.map((r) => <li><a href={r.path}>{r.nazev}</a></li>)}</ul></section>
 	{sekce.map((s, i) => (
 		<section class="obal obor" data-b={i}>
 			<div class="obor__hlava"><h2>{s.nazev}</h2><a href={s.vse}>Všechny recenze</a></div>
