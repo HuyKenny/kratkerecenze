@@ -14,6 +14,7 @@ const un = (s) => (s || '').replace(/&amp;/g, '&').replace(/&quot;|&#34;/g, '"')
 // Deliberate changes: archives and pagination that WordPress generated and nobody needs → 301.
 const pryc = /^\/(testy\/page|blog_category|uncategorized)\/|^\/tag\/(asus|auto|kamera|dasdasd|how-you-feel)\/|^\/go-/;
 let n = 0;
+const titulky = new Map(), odkazovane = new Map();
 for (const [p, v] of Object.entries(live)) {
 	if (v.status === 200) {
 		if (!je(p)) { if (pryc.test(p) && R(p)) continue; err('missing page', p); continue; }
@@ -22,6 +23,13 @@ for (const [p, v] of Object.entries(live)) {
 		const cmp = (k, a, b) => { if (un(a) !== b) err('diff ' + k, `${p}\n     live ${un(a)}\n     new  ${b}`); };
 		cmp('title', m.title, g(/<title>([^]*?)<\/title>/)); cmp('desc', m.desc, g(/<meta name="description" content="([^"]*)"/)); cmp('canonical', m.canonical, g(/<link rel="canonical" href="([^"]*)"/));
 		if (/noindex/.test(m.robots) !== /noindex/.test(g(/<meta name="robots" content="([^"]*)"/))) err('diff robots', p);
+		if (!/noindex/.test(m.robots)) {
+			const t = un(m.title), d = un(m.desc);
+			if (t.length > 65) err('title over 65 characters', `${t.length} ${p}`);
+			if (d.length < 70 || d.length > 162 || !/[.!?…")]$/.test(d)) err('description short, long or cut off', `${d.length} ${p} …${d.slice(-40)}`);
+			(titulky.get(t) ? err('duplicate title', `${p} ${titulky.get(t)}`) : titulky.set(t, p)); const t0 = h.indexOf('<div class="text"'), fig = (h.match(/<figure class="recenze__foto"><img[^>]*>/) || [''])[0] + (t0 < 0 ? '' : h.slice(t0, h.indexOf('id="zkusenosti"', t0) + 1 || undefined));
+			for (const x of fig.match(/<img [^>]*>/g) || []) if (!/alt="[^"]*[^"\s]/.test(x) && !/width="1"|imp\.php/.test(x) && /src="\//.test(x)) err('image without alt', `${p} ${(x.match(/src="([^"]+)/) || [])[1]}`);
+		}
 		if (m.h1) cmp('h1', m.h1, g(/<h1[^>]*>([^]*?)<\/h1>/)); if ((h.match(/<h1[ >]/g) || []).length !== 1) err('h1 count', p);
 		const t = new Set([...h.matchAll(/"@type":"(\w+)"/g)].map((x) => x[1]));
 		for (const x of m.ld || []) if (!t.has(x) && !['WebPage', 'Article', 'BlogPosting', 'ImageObject', 'Person'].includes(x)) err('missing JSON-LD ' + x, p);
@@ -37,6 +45,8 @@ for (const f of files.filter((x) => x.endsWith('.html'))) {
 	for (const [t, u] of h.matchAll(/<a [^>]*href="(https?:\/\/[^"]+)"[^>]*>/g)) { const v = un(u); if (affiliate(v) !== v) err('plain link, we have a partner link', `${v} in ${f}`); if (/ class="tlacitko"/.test(t) && jePartner(v) !== /rel="[^"]*sponsored/.test(t)) err('rel of button', `${v} in ${f}`); }
 	if (/<(iframe|img)[^>]*src=""/.test(h)) err('empty src', f); if (/\[\/?(wpsm|rehub|vc_|su_|content-egg)/.test(h)) err('shortcode left', f);
 }
+for (const f of files.filter((x) => /\/index\.html$/.test(x) && !/^\/(sprava|hledat)\//.test(x))) { const od = f.replace('index.html', ''); for (const [, u] of readFileSync(D + f, 'utf8').matchAll(/<a [^>]*href="(\/[^"#?]*)/g)) if (u !== od) (odkazovane.get(u) ?? odkazovane.set(u, new Set()).get(u)).add(od); }
+for (const r of readdirSync('src/content/recenze').map((x) => J('src/content/recenze/' + x))) if (!/noindex/.test(live[r.path]?.robots || '') && (odkazovane.get(r.path)?.size || 0) < 3) err('review with fewer than 3 linking pages', `${r.path} ${odkazovane.get(r.path)?.size || 0}`);
 for (const [p, w] of dead) err('dead link or image', `${p} (${w.length}×, ${w[0]})`);
 const vSitemape = new Set();
 for (const s of files.filter((f) => /sitemap\d?\.xml$/.test(f))) {

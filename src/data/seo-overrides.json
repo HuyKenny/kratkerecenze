@@ -1,5 +1,686 @@
 {
  "/": {
   "ogimg": "https://kratkerecenze.cz/og.png"
+ },
+ "/elektronika/mobil/apple/": {
+  "title": "iPhony v recenzích 2026: který model koupit | Krátké recenze",
+  "desc": "Recenze iPhonů 15, 15 Pro a 14 Pro Max: výdrž, fotoaparát, cena a pro koho se který hodí. Klady i zápory a skóre u každého modelu.",
+  "h1": "iPhony: který model koupit v roce 2026"
+ },
+ "/elektronika/audio-a-video/": {
+  "title": "Sluchátka, soundbary a projektory 2026: recenze",
+  "desc": "Sluchátka Marshall, Jabra a Pixel Buds, soundbar Samsung a projektor MEGALU. Zvuk, výdrž, cena a slabiny seřazené podle skóre.",
+  "h1": "Sluchátka, soundbary a projektory: recenze 2026"
+ },
+ "/zabava/audioknihy/": {
+  "title": "Nejlepší audioknihy 2026: recenze a hodnocení",
+  "desc": "Recenze audioknih od Atomových návyků po Malého prince: jak se poslouchají, kdo je čte, kolik stojí a komu sednou.",
+  "h1": "Nejlepší audioknihy 2026"
+ },
+ "/finance/pujcky/bankovni-pujcky/": {
+  "title": "Nejlepší bankovní půjčky 2026: srovnání úroků a recenze",
+  "desc": "Půjčky od Air Bank, mBank, České spořitelny a Raiffeisenbank: úrok, RPSN, poplatky a předčasné splacení. Seřazeno podle skóre.",
+  "h1": "Nejlepší bankovní půjčky 2026"
+ },
+ "/finance/banky/": {
+  "title": "Nejlepší banky a účty 2026: srovnání a recenze",
+  "desc": "Recenze bank a platebních služeb: Raiffeisenbank, mBank, Revolut, Twisto a Plná peněženka. Poplatky, podmínky vedení zdarma a slabá místa.",
+  "h1": "Nejlepší banky a účty 2026"
+ },
+ "/e-shopy/bazar-a-renovovane/": {
+  "title": "Second handy a repasované zboží 2026: recenze",
+  "desc": "Swappie, Brumla a Sellpy v recenzích: stav zboží, záruka, cena dopravy a kolik stojí vrácení. Co si ověřit, než koupíte z druhé ruky.",
+  "h1": "Second handy a repasované zboží: recenze 2026"
+ },
+ "/finance/investice/brokeri/": {
+  "title": "Nejlepší brokeři pro akcie a ETF 2026: recenze",
+  "desc": "Trading 212, Degiro, eToro a XTB vedle sebe: poplatky, měnová konverze, nabídka akcií a ETF, regulace. Investování je rizikové.",
+  "h1": "Nejlepší brokeři pro akcie a ETF 2026"
+ },
+ "/sluzby/reality/": {
+  "title": "Služby pro pronájem a prodej bytu 2026: recenze",
+  "desc": "Stálý nájem, Bezrealitky, FérMakléři a Ideální nájemce: co služba udělá za vás, kolik stojí a na co si dát pozor ve smlouvě.",
+  "h1": "Služby pro pronájem a prodej bytu: recenze 2026"
+ },
+ "/zdravi/cbd/": {
+  "title": "CBD oleje, kapky a doplňky 2026: recenze | Krátké recenze",
+  "desc": "Recenze CBD oleje, kapek na spánek, gummies a doplňku Happy Caps: složení, dávkování, cena a komu se nehodí.",
+  "h1": "CBD oleje, kapky a doplňky: recenze 2026"
+ },
+ "/cestovani/": {
+  "title": "Cestovní portály a zážitky 2026: recenze | Krátké recenze",
+  "desc": "Kakapo, Travelking, ČeskéKormidlo a Adrop v recenzích: ceny, storno podmínky, platnost voucherů a zkušenosti s rezervací.",
+  "h1": "Cestovní portály a zážitky: recenze 2026"
+ },
+ "/elektronika/chytre-hodinky/": {
+  "title": "Nejlepší chytré hodinky 2026: srovnání a recenze",
+  "desc": "Huawei Watch, Amazfit Balance, Galaxy Watch Ultra a Xiaomi Smart Band: výdrž, měření zdraví, kompatibilita s telefonem a cena.",
+  "h1": "Nejlepší chytré hodinky 2026"
+ },
+ "/e-shopy/darky-a-slevy/": {
+  "title": "Slevové portály a obchody s dárky 2026: recenze",
+  "desc": "Slevomat, Od Karla a Sablio: jak fungují vouchery, kolik stojí doprava a kdy vám vrátí peníze. Klady, zápory a skóre.",
+  "h1": "Slevové portály a obchody s dárky: recenze 2026"
+ },
+ "/elektronika/domaci-spotrebice/": {
+  "title": "Domácí spotřebiče 2026: recenze vysavačů a kávovarů",
+  "desc": "Recenze kávovaru De’Longhi, vysavačů Dyson a Dreame i fénu Dyson: výkon, hluk, údržba a jestli stojí za svou cenu.",
+  "h1": "Domácí spotřebiče: recenze 2026"
+ },
+ "/e-shopy/drogerie-a-kosmetika/": {
+  "title": "E-shopy s kosmetikou a parfémy 2026: recenze",
+  "desc": "Notino, Douglas, Sephora, Yves Rocher a další: doprava, vrácení otevřeného zboží, dárky a platby. E-shopy seřazené podle skóre.",
+  "h1": "E-shopy s kosmetikou a parfémy: recenze 2026"
+ },
+ "/e-shopy/dum-a-zahrada/": {
+  "title": "E-shopy s nábytkem a vybavením domu 2026: recenze",
+  "desc": "Bonami, vidaXL, JYSK, Desenio a další obchody pro dům i zahradu: doprava velkých balíků, vrácení a reklamace v přehledu.",
+  "h1": "E-shopy s nábytkem a vybavením domu: recenze 2026"
+ },
+ "/e-shopy/": {
+  "title": "Recenze e-shopů 2026: doprava, vrácení a zkušenosti",
+  "desc": "Recenze českých i zahraničních e-shopů: kolik stojí doprava, jak se vrací zboží a kde jsou háčky v podmínkách. Seřazeno podle skóre.",
+  "h1": "Recenze e-shopů 2026"
+ },
+ "/e-shopy/elektro-a-gadgety/": {
+  "title": "E-shopy s elektronikou a autodíly 2026: recenze",
+  "desc": "iStyle, Mironet, Krytoland a Autodoc: doprava, osobní odběr, splátky, vrácení a reklamace. Na co si dát při objednávce pozor.",
+  "h1": "E-shopy s elektronikou a autodíly: recenze 2026"
+ },
+ "/elektronika/": {
+  "title": "Recenze elektroniky 2026: mobily, vysavače, hodinky",
+  "desc": "Recenze telefonů, robotických vysavačů, hodinek, sluchátek a herních zařízení. U každého klady, zápory, skóre a srovnání cen.",
+  "h1": "Recenze elektroniky a techniky 2026"
+ },
+ "/finance/": {
+  "title": "Recenze finančních služeb 2026: půjčky, banky, investice",
+  "desc": "Půjčky, bankovní účty, hypotéky, pojištění a investice v recenzích. Píšeme, co služba opravdu stojí a kde jsou háčky v podmínkách.",
+  "h1": "Recenze finančních služeb 2026"
+ },
+ "/elektronika/foto-a-drony/": {
+  "title": "Fotoaparáty a drony 2026: recenze a srovnání",
+  "desc": "Instax Mini 12, Canon EOS 2000D a dron DJI Mini 4 Pro: kvalita snímků, náklady na provoz, pravidla pro létání a cena.",
+  "h1": "Fotoaparáty a drony: recenze 2026"
+ },
+ "/elektronika/herni-hardware/": {
+  "title": "Herní konzole a VR brýle 2026: srovnání a recenze",
+  "desc": "PlayStation 5, Steam Deck, ASUS ROG Ally, Meta Quest 3 a Quest 2: výkon, výdrž, ceny her a komu které zařízení sedne.",
+  "h1": "Herní konzole a VR brýle 2026"
+ },
+ "/zabava/hry/": {
+  "title": "Online hry zdarma 2026: recenze a srovnání | Krátké recenze",
+  "desc": "Recenze online her zdarma: Travian, Divoké kmeny, Elvenar, World of Tanks a další. Kolik času chtějí a kde začnou stát peníze.",
+  "h1": "Online hry zdarma: recenze 2026"
+ },
+ "/finance/hypoteky/": {
+  "title": "Hypotéky 2026: recenze bank a poradců | Krátké recenze",
+  "desc": "HypoSpace, Hyponamíru a hypotéka České spořitelny: jak probíhá vyřízení, kolik stojí a co ovlivní úrokovou sazbu.",
+  "h1": "Hypotéky 2026: recenze bank a poradců"
+ },
+ "/finance/investice/": {
+  "title": "Kam investovat 2026: recenze brokerů a platforem",
+  "desc": "Brokeři, robo-poradci, crowdfunding i krypto na jednom místě: poplatky, minimální vklad a rizika. Investice nejsou bez rizika.",
+  "h1": "Investice a spoření: recenze 2026"
+ },
+ "/finance/investice/investicni-platformy/": {
+  "title": "Nejlepší investiční platformy 2026: srovnání",
+  "desc": "Portu, Fondee, Fingood, Investown a Portu Gallery: poplatky, minimální vklad, likvidita a riziko. Seřazeno podle skóre.",
+  "h1": "Nejlepší investiční platformy 2026"
+ },
+ "/finance/investice/krypto-a-penezenky/": {
+  "title": "Krypto burzy a peněženky 2026: recenze | Krátké recenze",
+  "desc": "Binance, Bit.plus a hardwarová peněženka Trezor: poplatky, zabezpečení a výběr peněz. Kryptoměny jsou vysoce rizikové.",
+  "h1": "Krypto burzy a peněženky: recenze 2026"
+ },
+ "/elektronika/mobil/": {
+  "title": "Recenze mobilů a tabletů 2026: který telefon vybrat",
+  "desc": "Recenze telefonů Samsung, Xiaomi, Apple, Realme a Motorola: výdrž, fotoaparát, displej a cena. Seřazeno podle skóre.",
+  "h1": "Recenze mobilů a tabletů 2026"
+ },
+ "/e-shopy/moda-a-obuv/": {
+  "title": "E-shopy s oblečením a botami 2026: recenze | Krátké recenze",
+  "desc": "Zalando, About You, Modivo, Answear, Footshop a další: od kolika je doprava zdarma, jak dlouho lze vracet a kdo to platí.",
+  "h1": "E-shopy s oblečením a botami: recenze 2026"
+ },
+ "/nastroje/": {
+  "title": "Nástroje pro podnikání a web 2026: recenze | Krátké recenze",
+  "desc": "Webhosting, tvorba e-shopu, SEO nástroje, daňové přiznání i generátory QR kódů. Ceny, omezení a komu se nástroj vyplatí.",
+  "h1": "Nástroje pro podnikání a web: recenze 2026"
+ },
+ "/finance/pujcky/nebankovni-pujcky/": {
+  "title": "Nejlepší nebankovní půjčky 2026: srovnání a recenze",
+  "desc": "Nebankovní půjčky seřazené podle skóre: RPSN, poplatky, sankce a první půjčka zdarma. Co stojí opravdu a kdy raději nepůjčovat.",
+  "h1": "Nejlepší nebankovní půjčky 2026"
+ },
+ "/finance/online-kasina/": {
+  "title": "Online casina v ČR 2026: recenze a podmínky bonusů",
+  "desc": "Recenze online casin s českou licencí: podmínky bonusů, vklady, výběry a limity. 18+. Účastí na hazardní hře může vzniknout závislost.",
+  "h1": "Online casina s licencí v ČR: recenze 2026"
+ },
+ "/cestovani/pobyty-a-zajezdy/": {
+  "title": "Portály s pobyty a zájezdy 2026: recenze | Krátké recenze",
+  "desc": "Kakapo, Travelking a ČeskéKormidlo: jak se rezervuje, co je v ceně, jaké je storno a kdy se pobyt přes portál vyplatí.",
+  "h1": "Portály s pobyty a zájezdy: recenze 2026"
+ },
+ "/elektronika/pocitace/": {
+  "title": "Notebooky a počítačové komponenty 2026: recenze",
+  "desc": "MacBook Air M2, grafika RTX 4060 a SSD Samsung 990 Pro a Solidigm: výkon v praxi, slabiny a jestli se vyplatí koupit.",
+  "h1": "Notebooky a počítačové komponenty: recenze 2026"
+ },
+ "/finance/pojisteni/": {
+  "title": "Srovnávače a pojišťovny 2026: recenze pojištění",
+  "desc": "ePojištění, Ušetřeno, Top-Pojištění, Mutumutu a PetExpert: co srovnají, na čem vydělávají a co hlídat v pojistných podmínkách.",
+  "h1": "Pojištění 2026: recenze srovnávačů a pojišťoven"
+ },
+ "/e-shopy/potraviny-a-rozvoz/": {
+  "title": "Rozvoz jídla a potravin 2026: recenze | Krátké recenze",
+  "desc": "Rohlik, Wolt, Lihovarek a Candy Life: poplatky za doručení, minimální objednávka, kvalita zboží a řešení reklamací.",
+  "h1": "Rozvoz jídla a potravin: recenze 2026"
+ },
+ "/finance/pujcky/": {
+  "title": "Recenze půjček 2026: srovnání bank i nebankovek",
+  "desc": "Bankovní i nebankovní půjčky v recenzích: úrok, RPSN, poplatky a sankce. Ukážeme, kolik zaplatíte navíc a kde číst pozorně.",
+  "h1": "Recenze půjček 2026"
+ },
+ "/elektronika/roboticke-vysavace/": {
+  "title": "Nejlepší robotické vysavače 2026: srovnání | Krátké recenze",
+  "desc": "Roborock, Dreame, Xiaomi, TP-Link a Silvercrest: sací výkon, mopování, navigace a údržba. Seřazeno podle skóre.",
+  "h1": "Nejlepší robotické vysavače 2026"
+ },
+ "/elektronika/mobil/samsung/": {
+  "title": "Telefony Samsung 2026: recenze a srovnání | Krátké recenze",
+  "desc": "Galaxy S24, A53, A33, A32 a A40: výdrž, displej, fotoaparát a délka aktualizací. Který model dává smysl a který už ne.",
+  "h1": "Telefony Samsung: recenze 2026"
+ },
+ "/finance/sazkova-kancelar/": {
+  "title": "Sázkové kanceláře v ČR 2026: recenze a podmínky",
+  "desc": "Betano, Tipsport, Fortuna, Chance a Sazka: povolení MF, podmínky bonusů, vklady a výběry. 18+. Hazard může být návykový.",
+  "h1": "Sázkové kanceláře v ČR: recenze 2026"
+ },
+ "/sluzby/seznamky/": {
+  "title": "Nejlepší seznamky 2026: srovnání cen a recenze",
+  "desc": "Rande.cz, Badoo, Tinder, Elite Date, Štěstí.cz a další: co je zdarma, kolik stojí předplatné a jak ho zrušit.",
+  "h1": "Nejlepší seznamky 2026"
+ },
+ "/sluzby/": {
+  "title": "Recenze služeb 2026: streaming, VPN, seznamky",
+  "desc": "Streamování, VPN, seznamky, reality i tarify v recenzích: skutečná cena, automatické prodlužování a jak službu zrušit.",
+  "h1": "Recenze služeb a předplatných 2026"
+ },
+ "/e-shopy/sport-a-hobby/": {
+  "title": "E-shopy se sportem, chovatelstvím a hobby 2026",
+  "desc": "Sportisimo, inSPORTline, Kilpi, Bitiba, Tirendo a další: doprava, vrácení a reklamace. E-shopy seřazené podle skóre.",
+  "h1": "E-shopy se sportem a hobby: recenze 2026"
+ },
+ "/sluzby/streamovani/": {
+  "title": "Streamovací služby 2026: srovnání cen a recenze",
+  "desc": "HBO Max, Oneplay, Prima+, Apple Music a GamsGo: ceny tarifů, počet zařízení, kvalita obrazu a jak předplatné zrušit.",
+  "h1": "Streamovací služby 2026: srovnání a recenze"
+ },
+ "/e-shopy/trziste/": {
+  "title": "Online tržiště a knihkupectví 2026: recenze | Krátké recenze",
+  "desc": "Allegro, Aukro, Temu, Joom, Knihy Dobrovský, Kosmas a Libristo: kdo prodává, kdo řeší reklamaci a kolik stojí doprava.",
+  "h1": "Online tržiště a knihkupectví: recenze 2026"
+ },
+ "/zabava/hry/valecne-hry/": {
+  "title": "Válečné hry zdarma 2026: srovnání a recenze | Krátké recenze",
+  "desc": "World of Tanks, War Thunder, World of Warships, Enlisted, Crossout a Star Conflict: nároky na počítač a kde začnete platit.",
+  "h1": "Nejlepší válečné hry zdarma 2026"
+ },
+ "/sluzby/vpn/": {
+  "title": "Nejlepší VPN 2026: srovnání cen, rychlosti a soukromí",
+  "desc": "Surfshark, NordVPN, Proton VPN, PrivateVPN a další: cena po prodloužení, záznamy o provozu, streaming a počet zařízení.",
+  "h1": "Nejlepší VPN 2026"
+ },
+ "/elektronika/mobil/xiaomi/": {
+  "title": "Telefony Xiaomi Redmi 2026: recenze a srovnání",
+  "desc": "Redmi Note 12 Pro+, Note 12, Note 10 Pro a Redmi 12: displej, výdrž, fotoaparát a systém. Který model se ještě vyplatí.",
+  "h1": "Telefony Xiaomi Redmi: recenze 2026"
+ },
+ "/zabava/": {
+  "title": "Hry, audioknihy a zábava 2026: recenze | Krátké recenze",
+  "desc": "Online hry zdarma, audioknihy a výuka jazyků v recenzích: co stojí peníze, kolik času zaberou a pro koho jsou.",
+  "h1": "Hry, audioknihy a zábava: recenze 2026"
+ },
+ "/zdravi/": {
+  "title": "Zdraví a pohyb 2026: recenze CBD a koloběžek",
+  "desc": "CBD oleje a doplňky, elektrokoloběžka Acer a elektrokolo Rockrider: složení, parametry, cena a komu se nehodí.",
+  "h1": "Zdraví a životní styl: recenze 2026"
+ },
+ "/asus-rog-ally-recenze-dustojny-konkurent-pro-steam-deck/": {
+  "desc": "ASUS ROG Ally: 7\" Full HD displej se 120 Hz a Ryzen Z1 Extreme. V čem je lepší než Steam Deck a proč Windows na dotykovém displeji zlobí."
+ },
+ "/asus-rog-strix-geforce-rtx-4060-oc-recenze-a-test-karty-s-dlss-3/": {
+  "desc": "ASUS ROG Strix RTX 4060: na Full HD stačí a vystačí si s 550W zdrojem. Pro 1440p ji brzdí 8 GB paměti a za ROG si připlatíte."
+ },
+ "/betano-recenze-komplexni-predstaveni-online-kasina-a-sazkove-kancelare-v-cr/": {
+  "desc": "Betano má povolení MF, živé přenosy i minutové sázky. Podmínky bonusů ale ukáže až po registraci. Co víme a co ověřit. 18+, hazard je rizikový."
+ },
+ "/binance-recenze-jak-zacit-recenze-provize-a-poplatky/": {
+  "desc": "Binance účtuje za obchod 0,1 %, nákup kartou ale stojí 1,8 %. Jak začít, kde jsou poplatky a proč si uživatelé stěžují na podporu."
+ },
+ "/canon-eos-2000d-recenze-fotoaparatu/": {
+  "desc": "Canon EOS 2000D jako první zrcadlovka: snadné ovládání, slušné fotky, ale malý posun proti 1300D. Pro koho se ještě vyplatí."
+ },
+ "/creditgo-podrobna-recenze-spolehlive-nebankovni-pujcky/": {
+  "desc": "CreditGo: za 4 500 Kč na 30 dní vrátíte 6 523 Kč, RPSN 9 056 %. První půjčka tu zdarma není. Poplatky, podmínky a na co si dát pozor."
+ },
+ "/decathlon-rockrider-e-st100-recenze-elektrickeho-horskeho-kola/": {
+  "desc": "Elektrokolo Rockrider E-ST100 za 23 999 Kč: 27,5\" kola, nabití za 6 hodin. Kde Decathlon šetřil a komu bude stačit."
+ },
+ "/degiro-kompletni-recenze/": {
+  "desc": "Degiro v recenzi: poplatky za akcie a ETF, nabídka burz a co si ověřit před otevřením účtu. Klady, zápory a komu se broker hodí."
+ },
+ "/etoro-recenze-profesionalni-pohled-na-popularni-obchodni-platformu/": {
+  "desc": "eToro usnadňuje kopírování obchodů, bere si ale 5 USD za výběr a 10 USD měsíčně za neaktivitu. Poplatky, rizika a pro koho je."
+ },
+ "/expresscash-recenze-nebankovni-hotovostni-pujcky-s-rychlym-vyrizenim/": {
+  "desc": "ExpressCash: za 6 000 Kč ve dvanácti splátkách vrátíte 7 200 Kč, RPSN 41,3 %. Hotovost dovezou domů. Podmínky a rizika půjčky."
+ },
+ "/honor-90-lite-recenze-chytry-telefon-ktery-neuspokojuje/": {
+  "desc": "Honor 90 Lite za 5 999 Kč: velký displej, 8 GB paměti a 5G, ale mono zvuk a žádná odolnost proti vodě. Komu bude stačit."
+ },
+ "/investown-crowdfunding-platforma-recenze-zkusenosti-poplatky/": {
+  "desc": "Investown: nízký vstup a výnosy kolem 10 %, za brzké ukončení ale zaplatíte 0,9 % z investice. Poplatky, rizika a zkušenosti."
+ },
+ "/irobot-roomba-combo-j7-recenze-spickoveho-robotickeho-vysavace-s-funkci-mopovani/": {
+  "desc": "Roomba Combo j7+ vysává, mopuje a sama se vyprazdňuje. Zvládne i dlouhé vlasy a srst, potřebuje ale světlo. Klady a zápory robota."
+ },
+ "/marshall-major-v-recenze-salut-pane-majore/": {
+  "desc": "Marshall Major V: naměřili jsme 79 hodin na jedno nabití. Zvuk, pohodlí na uších, životnost eko-kůže a jestli se vyplatí proti Major IV."
+ },
+ "/motorola-edge-40-recenze/": {
+  "desc": "Motorola Edge 40 za zhruba 9 500 Kč: pOLED displej se 144 Hz, 256 GB a jen 167 gramů. Kde ztrácí na vlajkové telefony."
+ },
+ "/na-takovy-model-jsem-cekal-dva-roky-samsung-galaxy-a40-recenze/": {
+  "desc": "Samsung Galaxy A40 váží 140 gramů a displej má 5,9\". Brzdí ho 4 GB paměti a baterie 3 100 mAh. Vyplatí se dnes ještě kupovat?"
+ },
+ "/pixel-9-pro-xl-recenze-vlajkova-lod-ne-pro-kazdeho/": {
+  "desc": "Pixel 9 Pro XL od 30 490 Kč: skvělý displej, čistý Android a 7 let aktualizací. Čip Tensor G4 ale na konkurenci nestačí."
+ },
+ "/podrobna-recenze-apple-music/": {
+  "desc": "Apple Music v recenzi: katalog, kvalita zvuku, studentský a rodinný tarif a srovnání se Spotify. Komu se předplatné vyplatí."
+ },
+ "/podrobna-recenze-nordvp-nejlepsi-vpn-na-trhu-nebo-jen-dobre-propagovana/": {
+  "desc": "NordVPN: naměřili jsme 348 Mb/s, nejnižší cena ale platí jen při platbě na tři roky předem. Ceny, soukromí a co stojí obnovení."
+ },
+ "/premiove-vysavani-testujeme-vzprimeny-vysavac-dyson-v15-detect-absolute/": {
+  "desc": "Dyson V15 Detect Absolute: silný výkon a filtrace pro alergiky, 60 minut ale vydrží jen v úsporném režimu. Co umí a co vadí."
+ },
+ "/realme-gt-7-pro-recenze/": {
+  "desc": "Realme GT 7 Pro za 22 989 Kč: Snapdragon 8 Elite, jasný AMOLED a velká baterie. Česká verze má jen 12 GB paměti a kratší podporu."
+ },
+ "/recenze-allegro-cz-zkusenosti-slevy-a-kupony/": {
+  "desc": "Allegro.cz: předplatné Smart za 59 Kč měsíčně, doprava zdarma od 299 Kč. Kdo řeší reklamaci a jak vrátit zboží do 14 dnů."
+ },
+ "/recenze-amazfit-balance-solidni-chytre-hodinky-s-potencialem-pro-vice/": {
+  "desc": "Amazfit Balance za zhruba 5 500 Kč: hezký displej a dobrá výdrž, za pokročilé funkce se ale připlácí. Měření, aplikace a slabiny."
+ },
+ "/recenze-audiokniha-atomove-navyky-james-clear/": {
+  "desc": "Atomové návyky od Jamese Cleara v audioknize: srozumitelný systém malých kroků. Pro koho je, co v něm chybí a jak se poslouchá."
+ },
+ "/recenze-audiokniha-jak-ziskavat-pratele-a-pusobit-na-lidi-2019-dale-carnegie/": {
+  "desc": "Klasika Dalea Carnegieho v aktualizované verzi z roku 2019. Dobře namluvená, rady místy obecné. Komu audiokniha něco dá."
+ },
+ "/recenze-audiokniha-maly-princ-antoine-de-saint-exupery/": {
+  "desc": "Malý princ v přednesu Pavla Vacka a Kateřiny Liďákové. Jak se audiokniha poslouchá, pro jaký věk se hodí a co ji odlišuje."
+ },
+ "/recenze-audiokniha-psychologie-penez-morgan-housel/": {
+  "desc": "Psychologie peněz od Morgana Housela: proč o penězích rozhodujeme špatně. Hlavní myšlenky audioknihy a komu ji doporučit."
+ },
+ "/recenze-bezrealitky-cz-prodej-a-pronajem-nemovitosti-bez-zprostredkovatele/": {
+  "desc": "Bezrealitky.cz: prodej a pronájem bez provize realitce. Co zvládnete sami, co služba neřeší a kdy se makléř přece jen vyplatí."
+ },
+ "/recenze-bit-plus-jednoducha-a-spolehliva-smenarna-kryptomen-v-ceske-republice/": {
+  "desc": "Bit.plus: nákup a prodej kryptoměn v korunách bez účtu na zahraniční burze. Na co se ptát u kurzu a poplatků, než pošlete peníze."
+ },
+ "/recenze-cbg-cbd-gummies-od-cbdcko/": {
+  "desc": "Gummies s CBG a CBD od CBDčka: dávkují se snáz než olej a nastupují za 30 až 50 minut. Naše zkušenost, účinky a slabá místa."
+ },
+ "/recenze-ceskekormidlo-cz-vyplati-se-zde-rezervovat-dovolenou/": {
+  "desc": "ČeskéKormidlo.cz: levné zájezdy hlavně autobusem do Itálie a Chorvatska. Kde se šetří na pohodlí a co si ověřit před platbou."
+ },
+ "/recenze-dr-spanek-kapky-na-spanek-5-cbn-a-3-cbd-10-ml/": {
+  "desc": "Kapky dr.spánek s 5 % CBN a 3 % CBD: co o složení víme, jaké údaje výrobce neuvádí a komu se doplněk na spaní nehodí."
+ },
+ "/recenze-dreame-x40-ultra-complete/": {
+  "desc": "Dreame X40 Ultra Complete: mopy si sám vypere i vysuší a 47 m² uklidil za 89 minut. Základna je ale opravdu velká. Test a slabiny."
+ },
+ "/recenze-e-shopu-kytary-cz/": {
+  "desc": "Kytary.cz dávají 90 dní na vrácení, což je mezi e-shopy nadstandard. Jak probíhá nákup nástroje, platby a co nás zarazilo."
+ },
+ "/recenze-e-shopu-olivie-cz/": {
+  "desc": "Na Olivie.cz stálý slevový kód není, ušetříte přes body Olivie⁺. Doprava zdarma od 3 000 Kč, vrácení do 30 dnů a naše zkušenost.",
+  "title": "Olivie.cz recenze a slevový kód: jak ušetřit na šperku",
+  "h1": "Olivie.cz recenze: slevový kód, body Olivie⁺ a podmínky"
+ },
+ "/recenze-easylingo-moderni-platforma-pro-online-vyuku-cizich-jazyku/": {
+  "desc": "Easylingo: kurz jde vyzkoušet zdarma, celá úroveň ale vyjde na dva balíčky po 2 490 Kč. Jak výuka probíhá a komu sedne."
+ },
+ "/recenze-epojisteni-cz-kompletni-srovnavac-pojisteni-pro-kazdeho/": {
+  "desc": "ePojištění.cz zdarma porovná 16 pojišťoven a smlouvu sjednáte online. Co srovnávač umí a proč si nabídku ověřit i jinde."
+ },
+ "/recenze-fen-na-vlasy-dyson-supersonic-hd07/": {
+  "desc": "Dyson Supersonic HD07: tři teploty, tři rychlosti a pět nástavců. Za co připlácíte 2 500 Kč proti ostatním verzím a stojí to za to?"
+ },
+ "/recenze-fermakleri-cz-spojeni-s-proverenymi-realitnimi-makleri-jednoduse-a-zdarma/": {
+  "desc": "FérMakléři.cz spojí prodávajícího s makléřem a pro vás je služba zdarma. Jak to funguje a na co se zeptat, než něco podepíšete."
+ },
+ "/recenze-ferratum-credit-flexibilni-rezerva-ktera-funguje-jako-financni-polstar/": {
+  "desc": "Ferratum Credit: ze 40 000 Kč splácených rok je 71 839 Kč, RPSN 299,98 %. Jak revolvingový úvěr funguje a proč se prodraží."
+ },
+ "/recenze-google-pixel-buds-pro-2-pritahnou-nejen-uzivatele-pixelu/": {
+  "desc": "Pixel Buds Pro 2: přes 8 hodin s ANC a 4,7 gramu na sluchátko. Jak hrají, jak sedí a jestli mají smysl i bez Pixelu."
+ },
+ "/recenze-grandwin/": {
+  "desc": "GrandWin: 150 Kč ve free spinech dostanete až po protočení 1 500 Kč. Podmínky bonusů, vklady a výběry. 18+, hazard je rizikový."
+ },
+ "/recenze-hbo-max-vse-co-potrebujete-vedet-o-teto-streamovaci-sluzbe/": {
+  "desc": "HBO Max: 199 Kč měsíčně nebo 1 590 Kč ročně, filmy 45 dní po kinech. Co na službě uvidíte, co chybí a komu se vyplatí."
+ },
+ "/recenze-home-credit/": {
+  "desc": "Home Credit půjčí až 250 000 Kč s RPSN 12,6 až 29,8 %. Proč nízká splátka vyjde draho a kolik zaplatíte u 80 000 Kč."
+ },
+ "/recenze-huawei-watch-gt-4-41-mm-elite-elegantni-a-vsestranny-chytre-hodinky/": {
+  "desc": "Huawei Watch GT 4 Elite 41 mm: šperk na menší zápěstí s měřením zdraví a pohybu. Výdrž, funkce a omezení mimo Huawei telefony."
+ },
+ "/recenze-hypoteka-od-ceske-sporitelny-stabilni-reseni-pro-splneni-vasich-snu-o-bydleni/": {
+  "desc": "Hypotéka České spořitelny: až 90 % hodnoty nemovitosti, splatnost 30 let, fixace 1 až 10 let. Podmínky a na co se zeptat."
+ },
+ "/recenze-infinix-note-30-pro-cenove-dostupny-smartphone-s-bezdratovym-nabijenim/": {
+  "desc": "Infinix Note 30 Pro: AMOLED, 256 GB a rychlé nabíjení 68 W včetně bezdrátového. Kde je znát nižší třída a komu telefon sedne."
+ },
+ "/recenze-iphone-14-pro-max-oblibi-si-dlouholety-uzivatel-androidu-apple/": {
+  "desc": "iPhone 14 Pro Max očima dlouholetého uživatele Androidu: špičkový displej a foťák, ale 240 gramů a vysoká cena. Co překvapilo."
+ },
+ "/recenze-jabra-elite-8-active-odolne-sportovni-sluchatka-s-jednim-hackem/": {
+  "desc": "Jabra Elite 8 Active: 32 hodin s pouzdrem a hodina hudby za 5 minut nabíjení. Odolná jsou, náš kus se ale po pár dnech porouchal."
+ },
+ "/recenze-konsolidace-pujcek-od-ceske-sporitelny-cesta-ke-snizeni-splatek-a-zjednoduseni-financi/": {
+  "desc": "Konsolidace u České spořitelny: sazba od 3,91 %, RPSN od 4,03 %, vyřízení zdarma. Kdy ušetříte a kdy delší splácení vyjde dráž."
+ },
+ "/recenze-lenovo-tab-m11-tablet-s-perem-pro-celou-rodinu/": {
+  "desc": "Lenovo Tab M11: 11\" displej, pero v balení a čtyři reproduktory. Na filmy a poznámky dobrý, 4 GB paměti ale brzy narazí."
+ },
+ "/recenze-lihovarek-cz-stoji-za-to-zde-nakupovat-ceske-destilaty/": {
+  "desc": "Lihovarek.cz nabízí destiláty malých českých palíren a většinou odesílá do 24 hodin. Ceny, výběr a komu se nákup vyplatí. 18+."
+ },
+ "/recenze-luckybet/": {
+  "desc": "LuckyBet: na bonus 100 000 Kč musíte vložit 50 000 vlastních. Podmínky vkladového bonusu, cashback a výběry. 18+, hazard je rizikový."
+ },
+ "/recenze-macbook-air-m2/": {
+  "desc": "MacBook Air s čipem M2: tichý, lehký a výkonný, porty má ale jen dva. Pro koho se hodí a kde základní verze nestačí."
+ },
+ "/recenze-magic-planet-casino-svet-zabavy-a-vyher-na-dosah-ruky/": {
+  "desc": "Magic Planet: široký výběr her a bonus 500 Kč, podmínky protočení ale kasino neuvádí. Co ověřit předem. 18+, hazard je rizikový."
+ },
+ "/recenze-maxa-cz-moderni-ceske-online-kasino-ktere-prinasi-zabavu-i-sanci-na-velke-vyhry/": {
+  "desc": "Maxa.cz: 300 Kč za dokončenou registraci a 100% bonus ke vkladu, strop ale chybí. Podmínky a rizika. 18+, hazard je rizikový."
+ },
+ "/recenze-mbank/": {
+  "desc": "mBank: vedení účtu i eurové platby zdarma, výběr pod 1 500 Kč ale stojí 29 Kč. Poplatky, spoření a komu se běžný účet vyplatí."
+ },
+ "/recenze-modivo-cz/": {
+  "desc": "Modivo.cz: doprava zdarma od 1 500 Kč, vrácení do 14 dní, s MODIVOclub do 30. Na co si dát pozor u partnerského zboží."
+ },
+ "/recenze-mpujcka-od-mbank-flexibilni-bankovni-pujcka-bez-poplatku/": {
+  "desc": "mPůjčka od mBank: úrok od 4,49 %, RPSN 4,59 %, až 1 200 000 Kč. Na nejnižší sazbu dosáhne jen část klientů. Podmínky a příklad."
+ },
+ "/recenze-mutumutu-cz-zivotni-pojisteni-ktere-odmenuje-zdravy-zivotni-styl/": {
+  "desc": "Mutumutu vrací až 30 % pojistného za pohyb a prevenci. Jak životní pojištění funguje, jaká data sdílíte a co si přečíst předem."
+ },
+ "/recenze-na-dji-mini-4-pro/": {
+  "desc": "DJI Mini 4 Pro váží pod 249 gramů a vejde se do batohu. Kvalita videa, výdrž a jaké povinnosti jako pilot v Česku máte."
+ },
+ "/recenze-na-steam-deck-nelituji-ani-koruny-idealni-terapie-pro-vytizeneho-hrace/": {
+  "desc": "Steam Deck za 14 500 Kč oživí knihovnu her, když nemáte čas sedět u stolu. Co přidává OLED verze a které hry nepoběží."
+ },
+ "/recenze-nanoleaf-shapes-modularni-osvetleni-ktere-zanechava-dojem/": {
+  "desc": "Nanoleaf Shapes: světelné panely, ze kterých složíte vlastní tvar na zeď. Montáž, ovládání, cena sady a na co myslet předem."
+ },
+ "/recenze-notino-cz-vyplati-se-zde-nakupovat-parfemy-a-kosmetiku/": {
+  "desc": "Notino.cz bývá o 18 až 28 % levnější než kamenná parfumerie a většinou odesílá do 24 hodin. Srovnání cen a slabá místa."
+ },
+ "/recenze-oculus-quest-2-nejlepsi-prilezitost-zacit-dobrodruzstvi-ve-vr-doopravdy/": {
+  "desc": "Oculus Quest 2: vstup do VR bez výkonného počítače. Výdrž přes dvě hodiny, pohodlí, hry a jestli má dnes ještě smysl."
+ },
+ "/recenze-onlinepriznani-cz-nejrychlejsi-cesta-k-bezchybnemu-danovemu-priznani/": {
+  "desc": "OnlinePřiznání.cz: daňové přiznání od 199 do 799 Kč s kontrolou a elektronickým podáním. Co hlídat a kdy jít za poradcem."
+ },
+ "/recenze-panda-security-vpn-stoji-za-to-ji-pouzivat/": {
+  "desc": "Panda Dome VPN Premium: 335 Kč ročně, ale jen za jedno zařízení. V testu odemkla Netflix v USA i BBC iPlayer. Klady a slabiny."
+ },
+ "/recenze-platebni-sluzby-twisto/": {
+  "desc": "Twisto: zaplatíte až po doručení, za pozdní úhradu ale 10 Kč z každé stovky. Poplatky, limity a kdy se odklad nevyplatí."
+ },
+ "/recenze-playstation-5-jak-si-vede-next-gen-od-sony/": {
+  "desc": "PlayStation 5: haptický ovladač, rychlé načítání a hry z PS4. Rozměry, cena a jestli se vyplatí přejít ze starší konzole."
+ },
+ "/recenze-pojistena-pujcka-bezpecne-a-flexibilni-reseni-vasich-financnich-potreb/": {
+  "desc": "PROFI CREDIT: ze 120 000 Kč na 48 měsíců je 138 480 Kč, RPSN 7,45 %. Podmínky, odklad splátek zdarma a co pojištění nekryje."
+ },
+ "/recenze-pojisteni-domacich-mazlicku-od-petexpert-cz-kdyz-chcete-svemu-mazlickovi-zajistit-maximalni-peci/": {
+  "desc": "PetExpert pojistí psa i kočku od osmi týdnů věku, spoluúčast je 10 až 20 %. Co pojištění hradí a co si přečíst ve výlukách."
+ },
+ "/recenze-portu-investicni-portal-s-sirokou-nabidkou/": {
+  "desc": "Portu má dohled ČNB a poplatek od 0,6 %, pokud investujete na pět let a déle. Poplatky, předčasný výběr a rizika investice."
+ },
+ "/recenze-prehraj-to-online-platforma-pro-sledovani-filmu-a-serialu/": {
+  "desc": "Přehraj.to: filmy a seriály nahrané uživateli, ne licencovaný katalog. Co to znamená pro kvalitu a spolehlivost a jaké jsou legální náhrady."
+ },
+ "/recenze-privatevpn-kvalitni-vpn-za-skvelou-cenu/": {
+  "desc": "PrivateVPN: 9,90 € měsíčně, nejnižší sazba jen při tříletém závazku. Streaming, soukromí a co služba o ceně obnovení neříká."
+ },
+ "/recenze-proton-vpn-nejlepsi-vpn-pro-soukromi-a-bezpecnost/": {
+  "desc": "Proton VPN má bezplatný plán bez limitu dat. Placený stojí 3,49 € měsíčně, po dvou letech ale dvojnásobek. Ceny a soukromí."
+ },
+ "/recenze-pujcka-coolcredit-cz-rychle-nebankovni-reseni-pro-mensi-financni-potreby/": {
+  "desc": "CoolCredit: úrok 0 %, jenže za 15 000 Kč na 22 dní vrátíte 20 625 Kč, RPSN 19 605 %. Z čeho se skládá cena a proč zpozornět."
+ },
+ "/recenze-pujcka-crediton-rychla-nebankovni-pujcka-pro-kratkodobe-financni-potreby/": {
+  "desc": "CreditOn ukazuje v kalkulačce RPSN 44 %, ve vlastním příkladu ale 5 629 %. Vysvětlujeme rozdíl a co si ověřit před podpisem."
+ },
+ "/recenze-pujcka-creditportal-rychla-financni-injekce-pro-kratkodobe-potreby/": {
+  "desc": "CreditPortal už nové půjčky neposkytuje, stávající smlouvy běží dál. Jaké měl podmínky a kde hledat levnější náhradu."
+ },
+ "/recenze-pujcka-od-acema-flexibilni-nebankovni-reseni-pro-vetsi-financni-potreby/": {
+  "desc": "ACEMA: 500 000 Kč na deset let s RPSN 17,88 %, ručíte ale nemovitostí. Podmínky úvěru a co riskujete, když nebudete splácet."
+ },
+ "/recenze-pujcka-od-ceske-sporitelny-spolehlivy-a-flexibilni-bankovni-uver-pro-kazdeho/": {
+  "desc": "Půjčka České spořitelny: sazba od 3,91 %, RPSN od 4,03 %, za řádné splácení odpustí až 6 splátek. Podmínky a příklad výpočtu."
+ },
+ "/recenze-pujcka-soscredit-cz-rychle-reseni-pro-kratkodobe-financni-potreby/": {
+  "desc": "SOSCredit: úrok 0 %, ale za 4 500 Kč na 28 dní vrátíte 6 139 Kč, RPSN 5 632 %. Kde se cena bere a jaké jsou levnější možnosti."
+ },
+ "/recenze-pujcka-via-sms-rychla-spolehliva-a-idealni-na-kratkodobe-vydaje/": {
+  "desc": "Via SMS: z 80 000 Kč na dva roky je 162 816 Kč, RPSN 117 %. Úrok, poplatek za zpracování a proč hledat levnější půjčku."
+ },
+ "/recenze-pujcka-zaplonasplatky-cz-flexibilni-reseni-pro-moderni-financni-potreby/": {
+  "desc": "ZaploNaSplátky: 25 000 Kč na osm měsíců vyjde na 32 847 Kč, RPSN 112,9 %. Srovnání s jednorázovým Zaplem i s bankou."
+ },
+ "/recenze-pujcky-creditea-flexibilni-uverova-linie-pro-vase-potreby/": {
+  "desc": "Creditea láká na 9,84 %, obvyklá sazba je ale 54 % ročně. Za 48 000 Kč na dva roky vrátíte 79 340 Kč. Podmínky ověřené 12/2026."
+ },
+ "/recenze-pujcky-flexifin/": {
+  "desc": "Flexifin inzeruje RPSN 24,06 %, Člověk v tísni ale u starších smluv psal o RPSN přes 1 500 %. Co se změnilo a co si ověřit."
+ },
+ "/recenze-pujcky-movinero/": {
+  "desc": "Movinero: z rámce 5 000 Kč ve dvanácti splátkách je 23 300 Kč, RPSN 4 679 %. Kolik z toho tvoří úrok a proč se půjčce vyhnout."
+ },
+ "/recenze-pujcky-plus/": {
+  "desc": "Půjčka Plus: první do 20 000 Kč na 10 dní je zdarma, opakovaná stojí 2 600 Kč. Podmínky a co se stane při zpoždění."
+ },
+ "/recenze-pujcky-provident/": {
+  "desc": "Provident: za 30 000 Kč na 14 měsíců vrátíte 38 360 Kč, RPSN 50,43 %. Poplatky, maximální úrok a kdy zvolit banku."
+ },
+ "/recenze-pujcky-razdvapujcka/": {
+  "desc": "RazDvaPůjčka: 120 000 Kč na čtyři roky vyjde na 138 432 Kč, RPSN 7,43 %. Nejlevnější nebankovní půjčka v našem srovnání."
+ },
+ "/recenze-pujcky-vistacredit/": {
+  "desc": "VistaCredit: za 4 000 Kč na 35 dní vrátíte 5 240 Kč, RPSN 1 571 %. Poplatek, podmínky a jestli má půjčka vůbec smysl."
+ },
+ "/recenze-pujcky-zaplo/": {
+  "desc": "Zaplo: za 16 000 Kč na 30 dní vrátíte 19 680 Kč, RPSN 1 141 %. První půjčka zdarma už na webu není. Podmínky a alternativy."
+ },
+ "/recenze-raid-shadow-legends-temne-fantasy-rpg-s-velkolepymi-souboji/": {
+  "desc": "Raid: Shadow Legends jde hrát zdarma. Jak fungují souboje, sbírání hrdinů a kde hra začne tlačit na placení."
+ },
+ "/recenze-redmi-note-12-pro-koho-je-tento-smartphone/": {
+  "desc": "Redmi Note 12: AMOLED se 120 Hz, baterie 5 000 mAh a 128 GB. Kde je hranice verze se 4 GB paměti a komu telefon postačí."
+ },
+ "/recenze-revolut-vyplati-se-tuto-financni-aplikaci-pouzivat/": {
+  "desc": "Revolut: výhodný kurz a výběry zdarma do 4 500 Kč měsíčně, o víkendu ale přirážka 0,5 až 2 %. Poplatky a komu se vyplatí."
+ },
+ "/recenze-samsung-990-pro-1tb-skutecne-tak-profesionalni/": {
+  "desc": "Samsung 990 Pro 1TB: rychlost blízko špičky a pět let záruky, garantovaný zápis ale jen 600 TB. Pro koho má disk smysl."
+ },
+ "/recenze-samsung-galaxy-a33-5g/": {
+  "desc": "Samsung Galaxy A33 5G: Super AMOLED, 5G a odolnost proti vodě. Displej má jen 90 Hz. Jestli se vyplatí proti A53 a konkurenci."
+ },
+ "/recenze-seznamky-academic-singles-seznamka-na-urovni-pro-narocne/": {
+  "desc": "Academic Singles: osobnostní test a prémium za 899 Kč měsíčně, na půl roku levněji. Kolik je tu lidí a jak předplatné zrušit."
+ },
+ "/recenze-seznamky-be2/": {
+  "desc": "Be2 páruje podle testu kompatibility, prémium stojí asi 799 Kč měsíčně a samo se obnovuje. Jak ho včas zrušit a komu sedne."
+ },
+ "/recenze-seznamky-flirtkontakt-cz/": {
+  "desc": "Flirtkontakt.cz: registrace zdarma, VIP zhruba 249 Kč měsíčně. Pro koho je seznamka na flirt, jak funguje a na co si dát pozor."
+ },
+ "/recenze-seznamky-rich-meet-beautiful/": {
+  "desc": "Rich Meet Beautiful v roce 2026 skončila, registrace ani platba už nejdou. Co se stalo se seznamkou a jaké jsou náhrady."
+ },
+ "/recenze-seznamky-victoria-milan/": {
+  "desc": "Victoria Milan: anonymita, rozmazané fotky a tlačítko paniky. Muži platí od 499 Kč měsíčně při ročním členství. Ceny a rizika."
+ },
+ "/recenze-seznamky-yellobar/": {
+  "desc": "Yellobar nemá předplatné, jen jednorázový poplatek 299 Kč. Zdarma si seznamku nevyzkoušíte. Pro koho je a jaké jsou profily."
+ },
+ "/recenze-silvercrest-sswr-a1-jak-se-ma-roboticky-cistic-od-lidl/": {
+  "desc": "Silvercrest SSWR A1 z Lidlu: 90 minut vysávání, v akci za 2 799 Kč. Nabíjení trvá až šest hodin. Do jakého bytu stačí."
+ },
+ "/recenze-spinydnes-cz/": {
+  "desc": "SpinyDnes.cz: přehled free spinů, licencovaných casin a výsledků loterií. Co web umí, kde má chyby a kdo ho provozuje. 18+."
+ },
+ "/recenze-star-casino/": {
+  "desc": "Star Casino: za registraci 100 Kč a 100 free spinů. Povolení má jen na technickou hru, ne na živou. 18+, hazard je rizikový."
+ },
+ "/recenze-stesti/": {
+  "desc": "Štěstí.cz: zdarma jeden nový kontakt denně, NAPLNO za 89 Kč na půl roku a bez automatické platby. Jak smazat profil a co chybí."
+ },
+ "/recenze-tipsport-cz-nejvetsi-sazkova-kancelar-v-ceske-republice/": {
+  "desc": "Tipsport má nejširší nabídku sázek a živé přenosy, podmínky bonusů ale ukáže až po přihlášení. Co víme předem. 18+, hrajte zodpovědně."
+ },
+ "/recenze-tokyo-casino/": {
+  "desc": "Tokyo Casino: 100% bonus třikrát, pokaždé do 20 000 Kč, podmínky protočení ale neuvádí. Co ověřit. 18+, hazard je rizikový."
+ },
+ "/recenze-top-pojisteni-cz-moderni-a-prehledne-srovnani-pojisteni-na-jednom-miste/": {
+  "desc": "Top-Pojištění.cz: srovnání zdarma a sjednání online bez pobočky. Co srovnávač neprozradí a proč porovnat i jinde."
+ },
+ "/recenze-trading-212/": {
+  "desc": "Trading 212: akcie a ETF bez poplatku za obchod, za převod měny 0,15 %. Vklad od 25 Kč, ochrana peněz a rizika CFD."
+ },
+ "/recenze-unlocator-vpn-stoji-za-to-tuto-vpn-pouzivat/": {
+  "desc": "Unlocator: Smart DNS za 4,99 €, s VPN 9,99 € měsíčně. K čemu se hodí, co služba neuvádí a jestli vystačí místo běžné VPN."
+ },
+ "/recenze-upgates-cz/": {
+  "desc": "Upgates: e-shop od 290 Kč měsíčně a 30 dní zdarma. Co jednotlivé tarify umí, kde narazíte a pro jak velký obchod se hodí."
+ },
+ "/recenze-usetreno-cz-propocitejte-a-srovnejte-pojisteni/": {
+  "desc": "Ušetřeno.cz srovná pojištění i energie, do dvou hodin volá specialista. Jak přesné srovnání je a co si pohlídat."
+ },
+ "/recenze-veepn-stoji-tato-vpn-za-vyzkouseni/": {
+  "desc": "VeePN Pro: 2,49 $ měsíčně, zaplatíte ale 69,72 $ najednou za 28 měsíců. Servery, rychlost a co neříká o ceně obnovení."
+ },
+ "/recenze-vodafone/": {
+  "desc": "Vodafone Super za 877 Kč má neomezená data, rychlost ale jen 10 Mb/s. Tarify, pokrytí a naše zkušenost s live chatem."
+ },
+ "/recenze-war-thunder-nejkomplexnejsi-valecny-simulator-soucasnosti/": {
+  "desc": "War Thunder: letadla, tanky a lodě zdarma. Jak náročný simulátor je, kolik času chce a kde hra začne nabízet placení."
+ },
+ "/recenze-witopia-vpn-stoji-tato-vpn-za-vyzkouseni/": {
+  "desc": "WiTopia: 4,99 $ měsíčně při roční platbě, po dvou letech 47 $ ročně. Cenu obnovení na rozdíl od jiných VPN přiznává."
+ },
+ "/recenze-wolt-rozvoz-jidel-a-vice/": {
+  "desc": "Wolt: rozvoz jídla i nákupů, předplatné Wolt+ a promo kód pro nové zákazníky. Kolik stojí doručení a kdy se předplatné vyplatí."
+ },
+ "/recenze-world-of-warships-epicke-namorni-bitvy-plne-taktiky-a-akce/": {
+  "desc": "World of Warships: námořní bitvy zdarma, pomalejší tempo a hodně taktiky. Jak se hraje a za co hra chce peníze."
+ },
+ "/recenze-xiaomi-mi-robot-vacuum-mop-2/": {
+  "desc": "Xiaomi Mi Robot Vacuum-Mop 2: tichý a dobře vysává, mapuje ale pomaleji než roboty s LiDARem. Do jaké domácnosti se hodí."
+ },
+ "/recenze-xiaomi-smart-band-9-vsechno-co-musite-vedet/": {
+  "desc": "Xiaomi Smart Band 9 po čtyřech měsících: jasný displej, 27 gramů a dlouhá výdrž. Jak přesně měří a komu náramek stačí."
+ },
+ "/recenze-zonky-cz-transparentni-a-vyhodne-financni-sluzby/": {
+  "desc": "Zonky: úrok od 3,99 %, dosáhne na něj ale jen 35 % lidí. Poplatek 2 %, předčasné splacení zdarma. Podmínky a příklad."
+ },
+ "/rychle-a-levne-recenze-elektricke-kolobezky-acer-escooter-es-series-3/": {
+  "desc": "Acer eScooter ES Series 3 za zhruba 8 000 Kč: na dojíždění po městě stačí. Váží přes 15 kg a unese nejvýš 100 kg. Klady a zápory."
+ },
+ "/samsung-galaxy-a53-5g-s-velkym-displejem-amoled-recenze/": {
+  "desc": "Samsung Galaxy A53 5G: 6,5\" AMOLED se 120 Hz a slot na kartu. Nabíječka v balení chybí a systém občas zaškobrtne. Stojí za to?"
+ },
+ "/sea-of-conquest-strategicka-hra-na-mori-plna-dobrodruzstvi/": {
+  "desc": "Sea of Conquest: pirátská strategie zdarma na mobil. Jak se staví loď, sbírají hrdinové a kdy hra začne chtít peníze."
+ },
+ "/slevomat-recenze-a-zkusenosti-komplexni-prehled-o-sluzbach-a-nabidkach/": {
+  "desc": "Slevomat: jak funguje voucher, co když termín nevyjde a jak poznat skutečnou slevu. Klady, zápory a na co si dát pozor."
+ },
+ "/sony-xperia-5-v-recenze-smartphone-ne-pro-kazdeho/": {
+  "desc": "Sony Xperia 5 V: úzký telefon s jackem, microSD a baterií 5 000 mAh. Vzácná kombinace za vyšší cenu. Komu dává smysl."
+ },
+ "/stoji-za-to-koupit-instantni-fotoaparat-recenze-fujifilm-instax-mini-12/": {
+  "desc": "Instax Mini 12: fotka do ruky hned po stisku. Foťák je levný, prodraží se ale film. Kolik stojí jedna fotka a komu udělá radost."
+ },
+ "/surfshark-recenze-levna-vpn-s-premiovymi-funkcemi-vyplati-se-ji-poridit/": {
+  "desc": "Surfshark: 1,99 € měsíčně jen při platbě na dva roky předem. Neomezený počet zařízení, rychlost a na co myslet při obnovení."
+ },
+ "/test-a-recenze-uklidoveho-robota-roidmi-eve-plus/": {
+  "desc": "Roidmi Eve Plus: 250 minut provozu a stanice, která robota sama vysype. Návod je ale jen polsky. Test vysávání i mopování."
+ },
+ "/test-roborock-q8-max-roboticky-uklidovy-stroj-s-automatickou-vymenou-nadoby/": {
+  "desc": "Roborock Q8 Max+ za zhruba 14 000 Kč: dobře vysává a sám se vyprázdní. Samotné mopování ale spustit nejde. Test a slabiny."
+ },
+ "/war-robots-recenze-futuristickych-boju-robotu/": {
+  "desc": "War Robots: souboje šesti na šest s obřími roboty, zdarma na mobil i počítač. Jak se hraje a jak moc záleží na placení."
+ },
+ "/xiaomi-redmi-12-recenze-smartphone-do-kazde-kapsy/": {
+  "desc": "Xiaomi Redmi 12 za 3 990 Kč: baterie 5 000 mAh, NFC, jack a microSD. Stereo ani nabíječku nečekejte. Komu levný telefon stačí."
+ },
+ "/xiaomi-redmi-note-12-pro-5g-recenze-stredne-vykonny-telefon-ktery-dokaze-prekvapit/": {
+  "desc": "Redmi Note 12 Pro+ 5G zlevnil z 12 500 na zhruba 7 500 Kč. Jak fotí, jak rychle nabíjí a jestli se vyplatí i dnes."
+ },
+ "/xtb-recenze-priorita-bezpecnosti-a-regulace/": {
+  "desc": "XTB: broker s českou pobočkou a platformou xStation. Poplatky, regulace a proč na CFD většina drobných investorů prodělá.",
+  "title": "XTB recenze 2026: poplatky, regulace a rizika CFD"
+ },
+ "/blog/forendors-cz-herohero-co-patreon-com-a-dalsi-kompletni-pruvodce-pro-tvurce-placeneho-obsahu/": {
+  "desc": "Forendors, Herohero nebo Patreon? Srovnání poplatků, plateb v korunách a funkcí pro tvůrce, kteří chtějí prodávat obsah."
+ },
+ "/blog/jaky-bezdratovy-vysavac-si-vybrat-na-co-se-zamerit-pri-nakupu/": {
+  "desc": "Jak vybrat bezdrátový vysavač: sací výkon, výdrž, hmotnost, filtrace a údržba. Na co se dívat, než utratíte tisíce."
+ },
+ "/blog/vice-nez-60-tipu-na-vanocni-filmy-a-pohadky-ktere-si-zamilujete/": {
+  "desc": "Přes 60 vánočních filmů a pohádek na jednom místě: české klasiky, rodinné komedie i romantika. Vyberte si, co pustit o svátcích."
+ },
+ "/blog/vse-co-je-treba-vedet-o-novem-dlouhodobem-investicnim-produktu-u-portu/": {
+  "desc": "Dlouhodobý investiční produkt u Portu: jak ušetříte na dani, kdy peníze vybrat a jaké jsou poplatky. Pro koho se DIP hodí."
+ },
+ "/blog/vyhodny-raiffeisenbank-ucet-bonus-s-moznosti-ziskat-az-3-000-kc/": {
+  "desc": "Účet od Raiffeisenbank s bonusem až 3 000 Kč: co musíte splnit, do kdy a kdy peníze přijdou. Podmínky krok za krokem."
+ },
+ "/blog/xbox-game-pass-nejlepsi-dostupne-hry-musite-je-vyzkouset/": {
+  "desc": "Nejlepší hry v Xbox Game Pass: tipy na závody, střílečky i příběhové hry a pro koho se předplatné vyplatí."
+ },
+ "/podminky-ochrany-osobnich-udaju/": {
+  "desc": "Jaké osobní údaje KrátkéRecenze.cz zpracovávají, proč a jak dlouho. Vaše práva, cookies a kontakt na správce."
+ },
+ "/oneplay-cena-a-recenze/": {
+  "title": "Oneplay 2026: cena, tarify, zařízení a konec Voya",
+  "desc": "Oneplay stojí 199 až 799 Kč měsíčně, 7 dní je zdarma. Srovnání tarifů, na kolika zařízeních funguje a co se stalo s Voyem. Ověřeno 12/2026."
+ },
+ "/nejvetsi-a-nejsilnejsi-iphone-15-pro-a-15-pro-max-se-predstavuji-na-trhu/": {
+  "desc": "iPhone 15 Pro a Pro Max: ProMotion displej, titan, tlačítko činnosti a lepší zoom. Co je proti základnímu iPhonu 15 navíc a komu se vyplatí."
  }
 }

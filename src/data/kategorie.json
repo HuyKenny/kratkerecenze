@@ -189,10 +189,23 @@
   "path": "/e-shopy/bazar-a-renovovane/",
   "parent": 92,
   "description": "",
-  "uvod": "",
-  "pruvodce": "",
-  "zaver": "",
-  "faq": []
+  "uvod": "Věci z druhé ruky a repasovaná elektronika vyjdou levněji než nové, ale pravidla se liší obchod od obchodu. U telefonu rozhoduje stav baterie a záruka, u oblečení cena dopravy a vrácení. Prošli jsme Swappie s repasovanými iPhony a dva second handy s oblečením, Brumlu a Sellpy. U každého píšeme, co obchod slibuje, co stojí navíc a co jsme v podmínkách nenašli.",
+  "pruvodce": "<h3>1. U telefonu se ptejte na baterii</h3>\nPopis „jako nový“ se týká vzhledu. Kapacitu baterie si najděte zvlášť. Swappie nabízí tři úrovně: od 86 %, od 95 % a novou baterii. Běžné stárnutí baterie záruka nekryje. <h3>2. Zjistěte délku záruky</h3>\nU použitého zboží bývá kratší než u nového. Swappie dává 12 měsíců. Brumla uvádí, že na použité zboží záruka není. <h3>3. Přičtěte dopravu i vrácení</h3>\nU levného oblečení může poštovné sebrat celou úsporu. Brumla posílá zdarma nad 1 500 Kč a vrácení přes Zásilkovnu stojí 69 Kč. Sellpy si za štítek k vrácení strhne 120 až 180 Kč. <h3>4. Sdružujte objednávky</h3>\nBrumla umí zboží rezervovat na 15 dnů, takže zaplatíte jedno poštovné za víc kusů.",
+  "zaver": "Z druhé ruky se vyplatí nakupovat tam, kde je jasně popsaný stav zboží a cena vrácení. U elektroniky dejte přednost obchodu se zárukou. U oblečení počítejte celou objednávku i s poštovným.",
+  "faq": [
+   {
+    "otazka": "Jaký je rozdíl mezi bazarovým a repasovaným telefonem?",
+    "odpoved": "Repasovaný telefon prodejce zkontroloval, případně opravil, a dává na něj záruku. Bazarový se prodává v tom stavu, v jakém ho majitel odevzdal. Co přesně kontrola zahrnuje, si ověřte u konkrétního prodejce."
+   },
+   {
+    "otazka": "Můžu použité zboží z e-shopu vrátit?",
+    "odpoved": "Ano. Při nákupu na dálku od obchodníka máte 14 dnů na odstoupení bez udání důvodu i u použitého zboží. Zpáteční dopravu obvykle platíte vy. Sellpy dává 30 dnů, ale štítek stojí 120 až 180 Kč."
+   },
+   {
+    "otazka": "Vyplatí se repasovaný iPhone?",
+    "odpoved": "Když je cena výrazně nižší než u nového a telefon má slušnou baterii a záruku, tak ano. Porovnejte ho i s novým modelem o generaci starším, rozdíl v ceně bývá menší, než se čeká."
+   }
+  ]
  },
  {
   "id": 131,
@@ -425,7 +438,7 @@
   "path": "/e-shopy/drogerie-a-kosmetika/",
   "parent": 92,
   "description": "",
-  "uvod": "Drogerie, parfémy a šperky se nakupují často a v menších částkách, takže rozhodují detaily: poštovné, hranice dopravy zdarma, lhůta na vrácení a to, jak rychle zboží dorazí. Slevy v bannerech nemusí odpovídat skutečné úspoře. V recenzích čtyř obchodů hodnotíme cenu a dopravu, vrácení, reklamace i to, na jaké srovnání se slevy odvolávají. Kategorie je určená všem, kdo nakupují kosmetiku, čisticí prostředky či šperky online a chtějí vědět, kde jsou podmínky jasné.",
+  "uvod": "Drogerie, parfémy a šperky se nakupují často a v menších částkách, takže rozhodují detaily: poštovné, hranice dopravy zdarma, lhůta na vrácení a to, jak rychle zboží dorazí. Slevy v bannerech nemusí odpovídat skutečné úspoře. V recenzích hodnotíme cenu a dopravu, vrácení, reklamace i to, na jaké srovnání se slevy odvolávají. Kategorie je určená všem, kdo nakupují kosmetiku, čisticí prostředky či šperky online a chtějí vědět, kde jsou podmínky jasné.",
   "pruvodce": "<h3>1. Ptejte se, s čím se sleva porovnává</h3>\nSleva proti kamenné prodejně není totéž co sleva proti nejlevnější nabídce na internetu. Před nákupem si ověřte alespoň u jednoho dalšího obchodu, kolik zboží stojí. Doložená srovnání jsou užitečná, ale jen když víte, s čím porovnávají. <h3>2. Sečtěte dopravu a platbu</h3>\nU lehkého zboží může poštovné a poplatek za dobírku snadno přesáhnout rozdíl v ceně. Hledejte hranici dopravy zdarma a ceny jednotlivých dopravců. Platba kartou nebo převodem bývá levnější než dobírka. <h3>3. Zkontrolujte lhůtu na vrácení</h3>\nZákonných 14 dnů je minimum. Některé obchody nabízejí delší lhůtu, ale zeptejte se, zda platí i pro rozbalené zboží. U kosmetiky a parfémů se z hygienických důvodů často omezuje vrácení po otevření. <h3>4. U parfémů a šperků ověřte původ</h3>\nPři nákupu parfémů a šperků online si všímejte údajů o původu, ryzosti kovu nebo hmotnosti. Pokud jsou v popisu produktu jen fotografie a text bez parametrů, nemáte co porovnat. <h3>5. Věrnostní programy počítejte konkrétně</h3>\nBody a kredity mají hodnotu jen tehdy, když znáte jejich přepočet a platnost. Než kvůli nim nakoupíte víc, zjistěte, kolik opravdu ušetříte. <h3>6. Sledujte podporu a reklamace</h3>\nPodpora, která funguje jen v pracovních hodinách, může být u akutního problému pomalá. Prověřte, jak se podává reklamace a zda se dá odeslat online s fotografiemi. U šperků a parfémů je rozumné ukládat doklad o koupi, protože při reklamaci nebo pochybnostech o původu jím prokazujete, odkud zboží je. Pro kosmetiku platí, že složení najdete na obalu i na webu, a pokud ho obchod neuvádí, zeptejte se.",
   "zaver": "U drogerie a kosmetiky ušetříte, když porovnáte konečnou cenu včetně dopravy, ne jen cenu zboží. Ověřte lhůtu na vrácení a to, zda platí i pro rozbalené zboží. Kde obchod důležité údaje neuvádí, raději se zeptejte před objednávkou. Doporučujeme sestavit košík ve dvou obchodech a porovnat konečné částky včetně dopravy a platby. U parfémů a šperků si navíc ověřte podmínky reklamace.",
   "faq": [
@@ -483,7 +496,7 @@
   "path": "/e-shopy/",
   "parent": 0,
   "description": "",
-  "uvod": "E-shop se pozná až ve chvíli, kdy něco nedorazí nebo potřebujete vrátit zboží. Proto se u těchhle recenzí méně věnujeme šířce sortimentu a víc tomu, jak se e-shop chová, když něco nevyjde: doprava, lhůty, vrácení, komunikace. Najdete tu 10 recenzí českých obchodů od parfémů po hudební nástroje.",
+  "uvod": "E-shop se pozná až ve chvíli, kdy něco nedorazí nebo potřebujete vrátit zboží. Proto se u těchhle recenzí méně věnujeme šířce sortimentu a víc tomu, jak se e-shop chová, když něco nevyjde: doprava, lhůty, vrácení, komunikace. Najdete tu recenze obchodů od parfémů po hudební nástroje.",
   "pruvodce": "<h3>Podmínky vrácení čtěte dřív než recenze</h3>\nČtrnáctidenní lhůta na odstoupení je zákonná a platí v každém e-shopu. Rozdíl je v tom, kdo platí zpáteční poštovné a jak dlouho trvá vrácení peněz — a to už zákon neurčuje. <h3>Cena na štítku není cena v košíku</h3>\nU části obchodů se rozhoduje až dopravou a platbou. Před porovnáním dvou e-shopů si vždy naklikejte objednávku až do posledního kroku; rozdíl v ceně dopravy umí smazat celou úsporu. <h3>Prověřte, kdo zboží doopravdy prodává</h3>\nU tržišť typu Allegro nakupujete od jednotlivých prodejců, ne od provozovatele. Reklamaci pak řešíte s nimi a zkušenost se kus od kusu liší — to je věc, kterou hodnocení celého webu nikdy nezachytí.",
   "zaver": "Dobrý e-shop poznáte podle tří věcí: cena v košíku odpovídá ceně na štítku, lhůty jsou uvedené konkrétně, a vrácení zboží je popsané bez vykrucování. Obchod, který v některé z těch tří věcí mlží, obvykle mlží i jinde.",
   "faq": [
@@ -508,10 +521,23 @@
   "path": "/e-shopy/elektro-a-gadgety/",
   "parent": 92,
   "description": "",
-  "uvod": "",
-  "pruvodce": "",
-  "zaver": "",
-  "faq": []
+  "uvod": "U elektroniky se porovnávají hlavně ceny, jenže o spokojenosti rozhoduje i doprava, osobní odběr a to, kdo zaplatí vrácení. V recenzích jsou iStyle se zaměřením na Apple, český IT obchod Mironet, Krytoland s příslušenstvím k mobilům a Autodoc s autodíly. U každého jsme prošli obchodní podmínky a píšeme i to, co v nich chybí nebo si odporuje.",
+  "pruvodce": "<h3>1. Porovnejte konečnou cenu s dopravou</h3>\nHranice dopravy zdarma je u každého jiná: Krytoland od 799 Kč, iStyle od 5 000 Kč, Autodoc podle podmínek od 2 700 Kč. Mironet ji na stránce dopravy neuvádí. <h3>2. Zvažte osobní odběr</h3>\nMironet i iStyle vydají zboží na prodejně zdarma. Zboží si rovnou prohlédnete a snáz vyřešíte i reklamaci. <h3>3. Ověřte, kdo platí vrácení</h3>\nU Mironetu a Krytolandu platíte zpáteční dopravu vy, iStyle to v podmínkách jasně neříká. Zeptejte se předem, hlavně u dražších věcí. <h3>4. U autodílů kontrolujte VIN a číslo OE</h3>\nAutodoc nechává ověření shody na kupujícím. Číslo původního dílu najdete na starém dílu nebo v servisní dokumentaci.",
+  "zaver": "U drahé elektroniky dejte přednost obchodu s prodejnou a jasnými podmínkami vrácení. U příslušenství a dílů rozhoduje doprava a to, zda díl opravdu pasuje. Skóre v recenzích berte jako rychlé srovnání obchodů.",
+  "faq": [
+   {
+    "otazka": "Můžu vrátit rozbalenou elektroniku?",
+    "odpoved": "Ano, u nákupu přes internet máte 14 dnů na odstoupení od smlouvy, i když jste zboží rozbalili a vyzkoušeli. Pokud ho ale opotřebujete víc, než je k vyzkoušení nutné, může obchod vrátit méně peněz."
+   },
+   {
+    "otazka": "Kdo platí dopravu, když zboží vracím?",
+    "odpoved": "Při odstoupení bez udání důvodu obvykle kupující, pokud obchod nenabízí vrácení zdarma. U oprávněné reklamace vám účelně vynaložené náklady na dopravu uhradí prodejce."
+   },
+   {
+    "otazka": "Jaká je záruka na elektroniku?",
+    "odpoved": "U nového zboží můžete vadu vytknout do dvou let od převzetí. Delší záruka je dobrovolná nabídka obchodu nebo výrobce, takže si přečtěte, na co se vztahuje."
+   }
+  ]
  },
  {
   "id": 5,
@@ -545,7 +571,7 @@
   "path": "/finance/",
   "parent": 0,
   "description": "V dnešní době, kdy je správná správa financí klíčem k finančnímu zdraví a budoucnosti, roste popularita různých finančních služeb. Ať už hledáte půjčky, investice, spoření, pojištění nebo služby finančního poradenství, je důležité vybrat si poskytovatele, který vám nabídne spolehlivost, transparentnost a výhodné podmínky. V této recenzi se podíváme na různé typy finančních služeb, jejich výhody, nevýhody a tipy, jak si vybrat tu správnou.",
-  "uvod": "Finance jsou jediná kategorie na webu, kde špatná volba stojí přímo peníze — a často opakovaně, každý měsíc. Proto se u nich držíme čísel: úroková sazba, RPSN, poplatek za vedení, podmínka, kterou inzerát zamlčel. Najdete tu 67 recenzí ve třech světech, které se pletou dohromady: bankovní produkty, investice a hazard. Každý z nich má jiná pravidla a jiné riziko.",
+  "uvod": "Finance jsou jediná kategorie na webu, kde špatná volba stojí přímo peníze — a často opakovaně, každý měsíc. Proto se u nich držíme čísel: úroková sazba, RPSN, poplatek za vedení, podmínka, kterou inzerát zamlčel. Najdete tu recenze ze tří světů, které se pletou dohromady: bankovní produkty, investice a hazard. Každý z nich má jiná pravidla a jiné riziko.",
   "pruvodce": "<h3>Nejdřív si ujasněte, co vlastně řešíte</h3>\nPotřebujete peníze teď hned? Jděte na <strong>Půjčky</strong> — a čtěte RPSN, ne sazbu. Rozdíl mezi bankovní a nebankovní půjčkou je u nás vidět na skóre: bankovní vycházejí 6,5–8,5, krátkodobé nebankovní 2,5–4,5. Není to náhoda, je to cena za rychlost. <h3>Účet, spoření a investice nejsou totéž</h3>\n<strong>Banky a účty</strong> řeší, kde máte peníze uložené a kolik vás to stojí. <strong>Investice a spoření</strong> řeší, kde je necháváte růst — s rizikem, že klesnou. Kdo tyhle dvě věci smíchá, obvykle skončí s penězi na spořicím účtu, o kterém si myslí, že vydělává, a s investicí, na kterou sáhne v nejhorší chvíli. <h3>Pozor na slovo „až\"</h3>\nU bonusů a spořicích sazeb je „až\" skoro vždycky podmínka schovaná pod čarou: počet plateb kartou měsíčně, útrata u vyjmenovaných obchodů, první tři měsíce. V recenzích tu podmínku dopisujeme k číslu, protože bez ní je to číslo k ničemu. <h3>Hazard sem patří, ale je to jiná disciplína</h3>\n<strong>Online kasina</strong> a <strong>sázkové kanceláře</strong> nejsou finanční produkt. U nich hlídáme hlavně licenci ministerstva financí a podmínky bonusu, ne výnos.",
   "zaver": "Ve financích se vyplatí jedno pravidlo: než se podíváte na výhodu, najděte si podmínku. U půjčky je to RPSN, u účtu poplatek za výběr, u bonusu počet plateb kartou, u spoření doba, po kterou sazba platí. Všechny naše recenze v této sekci jsou postavené tak, aby tuhle podmínku nešlo přehlédnout.",
   "faq": [
@@ -835,8 +861,8 @@
   "path": "/e-shopy/moda-a-obuv/",
   "parent": 92,
   "description": "",
-  "uvod": "Při nákupu oblečení a obuvi online se nejčastěji řeší velikost, vrácení a doprava. Jeden špatně zvolený rozměr znamená zpáteční zásilku, proto jsou podmínky vrácení stejně důležité jako cena. V recenzích hodnotíme dopravu, lhůty pro vrácení a reklamace, způsoby platby i srozumitelnost podmínek. V této kategorii zatím máme jednu recenzi a postupně ji doplňujeme. Hodnotíme i to, jak jasně obchod popisuje své podmínky.",
-  "pruvodce": "",
+  "uvod": "Při nákupu oblečení a obuvi online se nejčastěji řeší velikost, vrácení a doprava. Jeden špatně zvolený rozměr znamená zpáteční zásilku, proto jsou podmínky vrácení stejně důležité jako cena. V recenzích hodnotíme dopravu, lhůty pro vrácení a reklamace, způsoby platby i srozumitelnost podmínek. Hodnotíme i to, jak jasně obchod popisuje své podmínky.",
+  "pruvodce": "<h3>1. Podívejte se, od kolika je doprava zdarma</h3>\nRozdíly jsou velké. Zalando a About You posílají zdarma od 499 Kč, Spartoo od 699 Kč u vlastního zboží, Modivo a Eobuv od 1 500 Kč, Buga od 2 500 Kč a Footshop až od 5 000 Kč. U menší objednávky počítejte s 49 až 137 Kč. <h3>2. Zjistěte, kdo platí vrácení</h3>\nZadarmo vrátíte zboží u Zalanda, About You i Pandory. Sinsay si za balík účtuje 79 nebo 99 Kč, ale v prodejně vrátíte zdarma. U Bonprixu a Bugy platíte zpáteční dopravu sami. <h3>3. Nepočítejte s výměnou velikosti</h3>\nVětšina obchodů zboží nevymění, jen vrátí peníze a vy objednáte znovu. Výjimkou je Buga, která dělá první výměnu velikosti zdarma, a Humanic, kde boty vyměníte na prodejně. <h3>4. Všímejte si partnerských prodejců</h3>\nZalando, Modivo, Spartoo i Humanic prodávají také zboží jiných firem. To mívá vlastní dopravu i pravidla vrácení. Údaj najdete přímo u produktu.",
   "zaver": "U módy rozhoduje lhůta pro vrácení a cena dopravy, hlavně když objednáváte několik velikostí. Před nákupem si přečtěte podmínky vrácení a dobu doručení. Doporučujeme porovnat velikostní tabulky a zjistit, jak se vrací online objednávka. Skóre z recenze pomůže se srovnáním.",
   "faq": [
    {
@@ -846,6 +872,14 @@
    {
     "otazka": "Kdo platí vrácení při špatné velikosti?",
     "odpoved": "Při odstoupení od smlouvy bez udání důvodu obvykle platí zpáteční dopravu kupující, pokud obchod nenabízí vrácení zdarma. Zjistěte to před objednávkou a při nákupu více velikostí počítejte s tím, že část vrátíte. Pod hranicí pro dopravu zdarma navíc zaplatíte poštovné."
+   },
+   {
+    "otazka": "Který e-shop s oblečením má dopravu zdarma nejdřív?",
+    "odpoved": "Z obchodů, které jsme prošli, Zalando a About You, obojí od 499 Kč. Spartoo má hranici 699 Kč, ale jen u vlastního zboží. Limity se mění, konečnou cenu ukáže košík."
+   },
+   {
+    "otazka": "Dají se boty z e-shopu vyměnit za jinou velikost?",
+    "odpoved": "Většinou ne přímo. Zboží vrátíte, dostanete peníze a objednáte správnou velikost znovu. První výměnu zdarma nabízí Buga, Humanic vymění velikost v prodejně."
    }
   ]
  },
@@ -856,7 +890,7 @@
   "path": "/nastroje/",
   "parent": 0,
   "description": "",
-  "uvod": "Nástroje pro podnikání a web se nevybírají na týden — jednou nasazená e-shopová platforma nebo účetní služba s vámi zůstane roky a přestěhovat se od ní bolí. Proto se u těchhle recenzí ptáme hlavně na to, co se stane, až budete chtít odejít. Zatím tu jsou 3 recenze a sekce poroste.",
+  "uvod": "Nástroje pro podnikání a web se nevybírají na týden — jednou nasazená e-shopová platforma nebo účetní služba s vámi zůstane roky a přestěhovat se od ní bolí. Proto se u těchhle recenzí ptáme hlavně na to, co se stane, až budete chtít odejít. Sekce postupně roste.",
   "pruvodce": "<h3>Ptejte se na data, ne na funkce</h3>\nFunkce jde doplnit, data ne. Než si vyberete platformu, zjistěte, v jakém formátu z ní dostanete objednávky, zákazníky a obsah — a jestli vůbec. <h3>Ceník má obvykle druhé patro</h3>\nU služeb pro podnikatele bývá základní tarif nastavený tak, aby stačil zhruba na první rok. Rozhodující je cena tarifu, ve kterém skončíte, ne toho, kterým začnete. <h3>Podpora je součást produktu</h3>\nU nástroje, na kterém vám stojí tržby, není podpora bonus. Zjistěte si, v jakém čase odpovídají a jestli je podpora v češtině — je to údaj, který v ceníku nenajdete a v praxi rozhoduje.",
   "zaver": "U nástrojů, na kterých stojí podnikání, je nejdražší chyba ta, která se projeví za dva roky. Vybírejte podle exportu dat, ceny vyššího tarifu a dostupnosti podpory — ne podle seznamu funkcí na úvodní stránce.",
   "faq": [
@@ -1026,7 +1060,7 @@
   "path": "/e-shopy/potraviny-a-rozvoz/",
   "parent": 92,
   "description": "",
-  "uvod": "Online nákup potravin a rozvoz jídla se liší od běžných e-shopů tím, že rozhodují minimální objednávka, časové okno a členské programy. Lákavá měsíční cena předplatného může vypadat jinak, když se počítá po roce. V recenzích tří služeb hodnotíme podmínky objednávky a doručení, reklamace, podporu a srozumitelnost cen. Kategorie je určená všem, kdo zvažují online supermarket, e-shop se specializovaným sortimentem nebo předplatné u rozvozu jídla. Rozvoz potravin se hodí hlavně těm, kdo objednávají pravidelně.",
+  "uvod": "Online nákup potravin a rozvoz jídla se liší od běžných e-shopů tím, že rozhodují minimální objednávka, časové okno a členské programy. Lákavá měsíční cena předplatného může vypadat jinak, když se počítá po roce. V recenzích hodnotíme podmínky objednávky a doručení, reklamace, podporu a srozumitelnost cen. Kategorie je určená všem, kdo zvažují online supermarket, e-shop se specializovaným sortimentem nebo předplatné u rozvozu jídla. Rozvoz potravin se hodí hlavně těm, kdo objednávají pravidelně.",
   "pruvodce": "<h3>1. Zjistěte minimální objednávku</h3>\nU online supermarketů bývá nejnižší hodnota objednávky bez dopravy, takže na malý nákup se služba nemusí hodit. Přečtěte si, co se do minima počítá a kolik stojí doprava pod ním. <h3>2. Počítejte předplatné na rok i na měsíc</h3>\nČlenství, které ruší dopravu, se vyplatí jen při pravidelném objednávání. Porovnejte měsíční cenu s roční a zjistěte, jestli se zkušební období po skončení samo prodlouží. Cena „od“ nemusí platit pro měsíční platbu. <h3>3. Rozlište rychlost a dostupnost</h3>\nHodinová okna, expres a vyzvednutí na výdejním místě nejsou dostupné všude. Před registrací si ověřte, jestli služba funguje ve vašem městě a které možnosti jsou jen pro členy. <h3>4. Podívejte se na reklamace čerstvého zboží</h3>\nU potravin se kvalita řeší hned po doručení. Zjistěte, jestli se reklamace podává v účtu, do kdy a zda se vrací peníze, nebo kredity. Kredity se nedají vždy převést zpět na peníze. <h3>5. U alkoholu sledujte ověření věku</h3>\nProdej alkoholu je od 18 let. Hledejte, jak e-shop věk ověřuje a kdo zásilku převezme. Alkohol také patří k dárkům, ale nekupujte ho pro nezletilé. <h3>6. Porovnejte ceny s obchodem</h3>\nU specializovaného sortimentu, například malých palíren, jde často o zážitek, ne o nejnižší cenu. Rozhodněte, jestli kupujete běžný nákup, nebo dárek. Nakonec zkontrolujte sortiment a dostupnost: online supermarket nemusí mít všechno, co znáte z kamenné prodejny, a některé zboží bývá vyprodané. Zboží s krátkou trvanlivostí si po převzetí hned prohlédněte, protože reklamace se podává ve stanovené lhůtě.",
   "zaver": "U potravin a rozvozu rozhodují minimum objednávky, cena členství a podmínky reklamace. Než se zaregistrujete, spočítejte si roční náklady a ověřte, jestli služba funguje ve vašem městě. Zkušební členství si zrušte včas, pokud ho nechcete. Doporučujeme zkusit službu na jedné nebo dvou objednávkách a teprve poté se rozhodnout, zda se předplatné vyplatí. Sledujte, kolik za dopravu a poplatky skutečně zaplatíte. U alkoholu počítejte s ověřením věku.",
   "faq": [
@@ -1142,8 +1176,8 @@
   "path": "/finance/sazkova-kancelar/",
   "parent": 49,
   "description": "Sázení na sportovní události, kasinové hry nebo e-sporty se stalo oblíbenou formou zábavy pro miliony lidí. Na českém trhu najdete mnoho sázkových kanceláří, které nabízejí širokou škálu možností a funkcí. Jak si ale vybrat tu správnou? Přinášíme vám podrobnou recenzi nejpopulárnějších sázkových kanceláří v ČR, abyste si mohli vybrat tu nejlepší pro své potřeby.",
-  "uvod": "Upozornění 18+: hazard může být návykový a nikdy nejde o způsob, jak si vydělat. Tato kategorie shrnuje základní informace o sázkových kancelářích a o tom, na co si dát pozor, a nikoho k sázení nevyzývá. Pokud se rozhodnete sázkové kanceláře posuzovat, začněte ověřením licence Ministerstva financí ČR. Zde nenajdete žebříček ani doporučení.",
-  "pruvodce": "",
+  "uvod": "Upozornění 18+: hazard může být návykový a nikdy nejde o způsob, jak si vydělat. Tato kategorie shrnuje základní informace o sázkových kancelářích a o tom, na co si dát pozor, a nikoho k sázení nevyzývá. Pokud se rozhodnete sázkové kanceláře posuzovat, začněte ověřením licence Ministerstva financí ČR. Skóre u recenzí hodnotí hlavně to, jak otevřeně kancelář popisuje své podmínky. Není to doporučení, kde si vsadit.",
+  "pruvodce": "<h3>1. Ověřte povolení</h3>\nKancelář musí být na seznamu povolených provozovatelů, který vede Ministerstvo financí ČR. Všech pět kanceláří v našich recenzích povolení má. Stránku, která na seznamu není, zavřete. <h3>2. Najděte podmínky bonusu dřív, než se zaregistrujete</h3>\nFortuna pravidla registračního bonusu zveřejňuje. Betano, Tipsport a Chance je ukážou až po registraci nebo přihlášení, takže je předem neporovnáte. Hledejte, kolik se musí prosázet, do kdy a z jakých her se to počítá. <h3>3. Rozlište peníze a freebety</h3>\nČástka v reklamě obvykle nejsou peníze na účtu. U Fortuny je například „1 000 Kč“ složených z 500 free spinů a 500 Kč ve freebetech a druhá polovina chce vklad. <h3>4. Nastavte si limity hned první den</h3>\nZákon ukládá provozovatelům nabídnout limity vkladů, proher i času. Nastavte je při registraci, ne až po prohře. Kdo hrát nechce vůbec, může se nechat zapsat do rejstříku vyloučených osob.",
   "zaver": "Hazard je rizikový a může být návykový. Sázejte jen, pokud je vám alespoň 18 let, ověřte si licenci Ministerstva financí ČR a berte případné bonusy jako podmíněnou nabídku, ne jako dar.",
   "faq": [
    {
@@ -1163,7 +1197,7 @@
   "path": "/sluzby/seznamky/",
   "parent": 48,
   "description": "Hledáte partnera či partnerku a rozhodli jste se vyzkoušet online seznamky? Není divu – seznamovací platformy dnes nabízejí snadný způsob, jak potkat nové lidi a najít ideální protějšek. S narůstajícím počtem seznamek se ale objevuje otázka: která seznamka je ta nejlepší? V této kategorii vám přinášíme <strong>komplexní recenze seznamek</strong>, abyste měli přehled o výhodách, nevýhodách a specifikách jednotlivých platforem.",
-  "uvod": "Seznamka se nevybírá podle reklamy, ale podle toho, co hledáte: vážný vztah, flirt, nebo diskrétní známost. Každá služba má jiné publikum, jiný způsob párování a hlavně jiný způsob placení. Najdete tu krátké recenze osmi seznamek, aktualizované v říjnu 2026. Od té doby, co jsme je psali poprvé, se toho dost změnilo: Rich Meet Beautiful skončil a Yellobar se profiluje jako seznamka pro vážný vztah bez měsíčních poplatků. Pokud chcete všechny seznamky porovnat vedle sebe podle ceny, věku uživatelů a zaměření, podívejte se na <a href=\"https://sbalit.cz/seznamky/\" rel=\"nofollow\">nezávislý žebříček seznamek 2026</a>.",
+  "uvod": "Seznamka se nevybírá podle reklamy, ale podle toho, co hledáte: vážný vztah, flirt, nebo diskrétní známost. Každá služba má jiné publikum, jiný způsob párování a hlavně jiný způsob placení. Najdete tu krátké recenze seznamek. Od té doby, co jsme je psali poprvé, se toho dost změnilo: Rich Meet Beautiful skončil a Yellobar se profiluje jako seznamka pro vážný vztah bez měsíčních poplatků. Pokud chcete všechny seznamky porovnat vedle sebe podle ceny, věku uživatelů a zaměření, podívejte se na <a href=\"https://sbalit.cz/seznamky/\" rel=\"nofollow\">nezávislý žebříček seznamek 2026</a>.",
   "pruvodce": "<h3>1. Ujasněte si, co hledáte</h3>\nSeznamky s testem osobnosti párují lidi, kteří chtějí dlouhodobý vztah. Na flirt a rychlé seznámení jsou lepší jednodušší služby a diskrétní seznamky řeší hlavně soukromí. Špatně zvolený typ seznamky je nejčastější důvod zklamání. <h3>2. Zjistěte, co je opravdu zdarma</h3>\nRegistrace bývá zdarma skoro všude, psaní zpráv ale většinou ne. Než zaplatíte, vyzkoušejte, kolik aktivních lidí je ve vašem okolí. <h3>3. Hlídejte automatické prodlužování</h3>\nPředplatné se u většiny seznamek po skončení samo obnoví. Zrušte obnovování hned po zaplacení, pokud si nejste jistí, že budete pokračovat. <h3>4. Dbejte na bezpečnost</h3>\nNeposílejte nikomu peníze, první schůzku domluvte na veřejném místě a dejte o ní vědět někomu blízkému.",
   "zaver": "Nejlepší seznamka je ta, kde jsou lidé, kteří hledají totéž co vy. Začněte registrací zdarma, podívejte se, kolik aktivních profilů je ve vašem okolí, a teprve pak se rozhodněte, jestli zaplatíte.",
   "faq": [
@@ -1188,7 +1222,7 @@
   "path": "/sluzby/",
   "parent": 0,
   "description": "",
-  "uvod": "U služeb se nekupuje krabice, ale vztah na několik měsíců nebo let — a právě proto se u nich nejvíc vyplatí číst podmínky. Rozdíl mezi dobrou a špatnou službou nebývá v ceníku, ale v tom, co se stane, když chcete odejít, něco nefunguje nebo potřebujete pomoc. Najdete tu 27 recenzí rozdělených podle toho, co řešíte: streamování a předplatné, VPN, seznamky, bydlení a reality, internet a mobilní tarify. U každé služby píšeme, jak funguje v praxi a co je v podmínkách schované.",
+  "uvod": "U služeb se nekupuje krabice, ale vztah na několik měsíců nebo let — a právě proto se u nich nejvíc vyplatí číst podmínky. Rozdíl mezi dobrou a špatnou službou nebývá v ceníku, ale v tom, co se stane, když chcete odejít, něco nefunguje nebo potřebujete pomoc. Najdete tu recenze rozdělené podle toho, co řešíte: streamování a předplatné, VPN, seznamky, bydlení a reality, internet a mobilní tarify. U každé služby píšeme, jak funguje v praxi a co je v podmínkách schované.",
   "pruvodce": "<h3>1. Zjistěte, jak se služba ruší, ještě než ji zaplatíte</h3>\nU předplatného je nejdůležitější informace ta, kterou nikdo nehledá: jak se odhlásit. Automatické prodlužování je běžné a výpovědní lhůta se liší od okamžitého zrušení až po měsíce. Tohle si ověřte první. <h3>2. Rozlišujte zaváděcí a běžnou cenu</h3>\nAkční cena na první období bývá zlomek té běžné. Počítejte s cenou, kterou budete platit ve druhém roce — to je skutečná cena služby. <h3>3. Ověřte, co se stane s vašimi daty při odchodu</h3>\nJde exportovat, co jste do služby nahráli? Zůstane vám přístup k historii? U služeb, kam ukládáte dokumenty, fotky nebo účetnictví, je tohle zásadní a často se na to přijde pozdě. <h3>4. Podpora se pozná podle toho, jak jde kontaktovat</h3>\nTelefon a e-mail s garantovanou dobou odpovědi jsou jiná liga než formulář bez potvrzení. U služeb, na kterých vám záleží, si zkuste podporu napsat ještě před objednávkou — odpověď (nebo mlčení) vám řekne dost. <h3>5. Přečtěte si negativní recenze, ne ty nadšené</h3>\nU hodnocení služeb jsou nejužitečnější tři- a dvouhvězdičkové recenze. Popisují konkrétní problémy, zatímco nejlepší a nejhorší bývají emotivní a málo konkrétní.",
   "zaver": "U služby se rozhoduje dřív, než ji začnete používat — v podmínkách. Zjistěte si tři věci: kolik bude stát po skončení akce, jak se ruší a co se stane s vašimi daty. Zbytek už je jen otázka toho, jestli vám vyhovuje ovládání.",
   "faq": [
@@ -1246,7 +1280,7 @@
   "path": "/e-shopy/sport-a-hobby/",
   "parent": 92,
   "description": "",
-  "uvod": "Sportovní vybavení, hudební nástroje a knihy se prodávají v různých režimech: u objemného zboží vás zajímá doprava, u knih balné a vrácení, u nástrojů lhůta na rozmyšlenou. Rozdíly jsou v podmínkách, ne v tom, co je v nabídce. V recenzích tří obchodů hodnotíme dopravu a poplatky, lhůty pro vrácení, reklamace a srozumitelnost podmínek. Kategorie je určená všem, kdo vybavují sportovní zázemí, hudební kout nebo domácí knihovnu a chtějí vědět, jak to funguje při vrácení.",
+  "uvod": "Sportovní vybavení, hudební nástroje a knihy se prodávají v různých režimech: u objemného zboží vás zajímá doprava, u knih balné a vrácení, u nástrojů lhůta na rozmyšlenou. Rozdíly jsou v podmínkách, ne v tom, co je v nabídce. V recenzích hodnotíme dopravu a poplatky, lhůty pro vrácení, reklamace a srozumitelnost podmínek. Kategorie je určená všem, kdo vybavují sportovní zázemí, hudební kout nebo domácí knihovnu a chtějí vědět, jak to funguje při vrácení.",
   "pruvodce": "<h3>1. Hlídejte balné a dopravu</h3>\nU knih a drobností se konečná cena skládá z dopravy, dobírky i balného. Hledejte tabulku poplatků a limit dopravy zdarma. Pokud ho obchod neuvádí, spočítejte celou objednávku v košíku. <h3>2. Porovnejte lhůtu na vrácení</h3>\nZákonných 14 dnů je minimum. Některé obchody nabízejí 30 dnů nebo víc. U nástrojů a vybavení, které chcete vyzkoušet doma, se delší lhůta hodí, ale ověřte, jak se vrací a kdo platí zpáteční dopravu. <h3>3. Zkuste srovnat ceny</h3>\nDoložené slevy v řádu jednotek procent nejsou dramatické, takže u dražších nákupů se vyplatí porovnat alespoň tři obchody. Ptejte se i na to, s čím se sleva srovnává. <h3>4. Ověřte způsob reklamace</h3>\nU některých obchodů se reklamace i vrácení vyřizují přes formulář poštou, u jiných online. Papírový postup je pomalejší. Sledujte, jestli obchod uvádí kontakt a provozní dobu podpory. <h3>5. Informace o produktu musí být úplné</h3>\nU hudebních nástrojů a sportovního vybavení záleží na parametrech, velikosti a stavu. Popis produktu a fotografie by měly stačit k rozhodnutí. Pokud ne, zeptejte se podpory před koupí. <h3>6. Zjistěte, jaké platební metody obchod nabízí</h3>\nPokud jsou k dispozici jen dvě možnosti, může vám to omezit výběr. Při dražším nákupu je výhodnější karta, kde se spor dá řešit snáz. Uvažujte také o použití: sportovní vybavení vybírejte podle své úrovně a ne podle nejvyšší ceny, u nástrojů se poraďte s někým zkušeným a u knih zkontrolujte vydání. Stejný titul se může lišit vazbou i rozsahem.",
   "zaver": "Při nákupu sportovního vybavení, nástrojů a knih porovnávejte celkovou cenu včetně dopravy a balného. Delší lhůta pro vrácení je výhoda jen tehdy, když je jasné, kdo ji platí. Při dražším nákupu ověřte slevu u konkurence. Před koupí si zapište, kolik zaplatíte celkem a do kdy můžete zboží vrátit. U dražších nástrojů nebo vybavení srovnejte aspoň tři obchody.",
   "faq": [
@@ -1300,7 +1334,7 @@
   "path": "/e-shopy/trziste/",
   "parent": 92,
   "description": "",
-  "uvod": "Na tržišti nenakupujete od provozovatele, ale od jednotlivých prodejců, které platforma jen zprostředkovává. Z toho plyne většina překvapení: kdo řeší reklamaci, kdo platí vrácení a kdy dorazí zboží ze zahraničního skladu. V recenzích tří tržišť hodnotíme dopravu, lhůty pro vrácení a reklamace, ochranu při nedoručení a to, jak srozumitelně jsou podmínky popsané. Kategorie je určená všem, kdo chtějí nakupovat levněji, ale nechtějí řešit spor naslepo. Tržiště se hodí k nákupu drobností i specifického zboží.",
+  "uvod": "Na tržišti nenakupujete od provozovatele, ale od jednotlivých prodejců, které platforma jen zprostředkovává. Z toho plyne většina překvapení: kdo řeší reklamaci, kdo platí vrácení a kdy dorazí zboží ze zahraničního skladu. V recenzích hodnotíme dopravu, lhůty pro vrácení a reklamace, ochranu při nedoručení a to, jak srozumitelně jsou podmínky popsané. Kategorie je určená všem, kdo chtějí nakupovat levněji, ale nechtějí řešit spor naslepo. Tržiště se hodí k nákupu drobností i specifického zboží.",
   "pruvodce": "<h3>1. Zjistěte, kdo je opravdu prodávající</h3>\nU tržiště se smlouva uzavírá s konkrétním prodejcem, ne s platformou. Před platbou si u nabídky přečtěte, kdo prodává, odkud posílá a podle čí smlouvy nakupujete. Od toho se odvíjí, na koho se obrátíte při potížích. <h3>2. Ověřte, co platí při nedoručení</h3>\nPlatformy často nabízejí vlastní ochranu kupujícího, ale lhůty a podmínky se liší. Hledejte, do kolika dnů musí zboží dorazit, kdy můžete žádat vrácení peněz a jestli se musíte nejdřív obrátit na prodejce. Bez uvedených lhůt je ochrana jen slib. <h3>3. Počítejte celkovou cenu včetně dopravy a poplatků</h3>\nPoštovné se někdy ukáže až v košíku a u zboží dováženého ze zemí mimo EU se mohou přidávat poplatky za položku. Porovnávejte konečnou částku, ne cenu v nabídce. <h3>4. Zkontrolujte podmínky vrácení</h3>\nOdstoupení do 14 dnů se týká nákupu od obchodníka; od soukromé osoby ho uplatnit nelze. Zjistěte také, kdo platí zpáteční dopravu a kam se zboží posílá. Vrácení do zahraničí bývá dražší než zásilka po Česku. <h3>5. Počítejte s delším dodáním</h3>\nPři odeslání ze zahraničního skladu trvá doručení déle než u českého e-shopu. Pokud zboží potřebujete na konkrétní datum, volte prodejce s uvedeným skladem a termínem. Poslední rada: ukládejte si potvrzení objednávky a komunikaci s prodejcem, protože při sporu s ní budete dokládat, co bylo domluveno. U zahraničního zboží si ověřte, zda cena obsahuje clo a daně, a nepodceňujte čas na vyřízení reklamace. Bez těchto dokladů je spor složité vyhrát.",
   "zaver": "Tržiště se vyplatí, když víte, od koho kupujete, a znáte celkovou cenu i lhůty pro vrácení. Před objednávkou si ověřte prodejce, dopravu a postup při nedoručení. Při větším nákupu raději volte prodejce s uvedeným skladem a termínem dodání. Skóre z recenzí používejte jako rychlé srovnání tržišť, ne jako náhradu za přečtení podmínek u konkrétní nabídky. U dražšího zboží raději volte prodejce, u kterého jsou lhůty jasně uvedené.",
   "faq": [
@@ -1441,7 +1475,7 @@
   "path": "/zabava/",
   "parent": 0,
   "description": "",
-  "uvod": "Zábava je jediná sekce na webu, kde se nerozhodujete podle parametrů, ale podle chuti. Přesto jde pár věcí porovnat poctivě: kolik to stojí, na jak dlouho se zavážete, jestli hra tlačí k nákupům a jestli se k obsahu dostanete i za rok. Najdete tu 19 recenzí her, audioknih a cestovních služeb.",
+  "uvod": "Zábava je jediná sekce na webu, kde se nerozhodujete podle parametrů, ale podle chuti. Přesto jde pár věcí porovnat poctivě: kolik to stojí, na jak dlouho se zavážete, jestli hra tlačí k nákupům a jestli se k obsahu dostanete i za rok. Najdete tu recenze her, audioknih a výuky jazyků.",
   "pruvodce": "<h3>U her sledujte, kde je zpoplatněný postup</h3>\nVětšina her v naší sekci je zdarma ke stažení a vydělává na mikrotransakcích. Rozdíl je v tom, jestli placený obsah zrychluje postup, nebo ho podmiňuje. To druhé je důvod, proč tu část titulů má nízké skóre, přestože je technicky zvládnutá. <h3>U audioknih rozhoduje interpret</h3>\nStejná kniha načtená dvěma různými hlasy jsou dva různé zážitky. V recenzích proto píšeme, kdo knihu načetl a jak se poslouchá na delší trati. <h3>U zájezdů a zážitků čtěte storno podmínky</h3>\nCena bývá srovnatelná; co srovnatelné není, je možnost termín změnit nebo zrušit. U dárkových poukazů navíc hlídejte platnost — bývá kratší, než se čeká.",
   "zaver": "U zábavy platí, že nejdražší volba bývá ta, kterou nepoužijete. Než si předplatíte službu nebo koupíte poukaz, zkuste odhadnout, kolikrát ho reálně využijete — a podle toho porovnávejte, ne podle ceníkové ceny.",
   "faq": [

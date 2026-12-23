@@ -3,7 +3,7 @@
  "path": "/recenze-e-shopu-olivie-cz/",
  "title": "Recenze e-shopu Olivie.cz",
  "date": "2024-03-07T11:00:16Z",
- "modified": "2026-12-16T13:58:10Z",
+ "modified": "2026-12-23T18:00:00Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/olivie-cz-homepage-2026-10.webp",
   "alt": "Olivie.cz: úvodní stránka webu, stav k 11. 10. 2026",
@@ -16,40 +16,43 @@
  ],
  "tags": [],
  "skore": 6,
- "shrnuti": "E-shop se stříbrnými šperky a věrnostním programem, který dává bod za každých utracených 20 Kč. Recenze ale neuvádí hodnotu bodu, ryzost ani hmotnost šperků a neřeší podmínky vrácení. Hodnocení proto zčásti stojí na odhadu redakce.",
+ "shrnuti": "E-shop se stříbrnými šperky, 30 dny na vrácení a showroomem v Ostravě. Stálý slevový kód nemá, za každých 20 Kč ale dává bod v hodnotě 1 Kč. Doprava je zdarma až nad 3 000 Kč.",
  "klady": [
-  "Věrnostní program s bodem za každých utracených 20 Kč",
-  "Sortiment zaměřený na stříbrné šperky s detailním popisem vzhledu"
+  "30 dnů na vrácení i výměnu, bez tisku štítku",
+  "Věrnostní body: za 20 Kč jeden bod, 1 bod = sleva 1 Kč",
+  "Doručení do 24 hodin při objednávce do 12:00",
+  "Dárková krabička ke každému šperku zdarma"
  ],
  "zapory": [
-  "Hodnota věrnostního bodu není uvedená",
-  "Chybí ryzost i hmotnost šperků",
-  "Podmínky vrácení a reklamace recenze neřeší"
+  "Doprava zdarma až nad 3 000 Kč, jinak 69 až 89 Kč",
+  "Dobírka stojí 69 Kč",
+  "Gravírované šperky nejde vrátit",
+  "Body nejde spojit se slevovým kódem ani poukazem"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 6,
-   "zduvodneni": "Stříbrné šperky s věrnostním programem. Hodnotu bodu e-shop uvádí v podmínkách programu, recenze ne.",
-   "zdroj": "odhad redakce"
+   "zduvodneni": "Body vracejí zhruba 5 % z nákupu, doprava zdarma je ale až nad 3 000 Kč.",
+   "zdroj": "olivie.cz, 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 6,
-   "zduvodneni": "Nákup je jednoduchý a popisy vzhledu šperků podrobné.",
-   "zdroj": "odhad redakce"
+   "zduvodneni": "Náš náhrdelník dorazil bez problémů v dárkové krabičce. Web slibuje doručení do 24 hodin.",
+   "zdroj": "olivie.cz, 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
    "hodnota": 5,
-   "zduvodneni": "Ryzost a hmotnost najdete u konkrétního šperku, v recenzi ale nejsou.",
-   "zdroj": "odhad redakce"
+   "zduvodneni": "Podmínky dopravy i vrácení jsou na webu popsané. Pozor na gravírované šperky a na body, které nejde kombinovat s kódem.",
+   "zdroj": "olivie.cz, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 5,
-   "zduvodneni": "O reklamacích a zákaznické podpoře se recenze nezmiňuje.",
-   "zdroj": "odhad redakce"
+   "zduvodneni": "Obchod má showroom v Ostravě a žádosti o vrácení podává zákazník online. Reklamaci jsme nezkoušeli.",
+   "zdroj": "olivie.cz, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
@@ -62,6 +65,10 @@
  "odkaz": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=f9924854",
  "toc": [
   [
+   "slevovy-kod-na-olivii",
+   "Slevový kód na Olivii: existuje?"
+  ],
+  [
    "sortiment-olivie-cz-luxusni-sperky-s-oslnivymi-detaily",
    "Sortiment Olivie.cz: Luxusní šperky s oslnivými detaily"
   ],
@@ -72,6 +79,10 @@
   [
    "stribrny-nahrdelnik-panda-romantika-v-kazdem-detailu",
    "Stříbrný náhrdelník PANDA: romantika v každém detailu"
+  ],
+  [
+   "doprava-vraceni-a-platba",
+   "Doprava, vrácení a platba"
   ],
   [
    "na-co-si-dat-u-olivie-cz-pozor",
@@ -86,5 +97,5 @@
    "Shrnutí na závěr"
   ]
  ],
- "body": "<h2 id=\"sortiment-olivie-cz-luxusni-sperky-s-oslnivymi-detaily\">Sortiment Olivie.cz: Luxusní šperky s oslnivými detaily</h2>\n<p>E-shop Olivie.cz nenabízí pouze šperky, ale skutečné klenoty. Je známý svými čistými stříbrnými šperky Ag 925/1000, které jsou mistrovsky osazeny drahými kameny, perlami, polodrahokamy, krystaly, zirkony a exkluzivními krystaly Swarovski. Od náušnic a prstenů přes zásnubní prsteny až po přívěsky, řetízky, náramky a speciální řetízky na nohu – sortiment e-shopu je nesmírně rozmanitý, splňující vkus každého zákazníka.</p>\n<h2 id=\"osobni-zkusenost-stribrny-nahrdelnik-panda\">Osobní zkušenost: Stříbrný náhrdelník PANDA</h2>\n<p>Má osobní zkušenost s e-shopem Olivie.cz byla nejen pozitivní, ale doslova oslnivá. Nedávno jsme si zakoupili přívěsek Stříbrný náhrdelník PANDA, který nejenže předčil mé očekávání, ale stal se pro naši přítelkyni doslova unikátním kouskem šperku. Zpracování a doručení objednávky byly bezproblémové, přívěsek dorazil v luxusní černé dárkové krabičce se stříbrným logem OLIVIE, kterou jsme obdrželi zdarma. Celý nákupní proces byl pro mě nejen jednoduchý, ale i esteticky působivý.</p>\n<div class=\"heureka\" data-id=\"937954421,979812605,979812605\" data-pozice=\"175238\" data-typ=\"nabidky\"></div>\n<h3>Věrnostní program OLIVIE+: Slevy, které oceňují vaši věrnost</h3>\n<p>Věrnostní program OLIVIE+ není pouze marketingový tah, ale skutečná odměna pro věrné zákazníky. Za každých 20 Kč utracených na e-shopu získáte jeden bod, což se v případě potřeby promění v cennou slevu. Tato inovativní a štědrá iniciativa je jasným signálem, že Olivie.cz nejen prodává šperky, ale staví dlouhodobé vztahy se svými zákazníky.</p>\n<h2 id=\"stribrny-nahrdelnik-panda-romantika-v-kazdem-detailu\">Stříbrný náhrdelník PANDA: romantika v každém detailu</h2>\n<p><a href=\"https://ehub.cz/system/scripts/click.php?a_aid=052443b7&amp;a_bid=f9924854&amp;desturl=https%3A%2F%2Fwww.olivie.cz%2F5362-stribrny-nahrdelnik-panda%2F\" rel=\"nofollow noopener sponsored\" target=\"_blank\">Stříbrný náhrdelník PANDA</a>, který se řadí mezi nejprodávanější šperky na e-shopu, není pouze kus kovu a kamene. Tento romantický klenot z ryzího stříbra s puncem 925 je okouzlující dílo, které zdůrazňuje platinovou povrchovou úpravou, zajišťující dlouhou životnost. Je nejen ideální pro zamilované duše, ale také pro ženy, které si váží spojení s přírodou a výjimečnosti.</p>\n<p><img alt=\"\" height=\"1221\" src=\"/wp-content/uploads/2024/03/431490337_685984266834194_841799081571116706_n-e1709808978546.jpg\" width=\"1723\"/></p>\n<h2 id=\"na-co-si-dat-u-olivie-cz-pozor\">Na co si dát u Olivie.cz pozor</h2>\n<p>Věrnostní program dává jeden bod za každých utracených 20 Kč, ale recenze neuvádí, jakou slevu bod představuje. Bez toho je to číslo bez obsahu — deset bodů může být deset korun i deset procent.</p>\n<p>U šperků rozhoduje materiál a ryzost. Recenze mluví o stříbře, ale neuvádí puncovní značku ani hmotnost konkrétního kusu, a to jsou dva údaje, podle kterých se stříbrné šperky porovnávají.</p>\n<p>Chybí i podmínky vrácení a reklamace. U zboží kupovaného jako dárek je lhůta na vrácení to první, co byste měli vědět.</p>\n<p>Nemohli jsme si to vyzkoušet. Zdrojem jsou veřejně dostupné údaje a to, co uvádí prodejce.</p>\n<h2 id=\"pro-koho-je-olivie-cz-a-pro-koho-ne\">Pro koho je Olivie.cz a pro koho ne</h2>\n<p>Sedí tomu, kdo hledá stříbrný šperk jako dárek a chce vybírat podle vzhledu. Sortiment je na to stavěný. Pokud chcete šperk přímo od výrobce, podívejte se na <a href=\"/recenze-pandora-cz/\">recenzi Pandory</a> s cenou dopravy a podmínkami vrácení.</p>\n<p>Nesedí tomu, kdo porovnává podle ryzosti, hmotnosti a ceny za gram. Ty údaje tu nejsou.</p>\n<h2 id=\"shrnuti-na-zaver\">Shrnutí na závěr</h2>\n<p>E-shop se stříbrnými šperky a věrnostním programem, kde se za každých 20 Kč připisuje bod. Popis zboží je zaměřený na vzhled.</p>\n<p>Chybí ale ryzost, hmotnost, hodnota věrnostního bodu i podmínky vrácení. Hodnocení proto zčásti stojí na odhadu redakce.</p>"
+ "body": "<h2 id=\"slevovy-kod-na-olivii\">Slevový kód na Olivii: existuje?</h2>\n<p><strong>Stálý veřejný slevový kód jsme na olivie.cz nenašli</strong> (stav k 23. 12. 2026). Obchod občas vyhlásí časově omezenou akci. Přehled těch aktuálních vede <a href=\"https://kuponmat.cz/shop/olivie-cz/\" rel=\"noopener\" target=\"_blank\">Kuponmat na stránce Olivie.cz</a>. Kódy z různých seznamů, které u sebe nemají datum ověření, většinou nefungují.</p>\n<p>Ušetřit se dá i bez kódu přes věrnostní program Olivie⁺, do kterého vás zařadí registrace:</p>\n<ul>\n<li>za každých zaplacených 20 Kč dostanete 1 bod,</li>\n<li>1 bod je sleva 1 Kč, z nákupu za 2 000 Kč tedy máte 100 Kč na příště,</li>\n<li>za první objednávku kamaráda přes váš kód získáte 250 bodů,</li>\n<li>body nejde kombinovat se slevovým kódem ani s dárkovým poukazem.</li>\n</ul>\n<h2 id=\"sortiment-olivie-cz-luxusni-sperky-s-oslnivymi-detaily\">Sortiment Olivie.cz: Luxusní šperky s oslnivými detaily</h2>\n<p>E-shop Olivie.cz nenabízí pouze šperky, ale skutečné klenoty. Je známý svými čistými stříbrnými šperky Ag 925/1000, které jsou mistrovsky osazeny drahými kameny, perlami, polodrahokamy, krystaly, zirkony a exkluzivními krystaly Swarovski. Od náušnic a prstenů přes zásnubní prsteny až po přívěsky, řetízky, náramky a speciální řetízky na nohu – sortiment e-shopu je nesmírně rozmanitý, splňující vkus každého zákazníka.</p>\n<h2 id=\"osobni-zkusenost-stribrny-nahrdelnik-panda\">Osobní zkušenost: Stříbrný náhrdelník PANDA</h2>\n<p>Má osobní zkušenost s e-shopem Olivie.cz byla nejen pozitivní, ale doslova oslnivá. Nedávno jsme si zakoupili přívěsek Stříbrný náhrdelník PANDA, který nejenže předčil mé očekávání, ale stal se pro naši přítelkyni doslova unikátním kouskem šperku. Zpracování a doručení objednávky byly bezproblémové, přívěsek dorazil v luxusní černé dárkové krabičce se stříbrným logem OLIVIE, kterou jsme obdrželi zdarma. Celý nákupní proces byl pro mě nejen jednoduchý, ale i esteticky působivý.</p>\n<div class=\"heureka\" data-id=\"937954421,979812605,979812605\" data-pozice=\"175238\" data-typ=\"nabidky\"></div>\n<h2 id=\"stribrny-nahrdelnik-panda-romantika-v-kazdem-detailu\">Stříbrný náhrdelník PANDA: romantika v každém detailu</h2>\n<p><a href=\"https://ehub.cz/system/scripts/click.php?a_aid=052443b7&amp;a_bid=f9924854&amp;desturl=https%3A%2F%2Fwww.olivie.cz%2F5362-stribrny-nahrdelnik-panda%2F\" rel=\"nofollow noopener sponsored\" target=\"_blank\">Stříbrný náhrdelník PANDA</a>, který se řadí mezi nejprodávanější šperky na e-shopu, není pouze kus kovu a kamene. Tento romantický klenot z ryzího stříbra s puncem 925 je okouzlující dílo, které zdůrazňuje platinovou povrchovou úpravou, zajišťující dlouhou životnost. Je nejen ideální pro zamilované duše, ale také pro ženy, které si váží spojení s přírodou a výjimečnosti.</p>\n<p><img alt=\"Olivie.cz: Stříbrný náhrdelník PANDA: romantika v každém detailu\" height=\"1221\" src=\"/wp-content/uploads/2024/03/431490337_685984266834194_841799081571116706_n-e1709808978546.jpg\" width=\"1723\"/></p>\n<h2 id=\"doprava-vraceni-a-platba\">Doprava, vrácení a platba</h2>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Co web uvádí</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Doprava</td>\n<td>výdejní místa 69 Kč, kurýr na adresu 89 Kč, zdarma nad 3 000 Kč</td>\n</tr>\n<tr>\n<td>Doručení</td>\n<td>do 24 hodin při objednávce do 12:00 v pracovní den</td>\n</tr>\n<tr>\n<td>Dobírka</td>\n<td>69 Kč</td>\n</tr>\n<tr>\n<td>Vrácení a výměna</td>\n<td>30 dnů, online formulář a kód do Zásilkovny</td>\n</tr>\n<tr>\n<td>Prodejna</td>\n<td>showroom v Ostravě, osobní odběr zdarma</td>\n</tr>\n</tbody>\n</table></div>\n<p>Údaje jsme ověřili na olivie.cz 23. 12. 2026.</p>\n<h2 id=\"na-co-si-dat-u-olivie-cz-pozor\">Na co si dát u Olivie.cz pozor</h2>\n<p>Gravírované a potištěné šperky vrátit ani vyměnit nejde. Než si necháte něco vyrýt, ověřte si velikost.</p>\n<p>Hranice dopravy zdarma je vysoko. U drobného šperku za pár stovek počítejte s poštovným 69 nebo 89 Kč a dobírka přidá dalších 69 Kč.</p>\n<p>Při platbě přes Skip Pay nejde šperk rovnou vyměnit za jiný. Nejdřív se vrátí peníze a pak objednáte znovu.</p>\n<h2 id=\"pro-koho-je-olivie-cz-a-pro-koho-ne\">Pro koho je Olivie.cz a pro koho ne</h2>\n<p>Sedí tomu, kdo hledá stříbrný šperk jako dárek: krabička je zdarma, doručení rychlé a na výměnu je 30 dnů. Pokud chcete šperk přímo od výrobce, podívejte se na <a href=\"/recenze-pandora-cz/\">recenzi Pandory</a>.</p>\n<p>Nesedí tomu, kdo vybírá podle hmotnosti a ceny za gram. Ryzost Ag 925/1000 web uvádí, na hmotnost se dívejte u konkrétního kusu.</p>\n<h2 id=\"shrnuti-na-zaver\">Shrnutí na závěr</h2>\n<p>Olivie.cz je příjemný obchod na dárek se srozumitelnými podmínkami. Stálý slevový kód nehledejte, počítejte raději s body a s dopravou zdarma nad 3 000 Kč.</p>"
 }
