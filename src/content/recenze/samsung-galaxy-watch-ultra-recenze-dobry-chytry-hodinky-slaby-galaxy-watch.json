@@ -1,9 +1,9 @@
 {
  "id": 3673,
  "path": "/samsung-galaxy-watch-ultra-recenze-dobry-chytry-hodinky-slaby-galaxy-watch/",
- "title": "Samsung Galaxy Watch Ultra – recenze: Dobrý chytrý hodinky, slabý Galaxy Watch",
+ "title": "Samsung Galaxy Watch Ultra recenze: odolné hodinky bez otočného rámečku",
  "date": "2024-11-18T17:41:21Z",
- "modified": "2026-09-15T13:38:57Z",
+ "modified": "2026-12-23T18:47:42Z",
  "cover": {
   "src": "/wp-content/uploads/2025/06/watch.jpeg",
   "alt": "Samsung Galaxy Watch Ultra",
@@ -15,94 +15,74 @@
   82
  ],
  "tags": [],
- "skore": 5,
- "shrnuti": "Kvalitnější provedení a plnohodnotné LTE jsou hlavní přednosti. Nabíjení je ale podle testu horší, pomalejší a nespolehlivé, podpora 5G chybí a větší baterie se v praxi neprojevila. Vstupní cena 8500 Kč brzy klesla.",
+ "skore": 4.5,
+ "shrnuti": "Titanové pouzdro, safírové sklo a LTE bez telefonu jsou hlavní důvody ke koupi. Otočný rámeček chybí, EKG a tlak fungují jen s telefonem Samsung a na běžné řemínky je potřeba adaptér.",
  "klady": [
-  "Kvalitnější provedení než u levnějších modelů řady",
-  "Plnohodnotné LTE bez nutnosti mít telefon u sebe",
-  "Vstupní cena 8500 Kč brzy klesla"
+  "Titanové pouzdro, safírové sklo a odolnost 10 ATM",
+  "LTE bez nutnosti mít telefon u sebe",
+  "Rychlejší čip a víc paměti než Watch6 Classic"
  ],
  "zapory": [
-  "Nabíjení je podle testu horší, pomalejší a nespolehlivé",
-  "Chybí podpora 5G, což u zařízení z roku 2024 působí jako nedodělek",
-  "Větší baterie se v praxi neprojevila",
-  "Příslušenství za zhruba 1900 Kč označuje recenze za slabé"
+  "Chybí otočný rámeček",
+  "EKG a krevní tlak jen s telefonem Samsung",
+  "Vlastní uchycení řemínku",
+  "Jen jedna velikost 47 mm"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 5,
-   "zduvodneni": "Vstupní cena 8500 Kč brzy klesla. Za tu sníženou už provedení a LTE obhájit jde.",
+   "zduvodneni": "Připlácíte za odolnost, funkce mají levnější modely podobné.",
    "zdroj": "odhad redakce"
   },
   {
    "nazev": "Jak to funguje v praxi",
-   "hodnota": 5,
-   "zduvodneni": "Provedení je kvalitní, ale nabíjení je podle testu nespolehlivé a výdrž se proti předchůdci nezlepšila.",
-   "zdroj": "vlastní test"
+   "hodnota": 6,
+   "zduvodneni": "Čip, displej i senzory jsou na špičce řady, nejde je ale využít s každým telefonem.",
+   "zdroj": "parametry výrobce"
   },
   {
    "nazev": "Skryté podmínky",
    "hodnota": 5,
-   "zduvodneni": "Nespolehlivé nabíjení a jediný stojánek v balení zjistíte až při každodenním používání.",
-   "zdroj": "vlastní test"
+   "zduvodneni": "EKG a tlak jen s telefonem Samsung, vlastní uchycení řemínku.",
+   "zdroj": "parametry výrobce"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 4,
-   "zduvodneni": "Nespolehlivé nabíjení je u hodinek, které se nabíjejí každou noc, zásadní.",
-   "zdroj": "vlastní test"
+   "hodnota": 6,
+   "zduvodneni": "Známý výrobce s českým servisem.",
+   "zdroj": "odhad redakce"
   },
   {
    "nazev": "Pro koho to je",
    "hodnota": 5,
-   "zduvodneni": "Pro ekosystém Samsungu a LTE bez telefonu. Ne pro toho, kdo od vyšší řady čeká posun v základních věcech.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Pro majitele telefonu Samsung, kteří využijí odolnost a LTE.",
+   "zdroj": "odhad redakce"
   }
  ],
- "zdroj": "test",
+ "zdroj": "reserse",
  "odkaz": "https://chytre-hodinky.heureka.cz/samsung-galaxy-watch-ultra-47mm-lte-sm-l705/#prehled/?haff=175236&utm_medium=affiliate",
  "toc": [
   [
-   "pripomina-ti-nazev-galaxy-watch-ultra-hodinky-apple-watch-ul",
-   "Připomíná ti název Galaxy Watch Ultra hodinky Apple Watch Ultra? Mně ano."
+   "parametry-galaxy-watch-ultra",
+   "Parametry Galaxy Watch Ultra"
   ],
   [
-   "specifikace-chytrych-hodinek-sm-l705f",
-   "Specifikace chytrých hodinek (SM-L705F):"
+   "co-je-jinak-proti-watch6-classic",
+   "Co je jinak proti Watch6 Classic"
   ],
   [
-   "po-ctyrech-mesicich-muzu-vytknout-i-kvalitu-pasku",
-   "Po čtyřech měsících můžu vytknout i kvalitu pásku"
+   "zdravi-a-sport",
+   "Zdraví a sport"
   ],
   [
-   "nechybi-lte-wi-fi-bluetooth-nfc-a-gps",
-   "Nechybí LTE, Wi-Fi, Bluetooth, NFC a GPS"
+   "na-co-si-dat-pozor",
+   "Na co si dát pozor"
   ],
   [
-   "zdravi-a-fitness-galaxy-watch-ultra-hlida-vsechno",
-   "Zdraví a fitness? Galaxy Watch Ultra hlídá všechno"
-  ],
-  [
-   "bez-servisu-to-neslo",
-   "Bez servisu to nešlo"
-  ],
-  [
-   "chytre-hodinky-s-nevyuzitym-potencialem",
-   "Chytré hodinky s nevyužitým potenciálem"
-  ],
-  [
-   "na-co-si-dat-u-galaxy-watch-ultra-pozor",
-   "Na co si dát u Galaxy Watch Ultra pozor"
-  ],
-  [
-   "pro-koho-jsou-galaxy-watch-ultra-a-pro-koho-ne",
-   "Pro koho jsou Galaxy Watch Ultra a pro koho ne"
-  ],
-  [
-   "co-si-z-toho-odnest",
-   "Co si z toho odnést"
+   "pro-koho-jsou-a-pro-koho-ne",
+   "Pro koho jsou a pro koho ne"
   ]
  ],
- "body": "<p>Během červencové akce Galaxy Unpacked v Paříži Samsung nepředstavil jen nové „skládačky“, ale také chytré hodinky – modely Galaxy Watch7 a Galaxy Watch Ultra. Právě ten druhý jsme si pořídili, přestože už od začátku jsme vůči němu měl smíšené pocity. A jak to vidím téměř po čtyřech měsících používání? To se dozvíš z této recenze, ke které tě srdečně zvu.</p>\n<h2 id=\"pripomina-ti-nazev-galaxy-watch-ultra-hodinky-apple-watch-ul\">Připomíná ti název Galaxy Watch Ultra hodinky Apple Watch Ultra? Mně ano.</h2>\n<p>A zřejmě nejen mně – marketingový tah Samsungu tedy pravděpodobně vyšel. Já jsme si ale tyto jihokorejské hodinky koupil hlavně proto, že už roky používám jejich produkty z kategorie „nositelné elektroniky“. Právě proto jsme loňský model Galaxy Watch6 Classic vyměnil za novější Galaxy Watch Ultra. Věděli jsme ale, že mi některá řešení ze staršího zařízení budou chybět. Ale o tom až později. Nejdřív se podívejme na technické parametry.</p>\n<p><img alt=\"Samsung Galaxy Watch Ultra: Připomíná ti název Galaxy Watch Ultra hodinky Apple Watch Ultra? Mně ano\" height=\"720\" src=\"/wp-content/uploads/2025/06/watch2.jpeg\" width=\"1280\"/></p>\n<h2 id=\"specifikace-chytrych-hodinek-sm-l705f\">Specifikace chytrých hodinek (SM-L705F):</h2>\n<ul>\n<li>titanové pouzdro (třída 4), safírové sklíčko</li>\n<li>vojenský standard MIL-STD-810H, voděodolnost do 10 ATM (IP68)</li>\n<li>pásek se speciálním širokým uchycením – s adaptérem lze použít i běžné pásky</li>\n<li>rozměry: 47,45 × 47,4 × 12,1 mm, hmotnost: 60,5 g</li>\n<li>1,5″ displej Super AMOLED, rozlišení 480 × 480 px (327 ppi)</li>\n<li>5jádrový čip Exynos W1000 (1× Cortex-A78 @1,6 GHz + 4× Cortex-A55 @1,5 GHz), 3nm</li>\n<li>grafika Mali-G68</li>\n<li>2 GB RAM, 32 GB interní paměti</li>\n<li>konektivita: LTE (eSIM), Wi-Fi a/b/g/n 2,4/5 GHz, Bluetooth 5.3, GPS/GLONASS/GALILEO/Beidou, NFC</li>\n<li>integrovaný mikrofon a reproduktor, vibrace</li>\n<li>senzory: akcelerometr, barometr, BIA senzor (bioelektrická impedance), EKG senzor, gyroskop, magnetometr, infračervený teploměr, světelný senzor, optický pulzometr</li>\n<li>funkce: sledování aktivity, detekce pádu, automatická detekce odpočinku, měření srdečního tepu, SpO₂, krevního tlaku, složení těla, EKG, spánek, tělesná teplota během spánku, měření kalorií, bezkontaktní platby</li>\n<li>nevyjímatelná Li-Ion baterie 590 mAh, bezdrátové nabíjení (Qi) až 10 W</li>\n<li>systém Wear OS 5 s nadstavbou One UI 6.0 Watch</li>\n</ul>\n<p><img alt=\"Samsung Galaxy Watch Ultra: specifikace chytrých hodinek (SM-L705F)\" height=\"720\" src=\"/wp-content/uploads/2025/06/watch3.jpeg\" width=\"1280\"/></p>\n<h3>Obsah balení – nic navíc, nic méně</h3>\n<p>Samsung Galaxy Watch Ultra mi dorazily v černé kartonové krabičce. Vybral jsem si barvu Titanium Gray s oranžovým páskem. I dnes si myslím, že tahle kombinace vypadá vizuálně nejlépe. V balení jsem našel kromě hodinek nabíjecí podložku s USB-C kabelem a stručný návod a další „papíry“.</p>\n<p><img alt=\"Samsung Galaxy Watch Ultra: obsah balení – nic navíc, nic méně\" height=\"337\" src=\"/wp-content/uploads/2025/06/watch-4.jpeg\" width=\"600\"/></p>\n<h3>Nejošklivější hodinky, jaké jsem kdy měl?</h3>\n<p>„Co je to za hrůzu?“ napadlo mě, když jsem poprvé viděl rendery nového Samsungu. Tehdy ještě nebylo jasné, že tenhle design – jakási „čtvercová kulatost“ – bude patřit vrcholnému modelu, o jehož koupi jsem byl už ale rozhodnutý.</p>\n<p>Názory na vzhled Galaxy Watch Ultra se různí. Znám lidi, kterým se líbí, jiní je považují za ošklivé. Jisté je jedno – jde o velmi originální design, na který si musíš zvyknout. Po čtyřech měsících každodenního nošení se mi ale začíná líbit i mně.</p>\n<h3>Ve srovnání s předchůdcem (Galaxy Watch6 Classic)</h3>\n<p>Novinka je větší, ale zachovává stejný kruhový displej. Přibyl třetí tlačítko, ke kterému si můžeš nastavit libovolnou funkci. Upřímně? Za celou dobu jsem ho nepoužil. Asi bych mu měl přiřadit jinou funkci.</p>\n<p>Co mi chybí? Otočný rámeček – nejlepší věc na hodinkách Samsung. Ovládání s ním bylo skvělé. Teď zbyla jen dotyková napodobenina, která je sama o sobě k ničemu.</p>\n<h2 id=\"po-ctyrech-mesicich-muzu-vytknout-i-kvalitu-pasku\">Po čtyřech měsících můžu vytknout i kvalitu pásku</h2>\n<p>Na fotce níže je vidět, jak pásek vypadá po necelých dvou měsících používání. A to je opravdu slabé, obzvlášť u příslušenství za zhruba 1900 Kč.</p>\n<p>Pásek je k hodinkám připojen novým způsobem, což je praktické, pokud jej potřebujete sundat. A proč byste to dělali? Například proto, že originální pásek znemožňuje efektivní použití plochých bezdrátových nabíječek – jako Samsung Duo nebo powerbanky od Samsungu. O tom, jak Samsung zkomplikoval nabíjení, se více rozepíšu v části věnované napájení.<strong>Galaxy Watch Ultra se nosí velmi pohodlně – pokud jste zvyklí na hodinky na zápěstí</strong></p>\n<p><img alt=\"Samsung Galaxy Watch Ultra: Po čtyřech měsících můžu vytknout i kvalitu pásku\" height=\"1080\" src=\"/wp-content/uploads/2025/06/reminky.jpg\" width=\"1920\"/></p>\n<h3>Displej čitelný za všech podmínek</h3>\n<p>Galaxy Watch Ultra má displej s parametry velmi podobnými jako loňský Galaxy Watch6 Classic. Vzhledem k mírně větším rozměrům celého těla působí ale displej opticky trochu menší.</p>\n<p>Zobrazovaný obraz je extrémně jasný, kontrastní a čitelný v jakémkoli prostředí – na slunci i ve tmě. Ostrost je špičková, hrany nejsou roztřepené, barvy jsou syté a konzistentní i při pohledu ze stran. Není tu co vytknout.</p>\n<p>Displej je samozřejmě dotykový a jeho citlivost lze zvýšit, aby reagoval i na dotyk v rukavicích (i když ne všech). K dispozici je také funkce „Zámek proti vodě“, která deaktivuje dotykové ovládání při plavání, kdy je beztak nepoužitelné.</p>\n<h3>Nové ciferníky a režim nočního zobrazení</h3>\n<p>Hodinky nabízí několik nových ciferníků – podle mě nejhezčí je ten výchozí. Ten nabízí i noční režim, kdy se na černém pozadí zobrazují červené prvky. Nechybí ani funkce Always On Display, která byla tentokrát zapnuta hned po prvním spuštění zařízení.</p>\n<h3>Wear OS 5 a One UI 6.0 Watch vládnou rozhraní</h3>\n<p>Galaxy Watch Ultra běží na systému Wear OS 5 s rozhraním One UI 6.0 Watch. Systém je svižný, stabilní a za celou dobu jsem nezaznamenal žádné sekání nebo jiné problémy. Oproti předchůdci přibylo více paměti a procesor je pětijádrový místo dvoujádrového, což se pozitivně projevilo na výkonu.</p>\n<p>Hodinky se ovládají především přes dotykový displej a částečně pomocí tří fyzických tlačítek. Jak už jsem psal dříve – otočný rámeček chybí a byl nahrazen dotykovou náhražkou, která není praktická.</p>\n<h3>Google Asistent a čeština? Jen přes okliku</h3>\n<p>Mnoho uživatelů překvapí, že Galaxy Watch Ultra stále oficiálně nepodporují českého Asistenta Google. I když ho lze na hodinky dostat (a funguje i v polštině), je třeba si s instalací pohrát. Naštěstí na internetu existují návody, jak na to.</p>\n<p>Dalším nedostatkem je nepodpora polštiny v hlasovém zadávání přes Samsung klávesnici. Záchranou je ale klávesnice Gboard, která s polštinou (a samozřejmě i češtinou) problém nemá.</p>\n<h2 id=\"nechybi-lte-wi-fi-bluetooth-nfc-a-gps\">Nechybí LTE, Wi-Fi, Bluetooth, NFC a GPS</h2>\n<p>Samsung Galaxy Watch Ultra podporuje kompletní sadu komunikačních standardů, díky nimž se hodinky mohou bez problémů spojit s okolním světem. Základem je Bluetooth, který slouží ke spárování s telefonem. Aby to fungovalo, musí být v telefonu nainstalována aplikace Samsung Wearable, která nabízí plnou kontrolu nad hodinkami a aplikacemi v nich.</p>\n<p>Můžete si zde přesně nastavit, které aplikace vám budou posílat oznámení a zda se oznámení zobrazí jen na hodinkách, nebo i na telefonu, pokud jej aktivně používáte.</p>\n<h3>EKG a měření tlaku jen se Samsungem</h3>\n<p>Chcete používat měření krevního tlaku nebo EKG? Pak musíte mít telefon od Samsungu, protože aplikace Samsung Health Monitor funguje pouze na jejich zařízeních. Pro mě osobně to není problém, ale pro jiné to může být zásadní překážka.</p>\n<h3>Plnohodnotné LTE, ale kde je 5G?</h3>\n<p>Galaxy Watch Ultra podporuje eSIM a LTE připojení, což umožňuje používat hodinky zcela nezávisle na smartphonu – můžete telefonovat, posílat zprávy a přistupovat k internetu. Nicméně je třeba počítat s tím, že spotřeba energie je v tomto režimu vyšší a výdrž kratší.</p>\n<p>V takto drahém zařízení z roku 2024 ale absence podpory 5G působí jako nedodělek.</p>\n<h3>Wi-Fi, NFC a GPS – samozřejmostí</h3>\n<p>K dispozici je také Wi-Fi, pro případ, že nechcete využívat mobilní připojení, a samozřejmě NFC, díky němuž můžete hodinkami platit bezkontaktně v obchodech. K tomu je nutné doinstalovat aplikaci Google Peněženka (Google Wallet) a aktivovat Google Pay.</p>\n<p>Hodinkám nechybí ani GPS přijímač, což se hodí zejména při sportovních aktivitách mimo dosah telefonu.</p>\n<h2 id=\"zdravi-a-fitness-galaxy-watch-ultra-hlida-vsechno\">Zdraví a fitness? Galaxy Watch Ultra hlídá všechno</h2>\n<p>Samsung Galaxy Watch Ultra nejsou jen chytré hodinky – jsou to zároveň osobní trenér a zdravotní asistent. Hodinky vás samy vybízejí k pohybu pomocí připomínek a motivují i za drobné úspěchy, které odměňují notifikací.</p>\n<p>Detekují automaticky některé druhy pohybu jako chůzi, běh nebo jízdu na kole. Mnoho dalších aktivit lze spustit ručně. Výsledky se zaznamenávají na základě údajů z krokoměru, GPS a optického tepu a synchronizují se s aplikací Samsung Health, takže si je pak můžete prohlédnout na větší obrazovce telefonu.</p>\n<h3>Přesnost měření? Velmi dobrá</h3>\n<p>Počet kroků hodinky měří stejně jako chytrý prsten Samsung Galaxy Ring. Shoda s jinými zařízeními (včetně smartphonů) je vysoká.</p>\n<h3>Co všechno hodinky měří?</h3>\n<ul>\n<li>srdeční tep</li>\n<li>okysličení krve (SpO₂)</li>\n<li>úroveň stresu</li>\n<li>krevní tlak</li>\n<li>spánek (včetně fází, tělesné teploty, chrápání)</li>\n<li>složení těla (pomocí BIA)</li>\n<li>EKG</li>\n</ul>\n<p><strong>Dva dny na baterii – žádné zázraky</strong></p>\n<p>Galaxy Watch Ultra má baterii s kapacitou 590 mAh, tedy stejnou jako starší model Galaxy Watch5 Pro. Oproti 425 mAh v modelu Watch6 Classic je to sice pokrok, ale v praxi to vůbec není poznat. Když jsem používal „šestku“ s LTE, musel jsem ji nabíjet zhruba každé dva dny. A stejně často nabíjím i Galaxy Watch Ultra – a to i bez aktivovaného režimu Always On Display.</p>\n<p>Jinými slovy: výdrž baterie u špičkových hodinek Samsungu je jedno velké zklamání.</p>\n<h3>A to je teprve začátek problémů…</h3>\n<p>Samsung si zjevně usmyslel (snad ne vědomě), že uživatelům zkomplikuje život. Jak? Třeba tím, že hodinky nepodporují reverzní bezdrátové nabíjení, tedy možnost nabíjet je přímo z telefonu – například z mého každodenního Galaxy S24 Ultra.</p>\n<p>A hodinky vám to dokonce samy řeknou chybovou hláškou.</p>\n<p>Samsung prý tuhle změnu odůvodnil jinou konstrukcí spodní části hodinek a novými senzory. Ale to si měl prostě ohlídat. Mělo to fungovat.</p>\n<h3>Pomalejší a vybíravé nabíjení</h3>\n<p>Problémové je i nabíjení přes nabíječku Samsung Duo, kterou jsem si koupil právě kvůli těmto hodinkám. Nabíjení sice funguje, ale velmi pomalu – a to i bez pásku, který kvůli svému tvaru nedoléhá dobře k podložce.</p>\n<p>Zůstává tedy pouze originální nabíjecí stojánek, dodávaný v balení, který dokáže hodinky nabít z 0 na 100 % za téměř dvě hodiny. To je opravdu slabota. Pro srovnání – Galaxy Watch6 Classic se mi nabily za něco přes hodinu.</p>\n<h2 id=\"bez-servisu-to-neslo\">Bez servisu to nešlo</h2>\n<p>Než přejdu k závěru, zmíním jednu zkušenost ze života. Asi měsíc po obdržení hodinek jsem chtěl použít funkci měření složení těla, ale pořád se zobrazovala hláška o nutnosti dotknout se tlačítek.</p>\n<p>Zjistil jsem, že problém je v levém tlačítku. Podal jsem tedy reklamaci pro nesoulad zboží se smlouvou a požádal o výměnu hodinek. Ty se dostaly do servisu Samsungu, kde byl problém potvrzen. Obchod – využívajíc svého práva – navrhl opravu. Souhlasil jsem a zhruba po dvou týdnech jsem dostal zcela funkční hodinky zpět. Od té doby fungují správně.</p>\n<h2 id=\"chytre-hodinky-s-nevyuzitym-potencialem\">Chytré hodinky s nevyužitým potenciálem</h2>\n<p>Samsung zřejmě zatoužil soupeřit s Apple Watch Ultra, a tak vytvořil hodinky, jejichž název takovou ambici rovnou naznačuje. Ale realita je jiná – Galaxy Watch Ultra mají k ideálu daleko.</p>\n<p>Začíná to velmi kontroverzním designem, na který si sice zvyknete, ale chybějící otočný rámeček? To prostě nepochopím. Byl to jeden z hlavních důvodů, proč jsem Samsung preferoval – a teď je ovládání stejně neohrabané jako u jiných hodinek. Ani dodatečné tlačítko nebo dotyková náhrada to nezachrání – je to k ničemu (alespoň pro mě).</p>\n<p><img alt=\"Samsung Galaxy Watch Ultra: Chytré hodinky s nevyužitým potenciálem\" height=\"720\" src=\"/wp-content/uploads/2025/06/watch.jpeg\" width=\"1280\"/></p>\n<h3>Co se změnilo oproti Watch6 Classic?</h3>\n<ul>\n<li>výkonnější hardware</li>\n<li>více paměti (např. pro hudbu)</li>\n<li>lepší použité materiály</li>\n<li>celkově kvalitnější provedení</li>\n</ul>\n<p>Ale zároveň:</p>\n<ul>\n<li>nabíjení je horší, pomalejší a nespolehlivé</li>\n<li>výdrž baterie je zklamáním</li>\n</ul>\n<p>A aby toho nebylo málo – vyšší cena. Galaxy Watch Ultra vstoupily na český trh s cenou 8500 Kč, ale ta brzy klesla – v době psaní této recenze je Samsung prodává za 14500 Kč, což je stejná částka, za jakou původně přišly Watch6 Classic – model, který v mnoha ohledech byl lepší.</p>\n<div class=\"heureka\" data-id=\"1285265767\" data-pozice=\"175237\" data-typ=\"graf\"></div>\n<h2 id=\"na-co-si-dat-u-galaxy-watch-ultra-pozor\">Na co si dát u Galaxy Watch Ultra pozor</h2>\n<p>Nabíjení je podle testu horší, pomalejší a nespolehlivé. U hodinek, které se nabíjejí každou noc, je to věc, na kterou narazíte denně, a zůstává vám na ni jediný originální stojánek z balení.</p>\n<p>Podpora 5G chybí. U zařízení z roku 2024 s plnohodnotným LTE to podle recenze působí jako nedodělek.</p>\n<p>Baterie je proti modelu Watch6 Classic větší, ale v praxi to podle testu není poznat. Čísla na papíře se tu s používáním nepotkávají.</p>\n<p>Vstupní cena 8500 Kč brzy klesla. Kdo neshání novinku hned, ušetří tím, že počká.</p>\n<h2 id=\"pro-koho-jsou-galaxy-watch-ultra-a-pro-koho-ne\">Pro koho jsou Galaxy Watch Ultra a pro koho ne</h2>\n<p>Sedí tomu, kdo chce odolnější a lépe zpracované hodinky do ekosystému Samsungu a využije LTE bez telefonu.</p>\n<p>Nesedí tomu, kdo od vyšší řady čeká skutečný posun. Podle recenze jde o kvalitnější provedení, ale nabíjení i výdrž jsou horší než u levnějšího modelu.</p>\n<h2 id=\"co-si-z-toho-odnest\">Co si z toho odnést</h2>\n<p>Kvalitnější provedení a plnohodnotné LTE. To jsou dva důvody, proč si tyhle hodinky pořídit.</p>\n<p>Proti tomu stojí horší a nespolehlivé nabíjení, chybějící 5G a výdrž, kterou od větší baterie nepoznáte. Za vstupních 8500 Kč to bylo drahé, po zlevnění je to jinak.</p>"
+ "body": "<p>Galaxy Watch Ultra jsou nejodolnější hodinky Samsungu: titanové pouzdro, safírové sklo a LTE, se kterým se obejdou bez telefonu. <strong>Kupovat je má smysl kvůli odolnosti, ne kvůli výdrži nebo funkcím</strong>, ty mají levnější modely podobné. Recenze vychází z parametrů výrobce, hodinky jsme netestovali.</p>\n<p><img alt=\"Samsung Galaxy Watch Ultra\" height=\"720\" src=\"/wp-content/uploads/2025/06/watch2.jpeg\" width=\"1280\"/></p>\n<h2 id=\"parametry-galaxy-watch-ultra\">Parametry Galaxy Watch Ultra</h2>\n<div class=\"tabulka\"><table><tbody><tr><th scope=\"row\">Pouzdro</th><td>titan, 47,45 × 47,4 × 12,1 mm, 60,5 g</td></tr><tr><th scope=\"row\">Displej</th><td>1,5 palce Super AMOLED, 480 × 480 bodů, safírové sklo</td></tr><tr><th scope=\"row\">Odolnost</th><td>10 ATM, IP68, MIL-STD-810H</td></tr><tr><th scope=\"row\">Čip a paměť</th><td>Exynos W1000, 2 GB RAM, 32 GB úložiště</td></tr><tr><th scope=\"row\">Baterie</th><td>590 mAh, bezdrátové nabíjení 10 W</td></tr><tr><th scope=\"row\">Připojení</th><td>LTE (eSIM), Bluetooth 5.3, Wi-Fi, NFC, GPS</td></tr><tr><th scope=\"row\">Systém</th><td>Wear OS 5 s One UI 6 Watch</td></tr></tbody></table></div>\n<h2 id=\"co-je-jinak-proti-watch6-classic\">Co je jinak proti Watch6 Classic</h2>\n<p>Rychlejší pětijádrový čip, víc paměti, odolnější materiály a větší baterie (590 místo 425 mAh). Zmizel ale <strong>otočný rámeček</strong>, kvůli kterému si řadu Classic lidé kupovali. Místo něj přibylo třetí tlačítko, kterému jde nastavit vlastní funkce.</p>\n<p><img alt=\"Samsung Galaxy Watch Ultra: specifikace chytrých hodinek (SM-L705F)\" height=\"720\" src=\"/wp-content/uploads/2025/06/watch3.jpeg\" width=\"1280\"/></p>\n<h2 id=\"zdravi-a-sport\">Zdraví a sport</h2>\n<p>Hodinky sledují tep, okysličení krve, spánek, složení těla a teplotu během spánku a část aktivit poznají samy. <strong>EKG a krevní tlak fungují jen s telefonem Samsung</strong>, protože potřebují aplikaci Samsung Health Monitor. S jiným telefonem s Androidem o ně přijdete, s iPhonem hodinky nespárujete vůbec.</p>\n<p><img alt=\"Samsung Galaxy Watch Ultra: obsah balení – nic navíc, nic méně\" height=\"337\" src=\"/wp-content/uploads/2025/06/watch-4.jpeg\" width=\"600\"/></p>\n<h2 id=\"na-co-si-dat-pozor\">Na co si dát pozor</h2>\n<ul><li><strong>Nabíjení</strong>: hodinky mají nabíjecí stojánek v balení. Originální pásek brání tomu, aby dosedly na některé ploché nabíječky.</li><li><strong>Pásek</strong> má vlastní uchycení. Na běžné řemínky potřebujete adaptér.</li><li><strong>LTE</strong> znamená další tarif u operátora a rychlejší vybíjení.</li><li><strong>Velikost</strong>: jediná je 47 mm. Na užší zápěstí si je nejdřív vyzkoušejte v obchodě.</li></ul>\n<p><img alt=\"Samsung Galaxy Watch Ultra\" height=\"1080\" src=\"/wp-content/uploads/2025/06/reminky.jpg\" width=\"1920\"/></p>\n<h2 id=\"pro-koho-jsou-a-pro-koho-ne\">Pro koho jsou a pro koho ne</h2>\n<p>Sedí majiteli telefonu Samsung, který chodí do hor, plave nebo hodinky často otluče a chce volat bez telefonu. Nesedí tomu, kdo má jiný telefon, a tomu, komu jde o výdrž. Tam poslouží líp třeba <a href=\"/recenze-huawei-watch-gt-4-41-mm-elite-elegantni-a-vsestranny-chytre-hodinky/\">Huawei Watch GT 4</a> nebo levnější <a href=\"/recenze-amazfit-balance-solidni-chytre-hodinky-s-potencialem-pro-vice/\">Amazfit Balance</a>.</p>"
 }

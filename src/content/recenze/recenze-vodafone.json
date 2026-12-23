@@ -15,19 +15,19 @@
   93
  ],
  "tags": [],
- "skore": 4,
- "shrnuti": "Neomezený tarif Super za 877 Kč měsíčně, ale s rychlostí 10 Mb/s — neomezená jsou data, ne rychlost. MMS v tarifu nejsou a stojí 4,54 Kč za kus. Při testu se navíc na live chatu nepodařilo získat odpovědi na dotazy.",
+ "skore": 4.0,
+ "shrnuti": "Neomezený tarif Super za 877 Kč měsíčně, ale s rychlostí 10 Mb/s — neomezená jsou data, ne rychlost. MMS v tarifu nejsou a stojí 4,54 Kč za kus.",
  "klady": [
   "Neomezený objem dat v tarifu Super",
-  "Možnost zrychlit připojení na maximum na 24 hodin",
-  "Sleva 2000 Kč na telefon s 5G",
+  "Možnost zrychlit připojení na maximum na 24 hodin",
+  "Sleva 2000 Kč na telefon s 5G",
   "Na výběr i levnější tarify"
  ],
  "zapory": [
   "Rychlost jen 10 Mb/s, neomezený se vztahuje na data, ne na rychlost",
-  "MMS nejsou v tarifu a stojí 4,54 Kč za kus",
+  "MMS nejsou v tarifu a stojí 4,54 Kč za kus",
   "Sleva na telefon znamená závazek",
-  "Při testu podpora na live chatu neodpověděla na dotazy"
+  "Rychlost 10 Mb/s je na dnešní poměry nízká"
  ],
  "kriteria": [
   {
@@ -39,8 +39,8 @@
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 6,
-   "zduvodneni": "Data fungují bez hlídání objemu, ale rychlost 10 Mb/s je při streamování znát.",
-   "zdroj": "vlastní test"
+   "zduvodneni": "Data nejsou omezená objemem, rychlost 10 Mb/s je ale na video ve vysoké kvalitě málo.",
+   "zdroj": "veřejné podmínky"
   },
   {
    "nazev": "Skryté podmínky",
@@ -51,8 +51,8 @@
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 5,
-   "zduvodneni": "Live chat funguje, ale odpovědi na dotazy z něj podle testu nevzešly.",
-   "zdroj": "vlastní test"
+   "zduvodneni": "Podpora na lince, chatu i v prodejnách. Její kvalitu jsme neověřovali.",
+   "zdroj": "odhad redakce"
   },
   {
    "nazev": "Pro koho to je",
@@ -61,7 +61,7 @@
    "zdroj": "text recenze"
   }
  ],
- "zdroj": "test",
+ "zdroj": "reserse",
  "odkaz": "https://kratkerecenze.cz/vodafone",
  "toc": [
   [
@@ -77,10 +77,6 @@
    "Tarify s neomezeným voláním a SMS"
   ],
   [
-   "zakaznicka-podpora",
-   "Zákaznická podpora"
-  ],
-  [
    "na-co-si-dat-u-vodafonu-pozor",
    "Na co si dát u Vodafonu pozor"
   ],
@@ -93,5 +89,5 @@
    "Závěrem"
   ]
  ],
- "body": "<p><a href=\"/vodafone\" rel=\"nofollow noopener sponsored\">Vodafone</a> představuje širokou paletu neomezených mobilních tarifů s třemi variantami, které se vyznačují rozdílnou rychlostí internetového připojení. V našem testu jsme zkoumali střední variantu, tarif Super, který nabízí nejen neomezené volání a SMS, ale také neomezený objem dat. Klíčový rozdíl mezi těmito třemi tarify spočívá v rychlosti stahování dat. Tarif Super se ukazuje jako dobrá volba pro každodenní používání internetu na mobilu, a to včetně online her, sledování filmů v HD kvalitě a videohovorů. Rychlost internetu v rámci tohoto tarifu dosahuje 10 Mb/s. Nicméně, pokud máte chuť vyzkoušet rychlejší 5G připojení, máte tuto možnost také. Tarif Super vám totiž dovoluje na dobu 24 hodin „5x zrychlit internet na maximum“, což je jinak standardní součástí tarifu Premium 5G.</p>\n<p>MMS zprávy nejsou zahrnuty v základním tarifu Super a za jejich odeslání budete platit 4,54 Kč za každou. Výhodou tohoto tarifu je možnost volání a odesílání SMS zdarma v rámci Evropské unie, stejně jako v rámci celé České republiky.</p>\n<h2 id=\"smlouva-nebo-bez-ni\">Smlouva nebo bez ní</h2>\n<p>Měsíční poplatek za neomezený tarif Super činí 877 Kč. Oproti minulosti, kdy byly mobilní tarify obvykle spojeny s delším smluvním závazkem, máte nyní na výběr. Tarif Super můžete mít bez jakýchkoliv smluvních závazků, což znamená, že si ho můžete aktivovat, vyzkoušet a kdykoliv zrušit. Druhou možností je získat slevu 2000 Kč na nový telefon s 5G technologií, avšak v takovém případě budete vázáni na smlouvu po dobu 24 měsíců.</p>\n<p><img alt=\"Vodafone: Smlouva nebo bez ní\" height=\"764\" src=\"/wp-content/uploads/2023/06/vodafone1.png\" width=\"826\"/></p>\n<h2 id=\"dalsi-neomezene-tarify-od-vodafone\">Další neomezené tarify od Vodafone</h2>\n<p>Kromě testovaného tarifu Super nabízí Vodafone také další dvě neomezené varianty, a to tarify Basic a Premium 5G. Oba tyto tarify zahrnují neomezené volání a SMS v rámci České republiky a Evropské unie, ale liší se v rychlosti internetového připojení. Tarif Basic nabízí rychlost pouze 2 Mb/s a je vhodný pro uživatele, kteří nepotřebují větší množství dat na svém mobilu. I tento tarif lze mít se smluvním závazkem na 2 roky a získat slevu 2000 Kč na nový 5G telefon.</p>\n<p>Tarif Premium 5G je pak rozumnou volbou pro ty, kteří nechtějí být omezeni na internetu a chtějí co nejrychlejší připojení. Tento tarif nabízí neomezený objem dat s využitím 5G technologie a slevu 7000 Kč na nový 5G telefon. Stejně jako tarif Basic, i tento tarif má smluvní závazek na 24 měsíců. Pokud nepotřebujete slevu na telefon, můžete všechny tyto tarify mít bez jakýchkoliv smluvních závazků.</p>\n<p>Měsíční poplatek za tarif Basic činí 697 Kč a za tarif Premium 5G 1307 Kč. Nakonec závisí na vašich preferencích, zda zvolit tarif Super nebo upřednostnit rychlejší a plně neomezený internet u vyššího tarifu.</p>\n<p><img alt=\"Další neomezené tarify od Vodafone\" height=\"760\" src=\"/wp-content/uploads/2023/06/vodafonetarif.png\" width=\"1147\"/></p>\n<h2 id=\"tarify-s-neomezenym-volanim-a-sms\">Tarify s neomezeným voláním a SMS</h2>\n<p>Kromě neomezených tarifů nabízí Vodafone také varianty Tarify s neomezeným voláním a SMS, které lze využít tam, kde není dostupné pevné internetové připojení. Tato řada tarifů nabízí tři možnosti s datovými objemy 3 GB, 6 GB nebo 10 GB, které můžete využívat například během dovolené, na internátu, na chatě, nebo kdekoli, kde není dostupné Wi-Fi připojení nebo jiná možnost připojení k internetu.</p>\n<p><img alt=\"Vodafone: Tarify s neomezeným voláním a SMS\" height=\"649\" src=\"/wp-content/uploads/2023/06/vodafone2.png\" width=\"1129\"/></p>\n<h2 id=\"zakaznicka-podpora\">Zákaznická podpora</h2>\n<p>Vodafone zajistil podporu prostřednictvím klientské linky, kde můžete snadno kontaktovat operátory. Obratně byste byli přepojeni na operátora bez nadměrného čekání, avšak doba, kdy voláte, může hrát roli v rychlosti obsluhy. Během našeho testování jsme mluvili s operátorkou, která byla dobře informovaná a ochotná nám poskytnout odpovědi na naše otázky. Avšak stalo se nám, že jsme chtěli více času na promyšlení výběru neomezeného tarifu, ale operátorka nám se snažila prodat produkt rychle.</p>\n<p>Na webových stránkách Vodafone naleznete možnost live chatu, i když emailový kontakt nebo kontaktní formulář nejsou k dispozici. I když live chat může být efektivní, naše zkušenosti s ním nebyly vždy pozitivní. Pokusili jsme se několikrát položit otázky během několika dnů v různých časech, ale vždy jsme obdrželi odpověď, že se momentálně zpracovává jiný dotaz a že máme zanechat telefonní číslo pro zpětné volání. Toto řešení je sice v pořádku, ale ne v okamžiku, kdy potřebujete okamžité odpovědi.</p>\n<p>Nakonec se nám podařilo spojit se na live chatu, ale stále jsme nezískali odpovědi na naše dotazy. Operátorka nás upozornila, že tento chat slouží především k prodeji a že běžné otázky zde nemají prioritu. Na základě těchto zkušeností hodnotíme zákaznickou podporu Vodafone jako nedostatečnou. Na druhé straně, telefonická podpora se ukázala být mnohem lepší, poskytla nám všechny potřebné informace.</p>\n<h2 id=\"na-co-si-dat-u-vodafonu-pozor\">Na co si dát u Vodafonu pozor</h2>\n<p>Neomezený tarif Super má rychlost 10 Mb/s. Slovo neomezený se tu vztahuje na objem dat, ne na rychlost, a to je rozdíl, který lidé zjišťují až při streamování videa.</p>\n<p>Zrychlení na plnou rychlost je možné, ale jen na 24 hodin a v rámci funkce, kterou si musíte aktivovat. Trvale to neplatí.</p>\n<p>MMS v tarifu nejsou. Za každou zaplatíte 4,54 Kč, což je u tarifu za 877 Kč měsíčně nepříjemné překvapení.</p>\n<p>Sleva 2000 Kč na telefon znamená závazek. Než na ni kývnete, spočítejte si, kolik zaplatíte navíc za celou dobu smlouvy — u tarifu za 877 Kč měsíčně je dvouletý závazek částka v desítkách tisíc.</p>\n<p>A podpora je slabé místo. Při testu se sice podařilo spojit se na live chatu, ale odpovědi na dotazy z toho nevzešly.</p>\n<h2 id=\"pro-koho-je-tarif-super-a-pro-koho-ne\">Pro koho je tarif Super a pro koho ne</h2>\n<p>Sedí tomu, kdo hodně telefonuje a potřebuje data bez hlídání objemu, ale nestreamuje ve vysoké kvalitě.</p>\n<p>Nesedí tomu, kdo chce rychlé připojení pořád. Deset megabitů je dnes na mobilní data málo a levnější tarif Basic s dvěma megabity ještě míň.</p>\n<h2 id=\"zaverem\">Závěrem</h2>\n<p>Tarif Super za 877 Kč měsíčně dá neomezená data, ale při rychlosti 10 Mb/s. Kdo to ví dopředu, spokojený bude.</p>\n<p>Chybějící MMS, závazek u slevy na telefon a podpora, ze které při testu nevzešly odpovědi, jsou tři důvody, proč si nabídku projít pořádně.</p>"
+ "body": "<p><a href=\"/vodafone\" rel=\"nofollow noopener sponsored\">Vodafone</a> představuje širokou paletu neomezených mobilních tarifů s třemi variantami, které se vyznačují rozdílnou rychlostí internetového připojení. Klíčový rozdíl mezi těmito třemi tarify spočívá v rychlosti stahování dat. Tarif Super se ukazuje jako dobrá volba pro každodenní používání internetu na mobilu, a to včetně online her, sledování filmů v HD kvalitě a videohovorů. Rychlost internetu v rámci tohoto tarifu dosahuje 10 Mb/s. Nicméně, pokud máte chuť vyzkoušet rychlejší 5G připojení, máte tuto možnost také. Tarif Super vám totiž dovoluje na dobu 24 hodin „5x zrychlit internet na maximum“, což je jinak standardní součástí tarifu Premium 5G.</p>\n<p>MMS zprávy nejsou zahrnuty v základním tarifu Super a za jejich odeslání budete platit 4,54 Kč za každou. Výhodou tohoto tarifu je možnost volání a odesílání SMS zdarma v rámci Evropské unie, stejně jako v rámci celé České republiky.</p>\n<h2 id=\"smlouva-nebo-bez-ni\">Smlouva nebo bez ní</h2>\n<p>Měsíční poplatek za neomezený tarif Super činí 877 Kč. Oproti minulosti, kdy byly mobilní tarify obvykle spojeny s delším smluvním závazkem, máte nyní na výběr. Tarif Super můžete mít bez jakýchkoliv smluvních závazků, což znamená, že si ho můžete aktivovat, vyzkoušet a kdykoliv zrušit. Druhou možností je získat slevu 2000 Kč na nový telefon s 5G technologií, avšak v takovém případě budete vázáni na smlouvu po dobu 24 měsíců.</p>\n<p><img alt=\"Vodafone: Smlouva nebo bez ní\" height=\"764\" src=\"/wp-content/uploads/2023/06/vodafone1.png\" width=\"826\"/></p>\n<h2 id=\"dalsi-neomezene-tarify-od-vodafone\">Další neomezené tarify od Vodafone</h2>\n\n<p>Tarif Premium 5G je pak rozumnou volbou pro ty, kteří nechtějí být omezeni na internetu a chtějí co nejrychlejší připojení. Tento tarif nabízí neomezený objem dat s využitím 5G technologie a slevu 7000 Kč na nový 5G telefon. Stejně jako tarif Basic, i tento tarif má smluvní závazek na 24 měsíců. Pokud nepotřebujete slevu na telefon, můžete všechny tyto tarify mít bez jakýchkoliv smluvních závazků.</p>\n<p>Měsíční poplatek za tarif Basic činí 697 Kč a za tarif Premium 5G 1307 Kč. Nakonec závisí na vašich preferencích, zda zvolit tarif Super nebo upřednostnit rychlejší a plně neomezený internet u vyššího tarifu.</p>\n<p><img alt=\"Další neomezené tarify od Vodafone\" height=\"760\" src=\"/wp-content/uploads/2023/06/vodafonetarif.png\" width=\"1147\"/></p>\n<h2 id=\"tarify-s-neomezenym-volanim-a-sms\">Tarify s neomezeným voláním a SMS</h2>\n<p>Kromě neomezených tarifů nabízí Vodafone také varianty Tarify s neomezeným voláním a SMS, které lze využít tam, kde není dostupné pevné internetové připojení. Tato řada tarifů nabízí tři možnosti s datovými objemy 3 GB, 6 GB nebo 10 GB, které můžete využívat například během dovolené, na internátu, na chatě, nebo kdekoli, kde není dostupné Wi-Fi připojení nebo jiná možnost připojení k internetu.</p>\n<p><img alt=\"Vodafone: Tarify s neomezeným voláním a SMS\" height=\"649\" src=\"/wp-content/uploads/2023/06/vodafone2.png\" width=\"1129\"/></p>\n<h2 id=\"na-co-si-dat-u-vodafonu-pozor\">Na co si dát u Vodafonu pozor</h2>\n<p>Neomezený tarif Super má rychlost 10 Mb/s. Slovo neomezený se tu vztahuje na objem dat, ne na rychlost, a to je rozdíl, který lidé zjišťují až při streamování videa.</p>\n<p>Zrychlení na plnou rychlost je možné, ale jen na 24 hodin a v rámci funkce, kterou si musíte aktivovat. Trvale to neplatí.</p>\n<p>MMS v tarifu nejsou. Za každou zaplatíte 4,54 Kč, což je u tarifu za 877 Kč měsíčně nepříjemné překvapení.</p>\n<p>Sleva 2000 Kč na telefon znamená závazek. Než na ni kývnete, spočítejte si, kolik zaplatíte navíc za celou dobu smlouvy — u tarifu za 877 Kč měsíčně je dvouletý závazek částka v desítkách tisíc.</p>\n\n<h2 id=\"pro-koho-je-tarif-super-a-pro-koho-ne\">Pro koho je tarif Super a pro koho ne</h2>\n<p>Sedí tomu, kdo hodně telefonuje a potřebuje data bez hlídání objemu, ale nestreamuje ve vysoké kvalitě.</p>\n<p>Nesedí tomu, kdo chce rychlé připojení pořád. Deset megabitů je dnes na mobilní data málo a levnější tarif Basic s dvěma megabity ještě míň.</p>\n<h2 id=\"zaverem\">Závěrem</h2>\n<p>Tarif Super za 877 Kč měsíčně dá neomezená data, ale při rychlosti 10 Mb/s. Kdo to ví dopředu, spokojený bude.</p>\n"
 }

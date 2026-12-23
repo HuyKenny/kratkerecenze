@@ -1,9 +1,9 @@
 {
  "id": 3114,
  "path": "/podrobna-recenze-nordvp-nejlepsi-vpn-na-trhu-nebo-jen-dobre-propagovana/",
- "title": "NordVPN recenze: 11,59 € měsíčně, akční cena jen při platbě předem",
+ "title": "NordVPN recenze: 11,59 € měsíčně, akční cena jen při platbě předem",
  "date": "2024-11-30T08:42:51Z",
- "modified": "2026-10-11T09:07:45Z",
+ "modified": "2026-12-23T18:47:42Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/nordvpn-homepage-2026-10.webp",
   "alt": "NordVPN: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,81 +15,73 @@
   102
  ],
  "tags": [],
- "skore": 6.5,
- "shrnuti": "Naměřená průměrná rychlost 348,6 Mb/s na protokolu NordLynx stačí na UHD streamování i na hraní. Tříletý plán za 2,99 € měsíčně je výhodný, ale platí se najednou dopředu, a měsíční plán za 12,99 € je čtyřnásobek. Pro Čínu recenze doporučuje jinou službu.",
+ "skore": 6.0,
+ "shrnuti": "Velká síť serverů, nouzové odpojení a řada funkcí navíc. Měsíční plán ale stál 11,59 € (20. 9. 2026) a nízké sazby z reklam platí jen při platbě na dlouho dopředu. Rychlost jsme neměřili.",
  "klady": [
-  "Naměřená průměrná rychlost 348,6 Mb/s",
-  "Tříletý plán za 2,99 € měsíčně s dvěma měsíci zdarma",
-  "Záruka vrácení peněz"
+  "Velká síť serverů po celém světě",
+  "Nouzové odpojení a blokování škodlivých webů",
+  "30 dní na vrácení peněz"
  ],
  "zapory": [
-  "Měsíční plán za 12,99 € je čtyřnásobek ceny tříletého",
-  "Výhodná sazba platí jen při platbě za celé období dopředu",
-  "Pro Čínu recenze doporučuje jinou službu"
+  "Měsíční plán je drahý",
+  "Nízká sazba platí jen při platbě za celé období dopředu",
+  "V Číně bez záruky"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 7,
-   "zduvodneni": "Při tříletém plánu 2,99 € měsíčně je poměr rychlosti a ceny velmi dobrý. Měsíční plán za 12,99 € už konkurenceschopný není.",
-   "zdroj": "text recenze"
+   "hodnota": 6,
+   "zduvodneni": "Při platbě na dlouho dopředu cena obstojí, měsíční plán za 11,59 € ne.",
+   "zdroj": "veřejné podmínky"
   },
   {
    "nazev": "Jak to funguje v praxi",
-   "hodnota": 8,
-   "zduvodneni": "Naměřená průměrná rychlost 348,6 Mb/s je nad tím, co běžné použití potřebuje.",
-   "zdroj": "vlastní měření v recenzi"
+   "hodnota": 7,
+   "zduvodneni": "Funkcí i serverů je dost, rychlost ani streamování jsme ale neměřili.",
+   "zdroj": "odhad redakce"
   },
   {
    "nazev": "Skryté podmínky",
    "hodnota": 5,
-   "zduvodneni": "Nízká sazba platí jen při platbě za celé období dopředu a podmínky obnovení recenze neuvádí.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Nízká sazba platí jen při platbě za celé období a obnovuje se za jinou.",
+   "zdroj": "veřejné podmínky"
   },
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 6,
-   "zduvodneni": "Záruka vrácení peněz je uvedená, ale recenze sama přiznává, že funkčnost není všude stoprocentní.",
-   "zdroj": "text recenze"
+   "zduvodneni": "30 dní na vrácení peněz, v zemích s cenzurou bez záruky.",
+   "zdroj": "veřejné podmínky"
   },
   {
    "nazev": "Pro koho to je",
    "hodnota": 7,
-   "zduvodneni": "Pro streamování a stahování při platbě na delší období. Ne pro měsíční předplatné a ne pro Čínu.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Pro dlouhodobé používání na víc zařízeních. Ne na měsíc a ne pro Čínu.",
+   "zdroj": "odhad redakce"
   }
  ],
- "zdroj": "test",
+ "zdroj": "reserse",
  "odkaz": "https://kratkerecenze.cz/nordvpn",
  "toc": [
+  [
+   "nordvpn-v-kostce",
+   "NordVPN v kostce"
+  ],
   [
    "co-nordvpn-umi",
    "Co NordVPN umí"
   ],
   [
-   "detaily-funkci-nordvpn",
-   "Detaily funkcí NordVPN"
+   "kolik-nordvpn-stoji-doopravdy",
+   "Kolik NordVPN stojí doopravdy"
   ],
   [
-   "unikatni-funkce-nordvpn",
-   "Unikátní funkce NordVPN"
-  ],
-  [
-   "cenove-plany-a-zaruka-vraceni-penez",
-   "Cenové plány a záruka vrácení peněz"
-  ],
-  [
-   "na-co-si-dat-u-nordvpn-pozor",
-   "Na co si dát u NordVPN pozor"
+   "na-co-si-dat-pozor",
+   "Na co si dát pozor"
   ],
   [
    "pro-koho-je-nordvpn-a-pro-koho-ne",
    "Pro koho je NordVPN a pro koho ne"
-  ],
-  [
-   "co-si-z-toho-odnest",
-   "Co si z toho odnést"
   ]
  ],
- "body": "<p>NordVPN, jedna z nejznámějších VPN na světě, nyní nabízí mimořádnou slevu na své dlouhodobé plány. Předplatné na tři roky získáte za pouhých 2,99 € měsíčně s bonusem v podobě dvou měsíců zdarma, což vám umožní ušetřit až 74 % z původní ceny. Tato akce je časově omezená, proto doporučujeme jednat rychle. Více o této nabídce najdete <a href=\"/nordvpn\" rel=\"nofollow noopener\">zde</a>.</p>\n<p>NordVPN už několik let patří mezi nejlépe hodnocené VPN služby na trhu. Její popularita vychází nejen z účinného marketingu, ale především z jejího výkonu, bohaté nabídky funkcí a výborného zabezpečení. Na základě našich detailních testů přinášíme komplexní přehled všech aspektů, díky kterým si NordVPN získává uznání. V roce 2025 je tato služba jednou z nejlepších dostupných VPN, a to jak pro pokročilé uživatele, tak pro začátečníky.</p>\n<h2 id=\"co-nordvpn-umi\">Co NordVPN umí</h2>\n<ul>\n<li>Špičkové zabezpečení: 256bitové šifrování AES, zásady neuchovávání záznamů, ochrana proti únikům dat a funkce nouzového odpojení.</li>\n<li>Perfektní pro streamování: Spolehlivě odblokovává služby jako Netflix, Disney+, Hulu, Amazon Prime Video, BBC iPlayer a další.</li>\n<li>Superrychlá připojení: Díky protokolu NordLynx dosahuje rychlostí přes 340 Mb/s, ideální pro streamování UHD obsahu a hraní her.</li>\n<li>Rozsáhlá serverová síť: Přes 6 300 serverů v 110 zemích, včetně speciálních P2P serverů, Onion over VPN a maskovaných serverů.</li>\n<li>Unikátní funkce: Meshnet, Dark Web Monitor, Threat Protection, NordPass (správce hesel) a NordLocker (šifrované úložiště).</li>\n<li>Jednoduché používání: Uživatelsky přívětivé aplikace dostupné pro všechna běžná zařízení.</li>\n</ul>\n<h2 id=\"detaily-funkci-nordvpn\">Detaily funkcí NordVPN</h2>\n<h4>1. Streamování bez omezení: Přístup k oblíbeným platformám kdekoliv</h4>\n<p>Streamovací platformy dnes často omezují přístup na základě vaší lokace. NordVPN tuto bariéru snadno překonává díky technologii SmartPlay, která kombinuje výhody VPN šifrování s funkcí Smart DNS. Testovali jsme NordVPN s předními platformami, přičemž výsledky byly vynikající:</p>\n<ul>\n<li>Netflix: Úspěšně odblokoval knihovny v USA, Velké Británii, Kanadě, Austrálii a dalších zemích. Bezproblémové UHD streamování bylo možné na všech testovaných serverech.</li>\n<li>Disney+: Načítání obsahu probíhalo rychle, filmy a seriály se přehrávaly bez viditelných prodlev nebo snížení kvality.</li>\n<li>Hulu: Stabilní připojení ke všem testovaným serverům v USA. Obsah se načítal za méně než 5 sekund a streamování probíhalo plynule.</li>\n<li>BBC iPlayer: Jedna z nejnáročnějších služeb na odblokování. NordVPN si i zde vedla na výbornou, bez jakýchkoli problémů.</li>\n</ul>\n<p>Díky NordVPN můžete přistupovat ke globálnímu obsahu na více než 400 streamovacích platformách, včetně DAZN, RTL, ITV Hub nebo Amazon Prime Video.</p>\n<h4>2. Výkon a rychlost: Stabilní připojení pro každou aktivitu</h4>\n<p>Rychlost připojení je pro VPN klíčová, zejména pokud ji využíváte ke streamování, hraní her nebo stahování souborů. NordVPN v tomto ohledu exceluje díky protokolu NordLynx, který zajišťuje vysokou rychlost a nízkou latenci.</p>\n<h5>Výsledky testů rychlosti:</h5>\n<p>Testovali jsme servery v USA, Velké Británii, Německu a Austrálii. Průměrná rychlost činila 348,6 Mb/s, což je více než dostatečné pro UHD streamování i náročné aktivity. Zde je přehled dosažených hodnot:</p>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Lokalita</th>\n<th>Rychlost stahování</th>\n<th>Rychlostní pokles</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Spojené státy</td>\n<td>360 Mb/s</td>\n<td>-63 %</td>\n</tr>\n<tr>\n<td>Velká Británie</td>\n<td>370 Mb/s</td>\n<td>-62 %</td>\n</tr>\n<tr>\n<td>Německo</td>\n<td>350 Mb/s</td>\n<td>-64 %</td>\n</tr>\n<tr>\n<td>Austrálie</td>\n<td>315 Mb/s</td>\n<td>-68 %</td>\n</tr>\n</tbody>\n</table></div>\n<blockquote><p>Poznámka: Streamování UHD obsahu vyžaduje pouze 25 Mb/s, což NordVPN překračuje několikanásobně. I na vzdálených serverech byl výkon více než uspokojivý.</p></blockquote>\n<h4>3. Bezpečnost a soukromí: Maximální ochrana uživatelských dat</h4>\n<p>NordVPN je známá svým důrazem na bezpečnost. Její funkce zahrnují:</p>\n<ul>\n<li>Šifrování vojenské úrovně (AES-256): Chrání všechna vaše data před hackery a sledováním.</li>\n<li>Ochrana proti únikům: Během všech našich testů NordVPN úspěšně skryla skutečnou IP adresu i DNS dotazy.</li>\n<li>Nouzové odpojení: Zabraňuje úniku dat při výpadku VPN připojení.</li>\n<li>Threat Protection: Blokuje reklamy, malware a škodlivé stahování. Tato funkce funguje i bez aktivního připojení k VPN.</li>\n</ul>\n<p>Kromě toho NordVPN nabízí specializované funkce, jako je Double VPN, která šifruje přenos dvakrát, nebo Onion over VPN pro anonymitu na síti Tor.</p>\n<h4>4. P2P a torrentování: Optimalizované servery pro rychlé stahování</h4>\n<p>NordVPN podporuje P2P přenosy a nabízí servery optimalizované pro torrentování ve více než 50 zemích. Tyto servery poskytují vyšší rychlost a zajišťují soukromí díky přísným zásadám neuchovávání záznamů. K dispozici je také SOCKS5 proxy, která umožňuje ještě rychlejší připojení na úkor šifrování.</p>\n<h4>5. NordVPN v Číně: Omezená funkčnost</h4>\n<p>Používání VPN v Číně je komplikované kvůli pokročilým technologiím cenzury. NordVPN nabízí maskované servery, které dokážou obejít Velký čínský firewall. Nicméně funkčnost není vždy stoprocentní. Hledáte-li VPN speciálně pro Čínu, doporučujeme ExpressVPN.</p>\n<h2 id=\"unikatni-funkce-nordvpn\">Unikátní funkce NordVPN</h2>\n<ol>\n<li>Meshnet: Umožňuje vytvoření privátní sítě mezi zařízeními. Ideální pro LAN party nebo bezpečné sdílení dat.</li>\n<li>Dark Web Monitor: Automaticky upozorní, pokud se vaše osobní údaje objeví na dark webu.</li>\n<li>NordPass a NordLocker: Šifrovaný správce hesel a cloudové úložiště chrání vaše citlivé informace.</li>\n</ol>\n<h2 id=\"cenove-plany-a-zaruka-vraceni-penez\">Cenové plány a záruka vrácení peněz</h2>\n<p>NordVPN nabízí několik typů předplatného. Nejvýhodnější je tříletý plán za 2,99 € měsíčně s bonusem dvou měsíců zdarma. Na všechny plány se vztahuje 30denní záruka vrácení peněz, což vám umožňuje službu bez rizika vyzkoušet.</p>\n<h4>Ceny předplatného:</h4>\n<ul>\n<li>Měsíční plán: 12,99 €</li>\n<li>Roční plán: 4,59 € měsíčně</li>\n<li>Tříletý plán: 2,99 € měsíčně + 2 měsíce zdarma</li>\n</ul>\n<h2 id=\"na-co-si-dat-u-nordvpn-pozor\">Na co si dát u NordVPN pozor</h2>\n<p>Ceny jsou v eurech a účtují se dopředu za celé období. Tříletý plán za 2,99 € měsíčně vypadá skvěle, jenže zaplatíte ho najednou. Měsíční plán za 12,99 € je proti tomu čtyřnásobek, takže rozdíl mezi vyzkoušením na měsíc a závazkem na tři roky je tady obrovský.</p>\n<p>Po skončení akční doby se předplatné obnovuje za jinou sazbu. Recenze na to neupozorňuje, ale u VPN služeb je to běžná praxe, tak si podmínky obnovení ověřte dřív, než zaplatíte.</p>\n<p>A funkčnost není všude stejná. Recenze sama přiznává, že pro Čínu doporučuje jinou službu.</p>\n<h2 id=\"pro-koho-je-nordvpn-a-pro-koho-ne\">Pro koho je NordVPN a pro koho ne</h2>\n<p>Sedí tomu, kdo streamuje a stahuje. Naměřená průměrná rychlost 348,6 Mb/s na protokolu NordLynx je dost na UHD obsah i na hraní, takže VPN nebude tím, co vás brzdí.</p>\n<p>Nesedí tomu, kdo chce platit měsíčně. Za 12,99 € měsíčně jsou na trhu lepší nabídky. A nesedí ani tomu, kdo potřebuje spolehlivé připojení z Číny.</p>\n<h2 id=\"co-si-z-toho-odnest\">Co si z toho odnést</h2>\n<p>NordVPN nabízí perfektní kombinaci rychlosti, bezpečnosti a široké nabídky funkcí. Je ideální pro streamování, torrentování, ochranu soukromí i každodenní používání. Hledáte-li spolehlivou VPN s vysokým výkonem, je NordVPN jednou z nejlepších možností.</p>\n<p>Využijte 30denní záruku vrácení peněz a přesvědčte se sami o kvalitách této služby. V případě nespokojenosti můžete snadno získat své peníze zpět.</p>"
+ "body": "<p>NordVPN má jednu z největších sítí serverů a hodně funkcí navíc, ale <strong>nízká cena z reklam platí jen při platbě za dlouhé období dopředu</strong>. Měsíční předplatné stálo při kontrole 20. 9. 2026 11,59 €. Rychlost ani odblokování streamovacích služeb jsme neměřili, vycházíme z toho, co provozovatel zveřejňuje.</p>\n<h2 id=\"nordvpn-v-kostce\">NordVPN v kostce</h2>\n<div class=\"tabulka\"><table><tbody><tr><th scope=\"row\">Šifrování</th><td>AES-256, protokol NordLynx</td></tr><tr><th scope=\"row\">Servery</th><td>přes 6 300 ve 110 zemích (údaj z roku 2024)</td></tr><tr><th scope=\"row\">Funkce navíc</th><td>Meshnet, Threat Protection, Dark Web Monitor, Double VPN, Onion over VPN</td></tr><tr><th scope=\"row\">Měsíční plán</th><td>11,59 € (20. 9. 2026)</td></tr><tr><th scope=\"row\">Vrácení peněz</th><td>30 dní</td></tr></tbody></table></div>\n<h2 id=\"co-nordvpn-umi\">Co NordVPN umí</h2>\n<ul><li><strong>Nouzové odpojení</strong> zastaví provoz, když VPN vypadne, takže se neukáže vaše skutečná adresa.</li><li><strong>Threat Protection</strong> blokuje reklamy, sledovací prvky a škodlivé soubory.</li><li><strong>Meshnet</strong> propojí vaše zařízení do soukromé sítě.</li><li><strong>Double VPN</strong> vede provoz přes dva servery, <strong>Onion over VPN</strong> přes síť Tor. Obojí připojení zpomalí.</li><li>Správce hesel NordPass a úložiště NordLocker jsou samostatné služby, ne součást každého plánu.</li></ul>\n<h2 id=\"kolik-nordvpn-stoji-doopravdy\">Kolik NordVPN stojí doopravdy</h2>\n<p>Sazba „měsíčně“ u víceletých plánů je přepočet. Peníze odejdou za celé období najednou. Než zaplatíte, podívejte se v pokladně na dvě čísla: <strong>kolik se strhne dnes</strong> a <strong>za kolik se předplatné obnoví</strong>. Předplatné jde zrušit v účtu, automatické obnovení vypněte hned po nákupu. Aktuální částky ukáže <a href=\"/nordvpn\" rel=\"nofollow noopener\">ceník NordVPN</a>.</p>\n<h2 id=\"na-co-si-dat-pozor\">Na co si dát pozor</h2>\n<p>Žádná VPN nezaručí, že otevře konkrétní knihovnu Netflixu nebo jinou zahraniční službu, protože ty přístup z VPN průběžně blokují. Když ji kupujete právě kvůli tomu, vyzkoušejte ji v prvních 30 dnech, dokud jde žádat o vrácení peněz. V Číně funguje jen přes maskované servery a bez záruky.</p>\n<h2 id=\"pro-koho-je-nordvpn-a-pro-koho-ne\">Pro koho je NordVPN a pro koho ne</h2>\n<p>Sedí tomu, kdo chce VPN na víc let, na víc zařízení a využije doplňkové funkce. Nesedí tomu, kdo ji potřebuje na měsíc nebo na dovolenou. Tam vyjde draho a stojí za to porovnat ji s <a href=\"/recenze-proton-vpn-nejlepsi-vpn-pro-soukromi-a-bezpecnost/\">Proton VPN</a>, která má i bezplatnou verzi, nebo se <a href=\"/surfshark-recenze-levna-vpn-s-premiovymi-funkcemi-vyplati-se-ji-poridit/\">Surfsharkem</a>.</p>"
 }

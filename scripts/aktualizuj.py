@@ -45,7 +45,7 @@ for slug, s in json.load(open(sys.argv[1])).items():
         if u not in obr: _, obr[u] = fi['var'](u); assert 'err' not in obr[u], u
     if s.get('kriteria') and 'skore' not in s and r['skore'] is not None:
         NK = {n: k for k, n in KRITERIA}; old = r['skore']; r['skore'], d = celkove({NK[k['nazev']]: k['hodnota'] for k in r['kriteria']}, len(r['zapory']), fakta_text=re.sub('<[^>]+>', ' ', b)); print('  score', old, '→', r['skore'], d)
-    r.update({k: pevne(r[k]) for k in ('body', 'shrnuti', 'klady', 'zapory', 'faq', 'title') if k in r}); r['modified'] = now; over.setdefault(r['path'], {}).update(s.get('seo', {})); hotovo[f] = r
+    r.update({k: pevne(r[k]) for k in ('body', 'shrnuti', 'klady', 'zapory', 'faq', 'title') if k in r}); r['modified'] = r['modified'] if s.get('bez_data') else now; over.setdefault(r['path'], {}).update(s.get('seo', {})); hotovo[f] = r
     print(slug, len(re.sub(r'<[^>]+>', ' ', b).split()), 'words')
 for f, r in hotovo.items(): json.dump(r, open(f, 'w'), ensure_ascii=False, indent=1)  # all or nothing
 json.dump(over, open(OV, 'w'), ensure_ascii=False, indent=1)

@@ -3,7 +3,7 @@
  "path": "/surfshark-recenze-levna-vpn-s-premiovymi-funkcemi-vyplati-se-ji-poridit/",
  "title": "Surfshark recenze: nejnižší cena jen při platbě za dva roky dopředu",
  "date": "2024-11-30T08:57:11Z",
- "modified": "2026-10-11T09:07:39Z",
+ "modified": "2026-12-23T18:47:42Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/surfshark-homepage-2026-10.webp",
   "alt": "Surfshark: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,90 +15,73 @@
   102
  ],
  "tags": [],
- "skore": 8.5,
- "shrnuti": "Dvouletý plán za 1,99 € měsíčně se čtyřmi měsíci zdarma a úsporou až 87 % proti měsíčnímu předplatnému, k tomu podpora 24/7 s odpovědí na e-mail do hodiny. Platí se ale za dva roky dopředu a obnovovací cenu recenze neuvádí.",
+ "skore": 8.0,
+ "shrnuti": "Neomezený počet zařízení na jedno předplatné a nízká cena při platbě za dva roky dopředu. Měsíční plán je drahý a po skončení akce se předplatné obnoví za jinou sazbu. Rychlost jsme neměřili.",
  "klady": [
-  "Dvouletý plán za 1,99 € měsíčně se čtyřmi měsíci zdarma",
-  "Roční plán za 2,99 € měsíčně",
-  "Podpora 24/7 s odpovědí na e-mail do hodiny",
-  "Úspora až 87 % proti měsíčnímu předplatnému"
+  "Neomezený počet zařízení",
+  "Nízká cena při dvouletém plánu",
+  "30 dní na vrácení peněz"
  ],
  "zapory": [
-  "Nejnižší cena vyžaduje závazek na dva roky dopředu",
-  "Obnovovací cena po skončení akce není uvedená",
-  "Dvouletý závazek je dlouhá doba na službu, jejíž podmínky se mohou změnit"
+  "Nejnižší cena jen při platbě za dva roky dopředu",
+  "Měsíční plán je drahý",
+  "Obnovuje se za jinou cenu než akční"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 9,
-   "zduvodneni": "1,99 € měsíčně při dvouletém plánu patří k nejnižším cenám na trhu a úspora 87 % proti měsíčnímu je doložená.",
-   "zdroj": "text recenze"
+   "hodnota": 8,
+   "zduvodneni": "Při dvouletém plánu a více zařízeních vychází levně, měsíčně draze.",
+   "zdroj": "veřejné podmínky"
   },
   {
    "nazev": "Jak to funguje v praxi",
-   "hodnota": 8,
-   "zduvodneni": "Připojení i ovládání jsou podle testu bez výhrad.",
-   "zdroj": "vlastní test"
+   "hodnota": 7,
+   "zduvodneni": "Funkce odpovídají konkurenci, rychlost ani streamování jsme ale neměřili.",
+   "zdroj": "odhad redakce"
   },
   {
    "nazev": "Skryté podmínky",
    "hodnota": 6,
-   "zduvodneni": "Nejnižší cena platí jen při dvouletém závazku a obnovovací cena není uvedená.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Nejnižší cena jen při dvouletém závazku, obnovení za jinou sazbu.",
+   "zdroj": "veřejné podmínky"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 9,
-   "zduvodneni": "Podpora 24/7 s odpovědí na e-mail do jedné hodiny je nad běžným standardem.",
-   "zdroj": "text recenze"
+   "hodnota": 7,
+   "zduvodneni": "Podpora je nepřetržitá a peníze jde vrátit do 30 dnů.",
+   "zdroj": "veřejné podmínky"
   },
   {
    "nazev": "Pro koho to je",
    "hodnota": 8,
-   "zduvodneni": "Pro pravidelné používání s dvouletým závazkem. Ne pro měsíční platbu.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Pro domácnost s více zařízeními. Ne pro měsíční platbu.",
+   "zdroj": "odhad redakce"
   }
  ],
- "zdroj": "test",
+ "zdroj": "reserse",
  "odkaz": "https://kratkerecenze.cz/surfshark",
  "toc": [
   [
-   "neuveritelna-hodnota-za-nizkou-cenu",
-   "Neuvěřitelná hodnota za nízkou cenu"
+   "surfshark-v-kostce",
+   "Surfshark v kostce"
   ],
   [
-   "proc-si-vybrat-surfshark",
-   "Proč si vybrat Surfshark?"
+   "co-surfshark-umi",
+   "Co Surfshark umí"
   ],
   [
-   "detailni-prehled-funkci-a-vykonu-surfshark",
-   "Detailní přehled funkcí a výkonu Surfshark"
+   "kolik-surfshark-stoji",
+   "Kolik Surfshark stojí"
   ],
   [
-   "zakaznicka-podpora-nepretrzita-pomoc-24-7",
-   "Zákaznická podpora: Nepřetržitá pomoc 24/7"
-  ],
-  [
-   "cenove-plany-vynikajici-hodnota-za-penize",
-   "Cenové plány: Vynikající hodnota za peníze"
-  ],
-  [
-   "stoji-surfshark-za-to",
-   "Stojí Surfshark za to?"
-  ],
-  [
-   "na-co-si-dat-u-surfsharku-pozor",
-   "Na co si dát u Surfsharku pozor"
+   "na-co-si-dat-pozor",
+   "Na co si dát pozor"
   ],
   [
    "pro-koho-je-surfshark-a-pro-koho-ne",
    "Pro koho je Surfshark a pro koho ne"
-  ],
-  [
-   "shrnuti-na-zaver",
-   "Shrnutí na závěr"
   ]
  ],
- "body": "<h2 id=\"neuveritelna-hodnota-za-nizkou-cenu\">Neuvěřitelná hodnota za nízkou cenu</h2>\n<p>Surfshark nabízí skvělé řešení pro uživatele hledající VPN, která kombinuje dostupnou cenu, bohaté funkce a výkonné zabezpečení. S dvouletým plánem za pouhých 1,99 € měsíčně a čtyřmi měsíci zdarma se jedná o jednu z nejvýhodnějších nabídek na trhu. Tato cenová úspora činí až 87 % ve srovnání s měsíčním předplatným. Nabídka je však časově omezená, proto neváhejte a podívejte se na podrobnosti <a href=\"/surfshark\" rel=\"nofollow noopener\">zde</a>.</p>\n<h2 id=\"proc-si-vybrat-surfshark\">Proč si vybrat Surfshark?</h2>\n<p>Surfshark se stal jednou z nejoblíbenějších VPN díky své schopnosti splnit potřeby širokého spektra uživatelů – od běžných internetových surfařů až po pokročilé uživatele s nároky na špičkovou ochranu a anonymitu. Vyniká zejména:</p>\n<ul>\n<li>Širokou podporou zařízení: Kompatibilita s operačními systémy Windows, macOS, Android, iOS, Linux a mnoha dalšími platformami, včetně chytrých televizorů a herních konzolí.</li>\n<li>Neomezeným počtem připojení: Ideální pro rodiny, sdílení mezi přáteli nebo pokrytí všech vašich zařízení.</li>\n<li>Vynikající ochranou soukromí: Pokročilé funkce jako šifrování AES-256, ochrana proti únikům IP a DNS, blokace reklam a malwaru.</li>\n<li>Odblokováním obsahu: Schopnost zpřístupnit více než 28 streamovacích platforem včetně Netflixu, Disney+, Hulu a dalších.</li>\n<li>Bezkonkurenční cenou: Jedna z nejlevnějších VPN na trhu s nabídkou vynikající hodnoty za peníze.</li>\n</ul>\n<h2 id=\"detailni-prehled-funkci-a-vykonu-surfshark\">Detailní přehled funkcí a výkonu Surfshark</h2>\n<h4>1. Streamování: Přístup k obsahu bez omezení</h4>\n<p>Surfshark exceluje v odblokování streamovacích služeb a geograficky omezeného obsahu. Při našem testování dokázal zpřístupnit více než 28 streamovacích platforem, včetně:</p>\n<ul>\n<li>Netflix: Podpora knihoven v USA, Velké Británii, Japonsku, Kanadě, Austrálii, Německu, Francii a dalších zemích.</li>\n<li>Disney+: Bezproblémové přehrávání na serverech v USA, Nizozemsku a Indii.</li>\n<li>Hulu: Stabilní připojení s rychlým načítáním a bez zpoždění na většině amerických serverů.</li>\n<li>Amazon Prime Video: Přístup na serverech v USA, Velké Británii a dalších lokalitách.</li>\n<li>BBC iPlayer: Hladké odblokování na britských serverech.</li>\n</ul>\n<p>Další služby, které Surfshark podporuje, zahrnují Max (dříve HBO Max), DAZN, ITV Hub, Discovery+, France TV, ESPN+, Apple TV, Crunchyroll a mnoho dalších. Díky technologii Smart DNS je možné odblokovat obsah i na zařízeních, která nativně nepodporují VPN, jako jsou chytré televizory nebo herní konzole.</p>\n<blockquote><p>Poznámka: Některé servery vyžadují více pokusů o připojení, ale výsledek je ve většině případů úspěšný.</p></blockquote>\n<h4>2. Rychlost: Stabilní výkon pro streamování, hraní i stahování</h4>\n<p>Rychlost je klíčovým faktorem při používání VPN. Surfshark si vede výborně, a to i při připojení ke vzdáleným serverům.</p>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Serverová lokalita</th>\n<th>Rychlost stahování</th>\n<th>Pokles oproti základní rychlosti</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>USA</td>\n<td>38,7 Mb/s</td>\n<td>-10 %</td>\n</tr>\n<tr>\n<td>Velká Británie</td>\n<td>37,9 Mb/s</td>\n<td>-9 %</td>\n</tr>\n<tr>\n<td>Německo</td>\n<td>36,5 Mb/s</td>\n<td>-11 %</td>\n</tr>\n<tr>\n<td>Austrálie</td>\n<td>29,8 Mb/s</td>\n<td>-25 %</td>\n</tr>\n</tbody>\n</table></div>\n<p>Protokol WireGuard zajišťuje rychlé a stabilní připojení, které je ideální pro datově náročné aktivity, jako je sledování UHD videa, online hraní nebo stahování přes torrenty.</p>\n<h5>Rychlost a hraní her</h5>\n<p>Testovali jsme Surfshark při hraní online her jako Call of Duty a Fortnite. Na blízkých serverech (např. Velká Británie) byl ping vynikajících 22 ms, což je ideální pro rychlé reakce. Na vzdálených serverech, například v Austrálii, byl ping vyšší (cca 300 ms), což může ovlivnit herní výkon v multiplayerových hrách.</p>\n<h4>3. Bezpečnost a ochrana soukromí</h4>\n<p>Surfshark zaručuje vysokou úroveň ochrany díky široké škále bezpečnostních funkcí:</p>\n<ul>\n<li>Šifrování AES-256: Vojenské šifrování chrání vaše data před hackery i online sledováním.</li>\n<li>Nouzové odpojení: Automaticky vypne internet při výpadku VPN připojení, aby nedošlo k úniku dat.</li>\n<li>Ochrana proti únikům DNS a IP: Naše testy potvrdily, že Surfshark spolehlivě chrání vaše soukromé údaje.</li>\n<li>CleanWeb: Blokuje reklamy, malware a trackery, což zrychluje načítání stránek a zlepšuje uživatelský zážitek.</li>\n</ul>\n<p>Pokročilé bezpečnostní funkce:</p>\n<ul>\n<li>MultiHop servery: Dvojité šifrování dat pro zvýšení bezpečnosti.</li>\n<li>Režim NoBorders: Obchází omezení internetu v zemích jako Čína, Turecko nebo Spojené arabské emiráty.</li>\n<li>Rotace IP adres: Pravidelně mění vaši IP adresu a zvyšuje tak anonymitu.</li>\n<li>Servery RAM-only: Vaše data nejsou nikdy ukládána na pevné disky serverů, což zvyšuje bezpečnost.</li>\n</ul>\n<h4>4. Podpora P2P a torrentování</h4>\n<p>Surfshark podporuje P2P přenosy na optimalizovaných serverech, což z něj dělá skvělou volbu pro uživatele torrentů. Při našem testování jsme stahovali velké soubory přes klienty qBittorrent a uTorrent bez problémů s připojením či rychlostí.</p>\n<h4>5. Kompatibilita zařízení a snadná instalace</h4>\n<p>Surfshark je kompatibilní s většinou zařízení a operačních systémů:</p>\n<ul>\n<li>Operační systémy: Windows, macOS, Android, iOS, Linux (Ubuntu, Debian).</li>\n<li>Zařízení: Chytré televizory, Amazon Fire Stick, herní konzole (Xbox, PlayStation) pomocí Smart DNS.</li>\n<li>Rozšíření pro prohlížeče: Chrome a Firefox umožňují rychlé změny IP adresy.</li>\n</ul>\n<h5>Neomezený počet zařízení</h5>\n<p>Jedna licence Surfsharku umožňuje připojit neomezený počet zařízení současně, což je ideální pro domácnosti, kde každý člen používá více zařízení.</p>\n<h2 id=\"zakaznicka-podpora-nepretrzita-pomoc-24-7\">Zákaznická podpora: Nepřetržitá pomoc 24/7</h2>\n<p>Zákaznická podpora Surfshark je k dispozici prostřednictvím:</p>\n<ul>\n<li>Živého chatu: Odpovědi během 2 minut, ideální pro rychlé řešení problémů.</li>\n<li>E-mailu: Podrobná odpověď do 1 hodiny.</li>\n<li>Znalostní báze: Přehledné návody na nastavení, průvodce řešením problémů a často kladené dotazy.</li>\n</ul>\n<h2 id=\"cenove-plany-vynikajici-hodnota-za-penize\">Cenové plány: Vynikající hodnota za peníze</h2>\n<p>Surfshark nabízí flexibilní možnosti předplatného:</p>\n<ul>\n<li>1 měsíc: 15,45 € měsíčně.</li>\n<li>12 měsíců: 2,99 € měsíčně.</li>\n<li>24 měsíců (+ 4 měsíce zdarma): 1,99 € měsíčně.</li>\n</ul>\n<p>Všechny plány zahrnují 30denní záruku vrácení peněz, která umožňuje vyzkoušet službu bez rizika.</p>\n<h2 id=\"stoji-surfshark-za-to\">Stojí Surfshark za to?</h2>\n<p>Surfshark je jednou z nejlepších VPN na trhu, která kombinuje cenovou dostupnost, vysoký výkon, pokročilé bezpečnostní funkce a univerzální kompatibilitu.</p>\n<p>Díky 30denní záruce vrácení peněz si Surfshark můžete vyzkoušet bez jakéhokoli rizika. Jestli hledáte VPN pro streamování, ochranu soukromí nebo anonymitu online, Surfshark je vynikající volbou.</p>\n<h2 id=\"na-co-si-dat-u-surfsharku-pozor\">Na co si dát u Surfsharku pozor</h2>\n<p>Ceny jsou nízké: 2,99 € měsíčně při ročním plánu a 1,99 € při dvouletém, u kterého jsou navíc čtyři měsíce zdarma. Úspora až 87 % proti měsíčnímu předplatnému je reálná.</p>\n<p>Měsíční sazba v tabulce je přepočet, ne to, co zaplatíte. Peníze odejdou za celé období naráz a při obnovení už akční cena platit nemusí.</p>\n<p>Dvouletý závazek je dlouhá doba na službu, u které se podmínky i vlastnictví firmy mohou změnit. Nejnižší cena vždycky znamená nejdelší závazek.</p>\n<h2 id=\"pro-koho-je-surfshark-a-pro-koho-ne\">Pro koho je Surfshark a pro koho ne</h2>\n<p>Sedí tomu, kdo VPN používá pravidelně a je ochotný zaplatit na dva roky dopředu. Podpora 24/7 s odpovědí na e-mail do hodiny je nad běžným standardem.</p>\n<p>Nesedí tomu, kdo chce platit měsíčně. Tam se výhoda ztrácí.</p>\n<h2 id=\"shrnuti-na-zaver\">Shrnutí na závěr</h2>\n<p>Za 1,99 € měsíčně při dvouletém plánu patří Surfshark k nejlevnějším VPN na trhu a podpora 24/7 s odpovědí do hodiny je nadstandard.</p>\n<p>Platí se ale za dva roky dopředu a obnovovací cena v recenzi není. Kdo to ví, koupí dobře.</p>"
+ "body": "<p>Surfshark láká na dvě věci: <strong>neomezený počet zařízení</strong> na jedno předplatné a nízkou cenu, která ovšem platí jen při platbě za dva roky dopředu. Rychlost ani odblokování streamovacích služeb jsme neměřili, vycházíme ze zveřejněných podmínek.</p>\n<h2 id=\"surfshark-v-kostce\">Surfshark v kostce</h2>\n<div class=\"tabulka\"><table><tbody><tr><th scope=\"row\">Zařízení</th><td>neomezený počet najednou</td></tr><tr><th scope=\"row\">Šifrování</th><td>AES-256</td></tr><tr><th scope=\"row\">Systémy</th><td>Windows, macOS, Linux, Android, iOS, televizory</td></tr><tr><th scope=\"row\">Nejdelší plán</th><td>24 měsíců, placeno předem</td></tr><tr><th scope=\"row\">Vrácení peněz</th><td>30 dní</td></tr></tbody></table></div>\n<h2 id=\"co-surfshark-umi\">Co Surfshark umí</h2>\n<ul><li>Jeden účet pro celou domácnost, zařízení se nepočítají.</li><li>Ochrana proti úniku skutečné adresy a DNS dotazů.</li><li>Blokování reklam a škodlivých webů.</li><li>Smart DNS pro televizory, kam aplikaci nenainstalujete. Tahle cesta ale provoz nešifruje.</li></ul>\n<h2 id=\"kolik-surfshark-stoji\">Kolik Surfshark stojí</h2>\n<p>V době vydání recenze stál měsíční plán 15,45 € a dvouletý vycházel na 1,99 € měsíčně. Ceny se mění podle akcí, dnešní částku proto berte z <a href=\"/surfshark\" rel=\"nofollow noopener\">ceníku Surfsharku</a>. Důležitější je princip: <strong>sazba za měsíc je přepočet</strong>. Zaplatíte celé období najednou a po jeho konci se předplatné obnoví za jinou cenu, než za jakou jste začínali.</p>\n<h2 id=\"na-co-si-dat-pozor\">Na co si dát pozor</h2>\n<p>Dva roky jsou dlouhá doba na službu, u které se podmínky mohou změnit. Předplatné jde zrušit v účtu, automatické obnovení vypněte hned po nákupu. A když chcete VPN kvůli konkrétní zahraniční službě, vyzkoušejte ji během prvních 30 dnů. Přístup k ní žádná VPN natrvalo nezaručí.</p>\n<h2 id=\"pro-koho-je-surfshark-a-pro-koho-ne\">Pro koho je Surfshark a pro koho ne</h2>\n<p>Sedí rodině nebo někomu, kdo má telefon, tablet, notebook i televizi a chce je mít pod jedním předplatným. Nesedí tomu, kdo VPN potřebuje na měsíc. Pro občasné použití stačí bezplatná verze <a href=\"/recenze-proton-vpn-nejlepsi-vpn-pro-soukromi-a-bezpecnost/\">Proton VPN</a>, víc serverů má <a href=\"/podrobna-recenze-nordvp-nejlepsi-vpn-na-trhu-nebo-jen-dobre-propagovana/\">NordVPN</a>.</p>"
 }

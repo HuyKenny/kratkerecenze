@@ -1,9 +1,9 @@
 {
  "id": 3634,
  "path": "/recenze-na-steam-deck-nelituji-ani-koruny-idealni-terapie-pro-vytizeneho-hrace/",
- "title": "Recenze na Steam Deck – nelituji ani koruny! Ideální terapie pro vytíženého hráče",
+ "title": "Steam Deck OLED recenze: herní počítač do ruky a jeho limity",
  "date": "2025-06-16T14:08:37Z",
- "modified": "2026-09-15T13:35:03Z",
+ "modified": "2026-12-23T18:47:42Z",
  "cover": {
   "src": "/wp-content/uploads/2025/06/20240712_100106.webp",
   "alt": "Steam Deck",
@@ -15,37 +15,36 @@
   63
  ],
  "tags": [],
- "skore": 8,
- "shrnuti": "Za 14 500 Kč přenosný počítač, který oživí knihovnu her někomu, kdo nemá čas sedět u stolu. OLED verze přidává displej 7,4 palce, 90 Hz, HDR a baterii 50 Wh. Je to ale pořád počítač: část her poběží s kompromisy a po čase unaví ruce.",
+ "skore": 8.0,
+ "shrnuti": "Přenosný herní počítač pro toho, kdo má knihovnu na Steamu. OLED verze přidává displej 7,4 palce, 90 Hz, HDR a baterii 50 Wh, výkon je ale stejný jako u původní verze a část her běží s kompromisy.",
  "klady": [
-  "Cena 14 500 Kč za přenosný herní počítač",
-  "OLED verze přidává 7,4palcový displej, 90 Hz a HDR",
-  "Baterie narostla ze 40 na 50 Wh",
-  "Knihovna her ze Steamu bez dalších nákladů"
+  "Knihovna her ze Steamu bez dalších nákladů",
+  "OLED verze má lepší displej a větší baterii",
+  "Rychlé uspání a návrat do hry"
  ],
  "zapory": [
-  "Část her běží s kompromisy nebo nepoběží vůbec",
-  "Po delším hraní unaví ruce i lehčí OLED verze",
-  "Valve vydalo novou revizi rok po původním modelu"
+  "Část her běží s kompromisy nebo vůbec",
+  "Antireflexní displej jen u verze 1 TB",
+  "Výkon OLED verze je stejný jako u původní"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 8,
-   "zduvodneni": "Za 14 500 Kč přenosný herní počítač s knihovnou, kterou už hráč má. V téhle kategorii nemá přímou konkurenci.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Kdo už hry na Steamu má, neplatí za ně znovu.",
+   "zdroj": "odhad redakce"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 7,
-   "zduvodneni": "Ovládání i ergonomie jsou podle recenze v pořádku, ale hmotnost po čase unaví a kompatibilita her není stoprocentní.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Systém je na hraní připravený, kompatibilita her ale není stoprocentní.",
+   "zdroj": "parametry výrobce"
   },
   {
    "nazev": "Skryté podmínky",
    "hodnota": 5,
-   "zduvodneni": "Recenze nezmiňuje, že kompatibilitu her je potřeba ověřovat předem, a revize zařízení přicházejí rychle.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Kompatibilitu her musíte ověřit předem a lepší displej má jen nejdražší verze.",
+   "zdroj": "parametry výrobce"
   },
   {
    "nazev": "Podpora a spolehlivost",
@@ -56,73 +55,37 @@
   {
    "nazev": "Pro koho to je",
    "hodnota": 8,
-   "zduvodneni": "Pro hráče s knihovnou na Steamu a málo času u stolu. Ne pro toho, kdo hraje jen velké novinky.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Pro hráče s knihovnou na Steamu. Ne pro toho, kdo hraje jen velké novinky.",
+   "zdroj": "odhad redakce"
   }
  ],
- "zdroj": "test",
+ "zdroj": "reserse",
  "odkaz": "https://herni-konzole.heureka.cz/valve-steam-deck-oled-512gb/#prehled/?haff=175236&utm_medium=affiliate",
  "toc": [
   [
-   "introducing-steam-deck-oled-nyni-v-prodeji",
-   "Introducing Steam Deck OLED – nyní v prodeji"
+   "oled-proti-puvodni-verzi",
+   "OLED proti původní verzi"
   ],
   [
-   "motivace",
-   "Motivace"
+   "ktere-hry-na-nem-pobezi",
+   "Které hry na něm poběží"
   ],
   [
-   "nintendo-zpopularizovalo-prenosne-hrani-jeste-predtim-nez-to",
-   "Nintendo zpopularizovalo „přenosné“ hraní ještě předtím, než to bylo cool"
+   "herni-rezim-a-plocha",
+   "Herní režim a plocha"
   ],
   [
-   "proc-zrovna-steam-deck-a-ne-jiny-handheld",
-   "Proč zrovna Steam Deck a ne jiný handheld?"
+   "na-co-si-dat-pozor",
+   "Na co si dát pozor"
   ],
   [
-   "sila-kompromisu",
-   "Síla kompromisu"
-  ],
-  [
-   "promysleny-ale-potreboval-lepsi-verzi",
-   "Promyšlený – ale potřeboval lepší verzi"
-  ],
-  [
-   "sedim-si-na-gauci-a-hraju",
-   "Sedím si na gauči a hraju"
-  ],
-  [
-   "obavy-z-ergonomie-zbytecne",
-   "Obavy z ergonomie? Zbytečné"
-  ],
-  [
-   "pouzivas-jak-chces",
-   "Používáš, jak chceš"
-  ],
-  [
-   "hlavni-nabidka-a-knihovna-her-prehledna-a-znama",
-   "Hlavní nabídka a knihovna her? Přehledná a známá"
-  ],
-  [
-   "jeste-si-polezim",
-   "Ještě si poležím…"
-  ],
-  [
-   "konzolovy-zazitek",
-   "Konzolový zážitek"
-  ],
-  [
-   "na-co-si-dat-u-steam-decku-pozor",
-   "Na co si dát u Steam Decku pozor"
+   "steam-deck-rog-ally-nebo-switch",
+   "Steam Deck, ROG Ally, nebo Switch?"
   ],
   [
    "pro-koho-je-steam-deck-a-pro-koho-ne",
    "Pro koho je Steam Deck a pro koho ne"
-  ],
-  [
-   "co-si-z-toho-odnest",
-   "Co si z toho odnést"
   ]
  ],
- "body": "<p>Tento článek není žádným sponzorovaným obsahem – Steam Deck OLED jsme si totiž pořídil za své vlastní, těžce vydělané peníze. A přestože si uvědomuji, že pro některé „ťukání do kompjůtru“ nepředstavuje žádnou opravdovou, natož pak těžkou práci – peníze z toho přece jen plynou. Ale zpátky k věci – naše herní duše ožila a už si ani nepamatuji, kdy naposledy jsme měli možnost nasypat do nějaké hry téměř 30 hodin za pouhé dva týdny. A přesně to se mi stalo s <em>Control</em>, které jsme si konečně dohrál, protože mě tento titul dřív nějak minul. Bavilo mě to výborně. Zároveň jsme si pohráli s konzolí, prozkoumal (zatím jen základní) možnosti, zjistil, co všechno se s ní dá dělat, a teď – ještě neuběhl ani celý měsíc od data na účtence – mám za sebou jednu dohranou hru, několik dalších testovaných a jsme si už jistý tím, co tvrdím v nadpisu. Z našeho pohledu momentálně neexistuje lepší alternativa pro videoherní nadšence, kteří nemají chuť ani čas vysedávat před monitorem a klávesnicí, než je kvalitní handheld.</p>\n<p><iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/_vTsZMvjJ-A?si=h6wqLcz_Gl8fI6pS\" title=\"YouTube video player\"></iframe></p>\n<h2 id=\"introducing-steam-deck-oled-nyni-v-prodeji\">Introducing Steam Deck OLED – nyní v prodeji</h2>\n<p>Než začnu sdílet své dojmy z konzole od Valve – nebude to návod. Ostatně, konzoli mám teprve měsíc, tak co bych mohl radit? Zatím prostě hraju a dobře se bavím! Tady nainstaluju nějaký plugin nebo aplikaci, jinde udělám drobnou úpravu podle návodu z YouTube. Na objevování tajů zařízení přijde čas později. Už teď ale vím, co má smysl si nainstalovat – a že <em>Zaklínač 3</em> z GOGu funguje a je naprosto hratelný.</p>\n<div class=\"heureka\" data-id=\"1237374769\" data-pozice=\"175238\" data-typ=\"nabidky\"></div>\n<h2 id=\"motivace\">Motivace</h2>\n<p>Dvě malé děti umí velmi efektivně zabrat všechen volný čas, který jsme dřív mohl věnovat hraní. Jasně, každý rodič mi teď asi řekne: „No ale když děti spí, tak máš snad nějaký čas pro sebe, ne?“ Možná bych i něco urval pro výpravy do fantastických světů – ale s tím, že mám k dispozici jen stolní počítač… prostě se mi po 8 hodinách u monitoru v práci nechce znovu k němu sedat. Mnohem radši bych se natáhl pohodlně na gauč v obýváku nebo si lehl na lehátko na terase. A právě z tohoto důvodu jsme zavrhli stacionární konzole jako Xbox nebo PlayStation, přestože jsme o nich vážně uvažoval – konkrétně o Xbox Series X. A ano, vím, že se dají streamovat hry na různá zařízení, dokonce i na mobil – ale nikdy jsme mobil ke hraní nepoužíval. Za prvé – vím, jaká je to past. Už tak často hypnotizuju šestipalcový displej. A za druhé – hraní na telefonu by pro mě nebylo moc pohodlné.</p>\n<h2 id=\"nintendo-zpopularizovalo-prenosne-hrani-jeste-predtim-nez-to\">Nintendo zpopularizovalo „přenosné“ hraní ještě předtím, než to bylo cool</h2>\n<p>Přenosné herní konzole nejsou žádná novinka – jeden z nejslavnějších modelů, první Game Boy od Nintenda, přišel na trh už v roce 1989. Roky plynuly, a tahle myšlenka v herním světě nikdy úplně nezanikla – vždyť Game Boy měl několik generací, PS Vita od Sony slavila svého času velké úspěchy a i mobilní hraní se nevzalo z ničeho. Není tedy divu, že i Nintendo Switch se skvěle prodává – mluvíme tu o více než 141 milionech prodaných kusů této hitové konzole (údaj k březnu 2024).</p>\n<p><img alt=\"Steam Deck: Nintendo zpopularizovalo „přenosné“ hraní ještě předtím, než to bylo cool\" height=\"500\" src=\"/wp-content/uploads/2025/06/switch_oled-880x500-1.webp\" width=\"880\"/></p>\n<p>Já osobně jsme patřili ke kmeni PC Master Race od doby, co jsme měli první stolní počítač doma. A myšlenka hraní na něčem jiném než „pravověrném“ PC ve mně vzbuzovala až fyzické odpory – jakoby mi dřevěla ruka a zvětšovaly se mízní uzliny. Ale roky běžely, ceny komponent šíleně vzrostly (ostatně jako všechno), narodily se děti, a má profese mě odrazovala od trávení dalších hodin u monitoru – i když jsme si na to nějaký čas vyhradil. Prvotřídní starosti prvního světa, které vedly k tomu, že vášeň, která mě provází víc než dvacet let, musela jít stranou.</p>\n<p>A v tom přišlo světlo na konci tunelu v podobě Steam Decku – v mém případě jeho vylepšené OLED verze s větší baterií a OLED displejem.</p>\n<h2 id=\"proc-zrovna-steam-deck-a-ne-jiny-handheld\">Proč zrovna Steam Deck a ne jiný handheld?</h2>\n<p>Než jsme potvrdili transakci mezi mnou a firmou Valve, udělali jsme si průzkum. Do užšího výběru se dostali tři kandidáti: Steam Deck OLED (ten nakonec vyhrál), Asus ROG Ally a Lenovo Legion Go.</p>\n<p>Zkušení čtenáři se mohou ptát, proč nevyhrál Asus nebo Lenovo? Mají přece lepší hardware, vyšší rozlišení obrazovky a dokonce podsvícení. Lenovo má odnímatelné ovladače podobně jako Joy-Cony u Nintendo Switch. Ano – to všechno je pravda. Ale mají také velké nevýhody: krátkou výdrž baterie (Steam Deck OLED také není šampion, ale z těch tří je na tom nejlépe) a hlavně… Windows 11. Navíc Lenovo kvůli své velikosti (displej 8,8″, hmotnost přes 800 g) pro mě odpadlo. Steam Deck OLED váží o skoro 200 g méně – a i tak umí po čase unavit.</p>\n<p><iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/BLD-dg1C_XU?si=P-3jVanzTCpqx-3w\" title=\"YouTube video player\"></iframe></p>\n<p>Po přečtení mnoha recenzí se ukázalo, že ROG Ally i Legion Go jsou vlastně mini PC, která se jen tváří jako konzole. Pro někoho výhoda, pro mě nevýhoda. Navíc software od Asusu a Lenova je horší než SteamOS od Valve, postavený na Arch Linuxu. A nejde jen o správu Steam účtu – jde o optimalizaci a pocit „konzolového“ zážitku. Možnosti přepínání nastavení za běhu hry – jako frekvence GPU, TDP, obnovovací frekvence – bez nutnosti restartu. To je prostě paráda.</p>\n<p>Po dlouhém zvažování, jestli mám dát 14 500 Kč, jsem se rozhodl: ano. Objednal jsem v pátek odpoledne, dorazilo to ve čtvrtek následující týden – docela rychlé, zvlášť že to šlo z evropského skladu v Nizozemsku.</p>\n<h2 id=\"sila-kompromisu\">Síla kompromisu</h2>\n<p>Samozřejmě, že Steam Deck není plnohodnotný počítač (i když se jím může stát, pokud přepnete do desktopového režimu, nainstalujete Windows, připojíte dokovací stanici, klávesnici a myš), ale bylo mi jasné, že pokud chci hrát náročnější grafické tituly, musím se rozloučit s plynulostí okolo 60 FPS, s nejvyššími grafickými nastaveními (ostatně – ani s RTX 2060 Super a Ryzenem 5 3600 jsem už roky nehrál na ultra) a s vysokým rozlišením. Jenže když vás u hry přitahuje hlavně příběh a/nebo zajímavá hratelnost, tak se přece nezmění tím, že posunete posuvník kvality textur nebo částicových efektů z „velmi vysoké“ na „střední“, že? Přiznávám se, že jediná funkce, která mi u Steam Decku chybí, je DLSS. Ano, je tu FSR, ale ten prostě nepřináší tak kvalitní výsledky – vizuálně ani výkonnostně.</p>\n<h2 id=\"promysleny-ale-potreboval-lepsi-verzi\">Promyšlený – ale potřeboval lepší verzi</h2>\n<p>Celkově mám při používání Steam Decku pocit, že někdo opravdu přemýšlel nad každým detailem, testoval a pak vylepšoval. I když možná trochu přeháním, protože kdyby to byla pravda, Valve by asi nevydalo v listopadu 2023 – tedy jen o něco víc než 1,5 roku po uvedení první verze – vylepšenou verzi Steam Deck OLED.</p>\n<p>Název sice naznačuje, že hlavní novinkou je výměna průměrného IPS displeje za OLED panel, ale změn je mnohem víc. Například displej je větší (z 7 na 7,4 palce), má vyšší obnovovací frekvenci (z 60 na 90 Hz) a podporuje HDR. APU od AMD sice má stejné takty a počet jader, ale verze v OLED modelu je vyráběna 6nm procesem (místo 7nm), což pomohlo jak výdrži na baterii, tak tichosti provozu. Baterie narostla z 40 Wh na 50 Wh, RAM je rychlejší (6400 MT/s vs. 5500 MT/s), SSD má vyšší propustnost (NVMe), a navíc se vyrábí až ve variantě 1 TB. Wi-Fi 5 byla nahrazena modernější Wi-Fi 6E. A i takový detail, jako 2,5metrový nabíjecí kabel (o metr delší než původní), je důkazem vylepšení.</p>\n<h2 id=\"sedim-si-na-gauci-a-hraju\">Sedím si na gauči a hraju</h2>\n<p>Tohle je asi ta nejkrásnější věc ze všeho. Nejde ani tak o to, že si Steam Deck zabalím do elegantního pouzdra (je součástí balení), nebo že ho můžu dát do batohu volně (pokud mám ochranné pouzdro a tvrzené sklo), ale o to, že nejsem na nic připojený. Mám bezdrátová sluchátka, sedím si na oblíbeném místě na gauči a prostě hraju. Pro někoho běžná věc, pro mě – úplně nový zážitek. A i když při hraní AAA titulů vydrží baterie tak 2,5 až 3 hodiny, přiložený 2,5metrový nabíjecí kabel umožňuje hraní i při nabíjení. První verze Steam Decku měla kabel kratší o metr, což by pro mě už byl problém.</p>\n<h2 id=\"obavy-z-ergonomie-zbytecne\">Obavy z ergonomie? Zbytečné</h2>\n<p>Zpočátku jsem se obával, že kvůli velikosti a váze bude konzole nepohodlná do ruky. Steam Deck má své rozměry. Není to zařízení, které by se drželo jako větší smartphone. Rozmístění tlačítek je podobné ovladačům z Xboxu nebo Nintendo Switch (v nastavení si můžete zvolit profil ovladače ze Switch), ale všechno je tu tak nějak větší a výraznější – což ale nijak nevadí. Bál jsem se, že kvůli malým dlaním nebudu schopen pohodlně dosáhnout na všechna tlačítka, včetně čtyř spouští na zadní straně. Jak se ukázalo – obavy byly zbytečné. Steam Deck mi ergonomicky sedí perfektně, ruce mě nebolí – a při delších herních sezeních je jen fajn si dát krátkou přestávku.</p>\n<h2 id=\"pouzivas-jak-chces\">Používáš, jak chceš</h2>\n<p>SteamOS má dva režimy. Desktopový režim – pohybujete se v něm jako v běžném systému (něco jako Windows). Máte panel, „start menu“ (pokud se to tak jmenuje – je to moje první zkušenost s Linuxem), okna, soubory, instalaci a odinstalaci aplikací. V tu chvíli se Steam Deck chová jako běžné PC – akorát s Linuxem místo Windows nebo třeba ChromeOS. Navigace je jednoduchá díky dotykové obrazovce, dvěma touchpadům a praktickým klávesovým zkratkám. Jen ta softwarová klávesnice je trochu otravná – ale na ní přece nepíšu recenze, ne?</p>\n<p>Ve chvíli, kdy chcete prostě jen hrát, přepnete se do herního režimu. To je výchozí režim konzole. Valve tak vlastně vytvořilo dva způsoby použití: jeden pro pokročilejší uživatele (desktop), druhý pro ty, kteří chtějí jen spustit konzoli a hrát.</p>\n<h2 id=\"hlavni-nabidka-a-knihovna-her-prehledna-a-znama\">Hlavní nabídka a knihovna her? Přehledná a známá</h2>\n<p>Kdo zná aplikaci Steam, bude se v herním režimu cítit jako doma. Hlavní obrazovka, knihovna, karty – všechno vypadá známě, ovládání je intuitivní. Hned při vstupu do obchodu Steam uvidíte doporučené hry označené jako „Skvělé na Decku“ (zelený symbol) – tedy plně kompatibilní. Pak jsou tu hry označené jako „Hratelné“ (oranžový symbol) – ty fungují, ale mohou mít drobné problémy (např. drobné texty, potřeba manuální konfigurace ovládání apod.). Např. <em>Kingdom Come: Deliverance</em> má poznámku o malém písmu – ale podle mé zkušenosti je to naprosto v pohodě. Některé hry neukazují ikony ovladače Steam Decku, nebo je potřeba doladit ovládání. Dá se to vyřešit. Jsou i hry označené jako „Nepodporované“, ale často to znamená jen nefunkční multiplayer – zatímco singleplayer běží skvěle (<em>Ghost of Tsushima</em>). A díky komunitě existují i alternativní databáze kompatibility – často přesnější než ty oficiální. Palec nahoru</p>\n<h2 id=\"jeste-si-polezim\">Ještě si poležím…</h2>\n<p>Zase zpátky na gauč – trochu jsem odbočil, ale myslím, že jsem tím zmínil důležitou věc. Přitažlivost konzole je totiž přímo úměrná tomu, co na ní můžete hrát. Samotný hardware nestačí.</p>\n<p>Pohodlí, milí přátelé – to je klíčové slovo. Ležet na gauči, na lehátku, v houpací síti, sedět pod stromem, na zastávce, ve vlaku nebo autobuse – a hrát oblíbenou hru. Není to sice dnes žádný převratný koncept, ale tahle nová kvalita hraní mě naprosto dostala. Jedinou vadou na kráse je výdrž baterie – při hraní <em>Control</em> vydrží zhruba 3 hodiny, při <em>Kingdom Come: Deliverance</em> o půl hodiny méně.</p>\n<p>Ještě musím férově zmínit další drobný nedostatek – lesklý displej. OLED od Valve má sice skvělý obraz, ale maximální jas 600 nitů někdy nestačí, aby potlačil odlesky. Takže pokud nechcete během hraní vidět vlastní obličej, budete se muset přizpůsobit – buď se přesunout do stínu, nebo investovat do 1TB verze Steam Decku OLED, která má speciální antireflexní vrstvu. Škoda, že to není standard u všech verzí.</p>\n<h2 id=\"konzolovy-zazitek\">Konzolový zážitek</h2>\n<p>Známí, kteří přešli od PC k „konzolovému zážitku“ (už ani nepočítám, kolikrát jsem tu frázi slyšel po jejich přestupu na Xbox, PlayStation nebo Nintendo Switch), se rozplývali nad jednoduchostí: koupíš hru, nainstaluješ, spustíš, vybereš výkonový režim, hraješ, vypneš. Aktualizace se dělají samy – ať už hry nebo systému. Nemusíš se hrabat v nastaveních, instalovat ovladače a řešit kompatibilitu. Zapneš, hraješ, funguje. A když musíš hru přerušit – zmáčkneš tlačítko napájení a konzole přejde do spánku. Pak ji znovu zapneš – a pokračuješ přesně tam, kde jsi přestal. Jen pozor – v režimu spánku se baterie pomalu vybíjí. Takže není nejlepší nápad nechat konzoli ráno ve spánku a chtít večer pokračovat – pokud nemáš po ruce zásuvku.</p>\n<p>Ale „konzolový zážitek“ má i svá úskalí. U mě to znamenalo hlavně změnu zvyklostí v ovládání. V některých hrách to nevadí – už jsem s ovladačem nějaké zkušenosti měl. Ale ve střílečkách nebo hrách s přesným mířením… tam to chtělo trpělivost. Přesto jsem to nějak zvládl. Možná zatím nebudu hrát <em>Sniper Elite</em>, ale k dohrání <em>Control</em> a střílení z luku v <em>Kingdom Come</em> to bohatě stačí. A bez falešné skromnosti – daří se mi čím dál lépe. Kumáni i zajíci padají stále častěji pod mými šípy.</p>\n<p>U Steam Decku musíte myslet i na to, že hry na Steamu jsou primárně dělané pro PC – takže někdy bude potřeba pohrát si s grafickým nastavením. Buď zvolíte maximální výkon a delší výdrž, nebo vyšší grafiku, ale kratší hraní bez zásuvky.</p>\n<h2 id=\"na-co-si-dat-u-steam-decku-pozor\">Na co si dát u Steam Decku pozor</h2>\n<p>Za 14 500 Kč kupujete počítač, ne konzoli. To znamená, že část her poběží skvěle, část s kompromisy a část vůbec, a zjistit to předem znamená projít si seznamy kompatibility. Kdo čeká, že vloží hru a ono to prostě půjde, bude občas zklamaný.</p>\n<p>Hmotnost unaví. Recenze přiznává, že i lehčí OLED verze po čase unaví ruce, a to je u zařízení na hraní v posteli nebo na gauči podstatné.</p>\n<p>Valve vydalo OLED verzi jen rok po původním modelu. Kdo kupuje teď, ať počítá s tím, že další revize může přijít dřív, než čeká.</p>\n<h2 id=\"pro-koho-je-steam-deck-a-pro-koho-ne\">Pro koho je Steam Deck a pro koho ne</h2>\n<p>Sedí vytíženému hráči, který má knihovnu na Steamu a málo času sedět u počítače. Přesně o tom je celá tahle recenze a je to nejsilnější argument, jaký pro Steam Deck existuje.</p>\n<p>OLED verze přidává větší displej ze 7 na 7,4 palce, obnovovací frekvenci z 60 na 90 Hz, podporu HDR a baterii z 40 na 50 Wh. To jsou hmatatelná vylepšení, ne kosmetika.</p>\n<p>Nesedí tomu, kdo hraje jen pár velkých novinek. Tam narazí na výkon i na kompatibilitu.</p>\n<h2 id=\"co-si-z-toho-odnest\">Co si z toho odnést</h2>\n<p>Je snadné dojít k závěru, že Steam Deck OLED je splněný sen každého, kdo si chce čas od času zahrát v ne zrovna ideálních podmínkách. Ale není to tak jednoduché. Musíte být připraveni na určité kompromisy – hlavně v oblasti výkonu.</p>\n<p>Je to zařízení pro každého? Ne. Ani moje nadšení nezmění nic na tom, že někdo může chtít víc – třeba to, co nabídnou stacionární konzole: volnost, vysoký výkon, nejnovější technologie jako ray tracing a path tracing.</p>\n<p>Ale jsem spokojený s nákupem? Myslím, že samotný tento článek je odpovědí. Je dlouhý, nevím, jestli vyčerpávající – ale je to teprve začátek mého přátelství se Steam Deckem. A vypadá to na dlouhé přátelství. Mám spoustu herních restů a dost her, které Steam Deck utáhne. Teď už jen doufám, že se konzoli nic nestane. Třeba zvědavé dítě… nebo náraz o chodník.</p>\n<h3>Vývoj ceny</h3>\n<p>Získejte přehled o vývoji ceny ve vámi vybraném období.</p>\n<div class=\"heureka\" data-id=\"1237374769\" data-pozice=\"175237\" data-typ=\"graf\"></div>"
+ "body": "<p>Steam Deck OLED dává smysl hlavně tomu, kdo <strong>už má hry na Steamu a nemá čas sedět u stolu</strong>. Není to ale konzole, kde každá hra prostě naskočí: je to malý počítač s Linuxem a část her na něm běží s kompromisy nebo vůbec. Recenze vychází z parametrů a podmínek výrobce, přístroj jsme neměřili.</p>\n<h2 id=\"oled-proti-puvodni-verzi\">OLED proti původní verzi</h2>\n<div class=\"tabulka\"><table><thead><tr><th>Parametr</th><th>Steam Deck LCD</th><th>Steam Deck OLED</th></tr></thead><tbody><tr><th scope=\"row\">Displej</th><td>7 palců, 60 Hz</td><td>7,4 palce, 90 Hz, HDR</td></tr><tr><th scope=\"row\">Čip</th><td>7 nm</td><td>6 nm, stejný výkon</td></tr><tr><th scope=\"row\">Baterie</th><td>40 Wh</td><td>50 Wh</td></tr><tr><th scope=\"row\">Paměť</th><td>5 500 MT/s</td><td>6 400 MT/s</td></tr><tr><th scope=\"row\">Wi-Fi</th><td>Wi-Fi 5</td><td>Wi-Fi 6E</td></tr><tr><th scope=\"row\">Nabíjecí kabel</th><td>1,5 m</td><td>2,5 m</td></tr></tbody></table></div>\n<p>Hrubý výkon je u obou stejný. Za OLED se připlácí kvůli obrazu, výdrži a tiššímu chodu, ne kvůli vyššímu počtu snímků.</p>\n<p><img alt=\"Steam Deck: Nintendo zpopularizovalo „přenosné“ hraní ještě předtím, než to bylo cool\" height=\"500\" src=\"/wp-content/uploads/2025/06/switch_oled-880x500-1.webp\" width=\"880\"/></p>\n<h2 id=\"ktere-hry-na-nem-pobezi\">Které hry na něm poběží</h2>\n<p>Obchod Steam u každé hry ukazuje štítek kompatibility:</p>\n<ul><li><strong>Ověřeno</strong>: hra funguje bez úprav.</li><li><strong>Hratelné</strong>: funguje, ale čekejte drobné písmo nebo ruční nastavení ovládání.</li><li><strong>Nepodporované</strong>: nespustí se, nebo nejde její část, často hra po síti kvůli ochraně proti podvodům.</li></ul>\n<p>Před koupí si projděte svoji knihovnu. Je to nejdůležitější krok, který vám ušetří zklamání.</p>\n<h2 id=\"herni-rezim-a-plocha\">Herní režim a plocha</h2>\n<p>SteamOS má dva režimy. Herní vypadá jako aplikace Steam a ovládá se tlačítky, během hry v něm změníte spotřebu čipu i obnovovací frekvenci. Druhý režim je běžná linuxová plocha, na které nainstalujete i programy mimo Steam. Hru jde kdykoliv uspat tlačítkem napájení a vrátit se na stejné místo.</p>\n<h2 id=\"na-co-si-dat-pozor\">Na co si dát pozor</h2>\n<ul><li><strong>Výdrž</strong> u náročných her počítejte v hodinách, ne na celý den. Valve u OLED verze uvádí 3 až 12 hodin podle hry.</li><li><strong>Hmotnost</strong> 640 gramů je při držení v posteli znát, Lenovo Legion Go je ale s ovladači ještě o zhruba 200 gramů těžší.</li><li><strong>Antireflexní displej</strong> má jen verze s 1 TB. Na slunci a pod lampou je to rozdíl.</li><li><strong>Hry mimo Steam</strong> z jiných obchodů jdou spustit, ale vyžadují nastavování.</li></ul>\n<h2 id=\"steam-deck-rog-ally-nebo-switch\">Steam Deck, ROG Ally, nebo Switch?</h2>\n<p><a href=\"/asus-rog-ally-recenze-dustojny-konkurent-pro-steam-deck/\">Asus ROG Ally</a> má výkonnější čip a Windows, takže spustí i hry, které na SteamOS nejdou. Zaplatíte za to horší výdrží a méně pohodlným systémem. Nintendo Switch je jednodušší volba pro děti a pro hry od Nintenda, které na Steam Decku oficiálně nejsou.</p>\n<h2 id=\"pro-koho-je-steam-deck-a-pro-koho-ne\">Pro koho je Steam Deck a pro koho ne</h2>\n<p>Sedí hráči s knihovnou na Steamu, který si chce zahrát na gauči nebo ve vlaku a nevadí mu občas sáhnout do nastavení. Nesedí tomu, kdo hraje pár nejnovějších velkých her v nejvyšší kvalitě, ani tomu, kdo chce přístroj zapnout a na nic nemyslet.</p>"
 }

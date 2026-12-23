@@ -251,7 +251,9 @@
   "desc": "ASUS ROG Ally: 7\" Full HD displej se 120 Hz a Ryzen Z1 Extreme. V čem je lepší než Steam Deck a proč Windows na dotykovém displeji zlobí."
  },
  "/asus-rog-strix-geforce-rtx-4060-oc-recenze-a-test-karty-s-dlss-3/": {
-  "desc": "ASUS ROG Strix RTX 4060: na Full HD stačí a vystačí si s 550W zdrojem. Pro 1440p ji brzdí 8 GB paměti a za ROG si připlatíte."
+  "desc": "ASUS ROG Strix RTX 4060: na Full HD stačí a vystačí si s 550W zdrojem. Pro 1440p ji brzdí 8 GB paměti a za ROG si připlatíte.",
+  "h1": "ASUS ROG Strix GeForce RTX 4060 OC recenze: karta na Full HD s DLSS 3",
+  "title": "ASUS ROG Strix RTX 4060 OC recenze: karta na Full HD"
  },
  "/betano-recenze-komplexni-predstaveni-online-kasina-a-sazkove-kancelare-v-cr/": {
   "desc": "Betano má povolení MF, živé přenosy i minutové sázky. Podmínky bonusů ale ukáže až po registraci. Co víme a co ověřit. 18+, hazard je rizikový."
@@ -286,16 +288,18 @@
   "desc": "Investown: nízký vstup a výnosy kolem 10 %, za brzké ukončení ale zaplatíte 0,9 % z investice. Poplatky, rizika a zkušenosti."
  },
  "/irobot-roomba-combo-j7-recenze-spickoveho-robotickeho-vysavace-s-funkci-mopovani/": {
-  "desc": "Roomba Combo j7+ vysává, mopuje a sama se vyprazdňuje. Zvládne i dlouhé vlasy a srst, potřebuje ale světlo. Klady a zápory robota."
+  "desc": "Kartáček zvládne vlasy a srst do délky 15 centimetrů, mopování přidává praktickou funkci a základna se vyprazdňuje sama."
  },
  "/marshall-major-v-recenze-salut-pane-majore/": {
-  "desc": "Marshall Major V: naměřili jsme 79 hodin na jedno nabití. Zvuk, pohodlí na uších, životnost eko-kůže a jestli se vyplatí proti Major IV."
+  "desc": "Výrobce uvádí přes 100 hodin provozu na jedno nabití, což je u náušních sluchátek výjimečné.",
+  "h1": "Marshall Major V recenze: náušní sluchátka s velkou výdrží"
  },
  "/motorola-edge-40-recenze/": {
   "desc": "Motorola Edge 40 za zhruba 9 500 Kč: pOLED displej se 144 Hz, 256 GB a jen 167 gramů. Kde ztrácí na vlajkové telefony."
  },
  "/na-takovy-model-jsem-cekal-dva-roky-samsung-galaxy-a40-recenze/": {
-  "desc": "Samsung Galaxy A40 váží 140 gramů a displej má 5,9\". Brzdí ho 4 GB paměti a baterie 3 100 mAh. Vyplatí se dnes ještě kupovat?"
+  "desc": "Samsung Galaxy A40 váží 140 gramů a displej má 5,9\". Brzdí ho 4 GB paměti a baterie 3 100 mAh. Vyplatí se dnes ještě kupovat?",
+  "h1": "Samsung Galaxy A40 recenze: malý telefon s OLED displejem"
  },
  "/pixel-9-pro-xl-recenze-vlajkova-lod-ne-pro-kazdeho/": {
   "desc": "Pixel 9 Pro XL od 30 490 Kč: skvělý displej, čistý Android a 7 let aktualizací. Čip Tensor G4 ale na konkurenci nestačí."
@@ -304,10 +308,11 @@
   "desc": "Apple Music v recenzi: katalog, kvalita zvuku, studentský a rodinný tarif a srovnání se Spotify. Komu se předplatné vyplatí."
  },
  "/podrobna-recenze-nordvp-nejlepsi-vpn-na-trhu-nebo-jen-dobre-propagovana/": {
-  "desc": "NordVPN: naměřili jsme 348 Mb/s, nejnižší cena ale platí jen při platbě na tři roky předem. Ceny, soukromí a co stojí obnovení."
+  "desc": "NordVPN recenze: kolik stojí měsíčně a při platbě předem, co umí, komu se vyplatí a na co si dát pozor při obnovení předplatného."
  },
  "/premiove-vysavani-testujeme-vzprimeny-vysavac-dyson-v15-detect-absolute/": {
-  "desc": "Dyson V15 Detect Absolute: silný výkon a filtrace pro alergiky, 60 minut ale vydrží jen v úsporném režimu. Co umí a co vadí."
+  "desc": "Dyson V15 Detect Absolute: silný výkon a filtrace pro alergiky, 60 minut ale vydrží jen v úsporném režimu. Co umí a co vadí.",
+  "h1": "Dyson V15 Detect Absolute recenze: tyčový vysavač s laserem"
  },
  "/realme-gt-7-pro-recenze/": {
   "desc": "Realme GT 7 Pro za 22 989 Kč: Snapdragon 8 Elite, jasný AMOLED a velká baterie. Česká verze má jen 12 GB paměti a kratší podporu."
@@ -339,7 +344,9 @@
   "desc": "Bit.plus: nákup a prodej kryptoměn v korunách bez účtu na zahraniční burze. Na co se ptát u kurzu a poplatků, než pošlete peníze."
  },
  "/recenze-cbg-cbd-gummies-od-cbdcko/": {
-  "desc": "Gummies s CBG a CBD od CBDčka: dávkují se snáz než olej a nastupují za 30 až 50 minut. Naše zkušenost, účinky a slabá místa."
+  "desc": "CBG + CBD gummies od CBDčko.cz: obsah v jednom kusu, ceny balení, rozbor šarže a kdy se před koupí poradit s lékařem.",
+  "title": "CBG + CBD gummies recenze: cena, složení, na co pozor",
+  "h1": "CBG + CBD gummies od CBDčko.cz: cena, složení a na co si dát pozor"
  },
  "/recenze-ceskekormidlo-cz-vyplati-se-zde-rezervovat-dovolenou/": {
   "desc": "ČeskéKormidlo.cz: levné zájezdy hlavně autobusem do Itálie a Chorvatska. Kde se šetří na pohodlí a co si ověřit před platbou."
@@ -348,7 +355,7 @@
   "desc": "Kapky dr.spánek s 5 % CBN a 3 % CBD: co o složení víme, jaké údaje výrobce neuvádí a komu se doplněk na spaní nehodí."
  },
  "/recenze-dreame-x40-ultra-complete/": {
-  "desc": "Dreame X40 Ultra Complete: mopy si sám vypere i vysuší a 47 m² uklidil za 89 minut. Základna je ale opravdu velká. Test a slabiny."
+  "desc": "Robot, který si sám vypere i vysuší mopy, na koberci je zvedne o 10 mm."
  },
  "/recenze-e-shopu-kytary-cz/": {
   "desc": "Kytary.cz dávají 90 dní na vrácení, což je mezi e-shopy nadstandard. Jak probíhá nákup nástroje, platby a co nás zarazilo."
@@ -397,10 +404,13 @@
   "desc": "Infinix Note 30 Pro: AMOLED, 256 GB a rychlé nabíjení 68 W včetně bezdrátového. Kde je znát nižší třída a komu telefon sedne."
  },
  "/recenze-iphone-14-pro-max-oblibi-si-dlouholety-uzivatel-androidu-apple/": {
-  "desc": "iPhone 14 Pro Max očima dlouholetého uživatele Androidu: špičkový displej a foťák, ale 240 gramů a vysoká cena. Co překvapilo."
+  "desc": "iPhone 14 Pro Max očima dlouholetého uživatele Androidu: špičkový displej a foťák, ale 240 gramů a vysoká cena. Co překvapilo.",
+  "title": "iPhone 14 Pro Max recenze: komu se ještě vyplatí"
  },
  "/recenze-jabra-elite-8-active-odolne-sportovni-sluchatka-s-jednim-hackem/": {
-  "desc": "Jabra Elite 8 Active: 32 hodin s pouzdrem a hodina hudby za 5 minut nabíjení. Odolná jsou, náš kus se ale po pár dnech porouchal."
+  "desc": "Jabra Elite 8 Active recenze: odolnost IP68, výdrž 8 hodin, co umí aplikace a proč před koupí počítat s tím, že výrobce řadu ukončil.",
+  "title": "Jabra Elite 8 Active recenze: odolná sluchátka na sport",
+  "h1": "Jabra Elite 8 Active recenze: odolná sluchátka na sport"
  },
  "/recenze-konsolidace-pujcek-od-ceske-sporitelny-cesta-ke-snizeni-splatek-a-zjednoduseni-financi/": {
   "desc": "Konsolidace u České spořitelny: sazba od 3,91 %, RPSN od 4,03 %, vyřízení zdarma. Kdy ušetříte a kdy delší splácení vyjde dráž."
@@ -439,7 +449,9 @@
   "desc": "DJI Mini 4 Pro váží pod 249 gramů a vejde se do batohu. Kvalita videa, výdrž a jaké povinnosti jako pilot v Česku máte."
  },
  "/recenze-na-steam-deck-nelituji-ani-koruny-idealni-terapie-pro-vytizeneho-hrace/": {
-  "desc": "Steam Deck za 14 500 Kč oživí knihovnu her, když nemáte čas sedět u stolu. Co přidává OLED verze a které hry nepoběží."
+  "desc": "Steam Deck OLED recenze: rozdíly proti LCD verzi, které hry na něm poběží, výdrž baterie a kdy se víc vyplatí ROG Ally nebo Switch.",
+  "title": "Steam Deck OLED recenze: herní PC do ruky a jeho limity",
+  "h1": "Steam Deck OLED recenze: herní počítač do ruky a jeho limity"
  },
  "/recenze-nanoleaf-shapes-modularni-osvetleni-ktere-zanechava-dojem/": {
   "desc": "Nanoleaf Shapes: světelné panely, ze kterých složíte vlastní tvar na zeď. Montáž, ovládání, cena sady a na co myslet předem."
@@ -454,7 +466,7 @@
   "desc": "OnlinePřiznání.cz: daňové přiznání od 199 do 799 Kč s kontrolou a elektronickým podáním. Co hlídat a kdy jít za poradcem."
  },
  "/recenze-panda-security-vpn-stoji-za-to-ji-pouzivat/": {
-  "desc": "Panda Dome VPN Premium: 335 Kč ročně, ale jen za jedno zařízení. V testu odemkla Netflix v USA i BBC iPlayer. Klady a slabiny."
+  "desc": "Panda Dome VPN Premium vyjde na 335,40 Kč ročně (běžně 559 Kč) — jenže jen za jedno zařízení, zatímco konkurence kryje deset i víc."
  },
  "/recenze-platebni-sluzby-twisto/": {
   "desc": "Twisto: zaplatíte až po doručení, za pozdní úhradu ale 10 Kč z každé stovky. Poplatky, limity a kdy se odklad nevyplatí."
@@ -616,7 +628,7 @@
   "desc": "VeePN Pro: 2,49 $ měsíčně, zaplatíte ale 69,72 $ najednou za 28 měsíců. Servery, rychlost a co neříká o ceně obnovení."
  },
  "/recenze-vodafone/": {
-  "desc": "Vodafone Super za 877 Kč má neomezená data, rychlost ale jen 10 Mb/s. Tarify, pokrytí a naše zkušenost s live chatem."
+  "desc": "Neomezený tarif Super za 877 Kč měsíčně, ale s rychlostí 10 Mb/s — neomezená jsou data, ne rychlost. MMS v tarifu nejsou a stojí 4,54 Kč za kus."
  },
  "/recenze-war-thunder-nejkomplexnejsi-valecny-simulator-soucasnosti/": {
   "desc": "War Thunder: letadla, tanky a lodě zdarma. Jak náročný simulátor je, kolik času chce a kde hra začne nabízet placení."
@@ -631,7 +643,7 @@
   "desc": "World of Warships: námořní bitvy zdarma, pomalejší tempo a hodně taktiky. Jak se hraje a za co hra chce peníze."
  },
  "/recenze-xiaomi-mi-robot-vacuum-mop-2/": {
-  "desc": "Xiaomi Mi Robot Vacuum-Mop 2: tichý a dobře vysává, mapuje ale pomaleji než roboty s LiDARem. Do jaké domácnosti se hodí."
+  "desc": "Xiaomi Mi Robot Vacuum-Mop 2 recenze: co robot umí, proč mop zaschlé skvrny nevydrhne a komu levnější robotický vysavač stačí."
  },
  "/recenze-xiaomi-smart-band-9-vsechno-co-musite-vedet/": {
   "desc": "Xiaomi Smart Band 9 po čtyřech měsících: jasný displej, 27 gramů a dlouhá výdrž. Jak přesně měří a komu náramek stačí."
@@ -642,7 +654,9 @@
   "h1": "Zonky recenze: půjčka od 3,75 %, zkušenosti a nevýhody"
  },
  "/rychle-a-levne-recenze-elektricke-kolobezky-acer-escooter-es-series-3/": {
-  "desc": "Acer eScooter ES Series 3 za zhruba 8 000 Kč: na dojíždění po městě stačí. Váží přes 15 kg a unese nejvýš 100 kg. Klady a zápory."
+  "desc": "Acer eScooter ES Series 3 za zhruba 8 000 Kč: na dojíždění po městě stačí. Váží přes 15 kg a unese nejvýš 100 kg. Klady a zápory.",
+  "title": "Acer eScooter ES Series 3 recenze: jednoduchá koloběžka do města",
+  "h1": "Acer eScooter ES Series 3 recenze: jednoduchá koloběžka do města"
  },
  "/samsung-galaxy-a53-5g-s-velkym-displejem-amoled-recenze/": {
   "desc": "Samsung Galaxy A53 5G: 6,5\" AMOLED se 120 Hz a slot na kartu. Nabíječka v balení chybí a systém občas zaškobrtne. Stojí za to?"
@@ -664,13 +678,16 @@
   "h1": "Fujifilm Instax Mini 12 recenze: kolik stojí jedna fotka"
  },
  "/surfshark-recenze-levna-vpn-s-premiovymi-funkcemi-vyplati-se-ji-poridit/": {
-  "desc": "Surfshark: 1,99 € měsíčně jen při platbě na dva roky předem. Neomezený počet zařízení, rychlost a na co myslet při obnovení."
+  "desc": "Surfshark recenze: neomezený počet zařízení, cena při platbě na dva roky, obnovení předplatného a komu se vyplatí víc než NordVPN nebo Proton VPN."
  },
  "/test-a-recenze-uklidoveho-robota-roidmi-eve-plus/": {
-  "desc": "Roidmi Eve Plus: 250 minut provozu a stanice, která robota sama vysype. Návod je ale jen polsky. Test vysávání i mopování."
+  "desc": "Samostatný robot s automatickým vysypáváním do stanice: pokryje prostor už po 22 minutách, vydrží až 250 minut a sám se vrací nabíjet.",
+  "h1": "Roidmi Eve Plus recenze: robotický vysavač se samovyprazdňovací stanicí",
+  "title": "Roidmi Eve Plus recenze: robot, který se sám vysype"
  },
  "/test-roborock-q8-max-roboticky-uklidovy-stroj-s-automatickou-vymenou-nadoby/": {
-  "desc": "Roborock Q8 Max+ za zhruba 14 000 Kč: dobře vysává a sám se vyprázdní. Samotné mopování ale spustit nejde. Test a slabiny."
+  "desc": "Robot s baterií 5200 mAh a samovyprazdňovací stanicí za zhruba 14 000 Kč; verze bez stanice stojí 10 500 Kč.",
+  "h1": "Roborock Q8 Max+ recenze: robot se samovyprazdňovací stanicí"
  },
  "/war-robots-recenze-futuristickych-boju-robotu/": {
   "desc": "War Robots: souboje šesti na šest s obřími roboty, zdarma na mobil i počítač. Jak se hraje a jak moc záleží na placení."
@@ -881,5 +898,42 @@
   "desc": "Tinder je zdarma. Gold v českém App Storu stojí 340 až 709 Kč, Platinum 859 Kč. Co za to dostanete a jak předplatné zrušit do 14 dnů.",
   "h1": "Tinder cena a recenze: kolik stojí Gold a Platinum v Česku"
  },
- "/recenze-happy-caps-prirodni-energie-bez-vedlejsich-ucinku/": {}
+ "/recenze-happy-caps-prirodni-energie-bez-vedlejsich-ucinku/": {},
+ "/samsung-galaxy-watch-ultra-recenze-dobry-chytry-hodinky-slaby-galaxy-watch/": {
+  "title": "Samsung Galaxy Watch Ultra recenze: komu se vyplatí",
+  "desc": "Galaxy Watch Ultra recenze: parametry, rozdíly proti Watch6 Classic, co nefunguje bez telefonu Samsung a pro koho se titanové hodinky vyplatí.",
+  "h1": "Samsung Galaxy Watch Ultra recenze: odolné hodinky bez otočného rámečku"
+ },
+ "/dreame-mova-j30-recenze-cenove-dostupny-tycovy-vysavac-s-podsvicenym-kartacem/": {},
+ "/energie-v-ruce-v-podobe-powerbanku-xtorm-titan-60w-recenze/": {
+  "desc": "Kapacita 24 000 mAh, výkon 60 W a tři USB-C porty za přibližně 3300 Kč dají dobít i notebook."
+ },
+ "/meta-quest-3-recenze-vr-bryli-ktere-prinaseji-smisenou-realitu-nastala-nova-uroven-virtualniho-hrani/": {},
+ "/recenze-iphonu-15-proste-dobry-smartphone/": {},
+ "/roborock-s7-recenze-uklidoveho-robota-se-sonickym-mopem/": {},
+ "/solidigm-p41-plus-2-tb-recenze-levny-prostorny-a-rychly-ssd/": {
+  "desc": "Dvouterabajtový disk do cenové kategorie do 3000 Kč s TBW 800 TB a rychlostmi, které při plnění bufferu vypadají dobře."
+ },
+ "/test-a-recenze-irobot-roomba-i7/": {
+  "h1": "iRobot Roomba i7 recenze",
+  "title": "iRobot Roomba i7 recenze",
+  "desc": "Robot, který se sám vysype do stanice Clean Base a dá se ovládat aplikací i hlasem."
+ },
+ "/test-a-recenze-xiaomi-redmi-note-10-pro/": {
+  "h1": "Xiaomi Redmi Note 10 Pro recenze",
+  "title": "Xiaomi Redmi Note 10 Pro recenze",
+  "desc": "Rok starý telefon, který zlevnil pod 7000 Kč."
+ },
+ "/test-kavovaru-delonghi-ecam-23-460sb-s-funkci-cappuccina-recenze-pouziti/": {
+  "h1": "De’Longhi ECAM 23.460SB recenze: kávovar s mléčnou karafou",
+  "title": "De’Longhi ECAM 23.460SB recenze: kávovar s mléčnou karafou"
+ },
+ "/samsung-galaxy-s24-recenze-zvladne-to-exynos/": {},
+ "/honor-magic5-pro-recenze-vlajkova-lod-ktera-okouzluje-fotografiemi/": {
+  "desc": "Snapdragon 8 Gen 2, 12 GB paměti, OLED displej 6,81 palce s rozlišením 2848 x 1312 a baterie 5100 mAh dávají dohromady vlajkovou loď bez kompromisů ve výbavě."
+ },
+ "/jak-si-novy-samsung-a32-vedl-recenze/": {
+  "title": "Samsung Galaxy A32 recenze: co umí a kde šetří",
+  "h1": "Samsung Galaxy A32 recenze: co umí a kde šetří"
+ }
 }

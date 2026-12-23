@@ -58,7 +58,11 @@ for (const s of files.filter((f) => /sitemap\d?\.xml$/.test(f))) {
 	for (const p of now) if (!je(p) || /noindex/.test(live[p]?.robots || '')) err('sitemap URL not indexable', p);
 	now.forEach((p) => vSitemape.add(p));
 }
-for (const f of readdirSync('src/content/recenze')) { const r = J('src/content/recenze/' + f); if (!r.overeno) continue; // re-checked reviews keep the agreed parts
+// Sites that refuse automated access: no screenshots possible, the review says so.
+const BEZ_SNIMKU = new Set(['creditea', 'answear']);
+for (const f of readdirSync('src/content/recenze')) { const r = J('src/content/recenze/' + f); if (r.zdroj === 'test' && !r.dukaz) err('review labelled as own test without evidence (field "dukaz")', f); if (!r.overeno) continue;
+	if (r.overeno >= '2026-12-23' && (r.faq?.length || 0) < 4) err('re-checked review with fewer than 4 questions', f);
+	if (r.overeno >= '2026-12-24' && [...r.body.matchAll(/<img/g)].length < 2 && ![...BEZ_SNIMKU].some((x) => f.includes(x))) err('re-checked review with fewer than 2 pictures in the text', f); // re-checked reviews keep the agreed parts
 	if (!/<table/.test(r.body)) err('re-checked review without a table', f); if (!(r.faq?.length >= 3)) err('re-checked review without questions', f); if (!r.zdroje?.length) err('re-checked review without sources', f); if (r.id > 5540) { const im = [...r.body.matchAll(/<img [^>]*>/g)]; if (im.length < 2 || im.some(([t]) => !/alt="[^"]{15,}"/.test(t))) err('new review needs 2+ pictures with alt besides the cover', f); if (!(r.faq?.length >= 4)) err('new review with fewer than 4 questions', f); if (r.body.replace(/<[^>]+>/g, ' ').split(/\s+/).length < 850) err('new review is too short', f); if (!jePartner(affiliate(r.odkaz))) err('new review without a partner link', f); }
 	if (r.modified.slice(0, 10) < r.overeno) err('re-checked review with an old date', f); }
 for (const f of readdirSync('seed').filter((x) => /sitemap/.test(x))) for (const [u] of J('seed/' + f)) if (!vSitemape.has(u.replace(B, ''))) err('gone from sitemap', `${f} ${u}`);
