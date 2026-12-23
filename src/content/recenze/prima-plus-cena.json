@@ -1,9 +1,9 @@
 {
  "id": 4574,
  "path": "/prima-plus-cena/",
- "title": "Prima+ cena a recenze: kolik stojí Light a Premium po zdražení",
+ "title": "Prima+ cena a recenze: Premium, Light, HBO a Oktagon",
  "date": "2026-09-16T16:49:55Z",
- "modified": "2026-12-08T15:18:46Z",
+ "modified": "2026-12-23T13:54:32Z",
  "cover": {
   "src": "/wp-content/uploads/2026/09/prima-plus-2026-09.webp",
   "alt": "Úvodní stránka streamovací služby Prima+, snímek z 16. 9. 2026",
@@ -16,29 +16,27 @@
  ],
  "tags": [],
  "skore": 6,
- "shrnuti": "Nejlevnější cesta k archivu Primy, bezplatný tarif jde vyzkoušet bez karty a v ceně je pět profilů. Od 1. září 2026 ale obojí placené zdražilo o padesátikorunu a Light za 149 Kč dává jen 720p a pořád v něm běží reklama.",
+ "shrnuti": "Premium stojí 199 Kč za 30 dní, s kanály HBO 349 Kč a s HBO i Oktagonem 479 Kč. Bezplatný tarif stačí na archiv pořadů Primy s reklamami. Sledovat jde na dvou zařízeních najednou.",
  "klady": [
   "Bezplatný tarif jde vyzkoušet bez platební karty",
-  "Pět rodinných profilů ve všech tarifech včetně bezplatného",
-  "Prima uvádí konkrétní míru reklamy: 9 minut na hodinu při plné míře",
-  "Předplatné jde zrušit kdykoli a zdarma v účtu",
-  "Prima+ Originals a předpremiéry seriálů už v levnějším placeném tarifu"
+  "Pět profilů a dvě zařízení současně",
+  "Premium je mimo živé vysílání bez reklam a ve Full HD",
+  "Od ledna do května 2027 balíček Eurosport k Premiu zdarma",
+  "Předplatné zrušíte kdykoli v účtu"
  ],
  "zapory": [
-  "Od 1. 9. 2026 zdražení o 50 Kč u obou placených tarifů, u Light skok o polovinu",
-  "Light za 149 Kč končí na 720p, Full HD je až v Premiu za 199 Kč",
-  "Období je 30 dní, ne kalendářní měsíc — za rok zaplatíte dvanáct a čtvrt období",
-  "Prodejní stránka slibuje „roční předplatné od 116 Kč/měs.“, v oficiálním ceníku ale žádný roční tarif není",
-  "„Zcela bez reklam“ u Premia neplatí pro živé vysílání",
-  "Stahování offline jen v Premiu a jen v mobilní aplikaci",
-  "Kolik zařízení smí sledovat současně, Prima nikde neuvádí"
+  "Premium od září 2026 zdražilo o 50 Kč",
+  "HBO a Oktagon stojí 150 Kč každý navíc",
+  "Doplněk HBO jsou jen tři živé kanály, ne služba HBO Max",
+  "Období je 30 dní, ne kalendářní měsíc",
+  "Reklama v živém vysílání zůstává i v Premiu"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 6,
-   "zduvodneni": "Light za 149 Kč dává po zdražení jen 720p a poloviční reklamu, Premium za 199 Kč je dražší než Voyo za 159 Kč. Bezplatný tarif s pěti profily to částečně vyvažuje.",
-   "zdroj": "ceník prima+ ověřený 16. 9. 2026"
+   "zduvodneni": "Premium za 199 Kč stojí stejně jako Oneplay Komfort, ale dovolí dvě zařízení najednou. Doplňky cenu rychle zvedají.",
+   "zdroj": "ceník prima+, 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
@@ -49,8 +47,8 @@
   {
    "nazev": "Skryté podmínky",
    "hodnota": 5,
-   "zduvodneni": "Období je 30 dní místo měsíce, předplatné se automaticky obnovuje a „zcela bez reklam“ neplatí pro živé vysílání. Prodejní stránka navíc slibuje roční sazbu, kterou oficiální ceník neobsahuje.",
-   "zdroj": "oficiální ceník platný od 1. 9. 2026"
+   "zduvodneni": "Období je 30 dní místo měsíce, předplatné se obnovuje samo a doplněk HBO neobsahuje HBO Max.",
+   "zdroj": "ceník prima+, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
@@ -73,41 +71,70 @@
    "Kolik Prima+ stojí"
   ],
   [
-   "kolik-je-na-prima-reklamy",
-   "Kolik je na Prima+ reklamy"
+   "kolik-stoji-prima-na-rok",
+   "Kolik stojí Prima+ na rok"
   ],
   [
-   "co-se-na-prima-da-divat",
-   "Co se na Prima+ dá dívat"
+   "sleva-a-slevovy-kupon-na-prima",
+   "Sleva a slevový kupón na Prima+"
   ],
   [
-   "da-se-prima-mit-zdarma",
-   "Dá se Prima+ mít zdarma?"
+   "je-v-cene-hbo-max",
+   "Je v ceně HBO Max?"
   ],
   [
-   "jak-se-plati-a-na-cem-to-bezi",
-   "Jak se platí a na čem to běží"
+   "da-se-prima-sledovat-zdarma",
+   "Dá se Prima+ sledovat zdarma?"
   ],
   [
-   "jak-zrusit-predplatne-prima",
-   "Jak zrušit předplatné Prima+"
+   "jak-predplatne-zrusit",
+   "Jak předplatné zrušit"
   ],
   [
-   "jak-si-prima-stoji-proti-konkurenci",
-   "Jak si Prima+ stojí proti konkurenci"
+   "prima-nebo-oneplay",
+   "Prima+, nebo Oneplay?"
   ],
   [
-   "na-co-si-dat-u-prima-pozor",
-   "Na co si dát u Prima+ pozor"
-  ],
-  [
-   "pro-koho-je-prima-a-pro-koho-ne",
-   "Pro koho je Prima+ a pro koho ne"
-  ],
-  [
-   "shrnuti-na-zaver",
-   "Shrnutí na závěr"
+   "pro-koho-prima-je",
+   "Pro koho Prima+ je"
   ]
  ],
- "body": "<p>Prima+ je streamovací služba skupiny Prima. Od 1. září 2026 zdražila: tarif Light stojí 149 Kč a Premium 199 Kč měsíčně, tedy o padesátikorunu víc než dřív. Kdo si předplatné aktivoval do 31. srpna, platí dál původní cenu.</p>\n<p>Ceny i parametry tarifů níže jsme ověřili přímo v ceníku Primy 16. 9. 2026. Většina článků, které na české ceny Prima+ narazíte, pořád uvádí staré 99 a 149 Kč.</p>\n<h2 id=\"kolik-prima-stoji\">Kolik Prima+ stojí</h2>\n<p>Tarify jsou tři a liší se hlavně reklamou a kvalitou obrazu. Obsah je u obou placených stejný.</p>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Tarif</th>\n<th>Cena</th>\n<th>Reklama</th>\n<th>Kvalita obrazu</th>\n<th>Stahování offline</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Free</td>\n<td>zdarma</td>\n<td>video i bannery, plná míra</td>\n<td>SD, až 576p</td>\n<td>ne</td>\n</tr>\n<tr>\n<td>Light</td>\n<td>149 Kč / 30 dní</td>\n<td>poloviční, bez bannerů</td>\n<td>HD, až 720p</td>\n<td>ne</td>\n</tr>\n<tr>\n<td>Premium</td>\n<td>199 Kč / 30 dní</td>\n<td>žádná</td>\n<td>Full HD, až 1080p</td>\n<td>ano, v mobilní aplikaci</td>\n</tr>\n</tbody>\n</table></div>\n<p>Všechny tři tarify mají archiv pořadů a až pět rodinných profilů. Placené navíc přidávají tvorbu Prima+ Originals, předpremiéry seriálů a prémiové české i zahraniční tituly. Free má podle Primy přes 150 titulů, placené tarify přes dva tisíce.</p>\n<p>Dvě věci na ceníku stojí za pozornost. Zaprvé, období není kalendářní měsíc, ale <strong>30 dní</strong>. Za rok tak proběhne dvanáct a čtvrt období místo dvanácti — u Premia zaplatíte zhruba 2 420 Kč, ne 2 388 Kč, které vyjdou prostým vynásobením dvanácti.</p>\n<p>Zadruhé, na prodejní stránce svítí u Premia věta „s ročním předplatným od 116 Kč/měs.“. V oficiálním ceníku Primy ale žádný roční tarif není — jsou tam jen měsíční položky za 149 a 199 Kč. Nižší sazba se vztahuje k předplaceným kupónům, ne k běžnému předplatnému. Než na to naletíte, projděte si, co přesně kupujete.</p>\n<h2 id=\"kolik-je-na-prima-reklamy\">Kolik je na Prima+ reklamy</h2>\n<p>Tohle je jediné číslo, které u Free a Light rozhoduje, a Prima ho naštěstí zveřejňuje. Plná míra reklamy znamená <strong>devět minut na hodinu nepřerušovaného sledování</strong>.</p>\n<ul>\n<li><strong>Free</strong> jede na plnou míru, tedy devět minut reklamy v každé hodině, k tomu bannery na stránkách.</li>\n<li><strong>Light</strong> má polovinu, zhruba čtyři a půl minuty na hodinu, a bannery už ne.</li>\n<li><strong>Premium</strong> je bez reklam.</li>\n</ul>\n<p>Jedna výjimka, kterou Prima uvádí drobným písmem: z <strong>živého vysílání</strong> reklamu vyjmout nelze ani v Premiu. Je to průběžné vysílání včetně reklamních bloků, takže „zcela bez reklam“ platí na archiv a filmy, ne na sledování kanálů naživo.</p>\n<p>Samotné živé vysílání je přitom zdarma pro každého registrovaného uživatele. Není to výhoda předplatného, i když se tak často popisuje.</p>\n<h2 id=\"co-se-na-prima-da-divat\">Co se na Prima+ dá dívat</h2>\n<p>Těžiště je domácí tvorba. Vedle archivu pořadů Primy jsou tu Prima+ Originals, tedy seriály vyrobené přímo pro službu, a předpremiéry epizod dřív, než jdou do vysílání. K tomu běžný mix nakoupených zahraničních seriálů, filmů a pořadů pro děti.</p>\n<p>Kdo chce zahraniční prestižní produkci, tady ji nenajde — na to jsou jiné služby. Prima+ dává smysl tomu, kdo sleduje české pořady a chce je bez vázání na čas vysílání.</p>\n<p>Aplikace umí věci, které se dnes čekají: přepínání zvukových a titulkových stop, pokračování ve sledování, automatické spuštění další epizody, oblíbené, historii a odesílání obrazu přes AirPlay nebo Chromecast. Přepínat kvalitu jde ve všech tarifech, ale vždy jen do stropu daného tarifu — na Light se nad 720p nedostanete, ani když máte rychlou linku a velkou televizi.</p>\n<h2 id=\"da-se-prima-mit-zdarma\">Dá se Prima+ mít zdarma?</h2>\n<p>Ano, ale s omezeními. Tarif Free nestojí nic a nechce platební kartu — dostanete archiv pořadů, přes 150 českých i zahraničních titulů a pět profilů. Platíte časem: devět minut reklamy na každou hodinu sledování, k tomu bannery a obraz jen do 576p.</p>\n<p>Zdarma je pro každého registrovaného uživatele i <strong>živé vysílání</strong> kanálů Primy. Je to samostatná služba, která na předplatném nezávisí, takže kvůli ní si platit nemusíte.</p>\n<p>Co ve Free není: tvorba Prima+ Originals, předpremiéry seriálů ani prémiové tituly. Na ty je potřeba některý z placených tarifů.</p>\n<h2 id=\"jak-se-plati-a-na-cem-to-bezi\">Jak se platí a na čem to běží</h2>\n<p>Předplatné jde uhradit platební kartou, přes PayPal, Apple nebo Google Play. Placení přes Apple a Google má háček: předplatné pak spravujete u nich, ne u Primy, a stejně tak ho tam musíte rušit.</p>\n<p>Vedle běžného předplatného prodává Prima <strong>kupóny</strong> — předplacené na konkrétní tarif a období, nebo slevové, které z ceny ubírají procenta. Právě na ně se vztahuje nižší sazba, kterou prodejní stránka inzeruje jako roční předplatné.</p>\n<p>Obraz z mobilní aplikace se dá poslat do televize přes AirPlay nebo Chromecast. Stahovat pořady do offline jde jen v Premiu a jen v mobilní aplikaci — na počítači ne.</p>\n<h2 id=\"jak-zrusit-predplatne-prima\">Jak zrušit předplatné Prima+</h2>\n<p>Podle Primy jde předplatné <strong>kdykoli a bezplatně zrušit v uživatelském účtu</strong>. Předplatné se samo obnovuje, dokud ho sami nezrušíte, takže na to nezapomeňte.</p>\n<p>Pozor na jednu věc, kterou pletou i návody na jiných webech: <strong>„Zrušit účet“ není totéž co zrušit předplatné</strong>. Zrušení účtu smaže celý profil i s historií sledování a je nevratné. Předplatné má vlastní volbu v nastavení účtu a zruší jen placení — účet, profily i přístup k bezplatnému obsahu zůstanou.</p>\n<p>Když jste předplatné pořídili přes App Store nebo Google Play, ruší se na straně Applu nebo Googlu, ne u Primy. Přes jejich rozhraní zrušíte i obnovování.</p>\n<h2 id=\"jak-si-prima-stoji-proti-konkurenci\">Jak si Prima+ stojí proti konkurenci</h2>\n<p>Nejbližší srovnání je Oneplay od Novy — služba, která od března 2025 nahradila Voyo a O2 TV. Z velkých zahraničních je to HBO Max.</p>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Služba</th>\n<th>Cena</th>\n<th>Reklama</th>\n<th>Zařízení v ceně</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Prima+ Light</td>\n<td>149 Kč / 30 dní</td>\n<td>poloviční</td>\n<td>5 profilů</td>\n</tr>\n<tr>\n<td>Prima+ Premium</td>\n<td>199 Kč / 30 dní</td>\n<td>žádná (mimo živé vysílání)</td>\n<td>5 profilů</td>\n</tr>\n<tr>\n<td>Oneplay Komfort (nástupce Voya)</td>\n<td>199 Kč / 30 dní</td>\n<td>bez reklam</td>\n<td>1 zařízení, tři za příplatek 99 Kč</td>\n</tr>\n</tbody>\n</table></div>\n<p>Srovnání vychází pro Prima+ líp, než se čekalo. <a href=\"/oneplay-cena-a-recenze/\">Oneplay</a> stojí stejně jako Prima+ Premium, ale v základní ceně dovolí sledovat jen na jednom zařízení — za tři současně si připlatíte dalších 99 Kč. Prima+ dává pět profilů rovnou. Levnější vstup než Prima+ Light za 149 Kč Oneplay nemá vůbec.</p>\n<p>Obsahově si ale služby nekonkurují tolik, jak by se zdálo: každá drží archiv své televize. Rozhoduje spíš to, které pořady sledujete, než cena.</p>\n<p><a href=\"/recenze-hbo-max-vse-co-potrebujete-vedet-o-teto-streamovaci-sluzbe/\">HBO Max</a> hraje jinou hru — zahraniční prestižní produkce místo domácího archivu. Jako doplněk k Prima+ dává smysl spíš než jako náhrada.</p>\n<p>Prima+ je jen jedna položka v domácím rozpočtu. Souhrn s dalšími službami a cenou internetu najdete v přehledu <a href=\"https://jakyinternet.cz/poradna/kolik-stoji-internet-a-tv-za-rok/\" rel=\"noopener\" target=\"_blank\">roční náklady na internet, televizi a streaming</a>.</p>\n<h2 id=\"na-co-si-dat-u-prima-pozor\">Na co si dát u Prima+ pozor</h2>\n<p>Zdražení z 1. září 2026 přidalo oběma placeným tarifům padesát korun. U Light je to skok o polovinu, ze 99 na 149 Kč. Kdo měl předplatné dřív, platí dál původní cenu — ale jen dokud ho nezruší.</p>\n<p>Light za 149 Kč dává jen 720p a pořád v něm běží reklama. Na velké televizi je rozdíl proti Full HD vidět. Kdo si kupuje streamování kvůli obrazu, měl by počítat rovnou s Premiem.</p>\n<p>Období předplatného je 30 dní, ne kalendářní měsíc. Za rok proto zaplatíte o čtvrtinu období navíc, než člověk čeká, a předplatné se samo obnovuje.</p>\n<p>Věta „zcela bez reklam“ u Premia se netýká živého vysílání. Reklamní bloky v něm zůstávají, protože jde o průběžné vysílání.</p>\n<p>Pět rodinných profilů neznamená pět souběžných diváků. Kolik zařízení smí hrát naráz, Prima v ceníku ani v nápovědě neuvádí — a u služby, kterou si rodina pořizuje právě kvůli sdílení, je to údaj, který by tam patřil.</p>\n<h2 id=\"pro-koho-je-prima-a-pro-koho-ne\">Pro koho je Prima+ a pro koho ne</h2>\n<p>Sedí tomu, kdo pravidelně sleduje pořady Primy a chce je bez vázání na čas vysílání. Pět profilů je v ceně u všech tarifů, takže na jedno předplatné se vejde celá domácnost — a bezplatný tarif dovolí službu vyzkoušet dřív, než za ni člověk dá korunu.</p>\n<p>Nesedí tomu, kdo hledá zahraniční prestižní seriály — ty tu nejsou. A nesedí ani tomu, kdo chce Full HD za nejnižší cenu: na to je potřeba Premium za 199 Kč, kde už Prima+ přestává být levnou volbou.</p>\n<h2 id=\"shrnuti-na-zaver\">Shrnutí na závěr</h2>\n<p>Prima+ je nejlevnější cesta k archivu Primy a bezplatný tarif dovoluje službu otestovat bez karty. Devět minut reklamy na hodinu je ale daň, kterou u Free i Light zaplatíte časem místo penězi.</p>\n<p>Po zdražení o padesát korun je Light za 149 Kč s obrazem do 720p spíš průměrná nabídka a smysl dává hlavně Premium. Kdo sleduje české pořady, koupí dobře; kdo čeká zahraniční katalog, bude zklamaný.</p>"
+ "body": "<p>Prima+ Premium stojí 199 Kč na 30 dní. S kanály HBO zaplatíte 349 Kč a s HBO i Oktagonem 479 Kč. Zdarma je tarif Free s reklamami, který dostanete po registraci. Tarif Light za 149 Kč Prima ve výběru pro nové zákazníky už neukazuje, podle nápovědy zůstává stávajícím uživatelům.</p><p>Ceny jsme ověřili v ceníku Primy 23. 12. 2026. Doplňky HBO a Oktagon přibyly teprve 15. prosince, takže starší články je nemají.</p><h2 id=\"kolik-prima-stoji\">Kolik Prima+ stojí</h2><div class=\"tabulka\"><table><thead><tr><th>Tarif</th><th>Cena za 30 dní</th><th>Co dostanete</th></tr></thead><tbody><tr><td>Free</td><td>0 Kč</td><td>archiv pořadů, obraz do 576p, plná reklama</td></tr><tr><td>Light (jen stávající uživatelé)</td><td>149 Kč</td><td>obraz do 720p, poloviční reklama</td></tr><tr><td>Premium</td><td>199 Kč</td><td>Full HD, přes 2 000 titulů, bez reklam mimo živé vysílání</td></tr><tr><td>Premium + HBO</td><td>349 Kč</td><td>navíc HBO, HBO 2 a HBO 3 živě a 7 dní zpětně</td></tr><tr><td>Premium + Oktagon</td><td>349 Kč</td><td>navíc zápasy Oktagon živě i ze záznamu</td></tr><tr><td>Premium + HBO + Oktagon</td><td>479 Kč</td><td>obojí, o 20 Kč levněji než zvlášť</td></tr></tbody></table></div><p>Všechny tarify mají až pět profilů. V Premiu smíte sledovat na dvou zařízeních současně. Doplňky jde koupit jen na webu iprima.cz, v mobilní aplikaci zatím ne.</p><p>Od 7. ledna do 31. května 2027 slibuje Prima ke každému Premiu zdarma kompletní balíček Eurosport.</p><h2 id=\"kolik-stoji-prima-na-rok\">Kolik stojí Prima+ na rok</h2><p>Období trvá 30 dní, takže jich za rok zaplatíte dvanáct a čtvrt. Premium vyjde zhruba na 2 420 Kč, s HBO na 4 250 Kč. Roční tarif v ceníku není. Na webu Primy se objevuje věta o ročním předplatném „od 116 Kč měsíčně“, ta se podle nás týká předplacených kupónů, ne běžného předplatného.</p><h2 id=\"sleva-a-slevovy-kupon-na-prima\">Sleva a slevový kupón na Prima+</h2><p>Slevu dávají právě kupóny. Jeden druh je předplacený na konkrétní tarif a dobu, druhý ubere z ceny procenta. Kupón kupujte jen od Primy nebo známého prodejce a před zaplacením si přečtěte, na jaký tarif platí. Nejlevnější cesta je ale tarif Free, u kterého nepotřebujete ani kartu.</p><h2 id=\"je-v-cene-hbo-max\">Je v ceně HBO Max?</h2><p>Ne. Doplněk za 150 Kč obsahuje tři televizní kanály HBO, které běží živě, a jejich pořady sedm dní zpátky. Celou knihovnu seriálů má jen samostatná služba, viz <a href=\"/recenze-hbo-max-vse-co-potrebujete-vedet-o-teto-streamovaci-sluzbe/\">recenze HBO Max</a>.</p><h2 id=\"da-se-prima-sledovat-zdarma\">Dá se Prima+ sledovat zdarma?</h2><p>Ano. Tarif Free nestojí nic, nechce kartu a zpřístupní archiv pořadů Primy. Platíte časem: při plné reklamě jde podle Primy o devět minut na hodinu, k tomu bannery a obraz jen do 576p. Živé vysílání kanálů Primy je zdarma pro každého registrovaného uživatele a předplatné k němu nepotřebujete.</p><p>Ve Free chybí tvorba Prima+ Originals, předpremiéry seriálů a prémiové filmy.</p><h2 id=\"jak-predplatne-zrusit\">Jak předplatné zrušit</h2><p>V uživatelském účtu na webu, kdykoli a bez poplatku. Doběhne do konce zaplaceného období. Kdo platil přes App Store nebo Google Play, ruší ho tam. Volbě „Zrušit účet“ se vyhněte, ta smaže celý profil i s historií.</p><h2 id=\"prima-nebo-oneplay\">Prima+, nebo Oneplay?</h2><div class=\"tabulka\"><table><thead><tr><th>Služba</th><th>Cena za 30 dní</th><th>Zařízení současně</th><th>Reklama</th></tr></thead><tbody><tr><td>Prima+ Premium</td><td>199 Kč</td><td>2</td><td>jen v živém vysílání</td></tr><tr><td>Oneplay Komfort</td><td>199 Kč</td><td>1, tři za příplatek 99 Kč</td><td>podle kanálu</td></tr></tbody></table></div><p>Cena je stejná, <a href=\"/oneplay-cena-a-recenze/\">Oneplay</a> ale v základu pustí jen jedno zařízení. Rozhodněte se podle pořadů: Prima+ má tvorbu Primy, Oneplay archiv Novy. Kolik dají streamovací služby dohromady s internetem, spočítáte v přehledu <a href=\"https://jakyinternet.cz/poradna/kolik-stoji-internet-a-tv-za-rok/\">roční náklady na internet, televizi a streaming</a>.</p><h2 id=\"pro-koho-prima-je\">Pro koho Prima+ je</h2><p>Pro diváky pořadů Primy, kteří je chtějí mimo čas vysílání a bez reklam. Fanoušci Oktagonu tu mají zápasy exkluzivně. Kdo hledá hlavně zahraniční seriály, ten bude zklamaný.</p>",
+ "faq": [
+  [
+   "Kolik stojí Prima+?",
+   "Premium 199 Kč na 30 dní, s HBO nebo Oktagonem 349 Kč, s obojím 479 Kč. Tarif Free je zdarma."
+  ],
+  [
+   "Platí se Prima+?",
+   "Nemusí. Archiv pořadů s reklamami a živé vysílání jsou zdarma po registraci. Platí se za obsah bez reklam, Full HD, Originals a předpremiéry."
+  ],
+  [
+   "Co je Prima+ Light?",
+   "Levnější tarif za 149 Kč s obrazem do 720p a poloviční reklamou. Podle nápovědy zůstává stávajícím uživatelům, ve výběru tarifů pro nové zákazníky ho 23. 12. 2026 Prima neukazovala."
+  ],
+  [
+   "Kolik vyjde Prima+ na rok?",
+   "Premium zhruba 2 420 Kč, protože se platí každých 30 dní, ne každý měsíc."
+  ],
+  [
+   "Na kolika zařízeních jde sledovat?",
+   "V Premiu na dvou současně. Profilů si vytvoříte až pět."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Tarify prima+ a ceník předplatného, nápověda (23. 12. 2026)",
+   "https://podpora.iprima.cz/hc/cs/articles/115003795091-Tarify-prima-a-cen%C3%ADk-p%C5%99edplatn%C3%A9ho"
+  ],
+  [
+   "Výběr předplatného na iprima.cz (23. 12. 2026)",
+   "https://www.iprima.cz/vyber-predplatneho"
+  ]
+ ],
+ "porovnani": [
+  "oneplay-cena-a-recenze",
+  "recenze-hbo-max-vse-co-potrebujete-vedet-o-teto-streamovaci-sluzbe"
+ ],
+ "overeno": "2026-12-23"
 }

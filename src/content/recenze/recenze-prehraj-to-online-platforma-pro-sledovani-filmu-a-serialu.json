@@ -1,9 +1,9 @@
 {
  "id": 3427,
  "path": "/recenze-prehraj-to-online-platforma-pro-sledovani-filmu-a-serialu/",
- "title": "Recenze: Přehraj.to – Online platforma pro sledování filmů a seriálů",
+ "title": "Přehraj.to recenze: cena, registrace a na co si dát pozor",
  "date": "2024-03-26T11:39:14Z",
- "modified": "2026-10-11T10:01:16Z",
+ "modified": "2026-12-23T13:54:32Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/pehraj-to-homepage-2026-10.webp",
   "alt": "Přehraj.to: úvodní stránka webu, stav k 11. 10. 2026",
@@ -16,10 +16,10 @@
  ],
  "tags": [],
  "skore": 1,
- "shrnuti": "Portál zpřístupňuje filmy a seriály nahrané uživateli, ne obsah s licencí od držitelů práv. Obsah proto může kdykoli zmizet, kvalita se liší kus od kusu a služba může skončit ze dne na den. ",
+ "shrnuti": "Úložiště videí, která nahrávají sami uživatelé, ne legální streamovací služba s licencí. Premium stojí 159 Kč měsíčně a po měsíci zdarma se začne strhávat samo. Filmy můžou kdykoli zmizet.",
  "klady": [
-  "Široká nabídka titulů na jednom místě",
-  "Přehledné vyhledávání"
+  "Přehrávání funguje i bez registrace, s reklamami",
+  "Ceník je zveřejněný"
  ],
  "zapory": [
   "Obsah nemá licenci od držitelů práv a může kdykoli zmizet",
@@ -31,8 +31,8 @@
   {
    "nazev": "Užitek za peníze",
    "hodnota": 2,
-   "zduvodneni": "I kdyby byl účet levný, platíte za obsah bez licence, který může kdykoli zmizet. To není výhodná koupě, ale riziko.",
-   "zdroj": "odhad redakce"
+   "zduvodneni": "Premium za 159 Kč stojí skoro stejně jako legální služba, ale nic vám nezaručuje, že film zítra ještě najdete.",
+   "zdroj": "ceník prehraj.to, 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
@@ -43,8 +43,8 @@
   {
    "nazev": "Skryté podmínky",
    "hodnota": 1,
-   "zduvodneni": "Recenze vůbec nezmiňuje, že obsah nemá licenci a že za placený účet nemáte u koho reklamovat. To je nejpodstatnější informace, kterou čtenář potřebuje.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Měsíc zdarma přejde sám do placení. Licenci k filmům web nedokládá.",
+   "zdroj": "ceník a nápověda prehraj.to, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
@@ -59,45 +59,67 @@
    "zdroj": "text recenze"
   }
  ],
- "zdroj": "prehled",
+ "zdroj": "reserse",
  "odkaz": "https://prehrajto.cz/",
  "toc": [
   [
-   "co-prehraj-to-nabizi",
-   "Co Přehraj.to nabízí?"
+   "kolik-prehraj-to-stoji",
+   "Kolik Přehraj.to stojí"
   ],
   [
-   "jak-prehraj-to-funguje",
-   "Jak Přehraj.to funguje?"
+   "registrace-a-zruseni-predplatneho",
+   "Registrace a zrušení předplatného"
   ],
   [
-   "hlavni-vyhody-prehraj-to",
-   "Hlavní výhody Přehraj.to"
+   "je-prehraj-to-legalni",
+   "Je Přehraj.to legální?"
   ],
   [
-   "co-je-v-podminkach-napsane-malym-pismem",
-   "Co je v podmínkách napsané malým písmem"
+   "co-pouzit-misto-toho",
+   "Co použít místo toho"
   ],
   [
-   "komu-se-prehraj-to-vyplati",
-   "Komu se Přehraj.to vyplatí"
-  ],
-  [
-   "zkusenosti-uzivatelu",
-   "Zkušenosti uživatelů"
-  ],
-  [
-   "na-co-si-dat-u-prehraj-to-pozor",
-   "Na co si dát u Přehraj.to pozor"
-  ],
-  [
-   "hlavni-prinosy-a-vlastnosti-prehraj-to",
-   "Hlavní přínosy a vlastnosti Přehraj.to"
-  ],
-  [
-   "secteno-a-podtrzeno",
-   "Sečteno a podtrženo"
+   "verdikt",
+   "Verdikt"
   ]
  ],
- "body": "<p>Přehraj.to je česká online platforma určená pro sledování filmů, seriálů a dalších multimediálních souborů. Nabízí uživatelům možnost streamovat a ukládat videa ve vysoké kvalitě přímo z internetu, a to za použití jednoduchého a intuitivního rozhraní. Platforma se zaměřuje především na snadný přístup k široké škále obsahu, rychlé načítání videí a přizpůsobení uživatelského zážitku podle individuálních potřeb.</p>\n<p>Hlavní výhodou Přehraj.to je možnost přehrávání souborů bez nutnosti stahování. To ocení zejména ti, kteří chtějí sledovat obsah okamžitě a bez zbytečného čekání. Pro pravidelné uživatele nabízí platforma prémiové účty s rozšířenými funkcemi, jako je vyšší rychlost přehrávání, neomezené ukládání souborů nebo přehrávání bez reklam.</p>\n<h2 id=\"co-prehraj-to-nabizi\">Co Přehraj.to nabízí?</h2>\n<p>Přehraj.to je služba zaměřená na streamování videí, přičemž umožňuje uživatelům nahrávat a ukládat vlastní obsah, který lze přehrávat na jakémkoliv zařízení. Její hlavní funkcí je zajištění rychlého a pohodlného přístupu k online videoobsahu.</p>\n<h4>Hlavní funkce a vlastnosti Přehraj.to:</h4>\n<ol>\n<li>Streamování videí:<br/>\nMožnost okamžitého přehrávání videí bez nutnosti stahování. Podporuje různé formáty souborů a různé kvality videí, včetně HD.</li>\n<li>Ukládání souborů:<br/>\nUživatelé mohou nahrávat vlastní videa, která jsou uložena na serverech Přehraj.to, a přistupovat k nim kdykoliv.</li>\n<li>Prémiové členství:<br/>\nPrémiové účty umožňují uživatelům využívat platformu bez omezení – např. sledování bez reklam, vyšší rychlost streamování nebo neomezený počet uložených souborů.</li>\n<li>Podpora více zařízení:<br/>\nSlužba funguje na různých platformách – od počítačů přes mobilní telefony až po chytré televize. Uživatelé mohou sledovat videa kdykoliv a kdekoliv.</li>\n<li>Bezplatný přístup (s omezeními):<br/>\nPřehraj.to nabízí základní služby zdarma, ale uživatelé musí počítat s omezeními, jako je přítomnost reklam nebo nižší rychlost přehrávání.</li>\n<li>Sdílení obsahu:<br/>\nUživatelé mohou sdílet nahraná videa s ostatními prostřednictvím generovaného odkazu.</li>\n<li>Možnost stažení videí:<br/>\nPrémioví uživatelé mohou stahovat videa přímo do svého zařízení a sledovat je offline.</li>\n<li>Podpora titulků:<br/>\nPlatforma umožňuje přidání titulků, což je užitečné zejména při sledování zahraničních filmů a seriálů.</li>\n</ol>\n<h2 id=\"jak-prehraj-to-funguje\">Jak Přehraj.to funguje?</h2>\n<h4>1. Registrace:</h4>\n<ul>\n<li>Pro využití základních funkcí není registrace nutná. Pokud však chcete využít více funkcí (např. ukládání videí nebo prémiové výhody), registrace je vyžadována.</li>\n</ul>\n<h4>2. Nahrávání souborů:</h4>\n<ul>\n<li>Registrovaní uživatelé mohou nahrát své vlastní soubory, které budou uloženy na serverech Přehraj.to a připraveny ke streamování nebo sdílení.</li>\n</ul>\n<h4>3. Sledování obsahu:</h4>\n<ul>\n<li>Po výběru videa můžete obsah okamžitě přehrát přímo ve webovém prohlížeči nebo v aplikaci. Platforma podporuje různé formáty videí a umožňuje přehrávání v různých kvalitách.</li>\n</ul>\n<h4>4. Prémiový účet:</h4>\n<ul>\n<li>Po zakoupení prémiového účtu získáte přístup k rozšířeným funkcím, jako je sledování bez reklam, vyšší rychlost streamování nebo možnost stažení videí.</li>\n</ul>\n<h2 id=\"hlavni-vyhody-prehraj-to\">Hlavní výhody Přehraj.to</h2>\n<p>Snadný přístup k videím:<br/>\nPřehraj.to umožňuje okamžité přehrávání videí bez nutnosti stahování, což šetří čas a místo na disku.</p>\n<p>Podpora pestré nabídky formátů:<br/>\nPlatforma podporuje různé formáty videí, což zajišťuje kompatibilitu s většinou multimediálních souborů.</p>\n<p>Flexibilita sledování:<br/>\nUživatelé mohou sledovat videa na různých zařízeních – na počítači, telefonu nebo chytré televizi.</p>\n<p>Prémiové funkce:<br/>\nPrémiový účet přináší výhody, jako je vyšší rychlost, neomezený prostor pro ukládání souborů, možnost stažení obsahu a přehrávání bez reklam.</p>\n<p>Uživatelsky přívětivé rozhraní:<br/>\nPřehraj.to je navrženo s důrazem na jednoduchost a přehlednost, což ocení především méně zkušení uživatelé.</p>\n<p>Sdílení obsahu:<br/>\nUživatelé mohou sdílet nahrané soubory s ostatními pomocí odkazu, což je praktické pro osobní i pracovní účely.</p>\n<p>Podpora titulků:<br/>\nMožnost přidat titulky k videím je velkou výhodou, zejména při sledování zahraničního obsahu.</p>\n<h2 id=\"co-je-v-podminkach-napsane-malym-pismem\">Co je v podmínkách napsané malým písmem</h2>\n<p>Omezení pro neplacené uživatele:<br/>\nBezplatná verze je doprovázena reklamami, nižší rychlostí přehrávání a omezeným prostorem pro nahrávání souborů.</p>\n<p>Chybějící mobilní aplikace:<br/>\nPřestože platforma funguje v mobilních prohlížečích, absence dedikované mobilní aplikace může být nevýhodou pro uživatele, kteří preferují pohodlnější přístup přes aplikaci.</p>\n<p>Vyšší cena prémiového účtu:<br/>\nCena prémiového účtu může být pro některé uživatele relativně vysoká, zejména pokud plánují platformu používat pouze příležitostně.</p>\n<p>Závislost na rychlosti internetu:<br/>\nStreamování videí ve vysoké kvalitě vyžaduje rychlé a stabilní připojení k internetu, což může být problém v oblastech s pomalým internetem.</p>\n<p>Riziko nelegálního obsahu:<br/>\nPlatforma umožňuje nahrávání a sdílení videí, což může vést k šíření nelegálního obsahu. Uživatelé by měli být opatrní a dodržovat autorská práva.</p>\n<h2 id=\"komu-se-prehraj-to-vyplati\">Komu se Přehraj.to vyplatí</h2>\n<ul>\n<li>Pro ty, kteří hledají rychlý přístup k videím: Pokud chcete okamžitě přehrávat obsah bez nutnosti stahování, Přehraj.to je rozumnou volbou.</li>\n<li>Pro uživatele, kteří potřebují ukládat a sdílet vlastní videa: Platforma umožňuje snadné nahrávání a sdílení videí pomocí odkazů.</li>\n<li>Pro pravidelné uživatele: Prémiový účet nabízí řadu výhod, které ocení ti, kdo platformu využívají pravidelně.</li>\n<li>Pro ty, kteří chtějí sledovat obsah na různých zařízeních: Díky podpoře více zařízení můžete sledovat videa kdykoliv a kdekoliv.</li>\n</ul>\n<h2 id=\"zkusenosti-uzivatelu\">Zkušenosti uživatelů</h2>\n<h4>Pozitiva:</h4>\n<ul>\n<li>Jednoduché a intuitivní ovládání.</li>\n<li>Možnost sledování bez nutnosti stahování.</li>\n<li>Prémiové funkce (bez reklam, vyšší rychlost).</li>\n<li>Snadné sdílení souborů pomocí odkazů.</li>\n</ul>\n<h4>Negativa:</h4>\n<ul>\n<li>Omezení bezplatné verze (reklamy, nižší rychlost).</li>\n<li>Vyšší cena prémiového účtu.</li>\n<li>Chybějící aplikace pro mobilní zařízení.</li>\n</ul>\n<h2 id=\"na-co-si-dat-u-prehraj-to-pozor\">Na co si dát u Přehraj.to pozor</h2>\n<p>Hlavní věc: Přehraj.to zpřístupňuje filmy a seriály, k jejichž šíření nemá licenci od držitelů práv. Není to legální streamovací služba jako Netflix nebo <a href=\"/recenze-hbo-max-vse-co-potrebujete-vedet-o-teto-streamovaci-sluzbe/\">HBO Max</a>, ale úložiště odkazů na obsah nahraný uživateli.</p>\n<p>Co z toho plyne prakticky. Obsah může kdykoli zmizet, protože se maže na základě stížností držitelů práv. Kvalita se liší kus od kusu a nikdo ji nezaručuje. A služba může ze dne na den skončit, což se podobným portálům pravidelně stává.</p>\n<p>Placené účty na takových službách nesou riziko, že za ně nedostanete, co čekáte, a reklamovat to nemáte u koho. Platební údaje sem zadávejte jen s vědomím tohohle rizika.</p>\n<p>Legální alternativy stojí kolem dvou stovek měsíčně a mají katalog, který nezmizí.</p>\n<p>Sami jsme to nezkoušeli. Podklad k téhle recenzi tvoří veřejně dostupné podmínky a parametry.</p>\n<h2 id=\"hlavni-prinosy-a-vlastnosti-prehraj-to\">Hlavní přínosy a vlastnosti Přehraj.to</h2>\n<ol>\n<li>Rychlé a jednoduché streamování videí.</li>\n<li>Podpora nahrávání a sdílení vlastního obsahu.</li>\n<li>Prémiové výhody (bez reklam, neomezený prostor, stahování).</li>\n<li>Přístup na různých zařízeních.</li>\n<li>Možnost přidání titulků k videím.</li>\n</ol>\n<h2 id=\"secteno-a-podtrzeno\">Sečteno a podtrženo</h2>\n<p>Přehraj.to je užitečná platforma pro každého, kdo hledá rychlý a jednoduchý způsob, jak přehrávat, ukládat a sdílet videa online. Díky své přehlednosti a široké škále funkcí, zejména u prémiového účtu, je rozumnou volbou pro pravidelné uživatele. Přestože má své omezení, jako je přítomnost reklam u neplacené verze nebo absence mobilní aplikace, celkově jde o kvalitní službu, která nabízí dobrý poměr mezi cenou a hodnotou.</p>"
+ "body": "<p>Přehraj.to nedoporučujeme. Je to úložiště, kam videa nahrávají sami uživatelé, ne filmotéka s licencí jako Netflix nebo Prima+. Premium stojí 159 Kč měsíčně a po třiceti dnech zdarma se strhává automaticky. Film, kvůli kterému si ho pořídíte, může druhý den zmizet.</p><p>Ceník a nápovědu jsme prošli 23. 12. 2026. Účet jsme si nezaložili a kvalitu přehrávání nehodnotíme.</p><h2 id=\"kolik-prehraj-to-stoji\">Kolik Přehraj.to stojí</h2><div class=\"tabulka\"><table><thead><tr><th>Varianta</th><th>Cena</th><th>Obnovuje se sama?</th></tr></thead><tbody><tr><td>Bez placení</td><td>0 Kč, s reklamami a omezeními</td><td>–</td></tr><tr><td>Premium na měsíc</td><td>159 Kč, prvních 30 dní zdarma</td><td>ano</td></tr><tr><td>Premium na rok</td><td>1 599 Kč</td><td>při platbě kartou ano, převodem ne</td></tr><tr><td>Premium na 3 roky</td><td>2 799 Kč</td><td>ne</td></tr></tbody></table></div><p>Nejčastější past je zkušební měsíc. Zadáte kartu, dnes zaplatíte nulu a za 30 dní odejde 159 Kč. Tři roky dopředu neplaťte vůbec: nikdo neví, jestli bude služba tak dlouho fungovat.</p><h2 id=\"registrace-a-zruseni-predplatneho\">Registrace a zrušení předplatného</h2><p>Na přehrávání se registrovat nemusíte, účet je potřeba pro nahrávání a Premium. Předplatné zrušíte po přihlášení v části Můj účet. O vrácení peněz se žádá formulářem v kontaktech. Udělejte si snímek obrazovky s potvrzením, že je předplatné vypnuté.</p><h2 id=\"je-prehraj-to-legalni\">Je Přehraj.to legální?</h2><p>Provozovatel, mostecká firma Lokama BT, tvrdí, že jen poskytuje úložiště. Licence k filmům na webu nedokládá. Rada pro rozhlasové a televizní vysílání mu dala pokutu 20 000 Kč, protože službu neoznámil jako platformu pro sdílení videí, a Městský soud v Praze ji v roce 2026 potvrdil. O tom píše server Lupa.cz. Televize mezitím dosáhly dohody, že jejich pořady web nebude zpřístupňovat.</p><p>Pro diváka z toho plyne hlavně nejistota: obsah mizí na žádost držitelů práv. Kdo film sám nahraje nebo sdílí dál, riskuje porušení autorského zákona.</p><h2 id=\"co-pouzit-misto-toho\">Co použít místo toho</h2><p>Za podobné peníze máte legální katalog, který nezmizí. <a href=\"/prima-plus-cena/\">Prima+</a> má bezplatný tarif a Premium za 199 Kč, <a href=\"/oneplay-cena-a-recenze/\">Oneplay</a> stojí od 199 Kč a <a href=\"/recenze-hbo-max-vse-co-potrebujete-vedet-o-teto-streamovaci-sluzbe/\">HBO Max</a> má zahraniční seriály. Zdarma je iVysílání České televize.</p><h2 id=\"verdikt\">Verdikt</h2><p>Skóre 1 z 10 nedáváme kvůli technice, ale kvůli tomu, za co platíte. Za 159 Kč měsíčně nedostanete katalog, záruku ani jistotu, že služba vydrží.</p>",
+ "faq": [
+  [
+   "Je Přehraj.to zdarma?",
+   "Přehrávat jde i bez placení, ale s reklamami, pomaleji a s omezeným stahováním. Premium stojí 159 Kč měsíčně."
+  ],
+  [
+   "Je nutná registrace?",
+   "Na samotné přehrávání ne. Účet potřebujete k nahrávání souborů a k Premiu."
+  ],
+  [
+   "Jak zrušit Premium na Přehraj.to?",
+   "Po přihlášení v části Můj účet u aktivního předplatného. Zkušební měsíc zrušte dřív, než uplyne 30 dní, jinak se strhne 159 Kč."
+  ],
+  [
+   "Hrozí mi něco za sledování?",
+   "Právní riziko nese hlavně ten, kdo filmy nahrává a sdílí. Pro diváka je horší nejistota: obsah může kdykoli zmizet a peníze za Premium se těžko vymáhají zpět."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Ceník prehraj.to (23. 12. 2026)",
+   "https://prehraj.to/cenik"
+  ],
+  [
+   "Časté otázky prehraj.to (23. 12. 2026)",
+   "https://prehraj.to/faq"
+  ],
+  [
+   "Lupa.cz: pokuta od vysílací rady a rozsudek (9. 7. 2026)",
+   "https://www.lupa.cz/clanky/web-na-sdileni-videi-dostal-pokutu-od-vysilaci-rady-u-soudu-jeho-argumenty-neobstaly/"
+  ]
+ ],
+ "porovnani": [
+  "prima-plus-cena",
+  "oneplay-cena-a-recenze",
+  "recenze-hbo-max-vse-co-potrebujete-vedet-o-teto-streamovaci-sluzbe"
+ ],
+ "overeno": "2026-12-23"
 }

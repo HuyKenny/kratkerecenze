@@ -1,9 +1,9 @@
 {
  "id": 3605,
  "path": "/recenze-revolut-vyplati-se-tuto-financni-aplikaci-pouzivat/",
- "title": "Recenze Revolut: Vyplatí se tuto finanční aplikaci používat?",
+ "title": "Revolut recenze: poplatky, limity a komu se vyplatí",
  "date": "2024-09-01T21:46:32Z",
- "modified": "2026-10-11T09:08:23Z",
+ "modified": "2026-12-23T13:54:32Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/revolut-homepage-2026-10.webp",
   "alt": "Revolut: úvodní stránka webu, stav k 11. 10. 2026",
@@ -16,23 +16,25 @@
  ],
  "tags": [],
  "skore": 6.5,
- "shrnuti": "Výhodné směnné kurzy a rychlé platby v cizích měnách, výběry z bankomatu zdarma do 4 500 Kč měsíčně. Nad limit ale platíte dvě procenta a o víkendu si Revolut připočítá 0,5 až 2 procenta ke směně měn.",
+ "shrnuti": "Účet zdarma s výhodnou směnou měn ve všední den. Bez poplatku vyberete 4 500 Kč měsíčně nebo pětkrát a směníte 25 000 Kč, pak si Revolut účtuje 2 %, respektive 1 %. O víkendu přidává ke směně 1 %.",
  "klady": [
-  "Výběry z bankomatu zdarma do 4 500 Kč měsíčně",
-  "Výhodné směnné kurzy ve všední dny",
-  "Rychlé platby a moderní ovládání v aplikaci"
+  "Základní účet bez měsíčního poplatku",
+  "Směna do 25 000 Kč měsíčně ve všední dny bez příplatku",
+  "Okamžité převody mezi uživateli zdarma",
+  "Virtuální karty pro nákupy na internetu"
  ],
  "zapory": [
-  "Nad limit 4 500 Kč měsíčně je výběr zpoplatněný dvěma procenty",
-  "O víkendu si Revolut účtuje příplatek 0,5 až 2 % za směnu měn",
-  "Limity se liší podle tarifu a recenze je nerozepisuje"
+  "Nad 4 500 Kč nebo 5 výběrů měsíčně se platí 2 %, nejméně 1 euro",
+  "O víkendu příplatek za směnu, u účtu Standard 1 %",
+  "Nesledované doručení karty stojí 177,99 Kč",
+  "Žádná pobočka a podpora hlavně přes chat"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 7,
-   "zduvodneni": "Kurzy ve všední den jsou výhodné, ale víkendový příplatek a poplatek nad limit výhodu ubírají.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Směna ve všední den a účet zdarma. Víkendový příplatek a poplatek nad limit výhodu ubírají.",
+   "zdroj": "ceník Revolutu, 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
@@ -42,15 +44,15 @@
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 5,
-   "zduvodneni": "Víkendový příplatek a poplatek nad limit jsou v textu, ale schované mezi výhodami.",
-   "zdroj": "text recenze"
+   "hodnota": 6,
+   "zduvodneni": "Limity i poplatky jsou v ceníku popsané přesně. Víkendový příplatek a placené doručení karty ale snadno přehlédnete.",
+   "zdroj": "ceník Revolutu, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 7,
-   "zduvodneni": "Aplikace funguje spolehlivě, limity se ale liší podle tarifu a recenze je nerozepisuje.",
-   "zdroj": "odhad redakce"
+   "zduvodneni": "Banka s litevskou licencí. Podpora funguje nepřetržitě, ale hlavně v chatu.",
+   "zdroj": "web Revolutu, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
@@ -63,41 +65,66 @@
  "odkaz": "https://revolut.com/referral/?referral-code=huyhvjo!FEB1-25-AR",
  "toc": [
   [
-   "klicove-vlastnosti-revolut",
-   "Klíčové vlastnosti Revolut"
+   "jak-revolut-funguje",
+   "Jak Revolut funguje"
   ],
   [
-   "typy-uctu-a-poplatky",
-   "Typy účtů a poplatky"
+   "poplatky-ktere-lidi-prekvapi",
+   "Poplatky, které lidi překvapí"
   ],
   [
-   "vyhody-revolutu",
-   "Výhody Revolutu"
+   "revolut-na-dovolenou",
+   "Revolut na dovolenou"
   ],
   [
-   "na-co-si-dat-pozor",
-   "Na co si dát pozor"
+   "akcie-kryptomeny-a-revolut-x",
+   "Akcie, kryptoměny a Revolut X"
   ],
   [
-   "srovnani-s-konkurenci",
-   "Srovnání s konkurencí"
+   "jsou-penize-v-revolutu-v-bezpeci",
+   "Jsou peníze v Revolutu v bezpečí?"
   ],
   [
-   "zkusenosti-uzivatelu-a-zakaznicky-servis",
-   "Zkušenosti uživatelů a zákaznický servis"
-  ],
-  [
-   "na-co-si-dat-u-revolutu-pozor",
-   "Na co si dát u Revolutu pozor"
-  ],
-  [
-   "pro-koho-je-revolut-a-pro-koho-ne",
-   "Pro koho je Revolut a pro koho ne"
-  ],
-  [
-   "jak-to-dopadlo",
-   "Jak to dopadlo"
+   "verdikt",
+   "Verdikt"
   ]
  ],
- "body": "<p>Revolut je digitální banka a finanční aplikace, která nabízí řadu služeb, včetně <strong>multiměnových účtů, bezplatných mezinárodních plateb, investování do akcií, kryptoměn a komodit</strong>. Od svého vzniku v roce 2015 si získala miliony uživatelů po celém světě díky nízkým poplatkům, flexibilitě a moderním funkcím.</p>\n<p>Jaké jsou hlavní výhody a nevýhody Revolutu? Jak funguje v praxi a jak si vede oproti tradičním bankám? Podívali jsme se na klíčové funkce, poplatky, bezpečnost a zkušenosti uživatelů.</p>\n<p><iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/YPYvZEgRagc?si=PB0ltTtfXoyTfk1y\" title=\"YouTube video player\"></iframe></p>\n<h2 id=\"klicove-vlastnosti-revolut\">Klíčové vlastnosti Revolut</h2>\n<ul>\n<li>Multiměnový účet – podpora více než 30 měn, včetně CZK, EUR, USD a dalších.</li>\n<li>Výhodné směnné kurzy – mezibankovní kurzy bez skrytých poplatků.</li>\n<li>Bezplatné platby a výběry – možnost výběru z bankomatu až do 4 500 Kč měsíčně zdarma (v závislosti na plánu).</li>\n<li>Virtuální a fyzické karty – možnost vytvářet jednorázové virtuální karty pro bezpečné platby online.</li>\n<li>Možnost investování – obchodování s akciemi, kryptoměnami a komoditami (např. zlato, stříbro).</li>\n<li>Cestovní pojištění a další výhody – u vyšších tarifů zahrnuto pojištění zavazadel, zpoždění letu či přístup do letištních salonků.</li>\n<li>Okamžité převody mezi uživateli Revolutu – peníze lze posílat a přijímat během několika sekund.</li>\n<li>Statistiky a správa rozpočtu – automatická kategorizace výdajů a možnost nastavování rozpočtů.</li>\n</ul>\n<h2 id=\"typy-uctu-a-poplatky\">Typy účtů a poplatky</h2>\n<p>Revolut nabízí čtyři typy účtů, které se liší funkcemi a limity:</p>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Typ účtu</th>\n<th>Cena</th>\n<th>Výběry z bankomatu zdarma</th>\n<th>Směna měn zdarma</th>\n<th>Další výhody</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Standard</td>\n<td>Zdarma</td>\n<td>4 500 Kč/měsíc</td>\n<td>25 000 Kč/měsíc</td>\n<td>Základní funkce</td>\n</tr>\n<tr>\n<td>Plus</td>\n<td>99 Kč/měsíc</td>\n<td>4 500 Kč/měsíc</td>\n<td>25 000 Kč/měsíc</td>\n<td>Rozšířené pojištění, prioritní podpora</td>\n</tr>\n<tr>\n<td>Premium</td>\n<td>179 Kč/měsíc</td>\n<td>9 000 Kč/měsíc</td>\n<td>Neomezeně</td>\n<td>Cestovní pojištění, virtuální karty</td>\n</tr>\n<tr>\n<td>Metal</td>\n<td>399 Kč/měsíc</td>\n<td>22 500 Kč/měsíc</td>\n<td>Neomezeně</td>\n<td>Exkluzivní kovová karta, cashback 0,1–1 %</td>\n</tr>\n</tbody>\n</table></div>\n<p>V základní bezplatné verzi jsou výběry z bankomatu omezeny na 4 500 Kč měsíčně a směna měn je zdarma do 25 000 Kč/měsíc. Po překročení těchto limitů se účtují poplatky ve výši 2 %.</p>\n<p>Vyšší tarify nabízejí vyšší limity, prémiové pojištění a další benefity, jako je například přístup do letištních salonků.</p>\n<h2 id=\"vyhody-revolutu\">Výhody Revolutu</h2>\n<p>✅ Výhodné směnné kurzy – lepší než u tradičních bank, ideální pro cestování.<br/>\n✅ Rychlé platby a okamžité převody – peníze mezi uživateli Revolutu dorazí okamžitě.<br/>\n✅ Multiměnový účet – možnost držet a směňovat více měn bez poplatků.<br/>\n✅ Virtuální karty – bezpečné online platby s možností jednorázových karet.<br/>\n✅ Možnost investování – nákup akcií, kryptoměn a komodit přímo v aplikaci.<br/>\n✅ Moderní mobilní aplikace – intuitivní ovládání a přehledné statistiky výdajů.<br/>\n✅ Bezplatná verze – základní účet zdarma s dostatečnými funkcemi pro běžné uživatele.</p>\n<h2 id=\"na-co-si-dat-pozor\">Na co si dát pozor</h2>\n<p>❌ Omezená zákaznická podpora – dostupná především přes chat, někdy pomalejší reakce.<br/>\n❌ Poplatky za výběry z bankomatu nad limit – 2% poplatek po překročení měsíčního limitu.<br/>\n❌ Omezení víkendových směn měn – o víkendech si Revolut účtuje příplatek 0,5–2 % za směnu měn.<br/>\n❌ Nemá fyzické pobočky – vše se řeší online, což může být problém pro některé uživatele.<br/>\n❌ Investování má svá rizika – zejména u kryptoměn, které mají vysokou volatilitu.</p>\n<h2 id=\"srovnani-s-konkurenci\">Srovnání s konkurencí</h2>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Funkce</th>\n<th>Revolut</th>\n<th>Wise</th>\n<th>Curve</th>\n<th>N26</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Multiměnový účet</td>\n<td>Ano</td>\n<td>Ano</td>\n<td>Ne</td>\n<td>Ano</td>\n</tr>\n<tr>\n<td>Výhodné směnné kurzy</td>\n<td>Ano</td>\n<td>Ano</td>\n<td>Částečně</td>\n<td>Ano</td>\n</tr>\n<tr>\n<td>Investování (akcie, kryptoměny)</td>\n<td>Ano</td>\n<td>Ne</td>\n<td>Ne</td>\n<td>Ne</td>\n</tr>\n<tr>\n<td>Virtuální karty</td>\n<td>Ano</td>\n<td>Ano</td>\n<td>Ano</td>\n<td>Ne</td>\n</tr>\n<tr>\n<td>Cestovní pojištění</td>\n<td>Ano (vyšší plány)</td>\n<td>Ne</td>\n<td>Ne</td>\n<td>Ano (vyšší plány)</td>\n</tr>\n<tr>\n<td>Výběry z bankomatu zdarma</td>\n<td>Ano (limit)</td>\n<td>Ano (limit)</td>\n<td>Ne</td>\n<td>Ano (limit)</td>\n</tr>\n<tr>\n<td>Možnost fyzické pobočky</td>\n<td>Ne</td>\n<td>Ne</td>\n<td>Ne</td>\n<td>Ne</td>\n</tr>\n</tbody>\n</table></div>\n<p>Revolut vyniká širokou škálou funkcí, především v oblasti investování, správy financí a cestování. Když hledáte čistě výhodné směny měn, Wise může být lepší volbou. Curve je zase skvělý jako agregátor více platebních karet do jedné.</p>\n<h2 id=\"zkusenosti-uzivatelu-a-zakaznicky-servis\">Zkušenosti uživatelů a zákaznický servis</h2>\n<p>Revolut má většinou pozitivní recenze, přičemž uživatelé nejvíce oceňují výhodné směnné kurzy, rychlé převody a intuitivní aplikaci.</p>\n<h3>Pozitivní recenze:</h3>\n<p>✅ Skvělé pro cestování – výhodné kurzy a bezproblémové platby.<br/>\n✅ Snadné a rychlé převody mezi uživateli.<br/>\n✅ Přehledná aplikace s rozpočtovými nástroji.<br/>\n✅ Možnost investování do akcií a kryptoměn přímo v aplikaci.</p>\n<h3>Negativní recenze:</h3>\n<p>❌ Občas pomalejší zákaznická podpora.<br/>\n❌ Omezení na výběry z bankomatů v bezplatném plánu.<br/>\n❌ O víkendech vyšší poplatky za směnu měn.</p>\n<p>Celkově má Revolut dobrou reputaci, ale některé nevýhody (např. limity na výběry a víkendové poplatky) mohou být pro některé uživatele nevýhodné.</p>\n<h2 id=\"na-co-si-dat-u-revolutu-pozor\">Na co si dát u Revolutu pozor</h2>\n<p>Výběry z bankomatu jsou zdarma do 4 500 Kč měsíčně. Nad tenhle limit platíte dvě procenta, takže kdo si na dovolené vybere deset tisíc, zaplatí na poplatcích víc než sto korun.</p>\n<p>Víkendový příplatek za směnu měn je 0,5 až 2 procenta. Pro cestovatele je to důležitější než hlavní sazba, protože na dovolenou se odjíždí v pátek a platí se v sobotu. Směňte si peníze ve všední den.</p>\n<p>Limity se liší podle tarifu, což recenze zmiňuje jen obecně. Než se rozhodnete, ověřte si, co platí pro ten váš.</p>\n<h2 id=\"pro-koho-je-revolut-a-pro-koho-ne\">Pro koho je Revolut a pro koho ne</h2>\n<p>Sedí tomu, kdo cestuje a platí v cizích měnách. Výhodné kurzy jsou hlavní argument a ve všední den fungují.</p>\n<p>Nesedí tomu, kdo chodí často pro hotovost. Limit 4 500 Kč měsíčně vyčerpáte rychleji, než čekáte.</p>\n<h2 id=\"jak-to-dopadlo\">Jak to dopadlo</h2>\n<p>Revolut je rozumná volba pro cestovatele, investory a technologicky zaměřené uživatele, kteří hledají výhodné směnné kurzy, rychlé platby a moderní finanční nástroje.</p>\n<p>Pokud často cestujete nebo obchodujete v různých měnách, Revolut je jednou z nejlepších dostupných možností. Pro běžné každodenní bankovnictví však může být lepší kombinovat ho s tradiční bankou.</p>\n<h3>Co vážit před nákupem</h3>\n<p>✅ Ideální pro cestování, směnu měn a moderní investování.<br/>\n❌ Omezení u bezplatného účtu a pomalejší zákaznická podpora.</p>"
+ "body": "<p>Revolut se vyplatí na cesty a na platby v cizí měně, hlavně ve všední den. Základní účet nic nestojí, do 25 000 Kč měsíčně směňuje bez příplatku a z bankomatu bez poplatku vyberete 4 500 Kč. Jako jediný účet na všechno ho nedoporučujeme.</p><p>Ceny a limity jsme 23. 12. 2026 ověřili v českém ceníku Revolutu platném od 19. prosince 2026. Aplikaci jsme sami netestovali.</p><div class=\"tabulka\"><table><thead><tr><th>Tarif</th><th>Cena za měsíc</th><th>Výběry bez poplatku</th><th>Směna bez poplatku za limit</th><th>Víkendová směna</th></tr></thead><tbody><tr><td>Standard</td><td>zdarma</td><td>4 500 Kč nebo 5 výběrů</td><td>25 000 Kč</td><td>+1 %</td></tr><tr><td>Plus</td><td>114,99 Kč</td><td>4 500 Kč</td><td>75 000 Kč</td><td>+0,5 %</td></tr><tr><td>Premium</td><td>244,99 Kč</td><td>9 000 Kč</td><td>bez limitu</td><td>bez příplatku</td></tr><tr><td>Metal</td><td>394,99 Kč</td><td>22 000 Kč</td><td>bez limitu</td><td>bez příplatku</td></tr><tr><td>Ultra</td><td>1 320 Kč</td><td>55 000 Kč</td><td>bez limitu</td><td>bez příplatku</td></tr></tbody></table></div><h2 id=\"jak-revolut-funguje\">Jak Revolut funguje</h2><p>Účet založíte v mobilu s občanským průkazem. Peníze na něj pošlete převodem nebo kartou, dostanete virtuální kartu a za poplatek i plastovou. V aplikaci pak držíte víc měn najednou. Když platíte v eurech a máte je na účtu, žádná směna neproběhne.</p><p><iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/YPYvZEgRagc?si=PB0ltTtfXoyTfk1y\" title=\"YouTube video player\"></iframe></p><h2 id=\"poplatky-ktere-lidi-prekvapi\">Poplatky, které lidi překvapí</h2><p><strong>Víkendová směna.</strong> Od pátku večer do nedělního večera devizové trhy stojí a Revolut si u účtu Standard přidává 1 %. Na dovolenou si proto eura směňte ve čtvrtek.</p><p><strong>Výběry nad limit.</strong> Pátým výběrem nebo částkou 4 500 Kč končí bezplatná část. Pak platíte 2 %, nejméně 1 euro. Kdo na Standardu vybere 10 000 Kč, zaplatí za přesahujících 5 500 Kč zhruba 110 Kč. Provozovatel bankomatu si může účtovat vlastní poplatek navíc.</p><p><strong>Karta.</strong> První karta je zdarma, doručení ne: nesledovaná zásilka stojí 177,99 Kč, expresní 506,99 Kč.</p><h2 id=\"revolut-na-dovolenou\">Revolut na dovolenou</h2><p>Na platby kartou stačí Standard. Směňte si peníze předem ve všední den, plaťte v místní měně a v terminálu odmítněte přepočet na koruny. Hotovost vybírejte jednou a ve větší částce. Vyšší tarif začne dávat smysl, až když za měsíc směníte přes 25 000 Kč nebo využijete cestovní pojištění, které mají dražší plány.</p><h2 id=\"akcie-kryptomeny-a-revolut-x\">Akcie, kryptoměny a Revolut X</h2><p>V aplikaci koupíte i akcie, ETF, komodity a kryptoměny. Pro aktivní obchodování s kryptoměnami slouží samostatná aplikace Revolut X. Směny kryptoměn a komodit se počítají do stejného měsíčního limitu jako běžné měny.</p><p>Investice nejsou vklad a pojištění vkladů se na ně nevztahuje. Kdo chce hlavně investovat, najde širší nabídku u brokerů, viz <a href=\"/finance/investice/brokeri/\">recenze brokerů</a>.</p><h2 id=\"jsou-penize-v-revolutu-v-bezpeci\">Jsou peníze v Revolutu v bezpečí?</h2><p>Účty vede Revolut Bank UAB s litevskou bankovní licencí. Vklady jsou ze zákona pojištěné do 100 000 eur jako v jiných bankách v EU. Praktické riziko je jiné: když vám aplikace při kontrole účet dočasně omezí, řešíte to přes chat, ne na pobočce. Mějte proto stranou druhou kartu od jiné banky.</p><h2 id=\"verdikt\">Verdikt</h2><p>Dobrá druhá karta na cesty a nákupy v cizí měně. Výplatu, trvalé příkazy a větší úspory nechte v běžné bance.</p>",
+ "faq": [
+  [
+   "Jaké jsou zkušenosti s Revolutem?",
+   "Zkušenosti čtenářů najdete v diskusi pod recenzí a můžete tam přidat svou. My jsme Revolut sami netestovali, hodnotíme podle ceníku a podmínek: silná je směna ve všední den, slabší limit na hotovost."
+  ],
+  [
+   "Kolik stojí výběr z bankomatu?",
+   "Se Standardem je zdarma prvních 5 výběrů nebo 4 500 Kč za měsíc, podle toho, co nastane dřív. Pak 2 %, nejméně 1 euro."
+  ],
+  [
+   "Jaké má Revolut nevýhody?",
+   "Víkendový příplatek za směnu, nízký limit na hotovost, placené doručení karty a žádnou pobočku."
+  ],
+  [
+   "Je lepší Revolut, nebo běžná banka?",
+   "Na cesty Revolut, na výplatu a trvalé platby běžná banka. Nejlíp funguje kombinace obojího."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Poplatky účtu Standard (platné od 19. 12. 2026)",
+   "https://www.revolut.com/cs-CZ/legal/standard-fees/"
+  ],
+  [
+   "Porovnání tarifů Revolut (23. 12. 2026)",
+   "https://www.revolut.com/cs-CZ/our-pricing-plans/"
+  ],
+  [
+   "Moneyo.cz: víkendové příplatky podle tarifu",
+   "https://www.moneyo.cz/revolut-poplatky/"
+  ]
+ ],
+ "porovnani": [
+  "recenze-mbank",
+  "recenze-a-srovnani-raiffeisenbank-chytreho-uctu"
+ ],
+ "overeno": "2026-12-23"
 }

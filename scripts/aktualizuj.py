@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Applies a re-check of reviews: python3 scripts/aktualizuj.py spec.json
-spec = {slug: {uvod: html (replaces everything before the first table or h2), nahrad: [[old, new], ...] (all text fields, must match), vloz: {h2 id: html put before it, or "konec"}, smaz: [h2 id, ...], nadpisy: {h2 id: new text}, regex: [[pattern, replacement]] (body only),
+spec = {slug: {uvod: html (replaces everything before the first table or h2), nahrad: [[old, new], ...] (all text fields, must match), vloz: {h2 id: html put before it, or "konec"}, smaz: [h2 id, ...], nadpisy: {h2 id: new text}, regex: [[pattern, replacement]] (body only), html: whole new body, kriteria: {name: [value, reason, source]}, skore, odkaz,
  shrnuti, klady, zapory, title, faq: [[q, a]], zdroje: [[label, url]], porovnani: [slug], overeno: date, zdroj, seo: {title, desc, h1}}}"""
 import json, re, sys
 from datetime import datetime, timezone
@@ -13,6 +13,10 @@ def pevne(x):  # no line breaks inside numbers, prices and dates
     return re.sub(r'(?<=\d) (?=\d{3}(?!\d)|Kč|€|%|eur|dn|let|hodin|měsíc)|(?<=\d\.) (?=\d)', '\xa0', x)
 for slug, s in json.load(open(sys.argv[1])).items():
     f = f'src/content/recenze/{slug}.json'; r = json.load(open(f)); b = r['body']
+    if s.get('html'):  # whole new text; {{OBR n}} keeps the n-th picture or video of the old one
+        O = re.findall(r'<figure>\s*<(?:img|iframe).*?</figure>|<img [^>]*>|<iframe.*?</iframe>', b, re.S); b = re.sub(r'\{\{OBR (\d+)\}\}', lambda m: (lambda o: o if o.startswith('<figure') else f'<p>{o}</p>')(O[int(m[1])]), s['html'])
+    for k in r['kriteria']:
+        if k['nazev'] in s.get('kriteria', {}): k['hodnota'], k['zduvodneni'], k['zdroj'] = s['kriteria'][k['nazev']]
     for a, c in s.get('regex', []):
         b, n = re.subn(nb(a), c, b, flags=re.S); assert n, (slug, 'regex', a)
     for a, c in s.get('nahrad', []):
@@ -33,7 +37,7 @@ for slug, s in json.load(open(sys.argv[1])).items():
         assert b.count(f'<h2 id="{h}"') == 1, (slug, h); b = b.replace(f'<h2 id="{h}"', x + f'\n<h2 id="{h}"')
     for h in re.findall(r'<h2>(.*?)</h2>', b): b = b.replace(f'<h2>{h}</h2>', f'<h2 id="{N["slug"](re.sub("<[^>]+>", "", h))}">{h}</h2>')
     r['body'] = b; r['toc'] = [[i, re.sub(r'<[^>]+>', '', t).strip()] for i, t in re.findall(r'<h2 id="([^"]+)"[^>]*>(.*?)</h2>', b, re.S)]
-    for k in ('shrnuti', 'klady', 'zapory', 'title', 'faq', 'zdroje', 'porovnani', 'overeno', 'zdroj', 'skore'):
+    for k in ('shrnuti', 'klady', 'zapory', 'title', 'faq', 'zdroje', 'porovnani', 'overeno', 'zdroj', 'odkaz', 'skore'):
         if k in s: r[k] = s[k]
     r.update({k: pevne(r[k]) for k in ('body', 'shrnuti', 'klady', 'zapory', 'faq', 'title') if k in r}); r['modified'] = now; over.setdefault(r['path'], {}).update(s.get('seo', {})); hotovo[f] = r
     print(slug, len(re.sub(r'<[^>]+>', ' ', b).split()), 'words')
