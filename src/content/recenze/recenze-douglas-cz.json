@@ -1,9 +1,9 @@
 {
  "id": 5228,
  "path": "/recenze-douglas-cz/",
- "title": "Douglas.cz recenze: doprava zdarma od 699 Kč, vrácení 30 dnů a prodejny",
+ "title": "Douglas recenze: doprava zdarma od 699 Kč a vrácení v prodejně",
  "date": "2026-10-14T06:17:56Z",
- "modified": "2026-12-16T13:58:03Z",
+ "modified": "2026-12-23T19:42:41Z",
  "cover": null,
  "nazev": "Douglas.cz",
  "cats": [
@@ -11,23 +11,21 @@
  ],
  "tags": [],
  "skore": 7.5,
- "shrnuti": "Online parfumerie se sítí prodejen. Doprava PPL 99 Kč, od 699 Kč zdarma (v košíku to při testu sedělo), 30 dní na odstoupení a bezplatné vrácení v prodejně. Doprava a platby se ale ukážou až po zadání údajů a u partnerského zboží platí jiné podmínky.",
+ "shrnuti": "Parfumerie s e-shopem a prodejnami. Doprava je zdarma od 699 Kč po slevě a do prodejny vždy, na vrácení máte 30 dní. Otevřené výrobky v prodejně nevrátíte a zboží od partnerů má jiné podmínky.",
  "klady": [
-  "Doprava zdarma od 699 Kč a zdarma na prodejnu Douglas",
-  "Odstoupení od smlouvy do 30 dnů, bezplatné vrácení v kterékoli prodejně",
+  "Doprava zdarma od 699 Kč a zdarma na prodejnu Douglas",
+  "Odstoupení od smlouvy do 30 dnů, bezplatné vrácení v kterékoli prodejně",
   "Objednávka jako host bez účtu",
   "Platba kartou, Apple Pay, Google Pay, Klarna a dárkovou kartou",
   "Objednávky do 15:00 odesílají týž den",
   "Provozovatel dohledatelný v ARES od roku 2003"
  ],
  "zapory": [
-  "Pod 699 Kč doprava 99 Kč",
-  "Doprava a platby se ukážou až po zadání údajů, termín doručení v košíku ne",
-  "U zboží od partnerů platí jiné podmínky vrácení a platby",
-  "Otevřené a použité výrobky se v prodejnách vracet nedají",
-  "Vrácení zboží jde do polského skladu",
-  "Vrácení je bezplatné jen doporučeným způsobem",
-  "Podpora jen v pracovní dny od 8:30 do 17:00"
+  "Pod 699 Kč po slevě stojí doprava 99 Kč",
+  "Otevřené a použité výrobky prodejny neberou zpět",
+  "Partnerské zboží nejde vrátit v prodejně ani zaplatit na dobírku",
+  "Vlastní balík s vratkou platíte a posíláte do Polska",
+  "Doručení se v prosinci prodloužilo na 3 až 5 pracovních dnů"
  ],
  "kriteria": [
   {
@@ -65,33 +63,78 @@
  "odkaz": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=f5c61e1f",
  "toc": [
   [
-   "jak-nakup-funguje",
-   "Jak nákup funguje"
+   "kolik-zaplatite-za-dopravu",
+   "Kolik zaplatíte za dopravu"
   ],
   [
-   "doprava-a-platby",
-   "Doprava a platby"
+   "vraceni-zbozi-douglas",
+   "Vrácení zboží Douglas"
   ],
   [
-   "vraceni-zbozi",
-   "Vrácení zboží"
+   "pozor-na-stitek-douglas-partner",
+   "Pozor na štítek Douglas Partner"
+  ],
+  [
+   "slevy-a-darky",
+   "Slevy a dárky"
   ],
   [
    "reklamace",
    "Reklamace"
   ],
   [
-   "podpora",
-   "Podpora"
+   "douglas-notino-nebo-parfumdreams",
+   "Douglas, Notino, nebo Parfumdreams?"
   ],
   [
-   "pro-koho-je-douglas-vhodny",
-   "Pro koho je Douglas vhodný"
-  ],
-  [
-   "verdikt",
-   "Verdikt"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p>Douglas.cz je online parfumerie s parfémy, dekorativní kosmetikou, péčí o pleť, tělo a vlasy a sítí kamenných prodejen. Provozuje ji Parfumerie DOUGLAS, s.r.o. z Prahy 8 (IČO 26766671), v ARES zapsaná od 24. 3. 2003. Údaje jsme 14. 10. 2026 ověřili na stránkách nápovědy (doručení, vrácení, reklamace), v obchodních podmínkách, v kontaktech a v ARES. V prohlížeči jsme vložili zboží do košíku a došli až do kroku přihlášení nebo objednávky jako host. Nákup jsme sami neobjednávali a žádné osobní údaje jsme nezadávali.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Co web uvádí</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Provozovatel</td>\n<td>Parfumerie DOUGLAS, s.r.o., Sokolovská 663/136d, Praha (IČO 26766671)</td>\n</tr>\n<tr>\n<td>Doprava</td>\n<td>PPL 99 Kč, od 699 Kč (po odečtení slev) zdarma; na prodejnu Douglas zdarma; doručení 2 až 4 pracovní dny</td>\n</tr>\n<tr>\n<td>Platby</td>\n<td>Visa, MasterCard, Apple Pay, Google Pay, dárková karta, dobírka, hotově nebo kartou na pobočce, Klarna; u zboží od partnerů dobírka a platba na pobočce chybí</td>\n</tr>\n<tr>\n<td>Vrácení</td>\n<td>30 dnů od převzetí; zdarma přes vratný portál, zákaznickou linku nebo v prodejně; peníze nejpozději do 14 dnů od oznámení odstoupení</td>\n</tr>\n<tr>\n<td>Reklamace</td>\n<td>záruka 2 roky; e-mail servis@douglas.cz s fotografií vady a číslem objednávky; vyřízení do 30 dnů</td>\n</tr>\n<tr>\n<td>Podpora</td>\n<td>+420 222 222 800, Po–Pá 8:30–17:00; e-mail odpovídá do 48 hodin; víkendovou linku web neuvádí</td>\n</tr>\n</tbody>\n</table><figcaption>Přehled na jednu stránku, ověřeno 14. 10. 2026.</figcaption></figure>\n<h2 id=\"jak-nakup-funguje\">Jak nákup funguje</h2>\n<p>Zboží vložíte do košíku a v košíku vidíte mezisoučet, dopravu a celkovou částku včetně DPH. Pak web nabídne přihlášení, vytvoření účtu, nebo možnost „Objednat jako host“. Kroky jsou Údaje, Platba a Zkontrolovat. Doprava a způsoby platby se zobrazují až po vyplnění údajů, a to už jsme zkoušet nechtěli. Web nad stránkou slibuje doručení za 2 až 4 pracovní dny a až dvě vzorky zdarma ke každému nákupu. V prodejnách jde zboží z e-shopu vyzvednout (Click &amp; Collect). Pozor na produkty označené jako „Douglas Partner“, pro které platí jiné podmínky než pro zboží přímo od Douglas.</p>\n<p>Web láká také na prémiové dárkové balení, kartu Douglas, dárkovou kartu a slevu 15 % na první nákup po přihlášení k newsletteru. Podmínky těchto slev jsme neověřovali, proto je před nákupem zkontrolujte přímo na webu. Sleva se podle uvedeného textu vztahuje na přihlášení k odběru, ne na každý nákup. Ceny na webu jsou uvedené včetně DPH.</p>\n<h2 id=\"doprava-a-platby\">Doprava a platby</h2>\n<p>Podle nápovědy doručuje zboží PPL za 99 Kč a od 699 Kč (po odečtení slev) je doručení zdarma. Doprava na prodejnu Douglas je zdarma. Objednávky vytvořené do 15:00 se odesílají ještě týž den, doručení trvá 2 až 4 pracovní dny.</p>\n<p>V našem testu to sedělo. Dne 14. 10. 2026 jsme vložili do košíku sprchový gel Hugo Boss za 599 Kč: mezisoučet 599 Kč, doprava 99 Kč, celkem 698 Kč. U rtěnky MAC za 720 Kč košík ukázal dopravu „Zdarma“ a celkem 720 Kč. U make-upu Armani za 1 999 Kč byla doprava také zdarma. Termín doručení jsme v košíku neviděli, vychází jen z textu nahoře na stránce.</p>\n<p>Obchodní podmínky u zboží přímo od Douglas uvádějí platbu kartou MasterCard nebo Visa, Apple Pay, Google Pay, dárkovou kartou, dobírkou, hotově nebo kartou na pobočce a službou Klarna. Výběr závisí na způsobu doručení. U zboží od partnerů dobírka a platba na pobočce v seznamu chybí. Peníze z karty se strhnou až při expedici objednávky. Cenu případné dobírky jsme na stránkách nenašli.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Položka v košíku</th>\n<th>Mezisoučet</th>\n<th>Doprava</th>\n<th>Celkem</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Sprchový gel Hugo Boss</td>\n<td>599 Kč</td>\n<td>99 Kč</td>\n<td>698 Kč</td>\n</tr>\n<tr>\n<td>Rtěnka MAC</td>\n<td>720 Kč</td>\n<td>zdarma</td>\n<td>720 Kč</td>\n</tr>\n<tr>\n<td>Make-up Armani (1 999 Kč)</td>\n<td>1 999 Kč</td>\n<td>zdarma</td>\n<td>web v testu neuvádí</td>\n</tr>\n</tbody>\n</table><figcaption>Test košíku z 14. 10. 2026: doprava podle ceny zboží.</figcaption></figure>\n<h2 id=\"vraceni-zbozi\">Vrácení zboží</h2>\n<p>Od smlouvy lze odstoupit do 30 dnů od převzetí. Dá se to udělat online funkcí „Odstoupení od smlouvy“ v zápatí webu nebo v aplikaci, v účtu v sekci Objednávky, u nákupu bez účtu přes číslo objednávky a e-mail, nebo přes zákaznickou linku. Vrátit jde přes PPL, nebo bezplatně v kterékoli prodejně Douglas (s digitální fakturou a vratným listem). Podle obchodních podmínek se peníze vrací bez zbytečného odkladu, nejpozději do 14 dnů od oznámení o odstoupení, a zboží se posílá nejpozději do 14 dnů na adresu skladu v polském Mszczonówě.</p>\n<p>Vrácení je bezplatné, jen když využijete vratný portál nebo zavoláte na linku a vrátíte zboží doporučeným způsobem, jinak náklady nesete sami. Produkty od partnerů se vracejí partnerovi a otevřené a použité výrobky se v prodejně vracet ani vyměnit nedají.</p>\n<h2 id=\"reklamace\">Reklamace</h2>\n<p>Na vadu zboží se vztahuje lhůta dvou let od převzetí. Poškozený produkt je potřeba nejprve nahlásit e-mailem na servis@douglas.cz s fotografií vady a číslem objednávky. Zboží zatím nevracejte, zákaznický servis poradí další kroky. Obchodní podmínky slibují vyřízení nejpozději do 30 dnů od uplatnění, jinak můžete od smlouvy odstoupit nebo žádat slevu.</p>\n<h2 id=\"podpora\">Podpora</h2>\n<p>Zákaznická linka +420 222 222 800 funguje od pondělí do pátku od 8:30 do 17:00. E-mail servis@douglas.cz web slibuje zodpovědět do 48 hodin. Sídlo společnosti je v Praze-Karlíně (Sokolovská 663/136d). Víkendovou linku web neuvádí.</p>\n<h2 id=\"pro-koho-je-douglas-vhodny\">Pro koho je Douglas vhodný</h2>\n<p>Hodí se těm, kdo kupují parfémy a kosmetiku známých značek a chtějí možnost vrátit zboží i v prodejně, případně využít doručení na prodejnu zdarma. Nákup nad 699 Kč má dopravu zdarma, pod hranicí je to 99 Kč. Kdo chce vyzkoušet vůni, musí počítat s tím, že otevřené a použité výrobky se v prodejnách vracet nedají. Kdo kamennou prodejnu nepotřebuje a chce delší lhůtu na vrácení, může srovnat s e-shopem Parfumdreams, kde je na vrácení 180 dnů (<a href=\"/recenze-parfumdreams-cz/\">recenze Parfumdreams</a>).</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Douglas má jasnou hranici dopravy zdarma, 30 dní na odstoupení a možnost vracet v prodejnách. Prostor ke zlepšení je v informovanosti: cenu a termín doručení uvidíte až po zadání údajů a odlišné podmínky platí u zboží od partnerů. Před objednávkou proto zkontrolujte, zda je položka přímo od Douglas.</p>"
+ "body": "<p>Douglas je velká parfumerie s e-shopem i prodejnami. Doprava je zdarma od 699 Kč a do prodejny vždy, na vrácení máte 30 dní. Rozbalený parfém vám ale v prodejně zpátky nevezmou. Vůni si proto nejdřív vyzkoušejte na místě nebo z přibaleného vzorku.</p>\n<p>Úvodní stránku jsme ověřili 23. 12. 2026. Nápovědu a podmínky máme ze 14. 10. 2026, při prosincové kontrole nás k nim web nepustil. Nákup jsme neobjednali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Provozovatel</td><td>Parfumerie DOUGLAS, s.r.o., Praha 8, IČO 26766671, od roku 2003</td></tr><tr><td>Doprava PPL</td><td>99 Kč, od 699 Kč po odečtení slev zdarma</td></tr><tr><td>Vyzvednutí v prodejně</td><td>zdarma za 1 až 2 dny, zboží na místě do 2 hodin</td></tr><tr><td>Doručení domů</td><td>3 až 5 pracovních dnů, údaj z prosince</td></tr><tr><td>Vrácení</td><td>30 dní, v prodejně zdarma</td></tr><tr><td>Vzorky</td><td>až 2 ke každému nákupu</td></tr><tr><td>Podpora</td><td>222 222 800, po–pá 8:30–17</td></tr></tbody></table><figcaption>Douglas na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/douglas-uvod-2026-12.webp\" alt=\"Úvodní stránka parfumerie Douglas s hranicí dopravy zdarma 699 Kč\" loading=\"lazy\"><figcaption>Úvodní stránka Douglas.cz, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"kolik-zaplatite-za-dopravu\">Kolik zaplatíte za dopravu</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Zboží v košíku</th><th>Cena zboží</th><th>Doprava</th><th>Celkem</th></tr></thead><tbody><tr><td>Sprchový gel Hugo Boss</td><td>599 Kč</td><td>99 Kč</td><td>698 Kč</td></tr><tr><td>Rtěnka MAC</td><td>720 Kč</td><td>0 Kč</td><td>720 Kč</td></tr><tr><td>Make-up Armani</td><td>1 999 Kč</td><td>0 Kč</td><td>1 999 Kč</td></tr></tbody></table><figcaption>Náš test košíku ze 14. 10. 2026</figcaption></figure>\n<p>Hranice se počítá až po slevě. Když 15% kupon stáhne nákup za 750 Kč na 638 Kč, připočítá se 99 Kč a z úspory zbude jen 13 Kč. V takovém případě si objednávku vyzvedněte v prodejně.</p>\n<h2 id=\"vraceni-zbozi-douglas\">Vrácení zboží Douglas</h2>\n<ul><li>Na odstoupení máte 30 dní od převzetí. Spustíte ho odkazem v patičce webu, v účtu nebo telefonicky.</li><li>V kterékoli prodejně je vrácení zdarma. Vezměte s sebou fakturu a vratný list.</li><li>Poštou je zdarma jen přes vratný portál nebo po domluvě s linkou. Balík poslaný po svém platíte sami a míří do skladu v Polsku.</li><li>Peníze přijdou nejpozději do 14 dnů od odstoupení.</li></ul>\n<p>Otevřené a použité výrobky prodejny neberou zpět ani nemění.</p>\n<h2 id=\"pozor-na-stitek-douglas-partner\">Pozor na štítek Douglas Partner</h2>\n<p>Část nabídky prodávají jiné firmy. Poznáte je podle označení „Douglas Partner“. Takové zboží nejde zaplatit na dobírku ani v prodejně a vrací se přímo partnerovi. Pokud chcete možnost vrátit v prodejně, kupujte jen zboží od Douglasu.</p>\n<h2 id=\"slevy-a-darky\">Slevy a dárky</h2>\n<p>Za přihlášení k newsletteru slibuje Douglas 15 % na první nákup. V prodejnách vám dárek zabalí zdarma. Podmínky kuponu jsme neověřovali, přečtěte si je před objednáním.</p>\n<h2 id=\"reklamace\">Reklamace</h2>\n<p>Vadu nebo rozbitý flakon nejdřív vyfoťte a pošlete na servis@douglas.cz s číslem objednávky. Zboží zatím neposílejte. Vyřízení má trvat nejvýš 30 dnů, na vady máte dva roky.</p>\n<h2 id=\"douglas-notino-nebo-parfumdreams\">Douglas, Notino, nebo Parfumdreams?</h2>\n<p>Douglas vyniká prodejnami. <a href=\"/recenze-notino-cz-vyplati-se-zde-nakupovat-parfemy-a-kosmetiku/\">Notino</a> je čistě internetová alternativa a <a href=\"/recenze-parfumdreams-cz/\">Parfumdreams</a> dává na vrácení 180 dnů. Cenu stejné vůně porovnejte u všech tří, ceny zboží jsme nesrovnávali.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Bezpečná volba na dárek i vlastní parfém, když nakoupíte nad 699 Kč a přímo od Douglasu.</p>",
+ "faq": [
+  [
+   "Od kolika má Douglas dopravu zdarma?",
+   "Od 699 Kč po odečtení slev. Doručení do prodejny je zdarma vždy."
+  ],
+  [
+   "Jde v Douglasu vrátit parfém?",
+   "Neotevřený ano, do 30 dnů. Otevřený nebo použitý vám v prodejně zpátky nevezmou."
+  ],
+  [
+   "Jak dlouho Douglas doručuje?",
+   "V prosinci 2026 uvádí 3 až 5 pracovních dnů. Zboží skladem v prodejně vyzvednete do 2 hodin."
+  ],
+  [
+   "Co je Douglas Partner?",
+   "Zboží jiného prodejce. Vrací se přímo jemu a nejde zaplatit na dobírku ani v prodejně."
+  ],
+  [
+   "Je Douglas spolehlivý?",
+   "Českou firmu Parfumerie DOUGLAS, s.r.o. najdete v ARES od roku 2003, má síť prodejen a telefonickou podporu."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Douglas: úvodní stránka (23. 12. 2026)",
+   "https://www.douglas.cz/cs"
+  ],
+  [
+   "Douglas: nápověda k doručení (14. 10. 2026)",
+   "https://www.douglas.cz/cs/cp/helpv2shipping/help-shipping"
+  ],
+  [
+   "Douglas: obchodní podmínky (14. 10. 2026)",
+   "https://www.douglas.cz/cp/helptermsandconditions/help-terms-and-conditions"
+  ],
+  [
+   "ARES: Parfumerie DOUGLAS, s.r.o. (23. 12. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=26766671"
+  ]
+ ],
+ "porovnani": [
+  "recenze-notino-cz-vyplati-se-zde-nakupovat-parfemy-a-kosmetiku",
+  "recenze-parfumdreams-cz"
+ ],
+ "overeno": "2026-12-23"
 }

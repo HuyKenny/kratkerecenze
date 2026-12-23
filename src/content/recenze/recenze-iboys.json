@@ -1,9 +1,9 @@
 {
  "id": 5152,
  "path": "/recenze-iboys/",
- "title": "iBoys recenze: profil zdarma, VIP balíček a zrušení účtu",
+ "title": "iBoys recenze: co je zdarma a proč neznáte cenu VIP předem",
  "date": "2026-10-14T05:33:50Z",
- "modified": "2026-10-17T20:46:36Z",
+ "modified": "2026-12-23T19:43:31Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/iboys-placene-sluzby-2026-10.webp",
   "alt": "iBoys.cz: podmínky, část Placené služby (interní účet, reklamace, vrácení kreditu), stav k 17. 10. 2026",
@@ -15,8 +15,8 @@
   100
  ],
  "tags": [],
- "skore": 7,
- "shrnuti": "Česká gay seznamka s dohledatelným provozovatelem a funkční nabídkou zdarma. Ceny VIP balíčku jsou veřejně skryté, podpora je jen e-mailem a nevyužité placené služby se nevracejí.",
+ "skore": 6.0,
+ "shrnuti": "Česká gay seznamka s profilem, zprávami a fotkami zdarma. Cena VIP není veřejná, nevyužité služby se nevracejí a za vrácení kreditu si strhnou 100 Kč. Provozovatel je dohledatelný od roku 2006.",
  "klady": [
   "Základní služby (profil, zprávy, fotky) jsou podle podmínek zdarma",
   "Provozovatel GESYS s.r.o. je dohledatelný v ARES od roku 2006",
@@ -26,19 +26,19 @@
   "Aplikace pro iPhone i Android, web ve čtyřech jazycích"
  ],
  "zapory": [
-  "Ceny a délky VIP balíčků jsou veřejně neuvedeny",
-  "Web neuvádí, zda se placené služby automaticky obnovují",
-  "Podpora jen e-mailem, žádný chat ani telefon",
-  "Nevyužité placené služby se při zrušení nevracejí",
-  "Vrácení kreditu stojí 100 Kč a u SMS dobití není zaručeno",
-  "Aplikace má v App Store hodnocení 1,8 z 13 hodnocení"
+  "Cena a délka VIP nejsou veřejně uvedené",
+  "Podmínky neříkají, zda se služby samy prodlužují",
+  "Nevyužité placené služby se nevracejí",
+  "Za vrácení kreditu si strhnou 100 Kč, u SMS ho vracet nemusí",
+  "Aplikace má v App Store 2,0 z 13 hodnocení",
+  "Podpora jen e-mailem"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 7,
-   "zduvodneni": "Hodně funkcí je zdarma, ale ceník placených balíčků veřejně chybí a nelze posoudit hodnotu.",
-   "zdroj": "iboys.cz (úvod, podmínky), 14. 10. 2026"
+   "hodnota": 6,
+   "zduvodneni": "Základ je zdarma, cenu placených služeb ale nejde předem zjistit.",
+   "zdroj": "iboys.cz (podmínky), App Store, 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
@@ -69,33 +69,70 @@
  "odkaz": "https://www.iboys.cz/",
  "toc": [
   [
-   "co-seznamka-nabizi",
-   "Co seznamka nabízí"
+   "kolik-iboys-stoji",
+   "Kolik iBoys stojí"
   ],
   [
-   "jak-funguje-registrace-a-profil",
-   "Jak funguje registrace a profil"
+   "vraceni-penez-a-zruseni-uctu",
+   "Vrácení peněz a zrušení účtu"
   ],
   [
-   "cena-a-placene-funkce",
-   "Cena a placené funkce"
+   "jak-zustat-v-bezpeci",
+   "Jak zůstat v bezpečí"
   ],
   [
-   "bezpecnost-a-soukromi",
-   "Bezpečnost a soukromí"
+   "jaka-je-aplikace",
+   "Jaká je aplikace"
   ],
   [
-   "podpora-a-zruseni-uctu",
-   "Podpora a zrušení účtu"
+   "iboys-nebo-velka-seznamka",
+   "iBoys, nebo velká seznamka?"
   ],
   [
-   "pro-koho-je-vhodna",
-   "Pro koho je vhodná"
-  ],
-  [
-   "verdikt",
-   "Verdikt"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p>iBoys.cz je česká seznamka a komunitní web pro gaye. Provozuje ji společnost GESYS s.r.o. (IČ 27637239, sídlo Národní 138/10, Praha 1), která je podle ARES zapsaná od 15. 12. 2006 a nejeví známky zániku. Web o sobě v nadpisu tvrdí, že je „největší gay seznamka“; číslo členů ani žebříček jsme nenašli, takže jde jen o tvrzení provozovatele.</p>\n<p>Veřejné stránky (úvod, podmínky a zásady ochrany soukromí, články o bezpečnosti) a ARES jsme prošli 14. 10. 2026. Neregistrovali jsme se, nic jsme neplatili a nezadávali žádné údaje. Seznamka je určena dospělým; přihlášené části jsme neviděli, proto o nich píšeme jen to, co uvádí web a podmínky.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Podle webu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Provozovatel</td>\n<td>GESYS s.r.o., IČ 27637239, Národní 138/10, Praha 1</td>\n</tr>\n<tr>\n<td>Cena</td>\n<td>základní služby zdarma; ceny placených balíčků web veřejně neuvádí</td>\n</tr>\n<tr>\n<td>Platba</td>\n<td>z interního kreditu (převod, karta, podmínky zmiňují i SMS)</td>\n</tr>\n<tr>\n<td>Automatické prodlužování</td>\n<td>web neuvádí</td>\n</tr>\n<tr>\n<td>Reklamace</td>\n<td>do 3 dnů od začátku služby na platby@iboys.cz; plná hodnota při výpadku delším než 10 % platnosti</td>\n</tr>\n<tr>\n<td>Vrácení kreditu</td>\n<td>na žádost do 30 dnů od dobití, odečte se 100 Kč; u SMS dobití provozovatel vracet nemusí</td>\n</tr>\n<tr>\n<td>Zrušení účtu</td>\n<td>tlačítko „zrušit profil“ v nastavení, profil jde znovu aktivovat; nevyužité služby se nevrací</td>\n</tr>\n<tr>\n<td>Podpora</td>\n<td>jen e-mail; osobní údaje gdpr@iboys.cz</td>\n</tr>\n<tr>\n<td>Minimální věk</td>\n<td>web výslovně neuvádí (seznamka je pro dospělé)</td>\n</tr>\n<tr>\n<td>Jazyky a aplikace</td>\n<td>čeština, angličtina, slovenština, němčina; aplikace pro iPhone a Android</td>\n</tr>\n</tbody>\n</table><figcaption>Přehled iBoys.cz na jednu stránku, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"co-seznamka-nabizi\">Co seznamka nabízí</h2>\n<p>Podle úvodní stránky a popisu aplikace v App Store je zdarma neomezený počet zobrazených profilů, neomezená historie zpráv, „tajné galerie“, přehled toho, kdo si přečetl vaši zprávu, kdo navštívil profil a komu se líbíte, volba nálady, tmavý a světlý režim a „žádné reklamy, na které musíte čekat“. Popis aplikace dodává až osm fotek v profilu, zamčené nebo skryté galerie a filtry podle věku, výšky, váhy, okresu a online stavu. Reklamní bannery se podle popisu zobrazovat mohou. Web je v češtině, angličtině, slovenštině a němčině a k dispozici je aplikace pro iPhone a Android.</p>\n<h2 id=\"jak-funguje-registrace-a-profil\">Jak funguje registrace a profil</h2>\n<p>Účet vytvoříte e-mailem a heslem, web žádá skutečnou e-mailovou adresu a slibuje, že na ni nebude posílat spam ani ji předávat dál. Registrací potvrzujete souhlas s podmínkami. Další údaje se vyplňují až v profilu. Provozovatel vydává vlastní články, jak profil napsat, jak začít konverzaci a co dělat na první schůzce (zveřejněno 7. 3. 2026). Podmínky vyžadují pravdivé údaje a funkční e-mail po celou dobu užívání.</p>\n<h2 id=\"cena-a-placene-funkce\">Cena a placené funkce</h2>\n<p>Podmínky uvádějí, že základní služby (profil, psaní zpráv, vkládání fotek) jsou zdarma a připlácet lze za „nadstandardní“ věci, například zviditelnění profilu, změnu statusu nebo skrytí některých informací. Na úvodní stránce se objevuje i „VIP balíček“, který je potřeba pro některé funkce, například přihlášení jako neviditelný. <strong>Konkrétní ceny a délky balíčků jsme na veřejných stránkách nenašli</strong>, ukazují se až po přihlášení. Také jsme nenašli informaci, zda se placené služby prodlužují automaticky. Platí se z interního kreditu, který se dobíjí převodem, kartou nebo jinými způsoby (podmínky zmiňují i SMS), a provozovatel si vyhrazuje právo ceny měnit; již koupené služby se změna netýká. Před platbou si proto ověřte částku i délku služby.</p>\n<figure><img alt=\"iBoys.cz: podmínky, část Placené služby (interní účet, reklamace, vrácení kreditu), stav k 17. 10. 2026\" height=\"660\" src=\"/wp-content/uploads/2026/10/iboys-placene-sluzby-2026-10.webp\" width=\"755\"/><figcaption>Podmínky iBoys.cz, část Placené služby, stav k 17. 10. 2026</figcaption></figure>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Služba</th>\n<th>Cena podle webu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Profil, zprávy, fotky</td>\n<td>zdarma</td>\n</tr>\n<tr>\n<td>Zviditelnění profilu, změna statusu, skrytí informací</td>\n<td>za příplatek, cena není veřejně uvedená</td>\n</tr>\n<tr>\n<td>VIP balíček</td>\n<td>cena a délka web veřejně neuvádí</td>\n</tr>\n<tr>\n<td>Dobití kreditu</td>\n<td>převodem, kartou, SMS; vrácení do 30 dnů s poplatkem 100 Kč</td>\n</tr>\n</tbody>\n</table><figcaption>Ceny a placené služby iBoys.cz, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"bezpecnost-a-soukromi\">Bezpečnost a soukromí</h2>\n<p>Podmínky zakazují prezentaci komerčních aktivit a výslovně eskortních služeb a omezují uživatele k vkládání kontaktů na veřejná místa (telefon, e-mail, odkazy). Obsah označený jako nevhodný pro osoby do 18 let se mladším uživatelům nezobrazuje. Minimální věk pro registraci jsme výslovně nenašli, podmínky však s uživateli mladšími 18 let počítají a omezují je. Provozovatel má článek o bezpečném seznamování: radí nesdílet adresu a finanční údaje, opatrně posílat intimní fotky a hlídat si, když někdo žádá peníze, vyhýbá se videohovoru nebo spěchá se schůzkou; zmiňuje i falešné profily s profesionálními fotkami. Dotazy k osobním údajům se podle podmínek posílají na gdpr@iboys.cz.</p>\n<h2 id=\"podpora-a-zruseni-uctu\">Podpora a zrušení účtu</h2>\n<p>Podpora funguje podle podmínek výhradně e-mailem, reklamace plateb a kreditu se řeší na platby@iboys.cz. Reklamovat službu je nutné do 3 dnů od jejího začátku; plná hodnota se vrací při výpadku delším než 10 % doby platnosti. Zrušení profilu se dělá tlačítkem „zrušit profil“ v nastavení: profil se deaktivuje, ale kdykoli se můžete přihlásit a znovu ho aktivovat. Kdy se data mažou nadobro, web neuvádí. Nevyužité placené služby se při zrušení nevrací. O vrácení nevyčerpaného kreditu lze požádat do 30 dnů od dobití, odečítá se 100 Kč a prostředky z SMS dobití provozovatel vracet nemusí.</p>\n<h2 id=\"pro-koho-je-vhodna\">Pro koho je vhodná</h2>\n<p>Pro dospělé muže, kteří hledají známosti, přátele či vztah v české gay komunitě a chtějí začít zdarma. Méně se hodí těm, kdo chtějí předem znát ceník a prodlužování, protože ty veřejně vidět nejsou. V obchodu App Store má aplikace hodnocení 1,8 z 5 z 13 hodnocení (14. 10. 2026), vzorek je ale malý.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>iBoys.cz působí jako zavedená seznamka s dohledatelným provozovatelem, jasnými pravidly a slušnou nabídkou zdarma. Slabinou je neveřejný ceník a nejasnost kolem automatického prodlužování, podpora jen e-mailem a nevratné nevyužité služby. Doporučujeme začít zdarma, před placením si zapsat cenu a délku balíčku a neposílat peníze ani citlivé údaje lidem z chatu.</p>"
+ "body": "<p>iBoys.cz je česká gay seznamka, kde založíte profil, píšete si a vkládáte fotky zdarma. Placené VIP přidává třeba přihlášení jako neviditelný. Kolik stojí, ale zjistíte až po registraci a za nevyužitou službu peníze zpět nedostanete.</p>\n<p>Podmínky a aplikaci jsme prošli 23. 12. 2026, ostatní veřejné stránky 14. 10. 2026. Neregistrovali jsme se, takže přihlášenou část neposuzujeme.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co jsme zjistili</th></tr></thead><tbody><tr><td>Provozovatel</td><td>GESYS s.r.o., Praha 1, IČO 27637239, od roku 2006</td></tr><tr><td>Zdarma</td><td>profil, zprávy, fotky, kdo vás navštívil a komu se líbíte</td></tr><tr><td>Za příplatek</td><td>VIP, zviditelnění profilu, skrytí některých údajů</td></tr><tr><td>Cena VIP</td><td>veřejně neuvedená</td></tr><tr><td>Vrácení kreditu</td><td>do 30 dnů od dobití, minus 100 Kč</td></tr><tr><td>Podpora</td><td>jen e-mail</td></tr><tr><td>Aplikace</td><td>iPhone a Android, v App Store 2,0 z 5 (13 hodnocení)</td></tr></tbody></table><figcaption>iBoys na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<h2 id=\"kolik-iboys-stoji\">Kolik iBoys stojí</h2>\n<p>Základ nic. Placené funkce si kupujete z kreditu, který dobijete převodem, kartou nebo přes SMS. Ceník jsme nenašli na webu ani v App Store, kde aplikace žádné nákupy neuvádí. Podmínky neříkají ani to, jestli se VIP samo prodlužuje.</p>\n<p>Než zaplatíte, udělejte tři věci:</p>\n<ol><li>Vyfoťte si cenu a délku služby.</li><li>Dobijte jen tolik, kolik hned využijete.</li><li>Neplaťte přes SMS. Takový kredit provozovatel vracet nemusí.</li></ol>\n<figure><img alt=\"iBoys.cz: podmínky, část Placené služby (interní účet, reklamace, vrácení kreditu), stav k 17. 10. 2026\" height=\"660\" src=\"/wp-content/uploads/2026/10/iboys-placene-sluzby-2026-10.webp\" width=\"755\"/><figcaption>Podmínky iBoys.cz, část Placené služby, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"vraceni-penez-a-zruseni-uctu\">Vrácení peněz a zrušení účtu</h2>\n<ul><li><strong>Nefunkční službu</strong> reklamujte do 3 dnů od začátku na platby@iboys.cz. Plnou cenu dostanete, když výpadek trval víc než desetinu doby.</li><li><strong>Nevyčerpaný kredit</strong> vrátí na žádost do 30 dnů od dobití, strhnou si 100 Kč. Z 200 Kč vám tak zbude polovina.</li><li><strong>Profil</strong> zrušíte v nastavení. Jen se tím vypne a po přihlášení ho zase zapnete. Trvalé smazání údajů si vyžádejte na gdpr@iboys.cz.</li></ul>\n<h2 id=\"jak-zustat-v-bezpeci\">Jak zůstat v bezpečí</h2>\n<p>Na veřejný profil nedávejte telefon, pracoviště ani fotku, podle které vás najde někdo, komu o sobě říct nechcete. Než se sejdete, zavolejte si s videem a první schůzku si dejte na veřejném místě. Kdo chce peníze nebo spěchá, tomu přestaňte psát a profil nahlaste. Podobně radí i samotný web.</p>\n<h2 id=\"jaka-je-aplikace\">Jaká je aplikace</h2>\n<p>V českém App Store měla 23. 12. 2026 hodnocení 2,0 z 5, ale jen od 13 lidí. Poslední verze vyšla 5. prosince 2026, vývoj tedy pokračuje. Pro začátek stačí web v telefonu.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/iboys-app-store-2026-12.webp\" alt=\"Aplikace iBoys v App Store s hodnocením 2,0 z 5 od 13 uživatelů\" loading=\"lazy\"><figcaption>Aplikace iBoys v App Store, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"iboys-nebo-velka-seznamka\">iBoys, nebo velká seznamka?</h2>\n<p>iBoys je česká komunita jen pro gaye. <a href=\"/recenze-tinder/\">Tinder</a> i <a href=\"/recenze-badoo/\">Badoo</a> umožňují hledat také muže a mají veřejné ceny v App Store. Vyzkoušejte zdarma obojí a plaťte až tam, kde vám lidé odpovídají.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Zdarma stojí iBoys za vyzkoušení. S placením počkejte, dokud neuvidíte cenu a délku služby černé na bílém.</p>",
+ "faq": [
+  [
+   "Je iBoys zdarma?",
+   "Profil, zprávy i fotky ano. Za VIP a zviditelnění profilu se platí."
+  ],
+  [
+   "Kolik stojí VIP na iBoys?",
+   "Cenu web veřejně neuvádí, zobrazí se až po přihlášení."
+  ],
+  [
+   "Jak zruším profil na iBoys?",
+   "V nastavení tlačítkem „zrušit profil“. Profil se vypne a po přihlášení ho jde obnovit."
+  ],
+  [
+   "Vrátí mi iBoys peníze?",
+   "Za nevyužité služby ne. Nevyčerpaný kredit ano, když o to požádáte do 30 dnů, minus 100 Kč."
+  ],
+  [
+   "Kdo iBoys provozuje?",
+   "GESYS s.r.o. z Prahy, IČO 27637239, v rejstříku od roku 2006."
+  ]
+ ],
+ "zdroje": [
+  [
+   "iBoys: podmínky (23. 12. 2026)",
+   "https://www.iboys.cz/infoservis-show.php?id=146"
+  ],
+  [
+   "iBoys v App Store (23. 12. 2026)",
+   "https://apps.apple.com/cz/app/iboys/id1116959818"
+  ],
+  [
+   "ARES: GESYS s.r.o. (23. 12. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=27637239"
+  ]
+ ],
+ "porovnani": [
+  "recenze-tinder",
+  "recenze-badoo"
+ ],
+ "overeno": "2026-12-23"
 }

@@ -1,9 +1,9 @@
 {
  "id": 5265,
  "path": "/recenze-istyle-cz/",
- "title": "iStyle recenze: expres do 2 hodin, doprava zdarma od 5 000 Kč a záruka",
+ "title": "iStyle recenze: doprava, expres do 2 hodin a vrácení zboží",
  "date": "2026-10-17T19:25:42Z",
- "modified": "2026-10-17T20:10:06Z",
+ "modified": "2026-12-23T19:42:41Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/istyle-homepage-2026-10.webp",
   "alt": "iStyle: úvodní stránka webu, stav k 14. 10. 2026",
@@ -16,23 +16,22 @@
  ],
  "tags": [],
  "skore": 7.5,
- "shrnuti": "Apple Premium Partner s 11 prodejnami, expresem do 2 hodin ve třech městech a širokou nabídkou plateb včetně splátek. Doprava je zdarma od 5 000 Kč, kdo platí zpáteční dopravu při vrácení, podmínky jasně neřeší.",
+ "shrnuti": "Prodejce Apple s 11 prodejnami, kde zboží vyzvednete zdarma obvykle do 2 hodin. Doprava domů stojí 89 Kč a zdarma je až od 5 000 Kč. Kdo platí zpáteční poštovné, podmínky neříkají.",
  "klady": [
-  "Osobní odběr na 11 prodejnách zdarma, zboží obvykle připravené do 2 hodin",
-  "Expresní doručení do 2 hodin v Praze, Brně a Ostravě za 299 Kč",
-  "Doprava na adresu 89 Kč a zdarma od 5 000 Kč, do výdejních míst 69 Kč",
+  "Osobní odběr na 11 prodejnách zdarma, zboží obvykle připravené do 2 hodin",
+  "Expresní doručení do 2 hodin v Praze, Brně a Ostravě za 299 Kč",
+  "Doprava na adresu 89 Kč a zdarma od 5 000 Kč, do výdejních míst 69 Kč",
   "Platba kartou, Apple Pay, Google Pay, převodem, dobírkou i na splátky",
-  "Záruka na produkty Apple 24 měsíců pro spotřebitele, reklamace se vyřizují zpravidla do 30 dnů",
+  "Záruka na produkty Apple 24 měsíců pro spotřebitele, reklamace se vyřizují zpravidla do 30 dnů",
   "Pokladna jde projít bez registrace",
   "Provozovatel dohledatelný v ARES od roku 2006"
  ],
  "zapory": [
-  "Doprava zdarma až od 5 000 Kč, pod limitem platíte 69 až 89 Kč",
-  "Kdo platí zpáteční dopravu při odstoupení od smlouvy, podmínky výslovně neuvádějí",
-  "Expres jen ve třech městech a jen u zboží skladem na vybraných prodejnách, objednávka do 15:00",
-  "Zákaznická linka funguje jen v pracovní dny od 9 do 17 hodin",
-  "Termín doručení se bez zadané adresy v pokladně neukáže",
-  "Při platbě na splátky záleží na podmínkách poskytovatele, na webu jsou jen rozsahy částek"
+  "Doprava zdarma až od 5 000 Kč",
+  "Podmínky neříkají, kdo platí zpáteční dopravu",
+  "Expres jen ve třech městech a do 15:00",
+  "Linka funguje jen v pracovní dny 9–17",
+  "Na baterie uvádí jen 12 měsíců"
  ],
  "kriteria": [
   {
@@ -70,37 +69,74 @@
  "odkaz": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=92ecd9a4",
  "toc": [
   [
-   "jak-nakup-funguje",
-   "Jak nákup funguje"
+   "kolik-zaplatite-za-dopravu",
+   "Kolik zaplatíte za dopravu"
   ],
   [
-   "doprava-a-platby",
-   "Doprava a platby"
+   "vraceni-zbozi-v-istyle",
+   "Vrácení zboží v iStyle"
   ],
   [
-   "sluzby-kolem-nakupu",
-   "Služby kolem nákupu"
+   "zaruka-a-reklamace",
+   "Záruka a reklamace"
   ],
   [
-   "vraceni-zbozi",
-   "Vrácení zboží"
+   "splatky-a-vykup-stareho-zarizeni",
+   "Splátky a výkup starého zařízení"
   ],
   [
-   "reklamace-a-zaruka",
-   "Reklamace a záruka"
+   "pro-koho-se-istyle-hodi",
+   "Pro koho se iStyle hodí"
   ],
   [
-   "podpora",
-   "Podpora"
-  ],
-  [
-   "pro-koho-je-vhodny",
-   "Pro koho je vhodný"
-  ],
-  [
-   "verdikt",
-   "Verdikt"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p>iSTYLE (istyle.cz) je e-shop a síť prodejen, které se představují jako Apple Premium Partner. Prodávají Mac, iPad, iPhone, Watch, AirPods i doplňky, a k tomu služby jako výkup zařízení, pronájem nebo nákup na splátky. Provozuje ho iSTYLE CZ, s.r.o. z Prahy 1 (IČO 27583368), která je podle ARES zapsaná od 2. 8. 2006. Podle webu má 11 prodejen v Praze, Brně, Ostravě a Ústí nad Labem.</p>\n<p>Údaje níže jsme ověřili přímo na istyle.cz (úvodní strana, Možnosti dopravy, Možnosti platby, Kontaktuj nás, obchodní podmínky, reklamační řád) a v ARES 17. 10. 2026. Nákup jsme sami neobjednávali. Do košíku jsme vložili zboží a došli jsme až k pokladně, kde jsme se zastavili před zadáním adresy.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Co web uvádí</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Provozovatel</td>\n<td>iSTYLE CZ, s.r.o., Praha 1 (IČO 27583368)</td>\n</tr>\n<tr>\n<td>Doprava</td>\n<td>prodejna zdarma; adresa 89 Kč; výdejní místa 69 Kč; zdarma od 5 000 Kč</td>\n</tr>\n<tr>\n<td>Platby</td>\n<td>karta, Apple Pay, Google Pay, převod a QR (Comgate), dobírka přes DPD zdarma, splátky a odložená platba</td>\n</tr>\n<tr>\n<td>Vrácení</td>\n<td>14 dnů; kdo platí zpáteční dopravu, podmínky výslovně neuvádějí</td>\n</tr>\n<tr>\n<td>Reklamace</td>\n<td>Apple a Beats 24 měsíců (baterie 12 měsíců); rozhodnutí ihned, nejpozději do 3 pracovních dnů, vyřízení zpravidla do 30 dnů</td>\n</tr>\n<tr>\n<td>Podpora</td>\n<td>234 768 234, Po–Pá 9:00–17:00; informace@istyle.cz, iobchod@istyle.cz</td>\n</tr>\n</tbody>\n</table><figcaption>Přehled na jednu stránku, stav k 17. 10. 2026.</figcaption></figure>\n<h2 id=\"jak-nakup-funguje\">Jak nákup funguje</h2>\n<p>Web běží na platformě Shopify. Zboží vložíte do košíku, v něm si vyberete osobní odběr nebo standardní doručení a pokračujete do pokladny. Pokladna jde projít bez registrace, stačí e-mail, adresa a telefon. Podle zadané adresy se teprve ukážou dostupné metody dopravy, proto jsme v testu cenu dopravy z pokladny nezjišťovali a vycházíme ze stránky Možnosti dopravy.</p>\n<p>Test košíku jsme udělali 17. 10. 2026 se dvěma položkami. Kamerové sklo pro iPhone 17 Pro Spigen stálo 629 Kč, bezdrátová myš Logitech MX Master 3S pro Mac 1 999 Kč. U obou byl skladem a košík nabídl osobní odběr i standardní doručení a tlačítko Zaplatit s cenou zboží (629 Kč, respektive 1 999 Kč) bez přirážky. Pokladna nabízela platbu kartou a další metody. Termín doručení pro PSČ 110 00 se bez zadané adresy neukázal, web u zboží uvádí jen „Skladem“.</p>\n<h2 id=\"doprava-a-platby\">Doprava a platby</h2>\n<p>Převzetí na prodejně je zdarma a zboží má být připravené obvykle do 2 hodin. Doručení na adresu přes DPD nebo Zásilkovnu stojí <strong>89 Kč</strong>, zdarma je nad 5 000 Kč. Do výdejních míst a boxů (Zásilkovna, DPD Pickup) je cena <strong>69 Kč</strong>, také zdarma od 5 000 Kč. Platba při převzetí je u kurýra možná, u výdejních míst ne.</p>\n<p>Zvláštností je expresní doručení do 2 hodin od objednání. Stojí 299 Kč, nad 20 000 Kč 199 Kč, platí jen v Praze, Brně a Ostravě, v pracovní dny při objednání do 15:00 a zboží musí být skladem na vybrané prodejně (Masaryčka, Vaňkovka nebo Avion).</p>\n<figure><img alt=\"iSTYLE.cz: možnosti dopravy, osobní odběr zdarma, DPD a Zásilkovna 89 Kč, výdejní místa 69 Kč, expres 299 Kč, stav k 17. 10. 2026\" height=\"1129\" src=\"/wp-content/uploads/2026/10/istyle-doprava-2026-10-1.webp\" width=\"1100\"/><figcaption>Stránka Možnosti dopravy na istyle.cz, stav k 17. 10. 2026.</figcaption></figure>\n<p>Platit lze na prodejně kartou, hotově, body nebo dárkovou kartou, online kartou, přes Apple Pay a Google Pay, převodem a QR platbou přes Comgate, dobírkou přes DPD zdarma a na splátky. Web uvádí Cofidis (2 000 až 50 000 Kč), Essox (2 000 až 500 000 Kč), Home Credit (1 000 až 100 000 Kč), odloženou platbu přes Twisto, PlatímPak a Skip Pay a splátky s Inbank. Podmínky splátek si čtěte u poskytovatele, na webu iSTYLE jsme je nehodnotili.</p>\n<h2 id=\"sluzby-kolem-nakupu\">Služby kolem nákupu</h2>\n<p>Úvodní strana v den kontroly nabízela kromě samotného zboží výkup zařízení, pronájem, program Easy Upgrade, pojištění a záruku, věrnostní program a skupinové ukázky Apple v prodejnách. Pro studenty uváděla akci Back to School s tříletou zárukou zdarma a pro firmy dvouletou záruku při nákupu na firmu. Jde o akční nabídky z webu a mohou se rychle měnit, proto je před nákupem ověřte u konkrétního produktu. Web také zveřejňuje nejnižší cenu produktu za posledních 30 dní, když ukazuje slevu.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Způsob doručení</th>\n<th>Cena</th>\n<th>Poznámka</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Převzetí na prodejně</td>\n<td>zdarma</td>\n<td>připraveno obvykle do 2 hodin</td>\n</tr>\n<tr>\n<td>DPD nebo Zásilkovna na adresu</td>\n<td>89 Kč</td>\n<td>zdarma od 5 000 Kč; dobírka u kurýra možná</td>\n</tr>\n<tr>\n<td>Výdejní místa a boxy (Zásilkovna, DPD Pickup)</td>\n<td>69 Kč</td>\n<td>zdarma od 5 000 Kč; dobírka ne</td>\n</tr>\n<tr>\n<td>Expres do 2 hodin od objednání</td>\n<td>299 Kč (nad 20 000 Kč 199 Kč)</td>\n<td>Praha, Brno, Ostrava; objednávka do 15:00, skladem na prodejně</td>\n</tr>\n</tbody>\n</table><figcaption>Ceny dopravy podle stránky Možnosti dopravy, stav k 17. 10. 2026.</figcaption></figure>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Splátky</th>\n<th>Rozsah úvěru</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Cofidis</td>\n<td>2 000 až 50 000 Kč</td>\n</tr>\n<tr>\n<td>Essox</td>\n<td>2 000 až 500 000 Kč</td>\n</tr>\n<tr>\n<td>Home Credit</td>\n<td>1 000 až 100 000 Kč</td>\n</tr>\n</tbody>\n</table><figcaption>Splátkové společnosti uvedené na istyle.cz, stav k 17. 10. 2026; podmínky si čtěte u poskytovatele.</figcaption></figure>\n<h2 id=\"vraceni-zbozi\">Vrácení zboží</h2>\n<p>Spotřebitel může podle obchodních podmínek odstoupit od smlouvy do 14 dnů bez udání důvodu. Zboží se vrací kompletní, nepoškozené a neopotřebované a obchod doporučuje poslat ho jako pojištěnou zásilku. Peníze včetně nákladů na dodání vrátí nejpozději do 14 dnů od doručení odstoupení. Kdo platí zpáteční dopravu, jsme v podmínkách výslovně nenašli, jen že za přepravu při dodání platí kupující. Obchod si vyhrazuje nárok na náhradu škody, pokud je vrácené zboží poškozené nebo opotřebené.</p>\n<h2 id=\"reklamace-a-zaruka\">Reklamace a záruka</h2>\n<p>Záruka u produktů Apple a Beats je pro spotřebitele 24 měsíců od převzetí, u baterií 12 měsíců, pro podnikatele 12 měsíců. U zboží jiných výrobců je 24 měsíců nebo délka záruky výrobce. Reklamace se rozhoduje ihned, ve složitých případech do 3 pracovních dnů a vyřídit se má zpravidla do 30 dnů. Reklamační řád se podle nadpisu týká prodejen a e-shop odkazuje na zjednodušený návod.</p>\n<h2 id=\"podpora\">Podpora</h2>\n<p>Zákaznická linka je 234 768 234, v pracovní dny od 9 do 17 hodin, e-mail informace@istyle.cz, pro online objednávky iobchod@istyle.cz. Na webu je kontaktní formulář a seznam prodejen. Víkendovou podporu web neuvádí.</p>\n<h2 id=\"pro-koho-je-vhodny\">Pro koho je vhodný</h2>\n<p>Pro ty, kdo chtějí Apple zboží včetně služeb, rádi si ho osahají na prodejně a zvažují splátky nebo výkup starého zařízení. Expres do 2 hodin ocení lidé v Praze, Brně a Ostravě. Kdo hledá hlavně nejnižší cenu, musí srovnávat sám, ceny jsme s konkurencí neporovnávali.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>iSTYLE působí jako běžný, dobře popsaný prodejce se širokou nabídkou doručení a plateb a s dohledatelným provozovatelem. Doprava je v ceně od 5 000 Kč, expres a prodejny jsou výhodou, ale zpáteční dopravu při vrácení podmínky jasně neřeší a pracovní doba linky je jen v pracovní dny.</p>"
+ "body": "<p>iStyle se vyplatí hlavně tomu, kdo chce Apple hned a s prodejnou po ruce. V jedenácti prodejnách zboží vyzvednete zdarma, obvykle do 2 hodin. Za doručení domů dáte 89 Kč a zdarma je až od 5 000 Kč, takže kabel nebo obal si radši vyzvedněte.</p>\n<p>Dopravu a obchodní podmínky jsme znovu ověřili 23. 12. 2026, splátky a košík 17. 10. 2026. Nákup jsme neobjednali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Provozovatel</td><td>iSTYLE CZ, s.r.o., Praha 1, IČO 27583368</td></tr><tr><td>Prodejny</td><td>11, v Praze, Brně, Ostravě a Ústí nad Labem</td></tr><tr><td>Vyzvednutí</td><td>zdarma, obvykle do 2 hodin</td></tr><tr><td>Doprava domů</td><td>89 Kč, od 5 000 Kč zdarma</td></tr><tr><td>Výdejní místa a boxy</td><td>69 Kč, od 5 000 Kč zdarma</td></tr><tr><td>Expres do 2 hodin</td><td>299 Kč, nad 20 000 Kč za 199 Kč</td></tr><tr><td>Vrácení</td><td>14 dní</td></tr><tr><td>Podpora</td><td>234 768 234, po–pá 9–17</td></tr></tbody></table><figcaption>iStyle na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/istyle-doprava-2026-12.webp\" alt=\"Možnosti dopravy iStyle: vyzvednutí na 11 prodejnách zdarma, obvykle do 2 hodin\" loading=\"lazy\"><figcaption>Možnosti dopravy na istyle.cz, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"kolik-zaplatite-za-dopravu\">Kolik zaplatíte za dopravu</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Nákup</th><th>Vyzvednutí</th><th>Výdejní místo</th><th>Domů</th><th>Expres</th></tr></thead><tbody><tr><td>Obal za 629 Kč</td><td>629 Kč</td><td>698 Kč</td><td>718 Kč</td><td>928 Kč</td></tr><tr><td>Myš za 1 999 Kč</td><td>1 999 Kč</td><td>2 068 Kč</td><td>2 088 Kč</td><td>2 298 Kč</td></tr><tr><td>Mac za 30 000 Kč</td><td>30 000 Kč</td><td>30 000 Kč</td><td>30 000 Kč</td><td>30 199 Kč</td></tr></tbody></table><figcaption>Modelové nákupy podle ceníku dopravy, stav k 23. 12. 2026</figcaption></figure>\n<p>Expres jezdí jen v Praze, Brně a Ostravě, v pracovní dny při objednávce do 15:00. Zboží musí být skladem na vybrané prodejně a zaplatit ho musíte předem.</p>\n<h2 id=\"vraceni-zbozi-v-istyle\">Vrácení zboží v iStyle</h2>\n<p>Zboží z e-shopu vrátíte do 14 dnů bez udání důvodu. Kdo zaplatí zpáteční dopravu, obchodní podmínky výslovně neříkají. Podle občanského zákoníku ji platíte jen tehdy, když vás na to prodejce předem upozornil. Zeptejte se proto před odesláním na iobchod@istyle.cz.</p>\n<p>Rozbalené zařízení používejte jen tak, jak byste si ho vyzkoušeli v prodejně. Za poškození nebo opotřebení může obchod chtít náhradu. U personalizovaných věcí, třeba s gravírováním, se na vrácení nespoléhejte.</p>\n<h2 id=\"zaruka-a-reklamace\">Záruka a reklamace</h2>\n<p>Na Apple a Beats mají spotřebitelé 24 měsíců, na baterie uvádí iStyle 12 měsíců. Reklamaci rozhodnou ihned nebo do 3 pracovních dnů a vyřídit ji mají do 30 dnů. Kdo nakupuje na firmu, má kratší lhůtu, proto si IČO na faktuře rozmyslete.</p>\n<h2 id=\"splatky-a-vykup-stareho-zarizeni\">Splátky a výkup starého zařízení</h2>\n<p>iStyle nabízí splátky přes Cofidis (2 000 až 50 000 Kč), Essox (až 500 000 Kč) a <a href=\"/recenze-home-credit/\">Home Credit</a>, odložit platbu jde přes <a href=\"/recenze-platebni-sluzby-twisto/\">Twisto</a> nebo Skip Pay. V prosinci láká na splátky bez navýšení u vybraných produktů. Zkontrolujte, že je RPSN opravdu 0 %.</p>\n<p>Starý iPhone nebo Mac od vás vykoupí. Než ho odevzdáte, porovnejte nabídku s cenou, za jakou se model prodává na bazaru.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/istyle-uvod-2026-12.webp\" alt=\"Úvodní stránka iStyle s nabídkou produktů Apple na splátky bez navýšení\" loading=\"lazy\"><figcaption>Prosincová nabídka splátek na úvodní stránce, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"pro-koho-se-istyle-hodi\">Pro koho se iStyle hodí</h2>\n<p>Pro toho, kdo si chce Mac nebo iPhone osahat, vyřídit výkup a reklamaci na jednom místě. Kdo hledá nejnižší cenu, ať si stejný model porovná ještě u velkých prodejců elektroniky. Ceny zboží jsme nesrovnávali.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Dobrá volba kvůli prodejnám a rychlosti. Slabinou je vysoká hranice dopravy zdarma a nejasné zpáteční poštovné.</p>",
+ "faq": [
+  [
+   "Od kolika je v iStyle doprava zdarma?",
+   "Od 5 000 Kč. Jinak stojí 89 Kč domů a 69 Kč na výdejní místo, vyzvednutí v prodejně je vždy zdarma."
+  ],
+  [
+   "Jak rychle iStyle doručí zboží?",
+   "V prodejně bývá do 2 hodin. V Praze, Brně a Ostravě funguje expres do 2 hodin za 299 Kč."
+  ],
+  [
+   "Do kdy jde zboží v iStyle vrátit?",
+   "Do 14 dnů od převzetí u nákupu z e-shopu."
+  ],
+  [
+   "Jak dlouhá je záruka na Apple z iStyle?",
+   "24 měsíců pro spotřebitele, u baterií uvádí iStyle 12 měsíců."
+  ],
+  [
+   "Kdo iStyle provozuje?",
+   "iSTYLE CZ, s.r.o., IČO 27583368, s označením Apple Premium Partner."
+  ]
+ ],
+ "zdroje": [
+  [
+   "iStyle: možnosti dopravy (23. 12. 2026)",
+   "https://istyle.cz/pages/moznosti-dopravy"
+  ],
+  [
+   "iStyle: obchodní podmínky (23. 12. 2026)",
+   "https://istyle.cz/pages/vseobecne-obchodni-podminky"
+  ],
+  [
+   "iStyle: možnosti platby (17. 10. 2026)",
+   "https://istyle.cz/pages/moznosti-platby"
+  ],
+  [
+   "ARES: iSTYLE CZ, s.r.o. (23. 12. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=27583368"
+  ]
+ ],
+ "porovnani": [
+  "recenze-home-credit",
+  "recenze-platebni-sluzby-twisto"
+ ],
+ "overeno": "2026-12-23"
 }

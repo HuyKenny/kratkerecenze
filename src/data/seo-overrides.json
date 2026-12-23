@@ -556,7 +556,9 @@
   "h1": "Provident recenze: Desetinka za 41 %, běžná půjčka za 101 % RPSN"
  },
  "/recenze-pujcky-razdvapujcka/": {
-  "desc": "RazDvaPůjčka: 120 000 Kč na čtyři roky vyjde na 138 432 Kč, RPSN 7,43 %. Nejlevnější nebankovní půjčka v našem srovnání."
+  "desc": "RazDva půjčka inzeruje RPSN 7,43 %. Z 20 000 Kč ale v druhém příkladu vrátíte 35 328 Kč a typická sazba je podle Člověka v tísni 69 %.",
+  "title": "RazDva půjčka recenze: láká na 7,43 %, RPSN až 212 %",
+  "h1": "RazDvaPůjčka recenze: láká na 7,43 %, RPSN sahá až na 212 %"
  },
  "/recenze-pujcky-vistacredit/": {
   "desc": "VistaCredit půjčuje jen živnostníkům, 3 000 až 25 000 Kč. Za 4 000 Kč na 35 dní vrátíte 5 240 Kč. Co úvěr na podnikání znamená pro vaši ochranu.",
@@ -1042,5 +1044,55 @@
   "title": "NejPřipojení.cz recenze: tarify, internet a televize",
   "desc": "NejPřipojení nabízí neomezený tarif za 496 Kč bez závazku. Data ale jedou jen 8 Mb/s. Ceny internetu, televize, slevy za víc SIM a SOLUS.",
   "h1": "NejPřipojení.cz recenze: neomezená data za 496 Kč, ale jen 8 Mb/s"
+ },
+ "/recenze-istyle-cz/": {
+  "title": "iStyle recenze: doprava, expres a vrácení zboží",
+  "desc": "iStyle má dopravu zdarma až od 5 000 Kč, zato zboží vyzvednete do 2 hodin. Kolik stojí expres, co záruka a kdo platí vrácení.",
+  "h1": "iStyle recenze: doprava, expres do 2 hodin a vrácení zboží"
+ },
+ "/recenze-sportisimo-cz/": {
+  "title": "Sportisimo: doprava zdarma, vrácení zboží a recenze",
+  "desc": "Sportisimo má dopravu zdarma od 2 000 Kč, výdejní box od 49 Kč. Zboží vrátíte do 30 dnů, s Klubem do 90. Jak to udělat na prodejně.",
+  "h1": "Sportisimo recenze: doprava zdarma od 2 000 Kč, vrácení 30 nebo 90 dní"
+ },
+ "/recenze-spartoo-cz/": {
+  "title": "Spartoo recenze: není to podvod, ale pozor na partnery",
+  "desc": "Spartoo.cz je skutečný francouzský e-shop. Doprava i vrácení zdarma ale platí jen pro jeho vlastní zboží. Jak poznat partnerský produkt.",
+  "h1": "Spartoo recenze: podvod to není, pozor na partnerské zboží"
+ },
+ "/recenze-douglas-cz/": {
+  "title": "Douglas recenze: parfumerie, doprava a vrácení zboží",
+  "desc": "Parfumerie Douglas vozí zdarma od 699 Kč, na vrácení máte 30 dní. Otevřený parfém ale v prodejně nevrátíte. Na co si dát pozor u partnerů.",
+  "h1": "Douglas recenze: doprava zdarma od 699 Kč a vrácení v prodejně"
+ },
+ "/recenze-zalando-cz/": {
+  "title": "Zalando recenze: doprava, reklamace a vrácení zdarma",
+  "desc": "Zalando vozí zdarma od 499 Kč a na bezplatné vrácení máte 30 dní. Při reklamaci ale nečekejte opravu ani nový kus, vrátí vám peníze.",
+  "h1": "Zalando recenze: doprava, reklamace a vrácení zboží zdarma"
+ },
+ "/recenze-eva-cz/": {
+  "title": "Eva.cz recenze: doprava zdarma a ceník dopravy",
+  "desc": "Eva.cz nemá hranici dopravy zdarma, platí jen u vybraných položek. Výdejní místo stojí od 49 Kč, domů 99 Kč a dobírka 39 Kč navíc.",
+  "h1": "Eva.cz recenze: kdy je doprava zdarma a kolik stojí jinak"
+ },
+ "/recenze-meatfly-cz/": {
+  "title": "Meatfly: vrácení zboží, doprava a recenze e-shopu",
+  "desc": "Zboží z Meatfly vrátíte do 14 dnů, s registrací do 30. Z vrácených peněz strhnou 62 Kč. Vánoční nákupy jdou vrátit do 15. ledna 2027.",
+  "h1": "Meatfly recenze: jak vrátit zboží a kdy se vyplatí registrace"
+ },
+ "/recenze-iboys/": {
+  "title": "iBoys recenze: gay seznamka, co je zdarma a co ne",
+  "desc": "Česká gay seznamka iBoys nabízí profil, zprávy i fotky zdarma. Cenu VIP uvidíte až po přihlášení a nevyužitou službu vám nevrátí.",
+  "h1": "iBoys recenze: co je zdarma a na co si dát pozor u VIP"
+ },
+ "/recenze-sportano-cz-vyplati-se-zde-nakupovat-sportovni-vybaveni/": {
+  "title": "Sportano recenze: doprava, vrácení a skutečné slevy",
+  "desc": "Sportano posílá od 69 Kč a dopravu zdarma nemá. Vrácení přes Zásilkovnu stojí 99 Kč. Co znamená 30 dní a jak počítat slevy v Clubu.",
+  "h1": "Sportano recenze: dopravu platíte vždy, vrácení stojí 99 Kč"
+ },
+ "/recenze-megaknihy-cz/": {
+  "title": "Megaknihy recenze: doba doručení, vrácení a balné",
+  "desc": "Megaknihy si k dopravě účtují balné 59 Kč. Jedna kniha se tak prodraží až o 178 Kč. Jak ušetřit, jak dlouho trvá doručení a jak vrátit.",
+  "h1": "Megaknihy recenze: doručení, vrácení a balné, které prodraží nákup"
  }
 }

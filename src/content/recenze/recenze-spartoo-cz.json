@@ -1,9 +1,9 @@
 {
  "id": 5267,
  "path": "/recenze-spartoo-cz/",
- "title": "Spartoo recenze: doprava od 699 Kč zdarma, vrácení do 30 dnů a partnerské zboží",
+ "title": "Spartoo recenze: podvod to není, pozor na partnerské zboží",
  "date": "2026-10-17T19:25:48Z",
- "modified": "2026-12-16T13:58:23Z",
+ "modified": "2026-12-23T19:42:41Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/spartoo-homepage-2026-10.webp",
   "alt": "Spartoo: úvodní stránka webu, stav k 14. 10. 2026",
@@ -16,19 +16,19 @@
  ],
  "tags": [],
  "skore": 7,
- "shrnuti": "Velký e-shop s módou, kde vlastní zboží jde vrátit zdarma do 30 dnů a doprava je zdarma od 699 Kč. U partnerských produktů se ale doprava, dobírka i vrácení řídí podmínkami prodejce a v testu stála doprava 137 Kč.",
+ "shrnuti": "Skutečný francouzský e-shop s obuví a módou. Vlastní zboží má dopravu od 699 Kč zdarma a 30 dní na bezplatné vrácení. U partnerských produktů platí podmínky prodejce, v našem košíku stála doprava 137 Kč.",
  "klady": [
-  "Vlastní zboží: doprava zdarma od 699 Kč, v testu 17. 10. 2026 u Asics doručení zdarma",
-  "Vrácení do 30 dnů, předplacený štítek DPD přes účet",
+  "Vlastní zboží: doprava zdarma od 699 Kč, v testu 17. 10. 2026 u Asics doručení zdarma",
+  "Vrácení do 30 dnů, předplacený štítek DPD přes účet",
   "Nákup jako host bez registrace",
   "Platba kartou, PayPal, poukazem nebo dobírkou",
-  "Záruka 2 roky, řešení reklamace do 30 dnů",
+  "Záruka 2 roky, řešení reklamace do 30 dnů",
   "Rozlišení partnerských produktů přímo na kartě zboží a odkaz na podmínky prodejce"
  ],
  "zapory": [
-  "U partnerských produktů je doprava zpoplatněná, v testu 137 Kč u zboží za 592 Kč",
+  "U partnerských produktů je doprava zpoplatněná, v testu 137 Kč u zboží za 592 Kč",
   "Doprava a vrácení zdarma na webu s hvězdičkou, platí jen pro vlastní zboží",
-  "Dobírka 77 Kč u DPD a 130 Kč u UPS, jen jednou za 24 hodin a u partnerských produktů vůbec",
+  "Dobírka 77 Kč u DPD a 130 Kč u UPS, jen jednou za 24 hodin a u partnerských produktů vůbec",
   "Doručení uvedeno až do 6 pracovních dnů",
   "Při zákonném odstoupení od smlouvy platí náklady na vrácení klient",
   "Reklamaci doručení je nutné nahlásit do 7 kalendářních dnů",
@@ -70,37 +70,70 @@
  "odkaz": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=7b857422",
  "toc": [
   [
-   "jak-nakup-funguje",
-   "Jak nákup funguje"
+   "jak-poznat-partnersky-produkt",
+   "Jak poznat partnerský produkt"
   ],
   [
-   "doprava-a-platby",
-   "Doprava a platby"
+   "vraceni-zbozi-spartoo",
+   "Vrácení zboží Spartoo"
   ],
   [
-   "vlastni-a-partnerske-zbozi",
-   "Vlastní a partnerské zboží"
+   "kolik-stoji-doprava-a-dobirka",
+   "Kolik stojí doprava a dobírka"
   ],
   [
-   "vraceni-zbozi",
-   "Vrácení zboží"
+   "reklamace-a-podpora",
+   "Reklamace a podpora"
   ],
   [
-   "reklamace",
-   "Reklamace"
+   "spartoo-nebo-jiny-e-shop-s-modou",
+   "Spartoo, nebo jiný e-shop s módou"
   ],
   [
-   "podpora",
-   "Podpora"
-  ],
-  [
-   "pro-koho-je-vhodny",
-   "Pro koho je vhodný"
-  ],
-  [
-   "verdikt",
-   "Verdikt"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p>Spartoo.cz je česká verze francouzského e-shopu s obuví, oblečením a módními doplňky. Provozovatelem podle obchodních podmínek je společnost SPARTOO SAS se sídlem v Grenoblu ve Francii (obchodní rejstřík RCS Grenoble č. 489 895 821), proto ji nehledáme v ARES. Web nabízí vlastní zboží i tzv. partnerské produkty od jiných prodejců a právě tohle rozlišení rozhoduje o ceně dopravy i o vrácení. Obuv s doručením do prodejny zdarma nabízí Humanic, viz <a href=\"/recenze-humanic-cz/\">Humanic recenze</a>.</p>\n<p>Údaje níže jsme ověřili na spartoo.cz (úvodní strana, obchodní podmínky, kontakt, produkty a košík) 17. 10. 2026. Nákup jsme sami neobjednávali, test jsme zastavili před zadáním osobních údajů.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Co web uvádí</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Provozovatel</td>\n<td>SPARTOO SAS, Grenoble, Francie (RCS Grenoble 489 895 821); v ARES není</td>\n</tr>\n<tr>\n<td>Doprava</td>\n<td>vlastní zboží DPD 99,90 Kč, zdarma od 699 Kč, do 6 pracovních dnů; partnerské zboží se liší (v testu 137 Kč)</td>\n</tr>\n<tr>\n<td>Platby</td>\n<td>karta online, PayPal, dárkový poukaz, dobírka (u partnerských produktů ne)</td>\n</tr>\n<tr>\n<td>Vrácení</td>\n<td>vlastní zboží 30 dnů se štítkem DPD zdarma; zákonné odstoupení 14 dnů, náklady nese klient</td>\n</tr>\n<tr>\n<td>Reklamace</td>\n<td>záruka 2 roky; řešení do 30 dnů; e-mail adriana@spartoo.cz; poškození dopravou nahlásit do 7 kalendářních dnů</td>\n</tr>\n<tr>\n<td>Podpora</td>\n<td>228 883 106, Po–Pá 8–12 a 13–16; víkend ani chat web neuvádí</td>\n</tr>\n</tbody>\n</table><figcaption>Přehled na jednu stránku, stav k 17. 10. 2026.</figcaption></figure>\n<h2 id=\"jak-nakup-funguje\">Jak nákup funguje</h2>\n<p>Zboží vložíte do košíku po výběru velikosti. Pokladna nabízí přihlášení, registraci, pokračování přes Google nebo Apple a také volbu <strong>Pokračovat jako host</strong>. Při nákupu tedy účet nepotřebujete. Objednávka se dokončí tlačítkem Potvrdit a je podle podmínek závazná. Nabídky platí jen pro doručovací adresu v ČR a prodej osobám do 16 let je možný jen se souhlasem rodičů.</p>\n<p>Test košíku jsme udělali 17. 10. 2026 se dvěma položkami. Vlastní zboží, boty Asics Gel-Venture 11 za 1 674 Kč, měla v košíku doručení zdarma a celkem 1 674 Kč. Partnerský produkt, tričko Puma za 592 Kč od prodejce Zian, mělo <strong>doručení 137 Kč</strong> a celkem 729 Kč. Web přitom nahoře hlásí „Doručení a vrácení zdarma“ s hvězdičkou, takže u partnerského zboží tato věta neplatí bez výhrady. Zboží do 699 Kč od samotného Spartoo jsme nezkoušeli. Termín doručení pro PSČ 110 00 košík neukázal, web uvádí jen „za 6 pracovních dnů“.</p>\n<h2 id=\"doprava-a-platby\">Doprava a platby</h2>\n<p>Podle obchodních podmínek jde zboží Spartoo do ČR přes DPD CZ za 99,90 Kč (99 Kč u zlevněných kusů) a zdarma od 699 Kč, doručení je garantované do 6 pracovních dnů. Totéž platí pro výdejní místa DPD Pudo za 99 Kč. UPS Standard stojí 229 Kč (do 5 pracovních dnů) a UPS Express Saver 450 Kč (do 3 pracovních dnů). Tabulka v podmínkách má část popisků ve francouzštině, což nepůsobí příliš dotaženě.</p>\n<p>Platit lze kartou online (u některých plateb s 3D Secure), přes PayPal, dárkovým poukazem nebo dobírkou. Dobírka stojí 77 Kč u DPD a 130 Kč u UPS, jde ji použít jen jednou za 24 hodin, nejvýše pro 5 kusů nebo objednávku do 10 tisíc Kč a u partnerských produktů není vůbec. V košíku jsme navíc viděli nabídky Spartoo Premium za 555 Kč ročně se slevou 10 % a dárkový papír za 77 Kč, obojí jako doplněk, který si musíte sami přidat.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Způsob</th>\n<th>Cena</th>\n<th>Doba</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>DPD CZ</td>\n<td>99,90 Kč (99 Kč u zlevněných kusů), zdarma od 699 Kč</td>\n<td>do 6 pracovních dnů</td>\n</tr>\n<tr>\n<td>DPD Pudo (výdejní místo)</td>\n<td>99 Kč</td>\n<td>do 6 pracovních dnů</td>\n</tr>\n<tr>\n<td>UPS Standard</td>\n<td>229 Kč</td>\n<td>do 5 pracovních dnů</td>\n</tr>\n<tr>\n<td>UPS Express Saver</td>\n<td>450 Kč</td>\n<td>do 3 pracovních dnů</td>\n</tr>\n<tr>\n<td>Dobírka DPD / UPS</td>\n<td>77 Kč / 130 Kč</td>\n<td>jednou za 24 hodin, max. 5 kusů nebo 10 000 Kč</td>\n</tr>\n<tr>\n<td>Test: Asics Gel-Venture 11 (vlastní zboží, 1 674 Kč)</td>\n<td>doprava zdarma, celkem 1 674 Kč</td>\n<td>web neuvádí</td>\n</tr>\n<tr>\n<td>Test: tričko Puma od prodejce Zian (592 Kč)</td>\n<td>137 Kč, celkem 729 Kč</td>\n<td>web neuvádí</td>\n</tr>\n</tbody>\n</table><figcaption>Ceny dopravy podle obchodních podmínek a testu košíku, stav k 17. 10. 2026.</figcaption></figure>\n<h2 id=\"vlastni-a-partnerske-zbozi\">Vlastní a partnerské zboží</h2>\n<p>Na kartě produktu poznáte partnerské zboží podle štítku „Partnerský produkt“ a údaje, že zboží prodává a zasílá jiná společnost, v našem případě Zian. Podle obchodních podmínek se u něj mohou lišit cena, platební metody, doručení i vrácení a obchodní podmínky Spartoo se na ně nevztahují. Odkazy na doručení, vrácení a podmínky prodejce najdete přímo u produktu, u našeho kusu s poznámkou „Doprava zpoplatněna“. Je to férově označené, jen na úvodní straně se o tom nemluví.</p>\n<h2 id=\"vraceni-zbozi\">Vrácení zboží</h2>\n<p>Zboží Spartoo jde vrátit do 30 dnů od převzetí v původním stavu a v původním obalu, přičemž krabice od obuvi nesmí být přelepená. Vrácení probíhá přes účet v části Moje vrácené objednávky, odkud dostanete předplacený štítek DPD, takže vrácení je zdarma. Zákonné odstoupení od smlouvy je 14 dnů a při něm podle podmínek nese náklady na vrácení klient. U partnerských produktů je jen vrácení a podmínky jsou uvedené u každého produktu zvlášť, takže se před nákupem vyplatí zobrazit si „podmínky vrácení“.</p>\n<h2 id=\"reklamace\">Reklamace</h2>\n<p>Zákonná záruka je dva roky. Podmínky uvádějí, že v prvních 6 měsících má vadu vyvrátit prodejce, dalších 18 měsíců ji prokazuje zákazník, a že řešení má být sděleno do 30 dnů. Reklamace se posílá na adriana@spartoo.cz a výrobek má být v originálním obalu. Reklamaci doručení musíte nahlásit do 7 kalendářních dnů od doručení, jinak se neuznává.</p>\n<h2 id=\"podpora\">Podpora</h2>\n<p>Zákaznický servis má číslo 228 883 106 a e-mail adriana@spartoo.cz, v pracovní dny od 8 do 12 a od 13 do 16 hodin. Víkendovou podporu ani chat jsme na stránce kontaktů nenašli.</p>\n<figure><img alt=\"Spartoo.cz: nápověda a zákaznický servis 228 883 106, Po–Pá 8–12 a 13–16, stav k 17. 10. 2026\" height=\"508\" src=\"/wp-content/uploads/2026/10/spartoo-kontakt-2026-10.webp\" width=\"1070\"/><figcaption>Stránka Nápověda a kontakt na spartoo.cz, stav k 17. 10. 2026.</figcaption></figure>\n<h2 id=\"pro-koho-je-vhodny\">Pro koho je vhodný</h2>\n<p>Pro nákupy vlastního zboží Spartoo s velikostí, kterou lze doma vyzkoušet a snadno vrátit. Dává smysl i pro ty, kdo chtějí široký výběr značek v jednom košíku. Kdo skládá košík z partnerských produktů, musí počítat s dopravou a jinými podmínkami u každého prodejce zvlášť.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Spartoo je funkční obchod se standardním vrácením do 30 dnů a doručením zdarma od 699 Kč u vlastního zboží. Hlavní past je rozdíl mezi vlastním a partnerským zbožím, kde se doprava, dobírka i vrácení liší a hlavní heslo o doručení zdarma neplatí. Podpora je jen v pracovní dny a o víkendu nikdo nezvedne telefon.</p>"
+ "body": "<p>Spartoo.cz není podvod. Je to česká verze francouzského e-shopu s obuví a módou, za kterým stojí SPARTOO SAS z Grenoblu. Zklamání hrozí jinde: doprava a vrácení zdarma platí jen pro vlastní zboží Spartoo. Část nabídky ale prodávají partneři s jinými podmínkami.</p>\n<p>Obchodní podmínky jsme znovu prošli 23. 12. 2026, košík jsme zkoušeli 17. 10. 2026. Nákup jsme neobjednali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th></th><th>Vlastní zboží Spartoo</th><th>Partnerský produkt</th></tr></thead><tbody><tr><td>Doprava</td><td>99,90 Kč, od 699 Kč zdarma</td><td>podle prodejce, v našem košíku 137 Kč</td></tr><tr><td>Dobírka</td><td>77 Kč DPD, 130 Kč UPS</td><td>nejde</td></tr><tr><td>Vrácení</td><td>30 dní, štítek DPD zdarma</td><td>podle prodejce, obvykle na vlastní náklady</td></tr><tr><td>Dodání</td><td>do 6 pracovních dnů</td><td>podle prodejce</td></tr><tr><td>Smlouvu máte s</td><td>SPARTOO SAS</td><td>prodejcem uvedeným u produktu</td></tr></tbody></table><figcaption>Rozdíl mezi vlastním a partnerským zbožím, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/spartoo-uvod-2026-12.webp\" alt=\"Úvodní stránka Spartoo.cz se zimními slevami na obuv, oblečení a kabelky\" loading=\"lazy\"><figcaption>Úvodní stránka Spartoo.cz, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"jak-poznat-partnersky-produkt\">Jak poznat partnerský produkt</h2>\n<p>U zboží hledejte štítek „Partnerský produkt“ a větu, kdo ho prodává a posílá. Najdete tam i odkaz na jeho dopravu a vrácení. V košíku se každý prodejce počítá zvlášť.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Test košíku</th><th>Zboží</th><th>Doprava</th><th>Celkem</th></tr></thead><tbody><tr><td>Boty Asics přímo od Spartoo</td><td>1 674 Kč</td><td>0 Kč</td><td>1 674 Kč</td></tr><tr><td>Tričko Puma od prodejce Zian</td><td>592 Kč</td><td>137 Kč</td><td>729 Kč</td></tr></tbody></table><figcaption>Náš test košíku ze 17. 10. 2026</figcaption></figure>\n<h2 id=\"vraceni-zbozi-spartoo\">Vrácení zboží Spartoo</h2>\n<ol><li>V účtu otevřete Moje vrácené objednávky a vyberte zboží.</li><li>Vytiskněte předplacený štítek DPD.</li><li>Boty vložte do původní krabice a tu do dalšího obalu. Na krabici od bot nic nelepte, jinak vám vrácení odmítnou.</li><li>Balík předejte DPD do 30 dnů od převzetí a schovejte si potvrzení.</li></ol>\n<p>Pokud postup obejdete a pošlete balík sami, míří do skladu ve Francii a platíte ho vy.</p>\n<h2 id=\"kolik-stoji-doprava-a-dobirka\">Kolik stojí doprava a dobírka</h2>\n<ul><li>DPD domů 99,90 Kč, výdejní místo 99 Kč, obojí od 699 Kč zdarma.</li><li>UPS 229 Kč do 5 pracovních dnů, UPS Express 450 Kč do 3 pracovních dnů.</li><li>Dobírka 77 Kč, jen jednou za 24 hodin a nejvýš na 5 kusů nebo 10 000 Kč.</li></ul>\n<p>Členství Spartoo Premium v říjnu stálo 555 Kč ročně. Dává 10 % slevu na nezlevněné a 5 % na zlevněné zboží, vrátí se tedy při ročním nákupu za plné ceny nad 5 550 Kč.</p>\n<h2 id=\"reklamace-a-podpora\">Reklamace a podpora</h2>\n<p>Na vady máte dva roky. Napište na adriana@spartoo.cz, řešení má přijít do 30 dnů. Balík poškozený dopravou nahlaste do 7 dnů. Telefon 228 883 106 zvedají v pracovní dny 8–12 a 13–16.</p>\n<figure><img alt=\"Spartoo.cz: nápověda a zákaznický servis 228 883 106, Po–Pá 8–12 a 13–16, stav k 17. 10. 2026\" height=\"508\" src=\"/wp-content/uploads/2026/10/spartoo-kontakt-2026-10.webp\" width=\"1070\"/><figcaption>Stránka Nápověda a kontakt na spartoo.cz, stav k 17. 10. 2026.</figcaption></figure>\n<h2 id=\"spartoo-nebo-jiny-e-shop-s-modou\">Spartoo, nebo jiný e-shop s módou</h2>\n<p><a href=\"/recenze-zalando-cz/\">Zalando</a> má dopravu zdarma od 499 Kč, <a href=\"/recenze-about-you-cz/\">About You</a> také od 499 Kč a obě nabízejí 30 dní na vrácení. Spartoo dává smysl, když má model nebo velikost, které jinde nejsou.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Kupujte přímo od Spartoo a nad 699 Kč. U partnerů si před platbou otevřete jejich podmínky.</p>",
+ "faq": [
+  [
+   "Je Spartoo podvod?",
+   "Ne. Provozuje ho francouzská společnost SPARTOO SAS z Grenoblu. Jen si hlídejte, jestli zboží prodává Spartoo, nebo partner."
+  ],
+  [
+   "Kolik stojí doprava ze Spartoo?",
+   "DPD 99,90 Kč, u vlastního zboží od 699 Kč zdarma. Partneři mají vlastní ceny."
+  ],
+  [
+   "Jak vrátit zboží do Spartoo?",
+   "Přes účet a předplacený štítek DPD do 30 dnů. Krabici od bot nepřelepujte."
+  ],
+  [
+   "Jak dlouho Spartoo doručuje?",
+   "Podle podmínek do 6 pracovních dnů, přes UPS do 3 až 5 dnů za příplatek."
+  ],
+  [
+   "Jde u Spartoo platit na dobírku?",
+   "U vlastního zboží ano, za 77 Kč přes DPD. U partnerských produktů ne."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Spartoo: obchodní podmínky (23. 12. 2026)",
+   "https://www.spartoo.cz/obchodni-podminky.php"
+  ],
+  [
+   "Spartoo: úvodní stránka (23. 12. 2026)",
+   "https://www.spartoo.cz/"
+  ],
+  [
+   "Vlastní test košíku na spartoo.cz (17. 10. 2026)",
+   "https://www.spartoo.cz/"
+  ]
+ ],
+ "porovnani": [
+  "recenze-zalando-cz",
+  "recenze-about-you-cz"
+ ],
+ "overeno": "2026-12-23"
 }
