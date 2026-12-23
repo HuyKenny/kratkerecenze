@@ -4,7 +4,8 @@ import { seo } from '../src/lib/meta.mjs';
 import { affiliate, jePartner } from '../src/lib/affil.mjs';
 const J = (f) => JSON.parse(readFileSync(f, 'utf8')), D = 'dist', B = 'https://kratkerecenze.cz', bad = {};
 const err = (k, m) => (bad[k] ??= []).push(m);
-const live = J('src/data/meta.json'), over = J('src/data/seo-overrides.json'), KAT = new Set(J('src/data/kategorie.json').map((k) => k.path));
+const cekaji = readdirSync('src/content/recenze').map((x) => J('src/content/recenze/' + x)).filter((r) => r.date > new Date().toISOString()).map((r) => r.path); // scheduled reviews must not be in the build yet
+const live = Object.fromEntries(Object.entries(J('src/data/meta.json')).filter(([p]) => !cekaji.includes(p))), over = J('src/data/seo-overrides.json'), KAT = new Set(J('src/data/kategorie.json').map((k) => k.path));
 const files = readdirSync(D, { recursive: true, withFileTypes: true }).filter((f) => f.isFile()).map((f) => `${f.parentPath}/${f.name}`.slice(D.length));
 const F = new Set(files), red = new Map(), splat = [];
 for (const l of readFileSync('dist/_redirects', 'utf8').trim().split('\n')) { const [a, b, c] = l.split(' '); if (a.endsWith('*')) splat.push([a.slice(0, -1), b, +c]); else red.set(a, [b, +c]); }
@@ -48,7 +49,8 @@ for (const f of files.filter((x) => x.endsWith('.html'))) {
 	if (/<(iframe|img)[^>]*src=""/.test(h)) err('empty src', f); if (/\[\/?(wpsm|rehub|vc_|su_|content-egg)/.test(h)) err('shortcode left', f);
 }
 for (const f of files.filter((x) => /\/index\.html$/.test(x) && !/^\/(sprava|hledat)\//.test(x))) { const od = f.replace('index.html', ''); for (const [, u] of readFileSync(D + f, 'utf8').matchAll(/<a [^>]*href="(\/[^"#?]*)/g)) if (u !== od) (odkazovane.get(u) ?? odkazovane.set(u, new Set()).get(u)).add(od); }
-for (const r of readdirSync('src/content/recenze').map((x) => J('src/content/recenze/' + x))) if (!/noindex/.test(live[r.path]?.robots || '') && (odkazovane.get(r.path)?.size || 0) < 3) err('review with fewer than 3 linking pages', `${r.path} ${odkazovane.get(r.path)?.size || 0}`);
+for (const p of cekaji) if (existsSync(D + p + 'index.html')) err('scheduled review already in the build', p);
+for (const r of readdirSync('src/content/recenze').map((x) => J('src/content/recenze/' + x))) if (!cekaji.includes(r.path) && !/noindex/.test(live[r.path]?.robots || '') && (odkazovane.get(r.path)?.size || 0) < 3) err('review with fewer than 3 linking pages', `${r.path} ${odkazovane.get(r.path)?.size || 0}`);
 for (const [p, w] of dead) err('dead link or image', `${p} (${w.length}×, ${w[0]})`);
 const vSitemape = new Set();
 for (const s of files.filter((f) => /sitemap\d?\.xml$/.test(f))) {
@@ -57,7 +59,8 @@ for (const s of files.filter((f) => /sitemap\d?\.xml$/.test(f))) {
 	now.forEach((p) => vSitemape.add(p));
 }
 for (const f of readdirSync('src/content/recenze')) { const r = J('src/content/recenze/' + f); if (!r.overeno) continue; // re-checked reviews keep the agreed parts
-	if (!/<table/.test(r.body)) err('re-checked review without a table', f); if (!(r.faq?.length >= 3)) err('re-checked review without questions', f); if (!r.zdroje?.length) err('re-checked review without sources', f); if (r.modified.slice(0, 10) < r.overeno) err('re-checked review with an old date', f); }
+	if (!/<table/.test(r.body)) err('re-checked review without a table', f); if (!(r.faq?.length >= 3)) err('re-checked review without questions', f); if (!r.zdroje?.length) err('re-checked review without sources', f); if (r.id > 5540) { const im = [...r.body.matchAll(/<img [^>]*>/g)]; if (im.length < 2 || im.some(([t]) => !/alt="[^"]{15,}"/.test(t))) err('new review needs 2+ pictures with alt besides the cover', f); if (!(r.faq?.length >= 4)) err('new review with fewer than 4 questions', f); if (r.body.replace(/<[^>]+>/g, ' ').split(/\s+/).length < 850) err('new review is too short', f); if (!jePartner(affiliate(r.odkaz))) err('new review without a partner link', f); }
+	if (r.modified.slice(0, 10) < r.overeno) err('re-checked review with an old date', f); }
 for (const f of readdirSync('seed').filter((x) => /sitemap/.test(x))) for (const [u] of J('seed/' + f)) if (!vSitemape.has(u.replace(B, ''))) err('gone from sitemap', `${f} ${u}`);
 if (files.length > 19000) err('limit', files.length); for (const f of files) if (statSync(D + f).size > 25e6) err('file over 25 MB', f);
 if (/[\w.]+@(?!kratkerecenze)[\w-]+\.\w+/.test(existsSync('src/data/komentare.local.json') ? readFileSync('src/data/komentare.local.json', 'utf8') : '')) err('e-mail in comments', '');

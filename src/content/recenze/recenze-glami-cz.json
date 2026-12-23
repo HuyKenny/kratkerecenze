@@ -1,0 +1,157 @@
+{
+ "id": 5545,
+ "path": "/recenze-glami-cz/",
+ "title": "Glami.cz recenze: vyhledávač módy, který sám nic neprodává",
+ "date": "2026-12-23T17:41:23Z",
+ "modified": "2026-12-23T17:41:23Z",
+ "cover": {
+  "src": "/wp-content/uploads/2026/12/glami-homepage-2026-12.webp",
+  "alt": "Glami: úvodní stránka webu, stav k 23. 12. 2026",
+  "w": 1100,
+  "h": 639
+ },
+ "nazev": "Glami",
+ "cats": [
+  124
+ ],
+ "tags": [],
+ "skore": 7.5,
+ "shrnuti": "Vyhledávač módy pražské firmy Inspigroup, který sám nic neprodává. Porovná cenu, dopravu i vrácení u více obchodů, za správnost údajů ale neručí. Štítek „Nejnižší cena“ nezahrnuje dopravu a částka často platí až s kódem.",
+ "klady": [
+  "Porovná stejný kus u více obchodů najednou",
+  "U nabídky ukazuje dopravu i podmínky vrácení",
+  "Podrobné filtry velikosti, barvy a materiálu",
+  "Funguje zdarma a bez registrace",
+  "Slevové kódy jsou vidět přímo u ceny"
+ ],
+ "zapory": [
+  "Štítek „Nejnižší cena“ nepočítá s dopravou",
+  "Zobrazená cena často platí až po zadání kódu",
+  "Vrácení a reklamace řešíte s každým obchodem zvlášť",
+  "Za chyby v cenách a velikostech podle podmínek neručí",
+  "Výchozí řazení není podle ceny"
+ ],
+ "kriteria": [
+  {
+   "nazev": "Užitek za peníze",
+   "hodnota": 8,
+   "zduvodneni": "Za používání se neplatí a srovnání umí ušetřit. Nejnižší cenu je ale nutné přepočítat s dopravou.",
+   "zdroj": "glami.cz (srovnání kabelky), 23. 12. 2026"
+  },
+  {
+   "nazev": "Jak to funguje v praxi",
+   "hodnota": 8,
+   "zduvodneni": "Filtry i přechod do obchodu fungují bez účtu. Nákup v cílovém obchodě jsme nezkoušeli.",
+   "zdroj": "glami.cz, 23. 12. 2026"
+  },
+  {
+   "nazev": "Skryté podmínky",
+   "hodnota": 6,
+   "zduvodneni": "Cena podmíněná kódem a štítek bez dopravy mohou zmást. Podmínky přitom odpovědnost za údaje vylučují.",
+   "zdroj": "glami.cz (podmínky), 23. 12. 2026"
+  },
+  {
+   "nazev": "Podpora a spolehlivost",
+   "hodnota": 6,
+   "zduvodneni": "Známý český provozovatel, s objednávkou vám ale nepomůže.",
+   "zdroj": "ARES, glami.cz, 23. 12. 2026"
+  },
+  {
+   "nazev": "Pro koho to je",
+   "hodnota": 8,
+   "zduvodneni": "Pro toho, kdo hledá konkrétní kus nebo poslední velikost.",
+   "zdroj": "glami.cz, 23. 12. 2026"
+  }
+ ],
+ "zdroj": "reserse",
+ "odkaz": "https://www.glami.cz/",
+ "toc": [
+  [
+   "jak-glami-funguje",
+   "Jak Glami funguje"
+  ],
+  [
+   "zkouska-jedna-kabelka-v-peti-obchodech",
+   "Zkouška: jedna kabelka v pěti obchodech"
+  ],
+  [
+   "jak-na-glami-nakoupit-krok-za-krokem",
+   "Jak na Glami nakoupit krok za krokem"
+  ],
+  [
+   "poradi-neni-jen-podle-ceny",
+   "Pořadí není jen podle ceny"
+  ],
+  [
+   "je-glami-spolehlive",
+   "Je Glami spolehlivé?"
+  ],
+  [
+   "vraceni-a-reklamace",
+   "Vrácení a reklamace"
+  ],
+  [
+   "kolik-stoji-nakup-u-tri-prodejcu",
+   "Kolik stojí nákup u tří prodejců"
+  ],
+  [
+   "kdy-jit-radeji-rovnou-do-obchodu",
+   "Kdy jít raději rovnou do obchodu"
+  ],
+  [
+   "potrebujete-ucet",
+   "Potřebujete účet?"
+  ],
+  [
+   "verdikt",
+   "Verdikt"
+  ]
+ ],
+ "body": "<p>Glami není obchod, ale vyhledávač. Oblečení na něm najdete a porovnáte, zaplatíte a vrátíte ho však v e-shopu, kam vás přesměruje. Nejdůležitější rada je dívat se na cenu včetně dopravy: v našem příkladu nebyla nabídka se štítkem „Nejnižší cena“ nejlevnější.</p><p>Vyhledávání, srovnání jedné kabelky a podmínky jsme prošli 23. 12. 2026. Nic jsme neobjednali.</p><div class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Provozovatel</td><td>Inspigroup s.r.o., Křižíkova 148/34, Praha 8, IČO 24263532, v ARES od 29. 8. 2012</td></tr><tr><td>Co to je</td><td>vyhledávač módy, sám zboží neprodává</td></tr><tr><td>Nabídka</td><td>3 825 232 produktů, přes 7 100 obchodů podle úvodní stránky</td></tr><tr><td>Cena pro vás</td><td>používání je zdarma, účet není potřeba</td></tr><tr><td>Doprava a vrácení</td><td>podle konkrétního obchodu</td></tr><tr><td>Reklamace</td><td>u obchodu, kde jste zaplatili</td></tr></tbody></table></div><h2 id=\"jak-glami-funguje\">Jak Glami funguje</h2><p>Obchody posílají Glami seznam svého zboží a vyhledávač ho roztřídí. Vy filtrujete podle velikosti, barvy, značky, ceny, materiálu nebo slevy a tlačítkem „Do obchodu“ přejdete k prodejci. Objednávku, platbu i e-maily pak řešíte jen s ním.</p><p>V kategorii dámských kabelek bylo v den kontroly 42 577 produktů z 94 obchodů. Číslo přes 7 100 obchodů na úvodní stránce tedy neznamená, že se v každé kategorii vybírá ze všech.</p><figure><img alt=\"Glami: kategorie kabelek s filtry velikosti, značky, barvy a ceny, stav k 23. 12. 2026\" decoding=\"async\" height=\"773\" loading=\"lazy\" src=\"/wp-content/uploads/2026/12/glami-kabelky-2026-12.webp\" width=\"1100\"/></figure><h2 id=\"zkouska-jedna-kabelka-v-peti-obchodech\">Zkouška: jedna kabelka v pěti obchodech</h2><p>Vybrali jsme koženou kabelku MiaMore, kterou nabízelo pět prodejců. První čtyři nabídky vypadaly takto:</p><div class=\"tabulka\"><table><thead><tr><th>Pořadí na Glami</th><th>Cena s kódem</th><th>Doprava</th><th>Celkem</th><th>Vrácení</th></tr></thead><tbody><tr><td>1. nabídka, štítek „Nejnižší cena“</td><td>1 383 Kč</td><td>59 Kč</td><td>1 442 Kč</td><td>neuvedeno</td></tr><tr><td>2. nabídka</td><td>1 439 Kč</td><td>zdarma</td><td>1 439 Kč</td><td>zdarma do 30 dnů</td></tr><tr><td>3. nabídka</td><td>1 444 Kč</td><td>zdarma</td><td>1 444 Kč</td><td>do 14 dnů</td></tr><tr><td>4. nabídka</td><td>1 511 Kč</td><td>zdarma</td><td>1 511 Kč</td><td>zdarma do 14 dnů</td></tr></tbody></table></div><p>Druhý obchod vyšel o 3 Kč levněji než ten s nejnižší cenou a k tomu nabízel vrácení zdarma do 30 dnů. U oblečení, kde se často vrací kvůli velikosti, má taková nabídka větší hodnotu než pár korun na ceně.</p><p>Všimněte si také slov „s kódem“. Zobrazená částka platí až po zadání slevového kódu v košíku. Bez něj stála první kabelka 1 537 Kč. Kód si zkopírujte ještě na Glami a před zaplacením zkontrolujte, že ho obchod uznal.</p><figure><img alt=\"Glami: srovnání ceny kabelky u více obchodů včetně dopravy a vrácení, stav k 23. 12. 2026\" decoding=\"async\" height=\"773\" loading=\"lazy\" src=\"/wp-content/uploads/2026/12/glami-porovnani-2026-12.webp\" width=\"1100\"/></figure><h2 id=\"jak-na-glami-nakoupit-krok-za-krokem\">Jak na Glami nakoupit krok za krokem</h2><ol><li>Zadejte značku a typ kousku a hned zapněte filtr své velikosti. Bez něj budete procházet i vyprodané.</li><li>Otevřete detail a podívejte se, jestli stejný kus nenabízí víc obchodů. Pozná se to podle textu „Od … Kč v 5 obchodech“.</li><li>Ke každé ceně přičtěte dopravu a přečtěte si údaj o vrácení.</li><li>Zkopírujte kód, přejděte do obchodu a vložte ho v košíku.</li><li>Porovnejte konečnou částku s tím, co ukázalo Glami. Když nesedí, vraťte se k další nabídce.</li></ol><p>Když nespěcháte, použijte u produktu tlačítko „Sledovat pokles ceny“. U dražších kabelek a bot je to užitečnější než čekat na velké výprodeje, protože ceny u jednotlivých prodejců kolísají nezávisle na sobě.</p><h2 id=\"poradi-neni-jen-podle-ceny\">Pořadí není jen podle ceny</h2><p>Výchozí řazení se jmenuje „Doporučené“. Nejlevnější nabídka tak nemusí být nahoře a má smysl si řazení přepnout. Glami vydělává na obchodech, ne na vás, a na to je dobré při pohledu na doporučení myslet. Některé nabídky označuje jako Premium nebo Bestseller, což není hodnocení kvality.</p><p>Podmínky to říkají otevřeně: Glami neodpovídá za správnost cen, velikostí, dostupnosti ani fotek, které mu obchody pošlou. Rozhodující je vždy stránka prodejce.</p><p>Zaujala nás i čísla. Úvodní stránka mluví o více než 7 100 obchodech, stránka pro obchodníky o více než 4 600 partnerech. Vysvětlení jsme na webu nenašli, může jít o rozdíl mezi zeměmi nebo o starší údaj. Pro nákup to nevadí, jen neberte podobné počty jako přesné.</p><h2 id=\"je-glami-spolehlive\">Je Glami spolehlivé?</h2><p>Samotné Glami provozuje pražská firma zapsaná v ARES od roku 2012 a stejnou službu má v dalších zemích. O tom, jestli zboží dorazí, ale rozhoduje obchod za odkazem. Před první objednávkou v neznámém e-shopu zkontrolujte tyto věci:</p><ul><li>IČO a adresu provozovatele, u českých firem je ověříte v ARES,</li><li>kam se zboží vrací a kdo platí zpáteční poštovné,</li><li>jestli jde platit kartou, u ní můžete žádat banku o vrácení peněz,</li><li>zda cena po přidání do košíku sedí s tím, co ukázalo Glami.</li></ul><h2 id=\"vraceni-a-reklamace\">Vrácení a reklamace</h2><p>Glami vám zboží nevymění ani nevrátí peníze, protože s ním kupní smlouvu nemáte. Ve čtrnáctidenní lhůtě i při reklamaci pište přímo obchodu. Uložte si proto potvrzení objednávky, po měsíci už si málokdo vzpomene, kam ho vyhledávač poslal. Pokud nakoupíte tři kusy ve třech obchodech, zaplatíte i vrátíte třikrát.</p><h2 id=\"kolik-stoji-nakup-u-tri-prodejcu\">Kolik stojí nákup u tří prodejců</h2><p>Vyhledávač svádí k tomu poskládat outfit z několika obchodů. Modelový příklad: tričko, kalhoty a bunda od tří prodejců, každý si účtuje 59 Kč za dopravu a zpáteční balík stojí třeba 80 Kč.</p><div class=\"tabulka\"><table><thead><tr><th>Nákup</th><th>Doprava k vám</th><th>Vrácení všeho</th><th>Celkem za cesty</th></tr></thead><tbody><tr><td>Tři obchody</td><td>3 × 59 = 177 Kč</td><td>3 × 80 = 240 Kč</td><td>417 Kč</td></tr><tr><td>Jeden obchod s dopravou za 59 Kč</td><td>59 Kč</td><td>80 Kč</td><td>139 Kč</td></tr></tbody></table></div><p>Rozdíl 278 Kč snadno převýší slevu, kvůli které jste nákup rozdělili. U zkoušení velikostí proto hledejte jednoho prodejce, který má všechno, a ideálně vrací peníze i za zpáteční balík.</p><h2 id=\"kdy-jit-radeji-rovnou-do-obchodu\">Kdy jít raději rovnou do obchodu</h2><div class=\"tabulka\"><table><thead><tr><th>Kam</th><th>Kdy se to hodí</th></tr></thead><tbody><tr><td><a href=\"/recenze-about-you-cz/\">About You</a></td><td>chcete vybírat víc značek a vracet jedním balíkem</td></tr><tr><td><a href=\"/recenze-zalando-cz/\">Zalando</a></td><td>zkoušíte více velikostí najednou</td></tr><tr><td><a href=\"/recenze-answear-cz/\">Answear</a></td><td>hledáte značkovou módu a znáte svou velikost</td></tr><tr><td>Glami</td><td>víte, co chcete, a hledáte nejlepší cenu nebo poslední velikost</td></tr></tbody></table></div><h2 id=\"potrebujete-ucet\">Potřebujete účet?</h2><p>K hledání a přechodu do obchodu ne. Registrace se hodí pro uložené kousky a hlídání cen, přihlásit se dá i přes Google, Seznam nebo Apple. Při první návštěvě web žádá o souhlas s cookies kvůli řazení i reklamě. Odmítnutí je schované v textu jako odkaz „cookies odmítnout“, ne jako tlačítko, a vyhledávač funguje dál i bez souhlasu.</p><h2 id=\"verdikt\">Verdikt</h2><p>Jako srovnávač je Glami rychlé a filtry má dobré. Používejte ho k hledání, ne k rozhodnutí: spočítejte dopravu, ověřte kód a prověřte prodejce. Kdo čeká e-shop se zákaznickým servisem, bude zklamaný.</p>",
+ "faq": [
+  [
+   "Je Glami e-shop?",
+   "Ne, je to vyhledávač módy. Zboží prodávají a posílají jednotlivé obchody, na které vás Glami přesměruje."
+  ],
+  [
+   "Jak vrátit zboží koupené přes Glami?",
+   "Obraťte se na obchod, kterému jste zaplatili. Jeho název najdete v potvrzení objednávky. Glami vrácení nevyřizuje."
+  ],
+  [
+   "Je Glami spolehlivé?",
+   "Provozuje ho česká firma Inspigroup s.r.o. O spolehlivosti nákupu ale rozhoduje cílový obchod, proto si ho před platbou prověřte."
+  ],
+  [
+   "Proč je v obchodě jiná cena než na Glami?",
+   "Cena může platit jen se slevovým kódem, nebo se od posledního načtení změnila. Platí údaj na stránce obchodu."
+  ],
+  [
+   "Platí se za používání Glami?",
+   "Ne. Hledání i srovnání jsou zdarma a nepotřebujete k nim účet."
+  ]
+ ],
+ "zdroje": [
+  [
+   "O Glami (23. 12. 2026)",
+   "https://www.glami.cz/info/"
+  ],
+  [
+   "Podmínky používání (23. 12. 2026)",
+   "https://www.glami.cz/info/podminky/terms-visitor/"
+  ],
+  [
+   "Srovnávaná kabelka (23. 12. 2026)",
+   "https://www.glami.cz/miamore/kozena-kabelka-miamore-cerna-kz2248357-92973211/"
+  ],
+  [
+   "ARES (23. 12. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=24263532"
+  ]
+ ],
+ "porovnani": [
+  "recenze-about-you-cz",
+  "recenze-zalando-cz",
+  "recenze-answear-cz"
+ ],
+ "overeno": "2026-12-23"
+}

@@ -51,3 +51,8 @@ jobs:
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ]; then exit 0; fi
           npx wrangler pages deploy --branch=main --commit-hash="$(git rev-parse HEAD)" --commit-dirty=true
+      - name: IndexNow for reviews published today
+        if: ${{ github.event_name == 'schedule' }}
+        run: |
+          P=$(python3 -c "import glob,json,datetime as d; n=d.datetime.now(d.timezone.utc); f='%Y-%m-%dT%H:%M:%SZ'; print(*[r['path'] for r in (json.load(open(x)) for x in glob.glob('src/content/recenze/*.json')) if (n-d.timedelta(hours=25)).strftime(f) < r['date'] <= n.strftime(f)])")
+          if [ -n "$P" ]; then sleep 60; python3 scripts/indexnow.py $P; fi

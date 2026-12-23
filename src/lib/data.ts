@@ -16,7 +16,9 @@ export type Komentar = { id: number; post: number; parent: number; jmeno: string
 
 const load = <T,>(g: Record<string, unknown>) => Object.entries(g).map(([f, m]) => ({ slug: f.split('/').pop()!.replace('.json', ''), ...((m as any).default ?? m) })) as T[];
 const cas = (a: Clanek, b: Clanek) => (a.date < b.date ? 1 : -1);
-export const recenze = load<Recenze>(import.meta.glob('../content/recenze/*.json', { eager: true })).sort(cas);
+/** A review dated in the future stays out of the build (pages, lists, sitemap, search) until the nightly run of that day. */
+const DNES = new Date().toISOString();
+export const recenze = load<Recenze>(import.meta.glob('../content/recenze/*.json', { eager: true })).filter((r) => r.date <= DNES).sort(cas);
 export const blog = load<Clanek & { slug: string }>(import.meta.glob('../content/blog/*.json', { eager: true })).sort(cas).filter((b) => (metaRaw as any)[b.path]?.status === 200);
 export const stranky = load<Clanek & { slug: string }>(import.meta.glob('../content/stranky/*.json', { eager: true }));
 export const kategorie = kategorieRaw as Kat[];

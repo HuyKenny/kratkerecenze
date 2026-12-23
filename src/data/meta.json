@@ -6857,5 +6857,90 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-puzzleyou-cz/": {
+"status": 200,
+"title": "PuzzleYou recenze: cena, dodání a kvalita fotopuzzle",
+"desc": "Fotopuzzle 1000 dílků za 699 Kč plus 109 Kč poštovné. Kolik pixelů musí mít fotka, jak dlouho se čeká a proč zakázku nejde vrátit.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-puzzleyou-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/puzzleyou-homepage-2026-12.webp",
+"h1": "PuzzleYou recenze: fotopuzzle od 449 Kč, poštovné 109 Kč a žádné vrácení",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-aliexpress/": {
+"status": 200,
+"title": "AliExpress recenze 2026: clo, doprava, vrácení a rizika",
+"desc": "Od července 2026 se u zásilek do 150 € platí clo 3 € za položku. Co to udělá s cenou, jak je to s vrácením a kdy koupit raději v Česku.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-aliexpress/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/aliexpress-homepage-2026-12.webp",
+"h1": "AliExpress recenze: vyplatí se nákup z Číny i po zavedení cla 3 €?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-pompo-cz/": {
+"status": 200,
+"title": "Pompo.cz recenze: doprava, vrácení hraček a prodejny",
+"desc": "Doprava od 55 Kč, zdarma nad 2 000 Kč jen u dvou dopravců. Vyzvednutí v prodejně stojí 39 Kč, rezervace nic. Jak hračku vrátit.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-pompo-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/pompo-homepage-2026-12.webp",
+"h1": "Pompo.cz recenze: hračky s dopravou od 55 Kč, zdarma nad 2 000 Kč",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-glami-cz/": {
+"status": 200,
+"title": "Glami.cz recenze: jak funguje a je spolehlivé?",
+"desc": "Glami není e-shop. Porovná cenu u více obchodů, nejnižší cena ale nemusí zahrnovat dopravu. Kdo řeší vrácení a jak nenaletět.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-glami-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/glami-homepage-2026-12.webp",
+"h1": "Glami.cz recenze: vyhledávač módy, který sám nic neprodává",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-lentiamo-cz/": {
+"status": 200,
+"title": "Lentiamo recenze: ceny čoček, doprava a výměna",
+"desc": "Doprava od 34 Kč, nad 1 500 Kč zdarma jen přes GLS. Vrácení do 30 dnů a výměna nerozbalených čoček do 365 dnů. Pravidla a výjimky.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-lentiamo-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/lentiamo-homepage-2026-12.webp",
+"h1": "Lentiamo recenze: čočky s dopravou od 34 Kč a vrácením do 30 dnů",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
