@@ -1,0 +1,4 @@
+---
+const { cesta } = Astro.props as { cesta: [string, string][] };
+---
+<nav class="drobecky" aria-label="Drobečková navigace"><a href="/">Domů</a>{cesta.map(([n, p]) => <><span aria-hidden="true">/</span><a href={p}>{n}</a></>)}</nav>

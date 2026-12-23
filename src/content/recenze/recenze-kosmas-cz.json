@@ -1,0 +1,102 @@
+{
+ "id": 5223,
+ "path": "/recenze-kosmas-cz/",
+ "title": "Kosmas.cz recenze: doprava od 49 Kč, zdarma od 899 Kč a vrácení do 14 dnů",
+ "date": "2026-10-14T06:17:54Z",
+ "modified": "2026-12-16T13:58:18Z",
+ "cover": {
+  "src": "/wp-content/uploads/2026/10/kosmas-homepage-2026-10.webp",
+  "alt": "Kosmas: úvodní stránka webu, stav k 14. 10. 2026",
+  "w": 1100,
+  "h": 619
+ },
+ "nazev": "Kosmas.cz",
+ "cats": [
+  118
+ ],
+ "tags": [],
+ "skore": 7.5,
+ "shrnuti": "Online knihkupectví s košíkem bez registrace, dopravou od 49 Kč a zdarma od 899 Kč v košíku. Reklamace do 30 dnů, odstoupení 14 dnů. Ceník na webu a v košíku se ale v detailech liší a termín doručení se před zadáním údajů neukáže.",
+ "klady": [
+  "Nákup bez registrace",
+  "Osobní odběr v knihkupectví zdarma při platbě předem",
+  "Doprava zdarma od 899 Kč v košíku",
+  "Víc způsobů platby včetně benefitních karet a rychlé platby z banky",
+  "Reklamace online, e-mailem, telefonem i poštou, rozhodnutí do 3 pracovních dnů",
+  "Provozovatel dohledatelný v ARES od roku 1998"
+ ],
+ "zapory": [
+  "Ceník dopravy a platby se na různých stránkách v detailech liší",
+  "Hranice dopravy zdarma je 899 Kč v košíku, ceník mluví o 900 Kč",
+  "Košík ukazuje jen den odeslání, ne termín doručení",
+  "Dobírka 39 Kč, platba v knihkupectví 49 Kč",
+  "Vrácení zboží jde na vlastní náklady",
+  "E-knihy a audioknihy ke stažení nelze vrátit",
+  "Zákaznická linka je jen v pracovní dny"
+ ],
+ "kriteria": [
+  {
+   "nazev": "Užitek za peníze",
+   "hodnota": 7,
+   "zduvodneni": "Doprava 49–89 Kč pod hranicí, zdarma od 899 Kč a osobní odběr zdarma. Ceny knih jsme nesrovnávali.",
+   "zdroj": "kosmas.cz (ceny dopravy, košík), 14. 10. 2026"
+  },
+  {
+   "nazev": "Jak to funguje v praxi",
+   "hodnota": 8,
+   "zduvodneni": "Košík bez registrace, šest způsobů doručení, přehledný postup. Nákup jsme sami neobjednávali.",
+   "zdroj": "kosmas.cz (košík), 14. 10. 2026"
+  },
+  {
+   "nazev": "Skryté podmínky",
+   "hodnota": 7,
+   "zduvodneni": "Doplatky za dobírku a platbu na místě jsou uvedeny. Ceník a košík se v detailech liší a vrácení je na vlastní náklady.",
+   "zdroj": "kosmas.cz (ceny dopravy, možnosti platby, reklamace), 14. 10. 2026"
+  },
+  {
+   "nazev": "Podpora a spolehlivost",
+   "hodnota": 8,
+   "zduvodneni": "Telefon a e-maily, jasný reklamační postup s lhůtou, provozovatel od roku 1998.",
+   "zdroj": "kosmas.cz (kontakty, reklamace), ARES, 14. 10. 2026"
+  },
+  {
+   "nazev": "Pro koho to je",
+   "hodnota": 8,
+   "zduvodneni": "Pro čtenáře tištěných knih s možností osobního odběru nebo výdejních míst.",
+   "zdroj": "kosmas.cz, 14. 10. 2026"
+  }
+ ],
+ "zdroj": "reserse",
+ "odkaz": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=ea8bad44",
+ "toc": [
+  [
+   "jak-nakup-funguje",
+   "Jak nákup funguje"
+  ],
+  [
+   "doprava-a-platby",
+   "Doprava a platby"
+  ],
+  [
+   "vraceni-zbozi",
+   "Vrácení zboží"
+  ],
+  [
+   "reklamace",
+   "Reklamace"
+  ],
+  [
+   "podpora",
+   "Podpora"
+  ],
+  [
+   "pro-koho-je-kosmas-vhodny",
+   "Pro koho je Kosmas vhodný"
+  ],
+  [
+   "verdikt",
+   "Verdikt"
+  ]
+ ],
+ "body": "<p>Kosmas.cz je internetové knihkupectví s tištěnými knihami, e-knihami, audioknihami, hudbou a hrami. Provozuje ho společnost KOSMAS s.r.o. z Prahy 2 (IČO 25710257), v ARES zapsaná od 16. 11. 1998. Na stránce O nás web uvádí 90 000 titulů a vlastní kamenné prodejny. Údaje jsme 14. 10. 2026 ověřili na stránkách Ceny dopravy, Možnosti platby, Reklamace, Kontakty, v obchodních podmínkách a v ARES. Košík jsme prošli až před platbu, nákup jsme sami neobjednávali a žádné osobní údaje jsme nezadávali. Pro srovnání dopravy a dobírky u konkurence se podívejte na recenzi <a href=\"/recenze-knihy-dobrovsky-cz/\">Knihy Dobrovský</a>.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Co web uvádí</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Provozovatel</td>\n<td>KOSMAS s.r.o., Praha 2, IČO 25710257</td>\n</tr>\n<tr>\n<td>Doprava</td>\n<td>osobní odběr zdarma, PPL Parcel Shop 49 Kč, Zásilkovna 55 Kč, PPL na adresu 79 Kč; nad 900 Kč zdarma</td>\n</tr>\n<tr>\n<td>Platby</td>\n<td>karta online, rychlá platba, převod, dobírka 39 Kč, benefitní karty (jen tištěné knihy)</td>\n</tr>\n<tr>\n<td>Vrácení</td>\n<td>14 dnů, na vlastní náklady; peníze do 30 dnů od doručení zboží</td>\n</tr>\n<tr>\n<td>Reklamace</td>\n<td>rozhodnutí do 3 pracovních dnů, vyřízení do 30 dnů; e-mail reklamace@kosmas.cz</td>\n</tr>\n<tr>\n<td>Podpora</td>\n<td>+420 226 519 800, Po–Čt 8:00–17:00, Pá 8:00–15:00; víkend web neuvádí</td>\n</tr>\n</tbody>\n</table><figcaption>Přehled na jednu stránku, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"jak-nakup-funguje\">Jak nákup funguje</h2>\n<p>Nakupovat jde i bez registrace, web ji vyžaduje jen u e-knih a audioknih ke stažení. Knihu přidáte do košíku, v košíku vidíte stav „K odeslání 15. 10. 2026“, pak vyberete dopravu a platbu a vyplníte dodací údaje. Registrovaní sbírají body ve věrnostním programu. Termín doručení v košíku web neukazuje, uvádí jen den odeslání. U PPL a České pošty se v textu slibuje doručení následující pracovní den po podání.</p>\n<p>Objednávku z e-shopu si můžete vyzvednout ve všech kamenných prodejnách Kosmas, kde na vás zboží čeká 7 dní, nebo na výdejních místech partnerů. Pro vyzvednutí je třeba znát číslo objednávky. Pokud do uvedené lhůty knihu nevyzvednete, objednávka se vrací do centrálního skladu. Web dále nabízí inteligentní košík: přihlášenému uživateli se obsah neodeslaného košíku obnoví při příštím přihlášení. Zásilky na Slovensko jdou přes Zásilkovnu za 66 Kč, u adres v dalších zemích mimo Slovensko se účtuje balné 90 Kč.</p>\n<h2 id=\"doprava-a-platby\">Doprava a platby</h2>\n<p>Ceník na stránce Ceny dopravy: osobní odběr v knihkupectví Kosmas je zdarma (49 Kč při platbě na místě), PPL na adresu 79 Kč, PPL Parcel Shop 49 Kč, Zásilkovna 55 Kč a Česká pošta 89 Kč při objednávce do 899 Kč. Nad 900 Kč je doprava zdarma. Dobírka stojí 39 Kč.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Způsob dopravy</th>\n<th>Cena</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Osobní odběr v knihkupectví Kosmas</td>\n<td>zdarma (49 Kč při platbě na místě)</td>\n</tr>\n<tr>\n<td>PPL Parcel Shop</td>\n<td>49 Kč</td>\n</tr>\n<tr>\n<td>Zásilkovna</td>\n<td>55 Kč</td>\n</tr>\n<tr>\n<td>PPL na adresu</td>\n<td>79 Kč</td>\n</tr>\n<tr>\n<td>Česká pošta (při objednávce do 899 Kč)</td>\n<td>89 Kč</td>\n</tr>\n<tr>\n<td>Doprava zdarma</td>\n<td>nad 900 Kč (košík ukazoval hranici 899 Kč)</td>\n</tr>\n<tr>\n<td>Dobírka</td>\n<td>39 Kč</td>\n</tr>\n<tr>\n<td>Slovensko (Zásilkovna)</td>\n<td>66 Kč</td>\n</tr>\n<tr>\n<td>Další země mimo Slovensko</td>\n<td>balné 90 Kč</td>\n</tr>\n</tbody>\n</table><figcaption>Ceny dopravy na kosmas.cz, stav k 17. 10. 2026</figcaption></figure>\n<figure><img alt=\"Kosmas.cz: ceny dopravy v České republice, stav k 14. 10. 2026\" height=\"170\" src=\"/wp-content/uploads/2026/10/kosmas-doprava-2026-10-2.webp\" width=\"1100\"/><figcaption>Ceník dopravy v ČR na kosmas.cz, stav k 14. 10. 2026.</figcaption></figure>\n<p>Ve 14. 10. 2026 jsme do košíku vložili dvě knihy v celkové ceně 583 Kč. V kroku Doprava a platba byl osobní odběr Kosmas zdarma, Balíkovna 69 Kč, PPL výdejní místo 49 Kč, Zásilkovna 55 Kč, kurýr PPL 79 Kč a Balíkovna na adresu 89 Kč. V košíku stálo „Nakupte ještě za 316 Kč a získejte dopravu zdarma“, tedy hranice vychází na 899 Kč, kdežto ceník mluví o objednávce nad 900 Kč. Dobírka byla za 39 Kč, platba na výdejním místě 39 Kč a platba v knihkupectví 49 Kč. Platit jde také kartou online, rychlou platbou přes internetové bankovnictví, převodem, benefitními kartami Edenred a eBenefity nebo online přes Sodexo/Pluxee, ty ale jen u tištěných knih.</p>\n<p>Druhý košík měl obsah za 2 072 Kč. Doprava byla u všech šesti možností zdarma, zůstala jen dobírka za 39 Kč a platba v knihkupectví za 49 Kč. Ceník na webu není vždy shodný: stránka s dopravou uvádí Českou poštu za 89 Kč, košík nabízel místo ní Balíkovnu, a u Zásilkovny vedle ceny 55 Kč stojí na stránce o platbách 49 Kč s doplatkem 12 Kč za dobírku. Rozhodující je cena v košíku.</p>\n<figure><img alt=\"Kosmas.cz: možnosti platby a poplatky za dobírku a osobní odběr, stav k 17. 10. 2026\" height=\"807\" src=\"/wp-content/uploads/2026/10/kosmas-platby-2026-10.webp\" width=\"1100\"/><figcaption>Možnosti platby na kosmas.cz, stav k 17. 10. 2026.</figcaption></figure>\n<h2 id=\"vraceni-zbozi\">Vrácení zboží</h2>\n<p>Na odstoupení od smlouvy do 14 dnů má spotřebitel nárok i při osobním odběru. Zboží musí být nepoškozené a u CD a DVD nesmí být porušen obal. Vrací se na vlastní náklady osobně nebo poštou do Horoměřic (V Zahradě 877) s vyplněným formulářem Odstoupení spotřebitele. Peníze web slibuje poslat nejpozději do 30 dnů od doručení zboží. E-knihy a audioknihy ke stažení vrátit nejde.</p>\n<h2 id=\"reklamace\">Reklamace</h2>\n<p>Reklamaci lze podat online formulářem v sekci Můj Kosmas (jen pro registrované), e-mailem na reklamace@kosmas.cz s číslem objednávky, telefonem nebo poštou. Prodejce podle webu rozhodne do 3 pracovních dnů a vyřídí ji nejpozději do 30 dnů. Pokud je reklamace oprávněná, náklady na zaslání se hradí dle dohody. Zboží se posílá kompletní včetně příslušenství.</p>\n<figure><img alt=\"Kosmas.cz: jak podat reklamaci a kam poslat zboží, stav k 17. 10. 2026\" height=\"772\" src=\"/wp-content/uploads/2026/10/kosmas-reklamace-2026-10.webp\" width=\"1100\"/><figcaption>Postup reklamace na kosmas.cz, stav k 17. 10. 2026.</figcaption></figure>\n<h2 id=\"podpora\">Podpora</h2>\n<p>Zákaznická linka +420 226 519 800 je v pondělí až čtvrtek od 8:00 do 17:00 a v pátek od 8:00 do 15:00, mimo státní svátky. Obecné dotazy jdou na info@kosmas.cz, objednávky na objednavky@kosmas.cz, reklamace na reklamace@kosmas.cz. Víkendovou linku web neuvádí.</p>\n<h2 id=\"pro-koho-je-kosmas-vhodny\">Pro koho je Kosmas vhodný</h2>\n<p>Hodí se čtenářům, kteří chtějí knihy rychle a mají nablízku prodejnu nebo výdejní místo, protože osobní odběr při platbě předem vychází nejlevněji. Kdo objednává menší částky na adresu, počítá s dopravou 79 až 89 Kč. Dobírka přidá 39 Kč. Při nákupu e-knih počítejte s tím, že odstoupení od smlouvy u nich nejde.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Kosmas je přehledný e-shop s košíkem bez registrace, bohatou nabídkou plateb a jasnými podmínkami reklamace. Slabší stránkou jsou drobné nesrovnalosti v ceníku a to, že košík neukáže termín doručení, jen odeslání. Cenu dopravy a hranici zdarma si ověřte přímo v košíku.</p>"
+}

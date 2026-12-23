@@ -1,0 +1,12 @@
+---
+import Base from '../../layouts/Base.astro';
+import Drobecky from '../../components/Drobecky.astro';
+import { blog, datum, head, obr } from '../../lib/data';
+import { ldVypis } from '../../lib/schema';
+const m = { ...head('/blog/'), canonical: 'https://kratkerecenze.cz/blog/' };
+const vytah = (h: string) => h.replace(/<(h\d|figure|table)[^]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 180).replace(/\s\S*$/, '…');
+---
+<Base m={m} path="/blog/" ld={ldVypis('/blog/', m.title, [['Blog', '/blog/']])}>
+	<div class="obal kat"><Drobecky cesta={[]} /><h1>Blog</h1>
+		<ul class="clanky">{blog.map((b) => <li>{b.cover && <a href={b.path} tabindex="-1" aria-hidden="true"><img src={obr(b.cover.src).maly} width="240" height="150" alt="" loading="lazy" /></a>}<div><h2><a href={b.path}>{b.title}</a></h2><p class="meta"><span>{datum(b.modified)}</span></p><p set:html={vytah(b.body)} /></div></li>)}</ul></div>
+</Base>

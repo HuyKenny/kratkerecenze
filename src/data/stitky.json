@@ -1,0 +1,191 @@
+[
+ {
+  "id": 76,
+  "slug": "apple",
+  "name": "Apple",
+  "path": "/tag/apple/",
+  "count": 2
+ },
+ {
+  "id": 9,
+  "slug": "asus",
+  "name": "asus",
+  "path": "/tag/asus/",
+  "count": 0
+ },
+ {
+  "id": 10,
+  "slug": "auto",
+  "name": "auto",
+  "path": "/tag/auto/",
+  "count": 0
+ },
+ {
+  "id": 52,
+  "slug": "bitcoin",
+  "name": "bitcoin",
+  "path": "/tag/bitcoin/",
+  "count": 1
+ },
+ {
+  "id": 94,
+  "slug": "canon",
+  "name": "Canon",
+  "path": "/tag/canon/",
+  "count": 1
+ },
+ {
+  "id": 71,
+  "slug": "cbd",
+  "name": "CBD",
+  "path": "/tag/cbd/",
+  "count": 1
+ },
+ {
+  "id": 72,
+  "slug": "cbd-kapky",
+  "name": "CBD kapky",
+  "path": "/tag/cbd-kapky/",
+  "count": 1
+ },
+ {
+  "id": 70,
+  "slug": "cbd-olej",
+  "name": "CBD olej",
+  "path": "/tag/cbd-olej/",
+  "count": 1
+ },
+ {
+  "id": 12,
+  "slug": "dasdasd",
+  "name": "dasdasd",
+  "path": "/tag/dasdasd/",
+  "count": 0
+ },
+ {
+  "id": 62,
+  "slug": "delonghi",
+  "name": "DeLonghi",
+  "path": "/tag/delonghi/",
+  "count": 1
+ },
+ {
+  "id": 59,
+  "slug": "dyson",
+  "name": "Dyson",
+  "path": "/tag/dyson/",
+  "count": 1
+ },
+ {
+  "id": 21,
+  "slug": "how-you-feel",
+  "name": "how you feel",
+  "path": "/tag/how-you-feel/",
+  "count": 0
+ },
+ {
+  "id": 80,
+  "slug": "ios",
+  "name": "iOS",
+  "path": "/tag/ios/",
+  "count": 1
+ },
+ {
+  "id": 78,
+  "slug": "iphone-15-pro",
+  "name": "iPhone 15 PRO",
+  "path": "/tag/iphone-15-pro/",
+  "count": 1
+ },
+ {
+  "id": 79,
+  "slug": "iphone-pro-max",
+  "name": "iPhone PRO MAX",
+  "path": "/tag/iphone-pro-max/",
+  "count": 1
+ },
+ {
+  "id": 22,
+  "slug": "kamera",
+  "name": "kamera",
+  "path": "/tag/kamera/",
+  "count": 0
+ },
+ {
+  "id": 51,
+  "slug": "krypto-penezenka",
+  "name": "krypto peněženka",
+  "path": "/tag/krypto-penezenka/",
+  "count": 1
+ },
+ {
+  "id": 50,
+  "slug": "kryptomeny",
+  "name": "kryptoměny",
+  "path": "/tag/kryptomeny/",
+  "count": 2
+ },
+ {
+  "id": 98,
+  "slug": "meta",
+  "name": "Meta",
+  "path": "/tag/meta/",
+  "count": 1
+ },
+ {
+  "id": 65,
+  "slug": "playstation",
+  "name": "PlayStation",
+  "path": "/tag/playstation/",
+  "count": 1
+ },
+ {
+  "id": 56,
+  "slug": "roboticky-vysavac",
+  "name": "robotický vysavač",
+  "path": "/tag/roboticky-vysavac/",
+  "count": 2
+ },
+ {
+  "id": 66,
+  "slug": "samsung",
+  "name": "Samsung",
+  "path": "/tag/samsung/",
+  "count": 4
+ },
+ {
+  "id": 64,
+  "slug": "sony",
+  "name": "Sony",
+  "path": "/tag/sony/",
+  "count": 1
+ },
+ {
+  "id": 53,
+  "slug": "trezor",
+  "name": "trezor",
+  "path": "/tag/trezor/",
+  "count": 1
+ },
+ {
+  "id": 99,
+  "slug": "vr",
+  "name": "VR",
+  "path": "/tag/vr/",
+  "count": 1
+ },
+ {
+  "id": 55,
+  "slug": "vysavac",
+  "name": "vysavač",
+  "path": "/tag/vysavac/",
+  "count": 2
+ },
+ {
+  "id": 54,
+  "slug": "xiaomi",
+  "name": "Xiaomi",
+  "path": "/tag/xiaomi/",
+  "count": 3
+ }
+]

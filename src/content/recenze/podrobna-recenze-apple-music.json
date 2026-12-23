@@ -1,0 +1,112 @@
+{
+ "id": 2433,
+ "path": "/podrobna-recenze-apple-music/",
+ "title": "Podrobná recenze Apple Music",
+ "date": "2023-10-05T12:05:58Z",
+ "modified": "2026-10-11T09:14:17Z",
+ "cover": {
+  "src": "/wp-content/uploads/2026/10/apple-music-homepage-2026-10.webp",
+  "alt": "Apple Music: úvodní stránka webu, stav k 11. 10. 2026",
+  "w": 1100,
+  "h": 619
+ },
+ "nazev": "Apple Music",
+ "cats": [
+  116
+ ],
+ "tags": [],
+ "skore": 6,
+ "shrnuti": "Studentský tarif za 89 Kč měsíčně, rodinný sdílený mezi víc lidí a katalog, který se Spotify srovnávat může. Ceny individuálního tarifu si ale v recenzi odporují — 165 Kč na jednom místě, 339 Kč na druhém — a po zrušení předplatného vám hudba nezůstane.",
+ "klady": [
+  "Studentský tarif 89 Kč měsíčně",
+  "Rodinný tarif sdílený mezi víc lidí",
+  "Balíček s Apple Arcade, Apple TV+ a iCloud+",
+  "Katalog srovnatelný se Spotify"
+ ],
+ "zapory": [
+  "Ceny individuálního tarifu si v recenzi odporují (165 Kč vs. 339 Kč)",
+  "Po skončení zkušebního období se předplatné obnoví automaticky",
+  "Po zrušení předplatného vám hudba nezůstane"
+ ],
+ "kriteria": [
+  {
+   "nazev": "Užitek za peníze",
+   "hodnota": 6,
+   "zduvodneni": "Studentských 89 Kč měsíčně je nízká sazba, ale u individuálního tarifu recenze uvádí dvě různá čísla, takže jistotu nemáte.",
+   "zdroj": "text recenze"
+  },
+  {
+   "nazev": "Jak to funguje v praxi",
+   "hodnota": 8,
+   "zduvodneni": "Přihlášení i poslech na zařízeních Applu jsou popsané jako bezproblémové a katalog je široký.",
+   "zdroj": "text recenze"
+  },
+  {
+   "nazev": "Skryté podmínky",
+   "hodnota": 5,
+   "zduvodneni": "Automatické obnovení po zkušebním období a ztráta přístupu k hudbě po zrušení jsou v recenzi zmíněné, ale rozpor v cenách zůstává neopravený.",
+   "zdroj": "text recenze"
+  },
+  {
+   "nazev": "Podpora a spolehlivost",
+   "hodnota": 6,
+   "zduvodneni": "Služba běží spolehlivě, ale předplatné se po zkušebním období obnoví samo a po zrušení vám hudba nezůstane.",
+   "zdroj": "odhad redakce"
+  },
+  {
+   "nazev": "Pro koho to je",
+   "hodnota": 7,
+   "zduvodneni": "Pro studenty, rodiny a majitele zařízení Applu. Ne pro toho, kdo chce hudbu vlastnit.",
+   "zdroj": "text recenze"
+  }
+ ],
+ "zdroj": "reserse",
+ "odkaz": "https://kratkerecenze.cz/applemusic-exit",
+ "toc": [
+  [
+   "podporovana-zarizeni-pro-apple-music",
+   "Podporovaná zařízení pro Apple Music"
+  ],
+  [
+   "jak-se-prihlasit",
+   "Jak se přihlásit?"
+  ],
+  [
+   "prehled-sluzby",
+   "Přehled služby"
+  ],
+  [
+   "co-muzete-poslouchat",
+   "Co můžete poslouchat?"
+  ],
+  [
+   "cena",
+   "Cena"
+  ],
+  [
+   "jak-zrusit-predplatne-apple-music",
+   "Jak zrušit předplatné Apple Music?"
+  ],
+  [
+   "na-co-si-dat-u-apple-music-pozor",
+   "Na co si dát u Apple Music pozor"
+  ],
+  [
+   "pro-koho-je-apple-music-a-pro-koho-ne",
+   "Pro koho je Apple Music a pro koho ne"
+  ],
+  [
+   "kde-je-zakopany-pes",
+   "Kde je zakopaný pes"
+  ],
+  [
+   "hodnoceni",
+   "Hodnocení"
+  ],
+  [
+   "vyplati-se-apple-music",
+   "Vyplatí se Apple Music?"
+  ]
+ ],
+ "body": "<p>Jen málokdo z nás si dnes neužije hudbu prostřednictvím některé z hudebních streamovacích služeb. Jednou z těchto oblíbených možností je Apple Music. Tato platforma nabízí nejen exkluzivní hudební obsah, ale také přístup k více než 100 miliónům skladeb z rozsáhlé knihovny, a to vše bez otravných reklam.</p>\n<p>Následující článek vám představí tuto hudební službu, poskytne rady ohledně výběru předplatného a návod, jak jej aktivovat nebo zrušit. Navíc se zaměříme na hlavní výhody a nevýhody této platformy.</p>\n<h2 id=\"podporovana-zarizeni-pro-apple-music\">Podporovaná zařízení pro Apple Music</h2>\n<p>Překvapivě Apple Music není omezeno pouze na zařízení od společnosti Apple. Kromě těchto zařízení můžete tuto službu využívat také na mnoha dalších. Samozřejmě, že je dostupné na všech produktech Apple, ale můžete si jej užívat i na Android zařízeních, počítačích se systémem Windows, chytrých televizích Samsung a LG, herních konzolích PlayStation 5 a Xbox, zařízeních Sonos a dokonce i na zařízeních Google Nest.</p>\n<p><img alt=\"\" height=\"879\" src=\"/wp-content/uploads/2023/10/Screen-Shot-2023-10-05-at-13.58.17-PM-e1696507141678.png\" width=\"1030\"/></p>\n<h2 id=\"jak-se-prihlasit\">Jak se přihlásit?</h2>\n<p>Pro využívání Apple Music je potřeba vytvořit Apple ID, což je účet, který umožňuje přístup ke všem službám společnosti Apple. Pokud ještě nemáte své Apple ID, můžete jej jednoduše získat na webu appleid.apple.com. K vytvoření účtu budete potřebovat pouze platnou e-mailovou adresu, heslo a telefonní číslo. Po vytvoření Apple ID vás může systém vyzvat, abyste se přihlásili do Apple Music. Pokud nemáte Apple zařízení, stačí se přihlásit na webu music.apple.com pomocí nově vytvořeného Apple ID.</p>\n<p>Na zařízeních iOS je Apple Music již předinstalováno a připraveno k použití. Jednoduše otevřete aplikaci Hudba na vašem zařízení, přejděte do sekce „účet“ prostřednictvím ikony v pravém horním rohu a vyberte možnost „zaregistrovat se v Apple Music“. Aplikace vám poté nabídne měsíční zkušební období zdarma, pokud jste již předtím tuto nabídku nevyužili.</p>\n<p>V opačném případě budete vyzváni k výběru jednoho z tarifů předplatného. Pokud jste dříve smazali aplikaci Hudba ze svého zařízení, můžete ji jednoduše znovu stáhnout z Apple Store.</p>\n<p>Pro uživatele Androidu je dostupná aplikace Apple Music ke stažení z Google Play Store. Po instalaci se přihlaste pomocí svého Apple ID. Služba Apple Music je také kompatibilní s operačním systémem Windows a aplikaci si můžete stáhnout z Microsoft Store. Během instalace by vám měla být nabídnuta možnost vytvoření Apple ID. Pokud se tak nestane, můžete tento krok dokončit na výše zmíněném webu.</p>\n<h2 id=\"prehled-sluzby\">Přehled služby</h2>\n<p>Apple Music je součástí široké rodiny služeb od společnosti Apple. Poprvé byla představena v roce 2015 a od té doby si získala pozornost a stala se jednou z nejpopulárnějších hudebních platforem na světě. Tato služba přinesla revoluční změnu nahrazením původního iTunes, který sloužil jako jediné místo pro všechny multimediální obsahy.</p>\n<p>Na Apple Music naleznete obrovskou knihovnu obsahující více než 100 miliónů skladeb, a to bez reklam a v kvalitě Dolby Atmos, což přináší zvukový zážitek s prostorovým zvukem. Pokud Dolby Atmos není automaticky zapnut, můžete snadno změnit nastavení zvuku. I když je Dolby Atmos podporováno na mnoha audio zařízeních, některá z nich tuto funkci nemusí podporovat.</p>\n<p>Apple Music také umožňuje stahovat hudbu a poslouchat ji offline, což vám umožní užívat si oblíbené skladby kdykoliv a kdekoliv, i bez připojení k internetu. Stačí stáhnout si hudební obsah do zařízení. Navíc, díky textovým funkcím, můžete zpívat své oblíbené skladby i s texty na obrazovce. Služba také nabízí personalizované playlisty vytvořené na základě vašeho poslechu.</p>\n<p><img alt=\"\" height=\"879\" src=\"/wp-content/uploads/2023/10/Screen-Shot-2023-10-05-at-13.59.38-PM-e1696507227338.png\" width=\"1920\"/></p>\n<h2 id=\"co-muzete-poslouchat\">Co můžete poslouchat?</h2>\n<p>Apple Music má ve své knihovně nejen nejnovější hity, ale také oblíbené klasiky. Kromě toho vám nabízí exkluzivní alba a singly, které nejsou dostupné na jiných streamovacích platformách. Navíc máte přístup k třem vlastním rádiovým stanicím, které jsou moderovány renomovanými hudebníky a jsou dostupné 24/7.</p>\n<p>A nejde jen o hudbu, na Apple Music můžete také sledovat videoklipy a živá vystoupení svých oblíbených umělců.</p>\n<h2 id=\"cena\">Cena</h2>\n<p>Apple Music můžete vyzkoušet první měsíc zcela zdarma. Majitelé vybraných audio zařízení od Apple mohou dokonce získat šestiměsíční bezplatné předplatné. Tato nabídka je ale omezena na určité modely zařízení, které naleznete na webu www.apple.com.</p>\n<p>Po skončení zkušebního období máte na výběr ze tří tarifů: studentský, individuální nebo rodinný. Studentský tarif stojí pouhých 89 Kč měsíčně, individuální tarif vyjde na 165 Kč měsíčně a rodinný tarif, který umožňuje až 6 členům neomezený přístup, vlastní hudební knihovnu a personalizovaná doporučení, je k dispozici za 259 Kč měsíčně.</p>\n<p>Pokud využíváte více služeb od Apple, můžete zvážit předplatné balíčku Apple One. Tento balíček zahrnuje nejen Apple Music, ale také Apple Arcade, Apple Tv+ a Apple iCloud+ (50 GB pro individuální tarif a 200 GB pro rodinný tarif). Taktéž můžete získat první měsíc zcela zdarma. Po ukončení zkušebního období budete platit 339 Kč měsíčně za individuální tarif a 449 Kč měsíčně za rodinný tarif.</p>\n<p><img alt=\"\" height=\"885\" src=\"/wp-content/uploads/2023/10/Screen-Shot-2023-10-05-at-13.56.58-PM-e1696507053183.png\" width=\"1270\"/></p>\n<h2 id=\"jak-zrusit-predplatne-apple-music\">Jak zrušit předplatné Apple Music?</h2>\n<p>Zrušení předplatného musíte provést manuálně, jinak se bude automaticky obnovovat každý měsíc. Na zařízeních Apple můžete předplatné zrušit v sekci „Předplatné“ v aplikaci Nastavení. Stačí vybrat „Zrušit předplatné“. Na jiných zařízeních můžete provést zrušení na webové stránce music.apple.com v sekci „Účet“.</p>\n<h2 id=\"na-co-si-dat-u-apple-music-pozor\">Na co si dát u Apple Music pozor</h2>\n<p>V recenzi si odporují ceny. U individuálního tarifu je na jednom místě 165 Kč měsíčně a na druhém 339 Kč měsíčně po skončení zkušebního období. Rozdíl je dvojnásobný, takže než si předplatné pořídíte, ověřte si aktuální ceník přímo u Applu.</p>\n<p>Zkušební období je past na nepozorné. Po jeho konci se předplatné obnoví samo a účtuje se plná sazba. Zrušit ho jde, recenze tomu věnuje vlastní kapitolu, ale hlídat si termín musíte sami.</p>\n<p>A jedna věc, kterou lidé zjistí až po přechodu: hudbu z Apple Music si nekupujete. Když předplatné skončí, skladby přestanou hrát a zůstanou vám jen ty, které jste vlastnili předtím.</p>\n<h2 id=\"pro-koho-je-apple-music-a-pro-koho-ne\">Pro koho je Apple Music a pro koho ne</h2>\n<p>Sedí studentovi, protože 89 Kč měsíčně je mezi streamovacími službami nízká sazba. A sedí rodině, která si předplatné rozdělí mezi víc lidí.</p>\n<p>Sedí i tomu, kdo už používá zařízení Applu — balíček s Apple Arcade, Apple TV+ a iCloud+ dává v takovém případě smysl.</p>\n<p>Nesedí tomu, kdo chce hudbu vlastnit, ne si ji půjčovat. A nesedí ani tomu, kdo poslouchá napříč zařízeními jiných značek.</p>\n<h2 id=\"kde-je-zakopany-pes\">Kde je zakopaný pes</h2>\n<p>Než se rozhodnete pro předplatné Apple Music, pojďme se podívat na základní výhody a nevýhody této služby.</p>\n<h3>Výhody</h3>\n<ul>\n<li>První měsíc zdarma: Možnost vyzkoušet si službu bez závazků.</li>\n<li>Snadný přechod: Jednoduchý přenos vašeho stávajícího hudebního obsahu a playlistů z jiných hudebních služeb, zejména ze Spotify.</li>\n<li>Offline poslech: Možnost stahovat hudbu a poslouchat ji bez připojení k internetu.</li>\n<li>Vysoká kvalita zvuku: Hudba je k dispozici v kvalitě Dolby Atmos.</li>\n<li>Exkluzivní obsah: Přístup k exkluzivním albům a singlům nedostupným jinde.</li>\n<li>Vlastní rádiové stanice: Tři rádiové stanice s exkluzivním obsahem a moderátory.</li>\n</ul>\n<h3>Nevýhody</h3>\n<ul>\n<li>Omezené zařízení: Služba Apple Music není dostupná na všech zařízeních, pouze na určitých modelech.</li>\n<li>Uživatelské rozhraní: Někteří uživatelé považují rozhraní za méně intuitivní ve srovnání s konkurenčními platformami.</li>\n<li>Omezení regionů: Některé funkce mohou být omezeny v některých zemích a regionech.</li>\n</ul>\n<h2 id=\"hodnoceni\">Hodnocení</h2>\n<p>Apple Music má bezpochyby co nabídnout. Nabízí přívětivou cenu a bohatý obsah, který se může srovnávat s konkurenčními hudebními platformami, jako je Spotify. Nicméně, některým uživatelům může vadit méně intuitivní uživatelské rozhraní a omezený výběr zařízení, na kterých je služba dostupná.</p>\n<p>Díky možnosti zkušebního období zdarma máte dostatek času na to, abyste sami zjistili, zda je Apple Music pro vás tou správnou volbou, nebo zda dáte přednost jiné hudební platformě.</p>\n<h2 id=\"vyplati-se-apple-music\">Vyplatí se Apple Music?</h2>\n<p>Katalog se Spotify srovnávat může a integrace do zařízení Applu je bez konkurence. Studentský tarif za 89 Kč měsíčně je navíc férová nabídka.</p>\n<p>Zamrzí rozporuplné ceny přímo v textu a to, že po zrušení předplatného vám nezůstane nic. Ceník si ověřte u zdroje.</p>"
+}

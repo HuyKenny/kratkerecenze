@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+const m = { title: 'Hledání - Krátké recenze', desc: '', robots: 'noindex, follow', canonical: '' };
+---
+<Base m={m} path="/hledat/" hledani={false}>
+	<div class="obal kat"><h1>Hledání</h1>
+		<form class="hledat hledat--velke" role="search"><label class="skryte" for="qq">Hledat recenzi</label><input id="qq" name="q" type="search" placeholder="Název obchodu, služby nebo výrobku" autocomplete="off" /><button aria-label="Hledat">Hledat</button></form>
+		<p id="stav" class="meta" role="status"></p><ul id="vysledky" class="vysledky"></ul></div>
+	<script is:inline type="module" set:html={`
+const q=document.getElementById('qq'),v=document.getElementById('vysledky'),s=document.getElementById('stav');
+const u=new URL(location);q.value=u.searchParams.get('q')||u.searchParams.get('s')||'';
+const pf=await import('/_pagefind/pagefind.js');await pf.options({excerptLength:22});
+let n=0;async function hledej(){const t=q.value.trim(),k=++n;if(t.length<2){v.replaceChildren();s.textContent='Napište aspoň dvě písmena.';return}
+const r=await pf.search(t);if(k!==n)return;const d=await Promise.all(r.results.slice(0,30).map(x=>x.data()));if(k!==n)return;
+s.textContent=d.length?'Nalezeno: '+r.results.length:'Nic jsme nenašli. Zkuste kratší název.';
+v.replaceChildren(...d.map(x=>{const l=document.createElement('li'),a=document.createElement('a'),p=document.createElement('p');a.href=x.url;a.textContent=x.meta.title;p.innerHTML=x.excerpt;l.append(a,p);return l}))}
+let c;q.addEventListener('input',()=>{clearTimeout(c);c=setTimeout(hledej,180);history.replaceState(null,'','?q='+encodeURIComponent(q.value))});q.form.addEventListener('submit',e=>{e.preventDefault();hledej()});
+if(q.value)hledej();else q.focus();`} />
+</Base>

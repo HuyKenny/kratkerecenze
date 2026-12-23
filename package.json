@@ -1,0 +1,27 @@
+{
+  "name": "kratkerecenze",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Krátké recenze – statický web (Astro) na Cloudflare Pages, komentáře přes Pages Functions + D1",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "redirects": "node scripts/build-redirects.mjs",
+    "build": "npm run redirects && astro build && pagefind --site dist --output-subdir _pagefind",
+    "check": "node scripts/check-dist.mjs",
+    "test:api": "python3 scripts/test-api.py",
+    "icons": "node scripts/ikony.mjs && node scripts/og.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/hanken-grotesk": "^5.2.0",
+    "astro": "7.3.8"
+  },
+  "devDependencies": {
+    "pagefind": "^1.3.0",
+    "sharp": "0.35.3",
+    "wrangler": "^4.177.0"
+  }
+}

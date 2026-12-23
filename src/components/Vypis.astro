@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import Drobecky from './Drobecky.astro';
+import Radky from './Radky.astro';
+import { type Recenze, head } from '../lib/data';
+import { ldVypis } from '../lib/schema';
+const { path, nadpis, polozky } = Astro.props as { path: string; nadpis: string; polozky: Recenze[] };
+const m = head(path);
+---
+<Base m={m} path={path} ld={ldVypis(path, m.title, [[nadpis, path]])}><div class="obal kat"><Drobecky cesta={[]} /><h1>{nadpis}</h1><div class="siroky"><Radky polozky={polozky} cislovat={false} /></div></div></Base>

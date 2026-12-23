@@ -1,0 +1,5 @@
+---
+import { cislo, uroven } from '../lib/data';
+const { n, velke = false } = Astro.props as { n: number | null; velke?: boolean };
+---
+<span class:list={['skore', velke && 'skore--velke']} data-u={uroven(n)} title={n ? undefined : 'Bez číselného hodnocení'}><b>{n ? cislo(n) : '–'}</b>{n ? <i>/10</i> : null}</span>

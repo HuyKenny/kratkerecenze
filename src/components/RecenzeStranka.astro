@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import Drobecky from './Drobecky.astro';
+import Radky from './Radky.astro';
+import Verdikt from './Verdikt.astro';
+import Zkusenosti from './Zkusenosti.astro';
+import Znak from './Znak.astro';
+import { type Recenze, cislo, datum, head, hlavniKat, obr, pocet, predci, souhrn, telo, zebricek } from '../lib/data';
+import { ldRecenze } from '../lib/schema';
+const { r } = Astro.props as { r: Recenze };
+const m = head(r.path), k = hlavniKat(r), s = souhrn(r.id), c = r.cover && obr(r.cover.src);
+const cesta = k ? [...predci(k), k].map((x) => [x.name, x.path] as [string, string]) : [];
+const dalsi = k ? zebricek(k.id).filter((x) => x.id !== r.id && x.skore).slice(0, 6) : [];
+const zmena = datum(r.modified) !== datum(r.date);
+---
+<Base m={m} path={r.path} ld={ldRecenze(r, m)} typ="article" clanek={r}>
+	<article class="obal recenze" data-pagefind-body>
+		<Drobecky cesta={cesta} />
+		<header class="recenze__hlava"><Znak r={r} /><div><h1 data-pagefind-meta="title">{r.title}</h1>
+			<p class="meta"><a href="/o-nas/">Redakce Krátkých recenzí</a><span>{zmena ? 'Aktualizováno ' : 'Vydáno '}<time datetime={zmena ? r.modified : r.date}>{datum(zmena ? r.modified : r.date)}</time></span>{s && <a href="#zkusenosti">★ {cislo(s.prumer)} od čtenářů ({pocet(s.pocet, 'hodnocení', 'hodnocení', 'hodnocení')})</a>}</p></div></header>
+		<div class="recenze__sloupce">
+			<div class="recenze__hlavni">
+				<Verdikt r={r} />
+				{r.cover && c && <figure class="recenze__foto"><img src={r.cover.src} srcset={c.srcset} sizes="(max-width: 800px) 100vw, 760px" width={c.w} height={c.h} alt={r.cover.alt} fetchpriority="high" /></figure>}
+				<div class="text" set:html={telo(r.body)} />
+				<Zkusenosti r={r} />
+			</div>
+			<aside class="bok" data-pagefind-ignore>
+				{r.toc.length > 2 && <nav class="obsah" aria-label="Obsah recenze"><h2>Obsah</h2><ul>{r.toc.map(([i, t]) => <li><a href={`#${i}`}>{t}</a></li>)}<li><a href="#zkusenosti">Zkušenosti čtenářů</a></li></ul></nav>}
+				{dalsi.length > 0 && k && <div class="bok__dalsi"><h2><a href={k.path}>{k.name}</a></h2><Radky polozky={dalsi} cislovat={false} /></div>}
+			</aside>
+		</div>
+	</article>
+	{r.body.includes('class="heureka"') && <script src="../lib/heureka.ts"></script>}
+</Base>

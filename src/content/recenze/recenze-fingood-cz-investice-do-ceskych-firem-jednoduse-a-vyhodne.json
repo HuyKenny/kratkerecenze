@@ -1,0 +1,117 @@
+{
+ "id": 3399,
+ "path": "/recenze-fingood-cz-investice-do-ceskych-firem-jednoduse-a-vyhodne/",
+ "title": "Fingood recenze: výnos až 12,9 %, míra selhání 14,6 %",
+ "date": "2024-04-05T17:59:08Z",
+ "modified": "2026-10-11T16:43:31Z",
+ "cover": {
+  "src": "/wp-content/uploads/2026/10/fingood-homepage-2026-10.webp",
+  "alt": "Fingood: úvodní stránka webu, stav k 11. 10. 2026",
+  "w": 1100,
+  "h": 619
+ },
+ "nazev": "Fingood",
+ "cats": [
+  139
+ ],
+ "tags": [],
+ "skore": 6,
+ "shrnuti": "Regulovaná česká platforma s jasným ceníkem, sekundárním trhem Market a otevřenými čísly o selhání úvěrů. Výnos 10 až 12,9 % je ale před poplatkem 9 % a podle oficiálního dokumentu selhalo za rok 2025 u 14,6 % úvěrů. Fingood není v garančním fondu.",
+ "klady": [
+  "Povolení ČNB jako poskytovatel služeb skupinového financování od 10. 11. 2023",
+  "Ceník je zveřejněný a jasný: registrace i vedení peněženky zdarma, 9 % z vyplaceného úroku",
+  "Fingood sám zveřejňuje míru selhání úvěrů včetně rozpisu podle ratingu",
+  "Sekundární trh Market umožňuje prodat investici nebo portfolio před splatností, od 50 Kč",
+  "Investovat se dá od 1 000 Kč, takže jde rozložit peníze do více projektů",
+  "Úroky chodí měsíčně a každý nekvalifikovaný investor projde testem znalostí a simulací ztráty"
+ ],
+ "zapory": [
+  "Míra selhání úvěrů byla v roce 2025 14,6 % (33 z 226), ve třídě A 16,1 %, ve třídě B 40,7 %",
+  "Poplatek 9 % z výnosu, 8,5 % z vymožené částky, 1/3 z úroků z prodlení a investor nese celé upomínky",
+  "Fingood není účastníkem Garančního fondu obchodníků s cennými papíry ani jiného garančního fondu",
+  "Market je malý (27 mil. Kč, necelé 1 % objemu) a prodej za dobrou cenu není zaručený",
+  "V březnu 2026 se v médiích řešilo propojení s třetí stranou, vlastnickou strukturu web neuvádí",
+  "Výnos 10 až 12,9 % je před poplatkem a není zaručený"
+ ],
+ "kriteria": [
+  {
+   "nazev": "Užitek za peníze",
+   "hodnota": 6,
+   "zduvodneni": "Výnos 10 až 12,9 % klesá po poplatku 9 % na zhruba 9 až 11,7 %. Proti tomu stojí míra selhání 14,6 % za rok 2025, takže skutečný výsledek závisí na výběru projektů.",
+   "zdroj": "fingood.cz, ceník od 12. 9. 2026, míra selhání k 30. 4. 2026"
+  },
+  {
+   "nazev": "Jak to funguje v praxi",
+   "hodnota": 8,
+   "zduvodneni": "Online registrace i přes BankID, měsíční výplata úroků, přehled investic, věrnostní program a Market pro prodej před splatností.",
+   "zdroj": "fingood.cz (jak to funguje, Market), 10. 10. 2026"
+  },
+  {
+   "nazev": "Skryté podmínky",
+   "hodnota": 6,
+   "zduvodneni": "Ceník je zveřejněný, ale reklamní výnos je před poplatkem a k 9 % se přidávají další sazby: 8,5 % za vymáhání, 1/3 z úroků z prodlení a celé upomínky.",
+   "zdroj": "ceník pro investory od 12. 9. 2026"
+  },
+  {
+   "nazev": "Podpora a spolehlivost",
+   "hodnota": 6,
+   "zduvodneni": "Dohled ČNB a zveřejňování míry selhání jsou plus. Mínus je absence garančního fondu, mediální spekulace z března 2026 a nezveřejněná vlastnická struktura.",
+   "zdroj": "fingood.cz (dokumenty, vyjádření 5. 3. 2026)"
+  },
+  {
+   "nazev": "Pro koho to je",
+   "hodnota": 7,
+   "zduvodneni": "Jasně cílí na investory, kteří rozloží peníze mezi mnoho firemních úvěrů a unesou ztrátu. Nižší vstup od 1 000 Kč pomáhá rozložení, začátečníkům ale riziko sedí hůř.",
+   "zdroj": "fingood.cz, informace pro investory"
+  }
+ ],
+ "zdroj": "reserse",
+ "odkaz": "https://www.tkqlhce.com/click-100738307-17228015?url=https%3A%2F%2Fwww.fingood.cz%2Fchci-investovat",
+ "toc": [
+  [
+   "jak-fingood-funguje",
+   "Jak Fingood funguje"
+  ],
+  [
+   "kolik-fingood-vydela-a-kolik-stoji",
+   "Kolik Fingood vydělá a kolik stojí"
+  ],
+  [
+   "jak-casto-uvery-selhavaji",
+   "Jak často úvěry selhávají"
+  ],
+  [
+   "je-fingood-bezpecny",
+   "Je Fingood bezpečný"
+  ],
+  [
+   "sekundarni-trh-market",
+   "Sekundární trh Market"
+  ],
+  [
+   "vernostni-program-a-podpora",
+   "Věrnostní program a podpora"
+  ],
+  [
+   "kdo-za-fingood-stoji",
+   "Kdo za Fingood stojí"
+  ],
+  [
+   "fingood-a-alternativy",
+   "Fingood a alternativy"
+  ],
+  [
+   "na-co-si-dat-u-fingoodu-pozor",
+   "Na co si dát u Fingoodu pozor"
+  ],
+  [
+   "pro-koho-je-fingood-a-pro-koho-ne",
+   "Pro koho je Fingood a pro koho ne"
+  ],
+  [
+   "shrnuti-na-zaver",
+   "Shrnutí na závěr"
+  ]
+ ],
+ "body": "<p>Fingood je česká crowdfundingová platforma, přes kterou půjčujete peníze českým firmám a dostáváte z toho měsíční úroky. Provozuje ji Fingood s.r.o. a od 10. 11. 2023 má povolení České národní banky k činnosti poskytovatele služeb skupinového financování. Investovat se dá od 1 000 Kč a web slibuje výnos 10 až 12,9 % ročně podle projektu.</p>\n<p>Za úrok platíte platformě 9 % ze všech vyplacených úroků. Nejdůležitější číslo ale není výnos, nýbrž míra selhání: podle oficiálního dokumentu Fingoodu selhalo za rok 2025 u 14,6 % úvěrů (33 z 226). Údaje níže jsme ověřili přímo na fingood.cz a v dokumentech ke stažení 10. 10. 2026. Platformu jsme sami netestovali a nic z textu není investiční doporučení. Investice do úvěrů může skončit ztrátou části i celé vložené částky.</p>\n<h2 id=\"jak-fingood-funguje\">Jak Fingood funguje</h2>\n<p>Firma o úvěr požádá a platforma ji posoudí v několika krocích. Nejdřív se s ní sejde obchodník, pak případ posuzuje oddělení rizik a podle Fingoodu tímto sítem neprojde 20 % případů. Poté o úvěru rozhoduje investiční komise, která zamítne dalších 5 až 10 %. Prošlý projekt dostane rating od AAA po C, který se počítá z 12 parametrů na stupnici 0 až 100.</p>\n<p>Vy si vyberete konkrétní projekt, vložíte peníze do investorské peněženky a investujete. Firma splácí úvěr, vy dostáváte úroky měsíčně a po splacení vám přijde zpět jistina. Fingood uvádí, že všechny úvěry jsou zajištěné. K dispozici jsou vzory zástavní smlouvy a dohody o vyplnění blankosměnky. Registrace jde dokončit i přes BankID.</p>\n<p>Před prvním vkladem musí každý nekvalifikovaný investor projít vstupním testem znalostí a simulací schopnosti nést ztrátu. U investice do jednoho projektu nad vyšší z částek 1 000 EUR nebo 5 % čistého jmění musíte potvrdit varování před riziky. Je to ochrana, kterou vyžaduje evropské nařízení o crowdfundingu.</p>\n<figure><img alt=\"Čísla platformy Fingood: 3,65 mld. Kč zafinancováno, 11 % p. a. průměrný výnos, 25 000+ investorů. Snímek fingood.cz k 10. 10. 2026\" height=\"390\" src=\"/wp-content/uploads/2026/10/fingood-cisla-2026-10.webp\" width=\"1100\"/><figcaption>Čísla na fingood.cz, stav k 10. 10. 2026. Jsou to údaje platformy, nezávisle jsme je neověřovali.</figcaption></figure>\n<h2 id=\"kolik-fingood-vydela-a-kolik-stoji\">Kolik Fingood vydělá a kolik stojí</h2>\n<p>Web uvádí roční výnos 10 až 12,9 % podle projektu, v průměru 11 % (úvodní strana uvádí 11,3 %). Je to úrok z úvěru před poplatkem. Fingood si z něj bere 9 %, takže při 11 % vám zbývá zhruba 10 % ročně. Ze 100 000 Kč tak vychází 11 000 Kč úroku, z toho 990 Kč poplatek a 10 010 Kč pro vás. Při 10 % je to po poplatku 9,1 %, při 12,9 % je to 11,7 %.</p>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Služba</th>\n<th>Sazba podle ceníku od 12. 9. 2026</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Registrace, vedení investorské peněženky, pokyn k investici</td>\n<td>zdarma</td>\n</tr>\n<tr>\n<td>První výběr v kalendářním měsíci</td>\n<td>zdarma, každý další 38 Kč</td>\n</tr>\n<tr>\n<td>Podíl platformy na výnosu (úroku z úvěru)</td>\n<td>9 % z vyplaceného úroku</td>\n</tr>\n<tr>\n<td>Podíl na úroku z prodlení a smluvních pokutách</td>\n<td>1/3 z vybrané částky</td>\n</tr>\n<tr>\n<td>Poplatek za písemnou upomínku</td>\n<td>investor nese 100 %</td>\n</tr>\n<tr>\n<td>Vymáhání dluhu včetně realizace zajištění</td>\n<td>8,5 % z vymožené částky</td>\n</tr>\n</tbody>\n</table></div>\n<figure><img alt=\"Ceník pro investory Fingood s.r.o. platný od 12. 9. 2026: podíl na výnosu 9 %, další výběr v měsíci 38 Kč, vymáhání 8,5 % z vymožené částky\" height=\"909\" src=\"/wp-content/uploads/2026/10/fingood-cenik-2026-10.webp\" width=\"1000\"/><figcaption>Ceník pro investory Fingood, účinný od 12. 9. 2026 (dokument ke stažení na fingood.cz).</figcaption></figure>\n<h2 id=\"jak-casto-uvery-selhavaji\">Jak často úvěry selhávají</h2>\n<p>Fingood musí podle evropského nařízení zveřejňovat míru selhání úvěrů. Selháním se rozumí, že firma nesplácí déle než 90 dnů nebo že platforma považuje za nepravděpodobné, že úvěr splatí. Neznamená to automaticky ztrátu, protože zajištění může část peněz vrátit. Je to ale přesná míra toho, jak často se splácení pokazí.</p>\n<p>Za rok 2025 selhalo 33 ze 226 úvěrů, tedy 14,6 %. Od získání licence do konce roku 2024 to bylo 31 z 267 úvěrů, tedy 11,6 %. Podle ratingových tříd vlastníků projektu byla míra selhání v roce 2025 následující:</p>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Ratingová třída</th>\n<th>Úvěrů</th>\n<th>V selhání</th>\n<th>Míra selhání</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>AAA</td>\n<td>9</td>\n<td>0</td>\n<td>0 %</td>\n</tr>\n<tr>\n<td>AA</td>\n<td>65</td>\n<td>1</td>\n<td>1,5 %</td>\n</tr>\n<tr>\n<td>A</td>\n<td>118</td>\n<td>19</td>\n<td>16,1 %</td>\n</tr>\n<tr>\n<td>B</td>\n<td>27</td>\n<td>11</td>\n<td>40,7 %</td>\n</tr>\n<tr>\n<td>C</td>\n<td>7</td>\n<td>2</td>\n<td>28,6 %</td>\n</tr>\n<tr>\n<td>Celkem</td>\n<td>226</td>\n<td>33</td>\n<td>14,6 %</td>\n</tr>\n</tbody>\n</table></div>\n<figure><img alt=\"Míra selhání úvěrů Fingood za rok 2025: 33 z 226 úvěrů, 14,6 %, podle ratingových tříd. Informace Fingood k 30. 4. 2026\" height=\"605\" src=\"/wp-content/uploads/2026/10/fingood-selhani-2026-10.webp\" width=\"893\"/><figcaption>Informace o míře selhání úvěrů k 30. 4. 2026, dokument zveřejněný Fingoodem.</figcaption></figure>\n<p>Platforma pro další období počítá s očekávanou mírou selhání 8,5 %. Vychází z toho, že do výpočtu nezapočítává úvěry společnosti Rybka Building k developerskému projektu Marica. Fingood to zdůvodňuje mimořádnou příčinou, úmrtím vlastníka společnosti. S tímto projektem by byla míra za rok 2025 právě těch 14,6 %. Největší skupinu úvěrů tvoří třída A, ve které selhalo 16,1 %. Tvrzení, že zajištění riziko výrazně minimalizuje, tato čísla zpochybňují.</p>\n<h2 id=\"je-fingood-bezpecny\">Je Fingood bezpečný</h2>\n<p>Fingood je pod dohledem ČNB a před prvním vkladem prověřuje, zda investorovi riziko dává smysl. Investice do úvěrů ale není vklad. Fingood ve svých dokumentech uvádí, že není účastníkem Garančního fondu obchodníků s cennými papíry ani jiného garančního fondu. Kdyby firma přestala splácet nebo platforma zkrachovala, nemáte nárok na náhradu z garančního fondu, jako ji má klient obchodníka s cennými papíry.</p>\n<p>Nesplácení řeší Fingood ve třech krocích: obchodník jedná s firmou, potom případ přebírá oddělení vymáhání a nakonec přichází právní řešení. Za vymáhání si platforma účtuje 8,5 % z vymožené částky.</p>\n<p>V březnu 2026 se v médiích objevily spekulace o propojení Fingoodu s třetí stranou. Společnost je v prohlášení z 5. 3. 2026 odmítla a uvedla, že ji neovládá skupina, o které se spekulovalo, a že rozhoduje nezávisle. Nezávisle jsme to neověřovali. Vlastníky si můžete dohledat v obchodním rejstříku, web je neuvádí.</p>\n<h2 id=\"sekundarni-trh-market\">Sekundární trh Market</h2>\n<p>Fingood má sekundární trh, který se jmenuje Market. Investici nebo celé portfolio můžete prodat ještě před splatností, a to formou aukce nebo za pevnou cenu „Kup teď“. Prodávající musí obchod potvrdit do 24 hodin, jinak se zruší a peníze se vrátí kupujícímu. Obchodovat jde od 50 Kč. Sekundární trh dnes na webu existuje.</p>\n<figure><img alt=\"Market Fingood: prodej a nákup investic mezi investory. Snímek fingood.cz k 10. 10. 2026\" height=\"310\" src=\"/wp-content/uploads/2026/10/fingood-market-2026-10.webp\" width=\"1100\"/><figcaption>Market na fingood.cz, stav k 10. 10. 2026.</figcaption></figure>\n<p>Počítat s ním jako s výběrem peněz na požádání ale nelze. Na Marketu se prodalo 27 milionů Kč, což je necelé 1 % ze 3,65 miliardy zafinancovaných. Kupce nikdo nezaručuje a cenu určuje aukce.</p>\n<h2 id=\"vernostni-program-a-podpora\">Věrnostní program a podpora</h2>\n<p>Věrnostní úroveň se přiděluje podle aktivního zůstatku jistiny: Standard pro všechny, Priority od 600 000 Kč, Premium od 1 600 000 Kč a VIP od 15 000 000 Kč. Vyšší úrovně mají více výběrů zdarma, přednostní investování o 12 až 24 hodin dříve a osobního manažera. Za pozvání přítele dostanete 500 Kč a víc na vyšších úrovních. Funkce INPL („investujte teď, zaplaťte pak“) dovoluje investovat s odloženou platbou, takže na zaplacení musíte mít peníze, až přijde splatnost.</p>\n<p>Podpora je na telefonu +420 211 221 940 a na e-mailu info@fingood.cz. Starší recenze popisovala odpovědi na chatu v řádu minut a vstřícné pracovníky. Tuto zkušenost jsme sami neověřovali. Web má i Akademii, která vysvětluje investování od základů.</p>\n<h2 id=\"kdo-za-fingood-stoji\">Kdo za Fingood stojí</h2>\n<p>Provozovatelem je Fingood s.r.o., IČ 03328074, sídlo Thámova 137/16, Praha 8 – Karlín. V obchodním rejstříku je od 21. 8. 2014 (ARES, 10. 10. 2026). Web uvádí jako generálního ředitele Ondru Kozla. Starší recenze zmiňovala majoritu společnosti Alcor Investment a.s. a podíl bývalého jednatele. Vlastnickou strukturu web neuvádí, takže ji nemůžeme potvrdit.</p>\n<p>Údaje platformy: přes 3,65 miliardy Kč zafinancováno, 2,05 miliardy vyplaceno na jistině, 384 milionů na úrocích, přes 25 000 investorů a přes 700 projektů (úvodní strana uvádí 800). Rozdíl mezi stránkami jsme nerozhodli.</p>\n<h2 id=\"fingood-a-alternativy\">Fingood a alternativy</h2>\n<p>Fingood je vyšší riziko za vyšší výnos. Kdo hledá nižší riziko, může zvážit půjčování lidem přes <a href=\"/recenze-zonky-cz-transparentni-a-vyhodne-financni-sluzby/\">Zonky</a>, kde jsou půjčky rozložené do mnoha menších částek. Podobné firemní úvěry nabízí <a href=\"/investown-crowdfunding-platforma-recenze-zkusenosti-poplatky/\">Investown</a>. Kdo chce investovat do ETF bez kolísání spojeného s nesplácením jednotlivých firem, najde pasivní správu u <a href=\"/recenze-investicni-platformy-fondee-zkusenosti-a-nazory/\">Fondee</a>.</p>\n<h2 id=\"na-co-si-dat-u-fingoodu-pozor\">Na co si dát u Fingoodu pozor</h2>\n<p>Míra selhání byla v roce 2025 14,6 %. Selhání neznamená vždy ztrátu, ale u každého projektu hrozí zpoždění splátek i ztráta části peněz.</p>\n<p>Výnos 10 až 12,9 % je před poplatkem 9 % a není zaručený. Skutečný výnos snižují i poplatky za vymáhání (8,5 % z vymožené částky), 1/3 z úroků z prodlení a upomínky, které nesete celé.</p>\n<p>Fingood není v garančním fondu. Ztrátu z nesplácení vám žádný fond nenahradí.</p>\n<p>Prodat investici nemusí být snadné. Market existuje, ale prodalo se na něm necelé 1 % objemu a cenu určují jiní investoři.</p>\n<p>Investujte do více projektů. Při minimu 1 000 Kč to jde. Právě proto, že jeden projekt může selhat, rozložení rizika rozhoduje víc než nejvyšší výnos.</p>\n<p>Jeden velký projekt může zkreslit celý rok. Fingood sám vyčleňuje developerský projekt Marica: bez něj by míra selhání za rok 2025 byla 8,5 % místo 14,6 %.</p>\n<h2 id=\"pro-koho-je-fingood-a-pro-koho-ne\">Pro koho je Fingood a pro koho ne</h2>\n<p>Sedí investorovi, který chápe, že půjčuje firmám a může přijít o část peněz, a chce výnos kolem 10 % po poplatku. Hodí se pro ty, kdo peníze rozloží do mnoha projektů a mají odkládané částky, které nebudou potřebovat několik let.</p>\n<p>Nesedí tomu, kdo hledá jistotu nebo peníze na rezervu. Nesedí ani začátečníkovi, který si chce vložit všechno do jednoho projektu, ani tomu, kdo očekává pojištění vkladů jako v bance.</p>\n<h2 id=\"shrnuti-na-zaver\">Shrnutí na závěr</h2>\n<p>Fingood je regulovaná česká platforma s jasně popsanými poplatky, sekundárním trhem a velmi otevřenými údaji o míře selhání. Za to si zaslouží uznání. Zároveň ty údaje říkají, že riziko je skutečné: 14,6 % úvěrů selhalo v roce 2025 a nejde o platformu, která by riziko „minimalizovala“.</p>\n<p>Kdo hledá vyšší výnos a umí si rozložit peníze mezi mnoho projektů, může Fingood zkusit s malou částkou. Kdo potřebuje jistotu, ať ho obejde.</p>"
+}

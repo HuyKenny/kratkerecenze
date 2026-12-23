@@ -1,0 +1,140 @@
+{
+ "id": 1747,
+ "path": "/recenze-hardwarove-penezenky-trezor/",
+ "title": "Recenze a test hardwarové peněženky Trezor Model T",
+ "date": "2022-11-27T22:15:19Z",
+ "modified": "2026-10-11T16:43:16Z",
+ "cover": {
+  "src": "/wp-content/uploads/2022/11/trezor.jpg",
+  "alt": "",
+  "w": 720,
+  "h": 960
+ },
+ "nazev": "Trezor Model T",
+ "cats": [
+  138
+ ],
+ "tags": [
+  52,
+  51,
+  50,
+  53
+ ],
+ "skore": 5,
+ "shrnuti": "Nastavení zabere zhruba patnáct minut a ochrana proti uhodnutí hesla je na papíře silná. Recenze ale neuvádí cenu jediného modelu, přestože je tu celá sekce o jejich porovnání, a nezdůrazňuje, že zálohovací fráze je jediná a nevratná pojistka.",
+ "klady": [
+  "Nastavení zabere zhruba patnáct minut",
+  "Široká podpora kryptoměn",
+  "Klíče zůstávají mimo počítač připojený k internetu"
+ ],
+ "zapory": [
+  "Cena žádného modelu není v recenzi uvedená",
+  "Ztráta zálohovací fráze znamená nevratnou ztrátu prostředků",
+  "Chrání před krádeží na dálku, ne před vlastní chybou při zadávání adresy"
+ ],
+ "kriteria": [
+  {
+   "nazev": "Užitek za peníze",
+   "hodnota": 5,
+   "zduvodneni": "Celá sekce porovnává modely, a přitom u žádného nestojí cena. Bez ní se výběr modelu udělat nedá.",
+   "zdroj": "odhad redakce"
+  },
+  {
+   "nazev": "Jak to funguje v praxi",
+   "hodnota": 7,
+   "zduvodneni": "Nastavení trvá zhruba patnáct minut a rozhraní je popsané jako srozumitelné i pro začátečníka.",
+   "zdroj": "text recenze"
+  },
+  {
+   "nazev": "Skryté podmínky",
+   "hodnota": 5,
+   "zduvodneni": "Recenze nezdůrazňuje, že zálohovací fráze je jediná pojistka a její ztráta je nevratná.",
+   "zdroj": "text recenze"
+  },
+  {
+   "nazev": "Podpora a spolehlivost",
+   "hodnota": 6,
+   "zduvodneni": "Trezor je zavedený výrobce s otevřeným kódem. Zálohovací fráze je ale jediná pojistka a nikdo ji za vás neobnoví.",
+   "zdroj": "odhad redakce"
+  },
+  {
+   "nazev": "Pro koho to je",
+   "hodnota": 7,
+   "zduvodneni": "Pro toho, kdo drží kryptoměny dlouhodobě a nechce je nechat na burze. Ne pro toho, kdo s nimi denně obchoduje.",
+   "zdroj": "text recenze"
+  }
+ ],
+ "zdroj": "prehled",
+ "odkaz": "https://trezor.go2cloud.org/aff_c?offer_id=133&aff_id=10662&source=recenze",
+ "toc": [
+  [
+   "jak-nastavit-penezenku-trezor",
+   "Jak nastavit peněženku Trezor"
+  ],
+  [
+   "kryptomeny-podporovane-sluzbou-trezor",
+   "Kryptoměny podporované službou Trezor"
+  ],
+  [
+   "porovnani-produktu-trezor",
+   "Porovnání produktů Trezor"
+  ],
+  [
+   "historie-trezoru",
+   "Historie Trezoru"
+  ],
+  [
+   "trezor-vykon-vlastnosti-a-funkce",
+   "Trezor: Výkon, vlastnosti a funkce"
+  ],
+  [
+   "ochrana-soukromi",
+   "Ochrana soukromí"
+  ],
+  [
+   "uzivatelske-rozhrani-trezoru",
+   "Uživatelské rozhraní Trezoru"
+  ],
+  [
+   "je-trezor-bezpecny",
+   "Je Trezor bezpečný?"
+  ],
+  [
+   "jak-ukladat-kryptomenove-mince-na-trezoru",
+   "Jak ukládat kryptoměnové mince na Trezoru"
+  ],
+  [
+   "jak-prevest-sve-prostredky-v-kryptomenach-z-do-trezoru",
+   "Jak převést své prostředky v kryptoměnách z/do Trezoru"
+  ],
+  [
+   "je-pro-me-trezor-vhodny",
+   "Je pro mě Trezor vhodný?"
+  ],
+  [
+   "jsme-zacatecnik",
+   "Jsme začátečník"
+  ],
+  [
+   "jsme-pokrocily",
+   "Jsme pokročilý"
+  ],
+  [
+   "poplatky-a-naklady-spolecnosti-trezor",
+   "Poplatky a náklady společnosti Trezor"
+  ],
+  [
+   "na-co-si-dat-u-trezoru-pozor",
+   "Na co si dát u Trezoru pozor"
+  ],
+  [
+   "pro-koho-je-trezor-a-pro-koho-ne",
+   "Pro koho je Trezor a pro koho ne"
+  ],
+  [
+   "shrnuti-na-zaver",
+   "Shrnutí na závěr"
+  ]
+ ],
+ "body": "<p>Trezor je jednou z průkopnických peněženek pro kryptoměny, která umožňuje bezpečné ukládání tokenů, ať už je chcete používat jako měnu nebo k obchodování.</p>\n<p>Trezor byl první hardwarovou kryptoměnovou peněženkou na světě a jeho zastánci tvrdí, že je jednou z nejbezpečnějších. V téhle recenzi zhodnotíme funkce a vlastnosti peněženkového systému Trezor.</p>\n<h2 id=\"jak-nastavit-penezenku-trezor\">Jak nastavit peněženku Trezor</h2>\n<p>Nastavení peněženky Trezor je poměrně jednoduché a celý proces nezabere více než 15 minut.</p>\n<h3>Objednejte si/zakupte peněženku Trezor:</h3>\n<p>Jelikož je Trezor hardwarová peněženka, není třeba ji stahovat, takže uživatelé si musí zařízení zakoupit online nebo v obchodě. Toto externí zařízení je určeno k uložení v offline prostředí. Jakmile máte zařízení, je třeba jej nakonfigurovat.</p>\n<h3>Počáteční nastavení:</h3>\n<p>Připojte peněženku Trezor k počítači pomocí kabelu USB. Přejděte na stránku wallet.Trezor.io, odkud si můžete nainstalovat rozšíření pro Chrome. Nainstalujte nejnovější firmware podle pokynů na obrazovce. Ujistěte se, že souhlasíte s uvedenými podmínkami. Odpojte zařízení Trezor, znovu jej připojte a nastavte pin.</p>\n<h3>Přijímejte a odesílejte kryptoměny:</h3>\n<p>Nejprve připojte zařízení Trezor a přejděte na stránku svého účtu Trezor Wallet. Přejděte na kartu Odeslat. V levém horním rohu obrazovky vyberte požadovanou kryptoměnu. Posílejte a přijímejte prostředky pouze mezi účty se stejnou kryptoměnou.</p>\n<h2 id=\"kryptomeny-podporovane-sluzbou-trezor\">Kryptoměny podporované službou Trezor</h2>\n<p>Není možné uvést všechny mince, které Trezor podporuje, protože jich je více než 600. Mezi nejoblíbenější měny, které jsou s peněženkou kompatibilní, však patří:</p>\n<ul>\n<li>Bitcoin</li>\n<li>Ethereum</li>\n<li>Ripple</li>\n<li>Tether</li>\n<li>Bitcoin Cash</li>\n<li>Litecoin</li>\n<li>Cardano</li>\n<li>COS</li>\n<li>Tezos</li>\n<li>Stellar</li>\n<li>Monero</li>\n<li>Dash</li>\n<li>Zcash</li>\n<li>Ethereum Classic</li>\n<li>Dogecoin</li>\n<li>Bitcoin Gold</li>\n</ul>\n<h2 id=\"porovnani-produktu-trezor\">Porovnání produktů Trezor</h2>\n<p>Interní čip použitý v Trezoru je jedním z hlavních rozdílů mezi touto hardwarovou peněženkou a některými jinými na trhu. To umožňuje ukládat mnoho cenných informací a zároveň chránit data před hackery.</p>\n<p>Další zajímavou novinkou, kterou společnost Trezor nedávno představila, je možnost bezpečného obnovení systému. Uživatelé zařízení tak mají další jistotu, že jejich informace a finanční prostředky zůstanou vždy v bezpečí. Uživatelé, kteří mají pocit, že tato peněženka není určena pro ně, však mají k dispozici mnoho dalších možností.</p>\n<h2 id=\"historie-trezoru\">Historie Trezoru</h2>\n<p>Myšlenka na Trezor se poprvé objevila v roce 2011 po konferenci o Bitcoinu v Praze. Pavol „Stick“ Rusnák a Marek „Slush“ Palatinus se potkali v České republice a začali pracovat na myšlence nového projektu kryptoměny.</p>\n<p>V roce 2013 tito dva průkopníci zahájili projekt crowdfundingu, který vyústil v založení organizace SatoshiLabs, která od prosince téhož roku dohlížela na Trezor. Od té doby společnost vyvinula řadu služeb, včetně Trezor Wallet a Trezor Password Manager.</p>\n<p>Oficiální uvedení Trezoru na trh proběhlo 29. ledna 2014. Tento přístroj první generace začal na trhu rychle vyvolávat značný rozruch.</p>\n<p>V září 2015 oba zakladatelé oslavili aktivní používání přístroje ve více než 100 zemích světa.</p>\n<p>V dubnu 2016 představila společnost SatoshiLabs novinku, když přešla na open-source backend Bitcore. Společnost si v té době všimla, že díky tomu téměř úplně zmizely dotazy na zákaznický servis.</p>\n<p>Trezor také přijal SegWit v srpnu 2017 a stal se tak první hardwarovou peněženkou, která tak učinila. SegWit je významným upgradem s mnoha jedinečnými výhodami, především je mnohem lépe škálovatelný.</p>\n<p>V září loňského roku vydala společnost SatoshiLabs beta verzi svého firmwaru pro zařízení Trezor, který je určen pouze pro Bitcoiny.</p>\n<h2 id=\"trezor-vykon-vlastnosti-a-funkce\">Trezor: Výkon, vlastnosti a funkce</h2>\n<p>Trezor má celou řadu jedinečných funkcí. Za prvé, její rozhraní webové peněženky pokrývá pestrou nabídku projektů, včetně Bitcoin, Litecoin, Bitcoin Cash, Bitcoin Gold, Zcash, DASH a mnoha dalších.</p>\n<p>Trezor také umožňuje posílat mince na adresy P2PKH, P2SH a bech32, což uživatelům poskytuje flexibilitu. Uživatelé automaticky obdrží ověření adresy, což přispívá ke zvýšení spolehlivosti a bezpečnosti systému.</p>\n<p>Pro všechny podporované kryptoměny je k dispozici více účtů Trezor, což spotřebitelům nabízí flexibilitu a možnost volby. Součástí je také funkce označování, která umožňuje jednoduchou správu pohybů na účtu a měn. K dispozici je také řada pokročilých možností odesílání. Používáním služby Trezor souhlasíte s uvedenými podmínkami.</p>\n<p>Všechny důvěrné transakce jsou potvrzeny na zařízení a uživatelé také obdrží přibližnou hodnotu v reálném čase ve fyzické měně podle svého výběru. Pohodlná je také integrace se službou Trezor Connect a pro pokročilé uživatele je k dispozici možnost vlastního backendu.</p>\n<h2 id=\"ochrana-soukromi\">Ochrana soukromí</h2>\n<p>Trezor nabízí vynikající ochranu osobních údajů, což znamená, že všechny transakce jsou zcela bezpečné. Tvůrce peněženky SatoshiLabs nemůže sledovat žádnou aktivitu pomocí Trezoru a tento princip je chráněn absencí sériových čísel.</p>\n<p>Veškerý software, který Trezor používá, je navíc díky statusu open-source zcela transparentní. K používání aplikace Trezor nejsou vyžadována žádná uživatelská jména ani hesla, což znamená, že tyto údaje není možné ukrást.</p>\n<p>Ochrana osobních údajů je podmíněna peněženkou používanou s nástrojem Trezor: Electrum, MultiBit HD a GreenAddress na počítači, GreenBits a Mycelium na Androidu a myTrezor.com na webových stránkách. Každá z nich nabízí výjimečné zabezpečení, což znamená, že všechny transakce jsou zcela bezpečné.</p>\n<h2 id=\"uzivatelske-rozhrani-trezoru\">Uživatelské rozhraní Trezoru</h2>\n<p>Uživatelské rozhraní Trezoru je působivé a bylo nedávno aktualizováno společností SatoshiLabs. Má jasný a čistý design a je radost ho používat.</p>\n<p>První věc, která na uživatelském rozhraní Trezoru zaujme, je pestrá paleta barev. Je o něco průhlednější než dřívější tmavé odstíny. Nové změny přispívají k příznivému dojmu – tmavě šedá byla nahrazena světlejšími variantami, černé odstíny byly zcela vyřazeny a byly zavedeny světlejší odstíny.</p>\n<p>Uživatelské rozhraní je celkově navrženo velmi přehledně, takže příslušné informace jsou jasně viditelné.</p>\n<p>Existuje také několik dalších příjemných prvků, které usnadňují používání Trezoru. Zvláště užitečný je volič měn, který v přepracovaném rozhraní zaujímá výraznější místo. Výběr měny je tak snazší, protože ikony mincí jsou výraznější a nedochází k záměně.</p>\n<p>Asi nejvýraznějším aspektem rozhraní Trezoru je jeho přehlednost a uspořádanost. Díky tomu je interakce se systémem peněženky Trezor bezproblémová a i noví uživatelé jsou schopni používat nové rozhraní během několika minut.</p>\n<p>Peněženka Trezor zůstává webovou peněženkou a není vázána na konkrétní operační systém, což umožňuje větší flexibilitu, která by však nebyla možná bez elegantního rozhraní. Nejnovější úprava rozhraní to bezpochyby umožnila.</p>\n<h2 id=\"je-trezor-bezpecny\">Je Trezor bezpečný?</h2>\n<p>Trezor zůstává jedním z nejbezpečnějších bezdrátových systémů na trhu a poskytuje výjimečné zabezpečení pro pestrou nabídku kryptoměn. Díky ochraně, kterou společnost SatoshiLabs zavedla, je fyzická i virtuální krádež nemožná.</p>\n<p>Protože Trezor je hardwarová peněženka, která uživatelům nabízí plnou kontrolu nad jejich soukromými klíči, je hacknutí systému prakticky nemožné. Do peněženky Trezor by se dalo proniknout pouze v případě, že by uživatel nedbal na její zabezpečení.</p>\n<p>Další výhodou používání soukromých klíčů je, že celý systém peněženky lze zabezpečit pomocí 24 slov vygenerovaných během inicializace. Toto velmi složité heslo o 24 slovech je generováno pomocí náhodných technik ze zařízení a připojeného počítače. Hesla jsou generována offline a zobrazují se na obrazovce zařízení Trezor, takže se nikdy nenacházejí v žádném zařízení připojeném k internetu.</p>\n<p>Další úrovní zabezpečení systému Trezor je požadavek na zadání kódu PIN při konfiguraci systému. Tento krok je vyžadován také při provádění jakýchkoli výdajů nebo transakcí a do systému je zabudován další chytrý mechanismus, který zabraňuje jejich sledování. Po každém špatném odhadu se doba čekání na další odhad prodlouží o mocninu dvou. S tímto mechanismem by hacker potřeboval 17 let, aby uhodl 30 hesel.</p>\n<p>Pokud by to nebylo dostatečné zabezpečení, je možné přidat další slovo k heslu, které již obsahuje 24 slov, a získat tak zabezpečení v podobě 25 slov. Je však třeba poznamenat, že toto heslo je nutné si zapamatovat, protože bez něj bude přístup do peněženky nemožný. Ne všichni uživatelé se tak rozhodnou, ale je to další úroveň ochrany.</p>\n<p>Pokud si však pamatujete příslušné bezpečnostní informace, je obnovení peněženky poměrně snadné, a to i v případě ztráty nebo poškození zařízení Trezor. Obnovení lze provést pomocí jiného Trezoru nebo jiných peněženek, jako je Electrum nebo Mycelium.</p>\n<p>Webové stránky společnosti Satoshi Labs také poskytují velké množství informací o zabezpečení. Tým, který stojí za tímto zařízením, vynaložil obrovské úsilí na to, aby byla peněženka co nejbezpečnější.</p>\n<h2 id=\"jak-ukladat-kryptomenove-mince-na-trezoru\">Jak ukládat kryptoměnové mince na Trezoru</h2>\n<p>Ukládání mincí na Trezoru je poměrně jednoduché a lze ho považovat za dostupnou a uživatelsky přívětivou peněženku. Přestože se jedná o poměrně jednoduchý proces, je důležité všechny kryptoměny bezpečně uložit.</p>\n<p>Vzhledem k tomu, že mnoho investorů se rozhodlo uložit své altcoiny na poměrně dlouhou dobu, aby dosáhli zisku díky růstu cen, je důležité chránit jejich mince před krádeží. Peněženky jsou v tomto ohledu zásadní, což znamená, že se na trhu objevila řada různých řešení.</p>\n<h2 id=\"jak-prevest-sve-prostredky-v-kryptomenach-z-do-trezoru\">Jak převést své prostředky v kryptoměnách z/do Trezoru</h2>\n<p>Převod prostředků prostřednictvím systému Trezor lze provést podle níže uvedených kroků:</p>\n<ul>\n<li>Chcete-li provést platbu, připojte zařízení Trezor, přejděte na stránku svého účtu Trezor Wallet a poté na kartu Odeslat.<br/>\nV levém horním rohu obrazovky vyberte kryptoměnu, kterou chcete odeslat. Trezor podporuje Bitcoin, Litecoin, Dash, ZCash, Dogecoin, Vertcoin, Bitcoin Cash a Bitcoin Gold a mnoho dalších.</li>\n<li>K mnoha dalším kryptoměnám lze přistupovat prostřednictvím peněženek třetích stran.</li>\n<li>Zadejte cílovou adresu a částku.</li>\n<li>Potvrďte transakci v zařízení Trezor.</li>\n<li>Zadejte cílovou adresu. Můžete jej zadat nebo naskenovat jako QR kód stisknutím tlačítka „Naskenovat QR kód“ v adresním poli.</li>\n<li>Zadejte požadovanou částku. Vezměte prosím na vědomí, že směnné kurzy reálných měn jsou odhady a vycházejí z aktuálního směnného kurzu.</li>\n<li>Nastavení úrovně priority a transakčních poplatků. Existují čtyři různé úrovně priority (vysoká, normální, úsporná, nízká).</li>\n<li>Nakonec stiskněte tlačítko odeslat a budete vyzváni k potvrzení transakce. Před odesláním zkontrolujte, zda jsou částka a cílová adresa správné, a poté potvrďte.</li>\n<li>Po potvrzení cílové adresy a částky se v peněžence zobrazí celkový počet mincí a poplatek za transakci. Zkontrolujte a znovu potvrďte.</li>\n<li>Transakce se zobrazí na kartě Transakce. Zpočátku jsou nepotvrzené, ale po prvním online potvrzení se u transakce zobrazí čas potvrzení.</li>\n</ul>\n<h2 id=\"je-pro-me-trezor-vhodny\">Je pro mě Trezor vhodný?</h2>\n<p>Peněženka Trezor je velmi oblíbená, ale nemusí být vhodná pro každého. Na trhu jsou k dispozici i jiné možnosti, proto je důležité zvážit několik faktorů.</p>\n<h2 id=\"jsme-zacatecnik\">Jsme začátečník</h2>\n<p>Vynaložili jsme veškeré úsilí na to, aby byl Trezor uživatelsky co nejpřívětivější, což je dobrá zpráva pro začátečníky. Uživatelské rozhraní je velmi přehledné a jednoduché, takže celý systém se snadno používá a je s ním spokojenost. Navíc díky bezpečnostním prvkům zabudovaným v Trezoru se začínající uživatelé kryptoměn nemusí obávat bezpečného používání digitálních mincí.</p>\n<h2 id=\"jsme-pokrocily\">Jsme pokročilý</h2>\n<p>Pokročilým uživatelům jsou k dispozici možnosti přizpůsobení, které Trezor nabízí, a také možnost ručního nastavení transakčních poplatků (viz níže). Široká škála méně známých kryptoměn, které jsou s Trezorem kompatibilní, osloví i zkušené uživatele.</p>\n<h2 id=\"poplatky-a-naklady-spolecnosti-trezor\">Poplatky a náklady společnosti Trezor</h2>\n<p>Trezor nemá standardní transakční poplatek. Transakce v Trezoru lze nastavit na nízké, úsporné, normální nebo vysoké, případně i přizpůsobit. Čím vyšší poplatek, tím rychlejší transakce.</p>\n<h2 id=\"na-co-si-dat-u-trezoru-pozor\">Na co si dát u Trezoru pozor</h2>\n<p>Cena žádného modelu v recenzi není, přestože je tu celá sekce o jejich porovnání. U hardwarové peněženky je přitom cena hlavní důvod, proč lidé váhají mezi ní a ponecháním kryptoměn na burze.</p>\n<p>Zálohovací fráze je jediná pojistka, kterou máte, a zároveň jediné místo, kde se dá udělat nevratná chyba. Kdo ji ztratí, přijde o všechno, a kdo ji vyfotí do telefonu nebo uloží do cloudu, popře smysl celého zařízení. Nastavení zabere podle recenze zhruba patnáct minut, ale právě tenhle krok si zaslouží klid a papír.</p>\n<p>Hardwarová peněženka chrání před krádeží na dálku, ne před ztrátou ani před vlastní chybou při zadávání adresy. To je rozdíl, který se často stírá.</p>\n<p>A kupujte jen od výrobce nebo ověřeného prodejce. Zařízení z druhé ruky může mít předem nastavenou frázi, kterou zná někdo jiný.</p>\n<p>Nemohli jsme si to vyzkoušet. Zdrojem jsou veřejně dostupné údaje a to, co uvádí prodejce.</p>\n<h2 id=\"pro-koho-je-trezor-a-pro-koho-ne\">Pro koho je Trezor a pro koho ne</h2>\n<p>Sedí tomu, kdo drží kryptoměny delší dobu a nechce je nechávat na burze. Klíče zůstávají mimo počítač připojený k internetu, takže krádež na dálku je výrazně těžší.</p>\n<p>Nesedí tomu, kdo s kryptoměnami denně obchoduje. Každý převod znamená připojit zařízení a potvrdit ho ručně, což je u častých obchodů zdržení.</p>\n<p>A nesedí ani tomu, kdo si netroufá spravovat zálohovací frázi. Odpovědnost za ni je celá na vás a nikdo ji neobnoví.</p>\n<h2 id=\"shrnuti-na-zaver\">Shrnutí na závěr</h2>\n<p>Trezor je jednou z nejunikátnějších peněženek na trhu, která je uživatelsky přívětivá a bezpečná. Cena peněženky je také konkurenceschopná, což znamená, že toto zařízení bude vyhovovat většině rozpočtů a mnoha lidem.</p>\n<p>Od svého uvedení na trh před sedmi lety Trezor stále dominuje trhu hardwarových peněženek. To je zásluha specializovaného týmu, který neustále pracuje na vylepšování peněženky o další funkce a možnosti. Trezor je zdaleka nejoblíbenější peněženkou uživatelů, kteří chtějí mít své kryptoměny v bezpečí před zloději.</p>\n<a class=\"tlacitko\" href=\"https://trezor.go2cloud.org/aff_c?offer_id=133&amp;aff_id=10662&amp;source=recenze\" rel=\"nofollow noopener\" target=\"_blank\">Navštívit web Trezor.io</a>\n<div class=\"heureka\" data-id=\"861422912\" data-pozice=\"175237\" data-typ=\"graf\"></div>"
+}

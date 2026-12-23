@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /api/
+Disallow: /sprava/
+
+Sitemap: https://kratkerecenze.cz/sitemap_index.xml

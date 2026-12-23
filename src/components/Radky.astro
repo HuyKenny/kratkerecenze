@@ -1,0 +1,9 @@
+---
+/** Ranked list "1.–5." with brand icon and score. */
+import Znak from './Znak.astro';
+import Skore from './Skore.astro';
+import type { Recenze } from '../lib/data';
+const { polozky, cislovat = true } = Astro.props as { polozky: Recenze[]; cislovat?: boolean };
+const T = cislovat ? 'ol' : 'ul';
+---
+<T class="radky">{polozky.map((r, i) => <li><a href={r.path}>{cislovat && <span class="radky__n">{i + 1}.</span>}<Znak r={r} /><span class="radky__nazev">{r.nazev}</span><Skore n={r.skore} /></a></li>)}</T>

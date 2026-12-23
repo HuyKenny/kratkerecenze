@@ -1,0 +1,83 @@
+import kategorieRaw from '../data/kategorie.json';
+import stitkyRaw from '../data/stitky.json';
+import metaRaw from '../data/meta.json';
+import over from '../data/seo-overrides.json';
+import obrazky from '../data/obrazky.json';
+import loga from '../data/loga.json';
+import { seo, ROK } from './meta.mjs';
+
+export type Obr = { src: string; alt: string; w: number; h: number };
+export type Kriterium = { nazev: string; hodnota: number | null; zduvodneni?: string; zdroj?: string };
+export type Clanek = { id: number; path: string; title: string; date: string; modified: string; cover: Obr | null; toc: [string, string][]; body: string };
+export type Recenze = Clanek & { slug: string; nazev: string; cats: number[]; tags: number[]; skore: number | null; shrnuti: string; klady: string[]; zapory: string[]; kriteria: Kriterium[]; zdroj: string; odkaz: string };
+export type Kat = (typeof kategorieRaw)[number];
+export type Komentar = { id: number; post: number; parent: number; jmeno: string; text: string; hvezdy: number | null; ano: number; ne: number; datum: string; redakce?: number };
+
+const load = <T,>(g: Record<string, unknown>) => Object.entries(g).map(([f, m]) => ({ slug: f.split('/').pop()!.replace('.json', ''), ...((m as any).default ?? m) })) as T[];
+const cas = (a: Clanek, b: Clanek) => (a.date < b.date ? 1 : -1);
+export const recenze = load<Recenze>(import.meta.glob('../content/recenze/*.json', { eager: true })).sort(cas);
+export const blog = load<Clanek & { slug: string }>(import.meta.glob('../content/blog/*.json', { eager: true })).sort(cas).filter((b) => (metaRaw as any)[b.path]?.status === 200);
+export const stranky = load<Clanek & { slug: string }>(import.meta.glob('../content/stranky/*.json', { eager: true }));
+export const kategorie = kategorieRaw as Kat[];
+export const stitky = stitkyRaw;
+export { ROK };
+
+const byId = new Map(kategorie.map((k) => [k.id, k]));
+export const kat = (id: number) => byId.get(id);
+export const deti = (id: number) => kategorie.filter((k) => k.parent === id && pocetV(k.id) > 0).sort((a, b) => pocetV(b.id) - pocetV(a.id));
+export const predci = (k: Kat): Kat[] => { const out: Kat[] = []; let p = byId.get(k.parent); while (p) { out.unshift(p); p = byId.get(p.parent); } return out; };
+const potomci = (id: number): number[] => [id, ...kategorie.filter((k) => k.parent === id).flatMap((k) => potomci(k.id))];
+const cache = new Map<number, Recenze[]>();
+/** Reviews of a category incl. subcategories: by score, unscored ones last (same order as the WP template and its ItemList). */
+export function zebricek(id: number): Recenze[] {
+	if (!cache.has(id)) {
+		const ids = new Set(potomci(id));
+		cache.set(id, recenze.filter((r) => r.cats.some((c) => ids.has(c))).sort((a, b) => (b.skore ?? -1) - (a.skore ?? -1) || cas(a, b)));
+	}
+	return cache.get(id)!;
+}
+export const pocetV = (id: number) => zebricek(id).length;
+export const hlavniKat = (r: Recenze) => byId.get(r.cats[0]);
+const cesta = (r: Recenze) => r.cats.map((c) => byId.get(c)?.path || '').join(' ');
+/** Things people hold in hand show a photo; brands without a logo get a letter, never a shrunken website screenshot. */
+export const jeVyrobek = (r: Recenze) => /\/elektronika\/|\/audioknihy\/|\/zdravi\//.test(cesta(r));
+export const jeHazard = (r: Recenze) => /\/finance\/(online-kasina|sazkova-kancelar)\/|\/bonusove-portaly\//.test(cesta(r));
+export const jePujcka = (r: Recenze) => /\/finance\/pujcky\//.test(cesta(r));
+
+const JE_KAT = new Set(kategorie.map((k) => k.path));
+export const head = (path: string) => seo(path, metaRaw as any, over as any, JE_KAT.has(path));
+
+type V = { w: number; h: number; v: number[] };
+/** Responsive sources of an upload; the original keeps its WordPress URL. */
+export function obr(src: string) {
+	const o = (obrazky as Record<string, V>)[src];
+	const zaklad = '/img/v' + src.replace('/wp-content/uploads', '').replace(/\.\w+$/, '');
+	const v = (o?.v ?? []).map((w) => `${zaklad}-${w}.webp ${Math.min(w, o.w)}w`);
+	return { w: o?.w, h: o?.h, srcset: v.length ? v.join(', ') : undefined, maly: v.length ? `${zaklad}-${o.v[0]}.webp` : src };
+}
+export const logo = (r: Recenze) => (loga as unknown as Record<string, [string, number, number]>)[r.slug];
+
+/** Body HTML: responsive images. */
+export const telo = (html: string) => html.replace(/<img ([^>]*?)src="([^"]+)"([^>]*?)\/?>/g, (m, a, src, b) => {
+	const o = obr(src);
+	if (!o.w) return m.replace('<img ', '<img loading="lazy" decoding="async" ');
+	const rest = (a + b).replace(/\s(width|height)="\d*"/g, '').trim();
+	return `<img src="${src}" ${o.srcset ? `srcset="${o.srcset}${o.w! > 960 ? `, ${src} ${o.w}w` : ''}" sizes="(max-width: 800px) 100vw, 760px" ` : ''}width="${o.w}" height="${o.h}" loading="lazy" decoding="async" ${rest}>`;
+});
+
+export const cislo = (n: number) => String(n).replace('.', ',');
+export const uroven = (n: number | null) => (!n ? 'zadne' : n >= 7 ? 'dobre' : n >= 5 ? 'stredni' : 'spatne');
+export const datum = (d: string) => new Date(d).toLocaleDateString('cs-CZ', { timeZone: 'Europe/Prague' });
+export const pocet = (n: number, a: string, b: string, c: string) => `${n} ${n === 1 ? a : n >= 2 && n <= 4 ? b : c}`;
+export const maly = (s: string) => s.split(/\s+/).map((x) => (x.length >= 2 && x === x.toUpperCase() && /\p{L}/u.test(x) ? x : x.toLowerCase())).join(' ');
+export const odstavce = (s: string) => s.split(/\n{2,}/).map((b) => b.trim()).filter(Boolean).map((b) => (/^<(h\d|ul|ol|p|table|div)/.test(b) ? b.replace(/(<\/h\d>)\s*\n?\s*([^<\s][^]*?)(?=<h\d|$)/g, '$1<p>$2</p>') : `<p>${b}</p>`)).join('');
+
+const kGlob = import.meta.glob('../data/komentare.local.json', { eager: true });
+const komentare = ((Object.values(kGlob)[0] as any)?.default ?? []) as Komentar[];
+export const komentareK = (post: number) => komentare.filter((k) => k.post === post);
+export const vsechnyKomentare = komentare;
+/** Reader rating: editorial replies are not counted; AggregateRating only from 3 votes (same rule as before). */
+export function souhrn(post: number) {
+	const h = komentareK(post).filter((k) => !k.parent && !k.redakce && k.hvezdy).map((k) => k.hvezdy!);
+	return h.length ? { pocet: h.length, prumer: Math.round((h.reduce((a, b) => a + b, 0) / h.length) * 10) / 10, rozpad: [5, 4, 3, 2, 1].map((n) => [n, h.filter((x) => x === n).length]) } : null;
+}

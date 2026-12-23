@@ -1,0 +1,12 @@
+---
+import RecenzeStranka from '../components/RecenzeStranka.astro';
+import KategorieStranka from '../components/KategorieStranka.astro';
+import ClanekStranka from '../components/ClanekStranka.astro';
+import { blog, kategorie, recenze, stranky } from '../lib/data';
+export function getStaticPaths() {
+	const p = (x: { path: string }, t: string) => ({ params: { path: x.path.replace(/^\/|\/$/g, '') }, props: { x, t } });
+	return [...recenze.map((r) => p(r, 'r')), ...kategorie.map((k) => p(k, 'k')), ...blog.map((b) => p(b, 'b')), ...stranky.filter((s) => !['testy', 'kategorie'].includes(s.slug) && !s.slug.startsWith('go-')).map((s) => p(s, 's'))];
+}
+const { x, t } = Astro.props as any;
+---
+{t === 'r' ? <RecenzeStranka r={x} /> : t === 'k' ? <KategorieStranka k={x} /> : <ClanekStranka c={x} typ={t === 'b' ? 'blog' : 'stranka'} />}

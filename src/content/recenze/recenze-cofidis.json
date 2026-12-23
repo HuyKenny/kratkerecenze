@@ -1,0 +1,107 @@
+{
+ "id": 5158,
+ "path": "/recenze-cofidis/",
+ "title": "Cofidis recenze: RPSN, limity a podmínky",
+ "date": "2026-10-14T05:34:07Z",
+ "modified": "2026-10-17T20:20:52Z",
+ "cover": {
+  "src": "/wp-content/uploads/2026/10/cofidis-homepage-2026-10.webp",
+  "alt": "Cofidis: úvodní stránka webu, stav k 14. 10. 2026",
+  "w": 1100,
+  "h": 619
+ },
+ "nazev": "Cofidis",
+ "cats": [
+  136
+ ],
+ "tags": [],
+ "skore": 7,
+ "shrnuti": "Cofidis nabízí klasický úvěr od 100 000 Kč s RPSN od 11,46 % a flexibilní půjčku s RPSN 29,90 %. Cenu ukazuje před podpisem, ale pojištění, poplatky u flexibilní půjčky a sankce při prodlení zvyšují náklady.",
+ "klady": [
+  "Klasický úvěr: příklad RPSN 11,46 % a poplatek za sjednání i vedení 0 Kč",
+  "Cena a splátka jsou vidět v kalkulačce před podpisem smlouvy",
+  "Podání žádosti i podpis smlouvy SMS kódem online, včetně aplikace Cofisign",
+  "Předčasné splacení flexibilní půjčky bez náhrady nákladů",
+  "Žádost jde podat s partnerem a sazba je o 1 % nižší",
+  "Zákonné odstoupení od smlouvy do 14 dnů online formulářem",
+  "Provozovatel dohledatelný v ARES od roku 2004 a kontakty zveřejněné"
+ ],
+ "zapory": [
+  "Flexibilní půjčka má úrok 26,45 % a RPSN 29,90 %",
+  "Pojištění úvěru se nabízí, platba se do RPSN nezapočítává",
+  "U flexibilní půjčky se platí SMS INFO 15 Kč měsíčně a papírový výpis 100 Kč",
+  "Předčasné splacení klasického úvěru může stát až 1 % z předčasně splacené části",
+  "Za upomínky a prodlení až 600 Kč, 700 Kč a 1 500 Kč plus smluvní pokuta 0,1 % denně",
+  "Web uvádí různé příklady (RPSN 11,46 %, 11,68 % i 17,22 %), skutečná sazba závisí na bonitě",
+  "Konkrétní úrok konsolidace jsme na webu nenašli"
+ ],
+ "kriteria": [
+  {
+   "nazev": "Užitek za peníze",
+   "hodnota": 7,
+   "zduvodneni": "Klasický úvěr nabízí RPSN od 11,46 % bez poplatku za sjednání, flexibilní půjčka s RPSN 29,90 % je dražší. Skutečnou cenu zjistíte až z nabídky.",
+   "zdroj": "cofidis.cz, sazebníky, ARES, 14. 10. 2026"
+  },
+  {
+   "nazev": "Jak to funguje v praxi",
+   "hodnota": 7,
+   "zduvodneni": "Online žádost, SMS podpis a nahrání dokladů, ale po podpisu následuje ověření telefonu a účelu. Žádost jsme sami nepodávali.",
+   "zdroj": "cofidis.cz, sazebníky, ARES, 14. 10. 2026"
+  },
+  {
+   "nazev": "Skryté podmínky",
+   "hodnota": 7,
+   "zduvodneni": "Sazebník je zveřejněný, ale pojištění, SMS INFO, upomínky a náhrada při předčasném splacení klasického úvěru zvyšují náklady.",
+   "zdroj": "cofidis.cz, sazebníky, ARES, 14. 10. 2026"
+  },
+  {
+   "nazev": "Podpora a spolehlivost",
+   "hodnota": 7,
+   "zduvodneni": "Telefon 234 120 120 v pracovní dny 8–18, e-mail a reklamační adresa, provozovatel v ARES od roku 2004.",
+   "zdroj": "cofidis.cz, sazebníky, ARES, 14. 10. 2026"
+  },
+  {
+   "nazev": "Pro koho to je",
+   "hodnota": 7,
+   "zduvodneni": "Pro pevnou splátku u větších částek a pro opakované čerpání menších částek. Není pro ty, kdo už splácejí na hraně.",
+   "zdroj": "cofidis.cz, sazebníky, ARES, 14. 10. 2026"
+  }
+ ],
+ "zdroj": "reserse",
+ "odkaz": "https://www.cofidis.cz/",
+ "toc": [
+  [
+   "parametry-pujcky",
+   "Parametry půjčky"
+  ],
+  [
+   "jak-zadost-probiha",
+   "Jak žádost probíhá"
+  ],
+  [
+   "schvaleni-a-vyplaceni",
+   "Schválení a vyplacení"
+  ],
+  [
+   "splaceni-a-predcasne-splaceni",
+   "Splácení a předčasné splacení"
+  ],
+  [
+   "rizika-a-nakladnost",
+   "Rizika a nákladnost"
+  ],
+  [
+   "podpora",
+   "Podpora"
+  ],
+  [
+   "pro-koho-je-vhodna",
+   "Pro koho je vhodná"
+  ],
+  [
+   "verdikt",
+   "Verdikt"
+  ]
+ ],
+ "body": "<p>Cofidis je nebankovní poskytovatel spotřebitelských úvěrů, který nabízí tři hlavní produkty: klasický úvěr od 100 000 do 1 000 000 Kč, flexibilní půjčku od 10 000 do 150 000 Kč a konsolidaci od 30 000 Kč. Provozuje ho COFIDIS a.s. se sídlem v Praze 5 (IČO 27179907), v obchodním rejstříku od 9. 9. 2004. Informace jsme ověřili 14. 10. 2026 na cofidis.cz, ve vzorech smluv a sazebnících ke stažení a v ARES. Žádost jsme sami nepodávali ani smlouvu neuzavírali, takže u schvalování a vyplacení popisujeme jen to, co uvádí provozovatel.</p>\n<p><strong>Upozornění:</strong> půjčka je závazek, který musíte vrátit i s úrokem. Neschvaluje se každému a cenu za úvěr posuzujte podle RPSN, ne podle výše splátky.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Podle webu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Provozovatel</td>\n<td>COFIDIS a.s., Praha 5, IČO 27179907</td>\n</tr>\n<tr>\n<td>Produkty</td>\n<td>klasický úvěr 100 000 až 1 000 000 Kč, flexibilní půjčka 10 000 až 150 000 Kč, konsolidace od 30 000 Kč</td>\n</tr>\n<tr>\n<td>Vyplacení</td>\n<td>peníze do 24 hodin od schválení, v pracovních dnech</td>\n</tr>\n<tr>\n<td>Odstoupení od smlouvy</td>\n<td>do 14 dnů, formulářem na webu; pokud jste čerpali, vracíte jistinu a úrok za dobu čerpání</td>\n</tr>\n<tr>\n<td>Předčasné splacení</td>\n<td>COFIKLASIK nejvýše 1 % splacené části (zbývá-li víc než rok), jinak nejvýše 0,5 %; CofiFlexi 0 Kč</td>\n</tr>\n<tr>\n<td>Pojištění</td>\n<td>nepovinné, do RPSN se nezapočítává</td>\n</tr>\n<tr>\n<td>Zamítnutá žádost</td>\n<td>web doporučuje opakovat nejdříve za 3 měsíce</td>\n</tr>\n<tr>\n<td>Kontakt</td>\n<td>234 120 120 (pracovní dny 8:00 až 18:00), informace@cofidis.cz, reklamace@cofidis.cz</td>\n</tr>\n</tbody>\n</table><figcaption>Přehled Cofidis na jednu stránku, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"parametry-pujcky\">Parametry půjčky</h2>\n<p>Web nabízí dva základní směry. Klasický úvěr s pevnou splátkou je určený na větší částky, flexibilní půjčka je úvěrový limit, ze kterého lze čerpat opakovaně. Obě půjčky jsou bez účelového omezení.</p>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Produkt</th>\n<th>Částka</th>\n<th>Doba</th>\n<th>Cena podle webu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Klasický úvěr</td>\n<td>100 000 až 1 000 000 Kč</td>\n<td>12 až 144 měsíců</td>\n<td>úrok od 10,90 % ročně, RPSN od 11,46 % (příklad)</td>\n</tr>\n<tr>\n<td>Flexibilní půjčka</td>\n<td>10 000 až 150 000 Kč</td>\n<td>kalkulačka nabízí 12 až 42 měsíců</td>\n<td>úrok 26,45 % ročně, RPSN 29,90 %</td>\n</tr>\n<tr>\n<td>Konsolidace</td>\n<td>30 000 až 1 000 000 Kč</td>\n<td>web v přehledu uvádí jen částku</td>\n<td>konkrétní úrok jsme na přehledu nenašli</td>\n</tr>\n</tbody>\n</table></div>\n<p>Reprezentativní příklady z webu citujeme přesně. Klasický úvěr: úvěr 200 000 Kč, pevná roční úroková sazba 10,90 %, 60 měsíců, měsíční splátka 4 338 Kč, RPSN 11,46 %, celková částka splatná spotřebitelem 260 280 Kč, poplatek za sjednání a vedení úvěru 0 Kč (varianta bez partnera). Flexibilní půjčka: úvěrový limit 20 000 Kč vyčerpaný hned a celý, 12 měsíců, úroková sazba 26,45 %, splátka 1 914,95 Kč, RPSN 29,90 %, celkem 22 979,43 Kč. Pojištění není povinné a v RPSN zahrnuto není.</p>\n<p>Kalkulačka klasického úvěru k 14. 10. 2026 ukazovala u 100 000 Kč na 48 měsíců úrok 15,99 %, RPSN 17,22 %, splátku 2 834 Kč a celkem 136 032 Kč. Patička webu přitom uvádí jiný příklad (200 000 Kč na 48 měsíců, úrok 11,10 %, RPSN 11,68 %, splátka 5 179 Kč, celkem 248 592 Kč). Skutečná sazba se tedy liší podle částky, doby a bonity a záleží na nabídce, kterou dostanete. Žádost s partnerem má podle webu úrokovou sazbu o 1 % nižší. Maximální RPSN uvádí web 29,9 %.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Příklad</th>\n<th>Podmínky</th>\n<th>Splátka a celkem</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Klasický úvěr</td>\n<td>200 000 Kč, 60 měsíců, úrok 10,90 %, RPSN 11,46 %, poplatek za sjednání a vedení 0 Kč</td>\n<td>splátka 4 338 Kč, celkem 260 280 Kč</td>\n</tr>\n<tr>\n<td>Flexibilní půjčka</td>\n<td>limit 20 000 Kč vyčerpaný hned, 12 měsíců, úrok 26,45 %, RPSN 29,90 %</td>\n<td>splátka 1 914,95 Kč, celkem 22 979,43 Kč</td>\n</tr>\n<tr>\n<td>Kalkulačka flexibilní půjčky</td>\n<td>10 000 Kč, 42 měsíců, úrok 26,45 %, RPSN 29,90 %</td>\n<td>splátka 370 Kč, celkem 15 540 Kč</td>\n</tr>\n<tr>\n<td>Kalkulačka klasického úvěru</td>\n<td>100 000 Kč, 48 měsíců, úrok 15,99 %, RPSN 17,22 %</td>\n<td>splátka 2 834 Kč, celkem 136 032 Kč</td>\n</tr>\n</tbody>\n</table><figcaption>Reprezentativní příklady Cofidis podle webu, stav k 17. 10. 2026</figcaption></figure>\n<figure><img alt=\"Cofidis: flexibilní půjčka, kalkulačka (10 000 Kč na 42 měsíců, RPSN 29,90 %) a reprezentativní příklad, stav k 17. 10. 2026\" height=\"458\" src=\"/wp-content/uploads/2026/10/cofidis-flexi-priklad-2026-10.webp\" width=\"624\"/><figcaption>Flexibilní půjčka Cofidis, kalkulačka a reprezentativní příklad, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"jak-zadost-probiha\">Jak žádost probíhá</h2>\n<p>Postup popisuje stránka Jak postupovat. Nejdřív vyberete částku a dobu splácení, vyplníte online formulář a zvolíte způsob podpisu smlouvy: SMS kódem, nebo papírově poštou. Výsledek bývá předschválení, posouzení pracovníkem, nebo zamítnutí. U předschválené žádosti dostanete e-mailem odkaz do aplikace Cofisign, smlouvu podepíšete SMS kódem a nahrajete doklady: občanský průkaz, druhý doklad totožnosti, výpis z bankovního účtu, případně daňové přiznání.</p>\n<p>Po podpisu vás Cofidis podle webu kontaktuje kvůli ověření telefonního čísla a účelu úvěru. Stránka Jak postupovat to uvádí jako běžný krok, takže s telefonátem počítejte.</p>\n<h2 id=\"schvaleni-a-vyplaceni\">Schválení a vyplacení</h2>\n<p>Na úvodní straně Cofidis slibuje peníze do 24 hodin od schválení, v pracovních dnech. Lhůta se tedy počítá od schválení, ne od podání žádosti, a ověřování dokladů před schválením v ní není. Zamítnutou žádost doporučuje web opakovat nejdříve za 3 měsíce. Rozhodnutí je na provozovateli, nárok na úvěr nevzniká, což web uvádí u příkladů výslovně.</p>\n<p>Zákazník má zákonné právo odstoupit od smlouvy uzavřené online do 14 dnů. Odstoupení jde podat formulářem na webu. Pokud už jste úvěr čerpali, vracíte jistinu a platíte úrok za dobu od čerpání do splacení.</p>\n<h2 id=\"splaceni-a-predcasne-splaceni\">Splácení a předčasné splacení</h2>\n<p>Klasický úvěr se splácí pevnou měsíční splátkou. U flexibilní půjčky kalkulačka ukazuje pevnou splátku na zvolenou dobu, znovu čerpat lze po splacení části a částka ve smlouvě vychází z minimální splátky bez dalšího čerpání. Předčasné splacení se u obou produktů liší. Podle sazebníku COFIKLASIK (vydán 1. 1. 2026) může Cofidis požadovat náhradu nákladů nejvýše 1 % z předčasně splacené části, pokud do konce úvěru zbývá víc než rok, jinak nejvýše 0,5 %. Sazebník CofiFlexi uvádí náhradu 0 Kč.</p>\n<h2 id=\"rizika-a-nakladnost\">Rizika a nákladnost</h2>\n<ul>\n<li><strong>Pojištění.</strong> Nabízené pojištění není povinné. U klasického úvěru činí platba 6,99 % měsíční splátky (JISTOTA), 5 % (STANDARD) nebo 4,65 % (SENIOR). U flexibilní půjčky jde o 0,65 %, 0,50 %, respektive 0,45 % aktuálního dluhu měsíčně. Do RPSN se nezapočítává.</li>\n<li><strong>Poplatky u flexibilní půjčky.</strong> Poskytnutí a správa úvěru stojí 0 Kč, ale za službu SMS INFO účtuje sazebník 15 Kč měsíčně, za papírový výpis 100 Kč a za zaslání peněz poštovní poukázkou 49 Kč. Nespárovaná platba stojí 100 Kč.</li>\n<li><strong>Prodlení.</strong> Sazebník uvádí náhradu nákladů 600 Kč za první upomínku, 700 Kč za druhou a 1 500 Kč při ukončení smlouvy po nejméně třech měsících prodlení. K tomu přijde úrok z prodlení v zákonné výši a smluvní pokuta 0,1 % denně z dlužné částky v rozsahu, který dovolí zákon o spotřebitelském úvěru.</li>\n<li><strong>Dražší flexibilní půjčka.</strong> Úrok 26,45 % a RPSN 29,90 % jsou výrazně výš než u klasického úvěru.</li>\n<li>Vzor smlouvy uvádí, že nesplácení může vést k zápisu do registrů dlužníků NRKI a SOLUS.</li>\n</ul>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Položka</th>\n<th>Částka podle sazebníku a webu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Pojištění klasického úvěru</td>\n<td>6,99 % měsíční splátky (JISTOTA), 5 % (STANDARD), 4,65 % (SENIOR)</td>\n</tr>\n<tr>\n<td>Pojištění flexibilní půjčky</td>\n<td>0,65 %, 0,50 %, 0,45 % aktuálního dluhu měsíčně</td>\n</tr>\n<tr>\n<td>Poskytnutí a správa flexibilní půjčky</td>\n<td>0 Kč</td>\n</tr>\n<tr>\n<td>SMS INFO</td>\n<td>15 Kč měsíčně</td>\n</tr>\n<tr>\n<td>Papírový výpis</td>\n<td>100 Kč</td>\n</tr>\n<tr>\n<td>Zaslání peněz poštovní poukázkou</td>\n<td>49 Kč</td>\n</tr>\n<tr>\n<td>Nespárovaná platba</td>\n<td>100 Kč</td>\n</tr>\n<tr>\n<td>Náhrada nákladů při prodlení</td>\n<td>600 Kč první upomínka, 700 Kč druhá, 1 500 Kč při ukončení smlouvy po nejméně třech měsících prodlení</td>\n</tr>\n<tr>\n<td>Smluvní pokuta</td>\n<td>0,1 % denně z dlužné částky v rozsahu povoleném zákonem</td>\n</tr>\n<tr>\n<td>Maximální RPSN</td>\n<td>29,9 %</td>\n</tr>\n</tbody>\n</table><figcaption>Poplatky a sankce Cofidis, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"podpora\">Podpora</h2>\n<p>Zákaznické oddělení je na 234 120 120 v pracovních dnech od 8:00 do 18:00 (web radí volat mezi 10:30 a 16:30), e-mail informace@cofidis.cz, reklamace na reklamace@cofidis.cz. Sídlo slouží jen jako adresa společnosti, osobní návštěvy web nepřijímá. Provozovatel uvádí, že je nebankovním poskytovatelem s oprávněním České národní banky. Zápis v seznamu ČNB jsme samostatně neověřovali, vycházíme z údajů provozovatele.</p>\n<h2 id=\"pro-koho-je-vhodna\">Pro koho je vhodná</h2>\n<p>Klasický úvěr dává smysl, když předem víte, kolik potřebujete, a chcete pevnou splátku. Porovnejte jeho RPSN i s nabídkami bank. Flexibilní půjčka je pohodlná na menší a opakované výdaje, ale RPSN 29,90 % ji řadí mezi dražší možnosti. Nehodí se pro někoho, kdo splácí na hraně svých příjmů.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Cofidis ukazuje cenu před podpisem a u klasického úvěru uvádí RPSN od 11,46 % a nulový poplatek za sjednání. Zápory jsou dražší flexibilní produkt, nepovinné, ale dobře viditelně nabízené pojištění a sankce při prodlení. Než podepíšete, porovnejte RPSN z konkrétní nabídky s bankou i dalšími poskytovateli a spočítejte, jestli zvládnete splátku v nejhorším měsíci.</p>"
+}

@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import Drobecky from './Drobecky.astro';
+import Zkusenosti from './Zkusenosti.astro';
+import { type Clanek, datum, head, obr, telo } from '../lib/data';
+import { ldClanek } from '../lib/schema';
+const { c, typ } = Astro.props as { c: Clanek; typ: 'blog' | 'stranka' };
+const m = head(c.path), o = c.cover && obr(c.cover.src);
+const cesta: [string, string][] = typ === 'blog' ? [['Blog', '/blog/']] : [];
+---
+<Base m={m} path={c.path} ld={ldClanek(c.path, m, c, 'Article', [...cesta, [c.title, c.path]])} typ="article" clanek={c}>
+	<article class="obal clanek" data-pagefind-body={typ === 'blog' ? '' : undefined}>
+		<Drobecky cesta={cesta} />
+		<h1>{m.h1 || c.title}</h1>
+		{typ === 'blog' && <p class="meta"><a href="/o-nas/">Redakce Krátkých recenzí</a><span>Aktualizováno <time datetime={c.modified}>{datum(c.modified)}</time></span></p>}
+		{typ === 'blog' && c.cover && o && <figure class="recenze__foto"><img src={c.cover.src} srcset={o.srcset} sizes="(max-width: 800px) 100vw, 760px" width={o.w} height={o.h} alt={c.cover.alt} fetchpriority="high" /></figure>}
+		<div class="text" set:html={telo(c.body)} />
+		{typ === 'blog' && <Zkusenosti r={c} />}
+	</article>
+</Base>

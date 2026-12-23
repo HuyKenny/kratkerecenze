@@ -1,0 +1,68 @@
+{
+ "id": 5473,
+ "path": "/qr-kod-generator-zdarma-srovnani/",
+ "title": "QR kód zdarma: srovnání generátorů pro e-shopy, restaurace a letáky",
+ "date": "2026-11-14T21:34:05Z",
+ "modified": "2026-11-14T21:35:08Z",
+ "cover": {
+  "src": "/wp-content/uploads/2026/11/qr-kod-generator-zdarma-srovnani-2.webp",
+  "alt": "QR kód zdarma",
+  "w": 1200,
+  "h": 800
+ },
+ "nazev": "QR kód zdarma: srovnání generátorů pro e-shopy, restaurace a letáky",
+ "cats": [
+  114
+ ],
+ "tags": [],
+ "skore": null,
+ "shrnuti": "",
+ "klady": [],
+ "zapory": [],
+ "kriteria": [],
+ "zdroj": "",
+ "odkaz": "",
+ "toc": [
+  [
+   "shrnuti",
+   "Shrnutí"
+  ],
+  [
+   "staticky-nebo-dynamicky-rozhodnete-driv-nez-tisknete",
+   "Statický, nebo dynamický: rozhodněte dřív, než tisknete"
+  ],
+  [
+   "qrflowy-zdarma-bez-uctu-cesky",
+   "QRFlowy: zdarma bez účtu, česky"
+  ],
+  [
+   "qrcode-monkey-hodne-vzhledu-zdarma",
+   "QRCode Monkey: hodně vzhledu zdarma"
+  ],
+  [
+   "qr-code-generator-profesionalni-ale-placeny",
+   "QR Code Generator: profesionální, ale placený"
+  ],
+  [
+   "me-qr-velkorysy-limit-ale-s-reklamou",
+   "ME-QR: velkorysý limit, ale s reklamou"
+  ],
+  [
+   "srovnani-v-tabulce",
+   "Srovnání v tabulce"
+  ],
+  [
+   "co-zvolit-pro-e-shop-restauraci-a-letak",
+   "Co zvolit pro e-shop, restauraci a leták"
+  ],
+  [
+   "na-co-si-dat-pozor",
+   "Na co si dát pozor"
+  ],
+  [
+   "zaver",
+   "Závěr"
+  ]
+ ],
+ "body": "<p>QR kód dnes najdete na krabici z e-shopu, na stolku v restauraci i na letáku ve schránce. Vytvořit ho zabere minutu, ale volba generátoru rozhodne o tom, jestli bude kód fungovat i za dva roky, jestli zákazníkovi po naskenování neukáže reklamu a jestli se ostře vytiskne. Porovnali jsme čtyři generátory, které nabízejí verzi zdarma: QRFlowy, QRCode Monkey, QR Code Generator a ME-QR. Podmínky jsme kontrolovali na jejich webech 14. 11. 2026.</p>\n<p><em>Upozornění: QRFlowy patří do stejného portfolia webů jako Krátké recenze. Hodnotíme ho stejnými měřítky jako ostatní a jeho slabiny píšeme stejně otevřeně.</em></p>\n<h2 id=\"shrnuti\">Shrnutí</h2>\n<ul>\n<li><strong>Statický kód</strong> nese obsah přímo v sobě, nevyprší a nepotřebuje žádný server. Na trvalý odkaz, Wi-Fi nebo kontakt stačí.</li>\n<li><strong>Dynamický kód</strong> vede přes server provozovatele, takže můžete změnit cíl a měřit skeny, ale jste závislí na službě a obvykle platíte.</li>\n<li>Zdarma a bez reklamy jsou statické kódy u <strong>QRFlowy</strong> a <strong>QRCode Monkey</strong>.</li>\n<li><strong>ME-QR</strong> má štědrý tarif zdarma, ale kódy v něm podle ceníku zobrazují reklamu.</li>\n<li><strong>QR Code Generator</strong> je placená služba se zkušební dobou 14 dní.</li>\n</ul>\n<h2 id=\"staticky-nebo-dynamicky-rozhodnete-driv-nez-tisknete\">Statický, nebo dynamický: rozhodněte dřív, než tisknete</h2>\n<p>Tohle je nejdůležitější rozhodnutí celého článku. Statický QR kód obsahuje přímo text nebo webovou adresu. Funguje bez internetu na straně generátoru a nikdy nepřestane fungovat, dokud existuje cílová stránka. Nevýhoda: když se adresa změní, musíte kód vytisknout znovu.</p>\n<p>Dynamický kód obsahuje krátkou adresu na serveru poskytovatele, který návštěvníka přesměruje dál. Cíl můžete kdykoli změnit a vidíte počty skenů. Platíte ale závislostí: když služba skončí nebo přestanete platit, záleží na jejích podmínkách, co se s vytištěnými kódy stane. Před tiskem velkého nákladu si proto u dynamického kódu přečtěte, co poskytovatel slibuje po zrušení předplatného.</p>\n<h2 id=\"qrflowy-zdarma-bez-uctu-cesky\">QRFlowy: zdarma bez účtu, česky</h2>\n<p>Generátor QRFlowy má českou verzi a statické kódy vytvoří bez registrace a bez vodoznaku, i pro komerční použití. Kód se podle webu generuje přímo v prohlížeči, takže zadaný obsah neodchází na server. Umí deset typů obsahu, mimo jiné webovou adresu, kontaktní kartu, Wi-Fi a událost do kalendáře. Stáhnout jde PNG a WebP pro obrazovku a vektorové SVG a PDF pro tisk. Náhled kód po vykreslení přečte zpátky dekodérem a ukáže, jestli je čitelný, což se hodí hlavně při vkládání loga.</p>\n<p>Placené tarify (od 5 dolarů měsíčně) přidávají dynamické kódy, změnu cíle a statistiky. Ceník uvádí, že vytištěné dynamické kódy po zrušení předplatného dál přesměrovávají a zamkne se jen úprava a statistiky. Část funkcí vyšších tarifů (hromadné generování, vlastní domény) je v ceníku označená jako „zatím nehotové“. Pokud stačí statický kód, vyzkoušejte <a href=\"https://qrflowy.com/cs/qr-kod-generator\" rel=\"noopener\" target=\"_blank\">českou verzi generátoru QRFlowy</a>.</p>\n<h2 id=\"qrcode-monkey-hodne-vzhledu-zdarma\">QRCode Monkey: hodně vzhledu zdarma</h2>\n<p>QRCode Monkey je zavedený bezplatný generátor statických kódů s bohatými úpravami vzhledu: barvy, přechody, tvary bodů a rohů a vlastní logo do 2 MB. Exportuje PNG, SVG, PDF a EPS, jen PDF a EPS nepodporují barevné přechody. Rozhraní je anglicky (a v dalších jazycích, česky ne) a na stránce se objevuje reklama na placenou službu provozovatele pro dynamické kódy. Pro grafika, který chce kód sladit s designem obalu, je to silná volba.</p>\n<h2 id=\"qr-code-generator-profesionalni-ale-placeny\">QR Code Generator: profesionální, ale placený</h2>\n<p>Služba qr-code-generator.com, kterou provozuje Bitly Europe, cílí na firmy a marketing. Nabízí zkušební dobu 14 dní bez platební karty. Nejnižší tarif Starter podle ceníku obsahuje 2 dynamické kódy a 10 000 skenů, vyšší tarify přidávají hromadné vytváření z CSV, API a více uživatelů. Ceny se na stránce v době kontroly načítaly až skriptem, proto je neuvádíme. Pozor, aby se kódy vytvořené ve zkušební době nedostaly do tisku dřív, než víte, jestli budete platit.</p>\n<h2 id=\"me-qr-velkorysy-limit-ale-s-reklamou\">ME-QR: velkorysý limit, ale s reklamou</h2>\n<p>ME-QR má české rozhraní a tarif zdarma „navždy“ s limitem 10 000 vytvořených kódů, neomezenými skeny a statistikami. Ceník ale u bezplatného tarifu výslovně uvádí, že všechny QR kódy jsou s reklamou. Pro firmu, která kód tiskne na menu nebo obal, je to zásadní: zákazník po naskenování nejdřív uvidí cizí reklamu. Placené tarify Lite a Premium reklamu odstraňují.</p>\n<h2 id=\"srovnani-v-tabulce\">Srovnání v tabulce</h2>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Generátor</th>\n<th>Česky</th>\n<th>Statický zdarma</th>\n<th>Reklama/vodoznak</th>\n<th>Tiskové formáty</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>QRFlowy</td>\n<td>ano</td>\n<td>ano, bez účtu</td>\n<td>ne</td>\n<td>SVG, PDF</td>\n</tr>\n<tr>\n<td>QRCode Monkey</td>\n<td>ne</td>\n<td>ano</td>\n<td>ne (reklama jen na webu)</td>\n<td>SVG, PDF, EPS</td>\n</tr>\n<tr>\n<td>QR Code Generator</td>\n<td>ne</td>\n<td>zkušebně 14 dní</td>\n<td>podle tarifu</td>\n<td>podle tarifu</td>\n</tr>\n<tr>\n<td>ME-QR</td>\n<td>ano</td>\n<td>ano, s účtem</td>\n<td>reklama u tarifu zdarma</td>\n<td>podle tarifu</td>\n</tr>\n</tbody>\n</table></div>\n<h2 id=\"co-zvolit-pro-e-shop-restauraci-a-letak\">Co zvolit pro e-shop, restauraci a leták</h2>\n<p><strong>E-shop:</strong> kód na obalu nebo v balíčku obvykle vede na stránku s návodem, recenzí nebo slevou na další nákup. Pokud je adresa trvalá, stačí statický kód. Když chcete měřit, kolik lidí skenuje, přidejte do adresy UTM parametry a uvidíte to v analytice webu i bez dynamického kódu.</p>\n<p><strong>Restaurace:</strong> menu na stolku se mění, ale adresa menu na webu nemusí. Nejjednodušší je nechat kód vést na pevnou stránku s jídelním lístkem, kterou průběžně upravujete. Dynamický kód dává smysl, když menu střídáte mezi různými soubory nebo službami. Reklama po naskenování je u restaurace nepřijatelná.</p>\n<p><strong>Letáky a plakáty:</strong> stahujte vektor (SVG nebo PDF), aby byl kód ostrý v jakékoli velikosti. Nechte kolem kódu bílý okraj, nezmenšujte ho pod rozumnou velikost pro vzdálenost, ze které se bude skenovat, a před tiskem ho otestujte na dvou různých telefonech.</p>\n<h2 id=\"na-co-si-dat-pozor\">Na co si dát pozor</h2>\n<ul>\n<li>Kód s reklamou nebo s cizí přesměrovací doménou poškodí důvěru zákazníků.</li>\n<li>U dynamických kódů si přečtěte, co se stane po skončení zkušební doby nebo předplatného.</li>\n<li>Logo uprostřed nechte malé a zvyšte korekci chyb, jinak se kód nenačte.</li>\n<li>Málo kontrastní barvy (světlý kód na světlém pozadí) čtečky nezvládnou.</li>\n</ul>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Pro většinu malých firem stačí statický kód zdarma. Česky a bez účtu ho nabízí QRFlowy, nejvíc úprav vzhledu QRCode Monkey. Dynamický kód plaťte, jen když opravdu potřebujete měnit cíl nebo měřit skeny, a vybírejte podle toho, co poskytovatel slibuje po zrušení. Bezplatné tarify s reklamou se na tištěné materiály nehodí.</p>\n<p><small>Úvodní fotografie: Kampus Production / Pexels.</small></p>"
+}

@@ -1,0 +1,101 @@
+{
+ "id": 5172,
+ "path": "/recenze-rande/",
+ "title": "Rande.cz recenze: zdarma, VIP od 50 Kč za SMS a smazání účtu",
+ "date": "2026-10-14T05:35:33Z",
+ "modified": "2026-12-16T15:08:05Z",
+ "cover": {
+  "src": "/wp-content/uploads/2026/10/rande-vip-sms-2026-10.webp",
+  "alt": "Rande.cz: stránka SMS Rande, VIP členství za 50, 79 a 99 Kč přes SMS (12, 20 a 26 dnů), stav k 17. 10. 2026",
+  "w": 578,
+  "h": 293
+ },
+ "nazev": "Rande.cz",
+ "cats": [
+  100
+ ],
+ "tags": [],
+ "skore": 7,
+ "shrnuti": "Základ je zdarma, VIP přes SMS za 50, 79 a 99 Kč na 15, 24 a 30 dnů, bez automatického prodlužování. Web ale na jiném místě uvádí kratší délky a ceny kartou nejsou veřejné. Zaplacené se při zrušení nevrací.",
+ "klady": [
+  "Registrace a základní verze zdarma",
+  "Ceník VIP přes SMS je veřejný (50, 79, 99 Kč)",
+  "Provozovatel tvrdí, že nedělá automatické ani opakované platby",
+  "Provozovatel TANGER infosystems v ARES od roku 1994",
+  "Kontakt: formulář, e-mail a telefon v pracovní dny",
+  "Odvolání proti automatickému zablokování účtu do 14 dnů"
+ ],
+ "zapory": [
+  "Délky VIP se na webu liší (15/24/30 vs. 12/20/26 dní)",
+  "Ceny platby kartou, převodem a kreditů nejsou veřejné",
+  "Zaplacené se při zrušení účtu nevrací",
+  "Podmínky zakazují VPN a mohou vést k blokaci přístupu",
+  "Provozovatel může zrušit účet bez zdůvodnění",
+  "Podpora telefonem jen v pracovní dny 8 až 16"
+ ],
+ "kriteria": [
+  {
+   "nazev": "Užitek za peníze",
+   "hodnota": 7,
+   "zduvodneni": "Zdarma lze používat a VIP přes SMS stojí 50 až 99 Kč, ale délky se na webu liší.",
+   "zdroj": "rande.cz (úvod, podmínky, ceník SMS), ARES, 14. 10. 2026"
+  },
+  {
+   "nazev": "Jak to funguje v praxi",
+   "hodnota": 6,
+   "zduvodneni": "Profil, požadavky a vzkazy jsme sami nezkoušeli, funkce VIP jsou na webu popsané.",
+   "zdroj": "rande.cz (úvod, podmínky, ceník SMS), ARES, 14. 10. 2026"
+  },
+  {
+   "nazev": "Skryté podmínky",
+   "hodnota": 5,
+   "zduvodneni": "Ceny kartou jsou za přihlášením, nesoulad délek VIP a zaplacené se nevrací.",
+   "zdroj": "rande.cz (úvod, podmínky, ceník SMS), ARES, 14. 10. 2026"
+  },
+  {
+   "nazev": "Podpora a spolehlivost",
+   "hodnota": 6,
+   "zduvodneni": "Telefon v pracovní dny 8 až 16, formulář a e-mail. Provozovatel je od 1994 v ARES.",
+   "zdroj": "rande.cz (úvod, podmínky, ceník SMS), ARES, 14. 10. 2026"
+  },
+  {
+   "nazev": "Pro koho to je",
+   "hodnota": 7,
+   "zduvodneni": "Pro českou seznamku s prostým základem a krátkým VIP.",
+   "zdroj": "rande.cz (úvod, podmínky, ceník SMS), ARES, 14. 10. 2026"
+  }
+ ],
+ "zdroj": "reserse",
+ "odkaz": "https://www.rande.cz/",
+ "toc": [
+  [
+   "co-seznamka-nabizi",
+   "Co seznamka nabízí"
+  ],
+  [
+   "jak-funguje-registrace-a-profil",
+   "Jak funguje registrace a profil"
+  ],
+  [
+   "cena-a-placene-funkce",
+   "Cena a placené funkce"
+  ],
+  [
+   "bezpecnost-a-soukromi",
+   "Bezpečnost a soukromí"
+  ],
+  [
+   "podpora-a-zruseni-uctu",
+   "Podpora a zrušení účtu"
+  ],
+  [
+   "pro-koho-je-vhodna",
+   "Pro koho je vhodná"
+  ],
+  [
+   "verdikt",
+   "Verdikt"
+  ]
+ ],
+ "body": "<p>Rande.cz je česká seznamka, kterou podle provozovatele na webu najdete od roku 1999. Na úvodní straně slibuje plnohodnotnou verzi zdarma, placené VIP členství a „žádné automatické/opakované platby“. Služba je určená dospělým, 18+. Veřejné stránky, podmínky a ceník SMS jsme prošli 14. 10. 2026. Neregistrovali jsme se ani nic neplatili, takže popisujeme jen to, co uvádí provozovatel.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Podle webu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Provozovatel</td>\n<td>TANGER infosystems, s.r.o., Keltičkova 62, Ostrava, IČO 60705078</td>\n</tr>\n<tr>\n<td>Minimální věk</td>\n<td>18 let</td>\n</tr>\n<tr>\n<td>Cena</td>\n<td>základ zdarma; VIP přes SMS od 50 Kč; ceny platby kartou, převodem a kreditů jsou po přihlášení</td>\n</tr>\n<tr>\n<td>Platba</td>\n<td>bankovní převod, karta přes platební bránu, kredity, SMS</td>\n</tr>\n<tr>\n<td>Automatické prodlužování</td>\n<td>ne</td>\n</tr>\n<tr>\n<td>Zrušení účtu</td>\n<td>v sekci Můj účet; nevratné, zaplacená úhrada se nevrací</td>\n</tr>\n<tr>\n<td>Reklamace</td>\n<td>řeší provozovatel do 30 dnů</td>\n</tr>\n<tr>\n<td>Podpora</td>\n<td>formulář Napište nám, podpora@rande.cz, +420 595 227 111 (pracovní dny 8:00 až 16:00)</td>\n</tr>\n</tbody>\n</table><figcaption>Přehled Rande.cz na jednu stránku, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"co-seznamka-nabizi\">Co seznamka nabízí</h2>\n<p>Seznamka pracuje s profilem a požadavky na protějšek: po registraci vyplníte údaje o sobě i o tom, koho hledáte, a Rande.cz podle kritérií nabízí vhodné lidi, kterým můžete psát vzkazy. K tomu patří hodnocení fotek, deníčky, diskuze a vyhledávání podle věku, kraje a záměru. Provozovatel na úvodní straně uvádí „více než 230 000 uživatelů“ a ve stejném textu „více než 25 let“, na stránce O nás píše o 27 letech. Jsou to tvrzení provozovatele, neověřujeme je. Bez registrace lze procházet část profilů tlačítkem Vstoupit bez registrace.</p>\n<h2 id=\"jak-funguje-registrace-a-profil\">Jak funguje registrace a profil</h2>\n<p>Registrace je podle podmínek zdarma a vyžaduje platný e-mail a heslo, případně přihlášení přes Google. Služba je jen pro osoby od 18 let. Podmínky zakazují duplicitní a strojově generované profily, fotografie vytvořené nebo upravené umělou inteligencí, odkazy na jiné weby, reklamu a automatické zasílání zpráv. Provozovatel k moderaci používá automatizované nástroje včetně AI, které podle podmínek běží lokálně, a může profil zrušit i bez zdůvodnění. Proti automatickému rozhodnutí se lze do 14 dnů odvolat. Za zmínku stojí zákaz skrývat identitu zařízení, například přes VPN, jinak může provozovatel zablokovat přístup.</p>\n<h2 id=\"cena-a-placene-funkce\">Cena a placené funkce</h2>\n<p>Základ je zdarma. VIP členství přidává mimo jiné méně reklam, delší vzkazy (2 000 místo 600 znaků), větší fotoalbum, archiv vzkazů, přehled, kdo si vás přidal mezi přátele, a čas přečtení odeslaných zpráv. Platit lze bankovním převodem, kartou přes platební bránu, kredity nebo SMS. Ceník SMS z 14. 10. 2026:</p>\n<ul>\n<li>50 Kč za VIP na 15 dnů (číslo 9033350)</li>\n<li>79 Kč za 24 dnů (9033379)</li>\n<li>99 Kč za 30 dnů (9033399)</li>\n<li>SMS služby: přečtení vzkazu 20 Kč, odeslání vzkazu 3 Kč</li>\n</ul>\n<p>Pozor na nesoulad: jiný text na stejné stránce uvádí za stejné částky 12, 20 a 26 dnů. Před odesláním SMS si ověřte aktuální počet dnů. Ceny platby kartou, převodem a kreditů jsme na veřejných stránkách nenašli, jsou po přihlášení. Automatické prodlužování podle úvodní strany neexistuje.</p>\n<figure><img alt=\"Rande.cz: stránka SMS Rande, VIP členství za 50, 79 a 99 Kč přes SMS (12, 20 a 26 dnů), stav k 17. 10. 2026\" height=\"293\" src=\"/wp-content/uploads/2026/10/rande-vip-sms-2026-10.webp\" width=\"578\"/><figcaption>Stránka SMS Rande, ceník VIP členství přes SMS, stav k 17. 10. 2026</figcaption></figure>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>VIP přes SMS</th>\n<th>Cena</th>\n<th>Číslo</th>\n<th>Délka podle ceníku SMS</th>\n<th>Délka na stránce SMS Rande</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>VIP</td>\n<td>50 Kč</td>\n<td>9033350</td>\n<td>15 dnů</td>\n<td>12 dnů</td>\n</tr>\n<tr>\n<td>VIP</td>\n<td>79 Kč</td>\n<td>9033379</td>\n<td>24 dnů</td>\n<td>20 dnů</td>\n</tr>\n<tr>\n<td>VIP</td>\n<td>99 Kč</td>\n<td>9033399</td>\n<td>30 dnů</td>\n<td>26 dnů</td>\n</tr>\n<tr>\n<td>Přečtení vzkazu</td>\n<td>20 Kč</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Odeslání vzkazu</td>\n<td>3 Kč</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table><figcaption>Ceník SMS Rande.cz, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"bezpecnost-a-soukromi\">Bezpečnost a soukromí</h2>\n<p>Podmínky popisují zpracování údajů a zákaz zasílání erotických materiálů bez souhlasu, uživatel smí nahlásit obtěžování. Nestačí ale spoléhat na pravidla: na seznamkách se vyskytují falešné profily a žádosti o peníze, proto neposílejte peníze ani platební údaje a první schůzku domluvte na veřejném místě. Údaje, které do profilu vložíte, mohou vidět a zpracovat ostatní uživatelé. Podmínky uvádějí zpracovatele jako PayU (platební brána) a Pays.cz (SMS) a souhlas s cookies a reklamními partnery.</p>\n<h2 id=\"podpora-a-zruseni-uctu\">Podpora a zrušení účtu</h2>\n<p>Provozovatelem je TANGER infosystems, s.r.o., Keltičkova 62, Ostrava, IČO 60705078 (ARES: vznik 1994). Kontakt: formulář Napište nám, e-mail podpora@rande.cz a telefon +420 595 227 111 v pracovní dny 8:00 až 16:00. Účet zrušíte v sekci Můj účet. Smazání je nevratné. Zaplacená úhrada se při zrušení registrace nevrací a právo odstoupit od digitální služby zaniká jejím zprovozněním. Reklamace řeší provozovatel do 30 dnů. Neaktivní účet (nad 6 měsíců) může být zrušen.</p>\n<h2 id=\"pro-koho-je-vhodna\">Pro koho je vhodná</h2>\n<p>Pro ty, kdo chtějí českou seznamku, kde základ nic nestojí a placené VIP lze koupit na pár dní bez předplatného. Pro uživatele, kteří chtějí psát dlouhé vzkazy a vidět statistiky, se VIP hodí. Kdo čeká moderní aplikaci nebo ověřené profily, informace na webu nenajde.</p>\n<p>Až si s někým domluvíte schůzku, tipy na místa podle typu rande (venku, na kulturu, aktivně i doma) shrnuje přehled <a href=\"https://sbalit.cz/kam-na-rande/\" rel=\"nofollow noopener\" target=\"_blank\">kam vyrazit na rande</a>.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Rande.cz je cenově průhledné jen částečně: SMS ceny jsou jasné a opakované platby nehrozí, ale délky VIP se na webu liší, ostatní ceny jsou za přihlášením a zaplacené se nevrací. Před nákupem si ověřte počet dnů a cenu pro zvolený způsob platby.</p>"
+}

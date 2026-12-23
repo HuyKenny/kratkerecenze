@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import Drobecky from './Drobecky.astro';
+import Skore from './Skore.astro';
+import Znak from './Znak.astro';
+import { type Kat, ROK, cislo, datum, deti, head, maly, odstavce, pocet, pocetV, predci, zebricek } from '../lib/data';
+import { ldKategorie } from '../lib/schema';
+const { k } = Astro.props as { k: Kat };
+const m = head(k.path), D = deti(k.id), vse = zebricek(k.id);
+const hodn = vse.filter((r) => r.skore || r.klady.length || r.zapory.length), ost = vse.filter((r) => !hodn.includes(r));
+const zmena = vse.map((r) => r.modified).sort().at(-1);
+const faq = k.faq.filter((f: any) => f.otazka && f.odpoved) as { otazka: string; odpoved: string }[];
+const n = maly(k.name);
+---
+<Base m={m} path={k.path} ld={ldKategorie(k)}>
+	<div class="obal kat">
+		<Drobecky cesta={[['Kategorie', '/kategorie/'], ...predci(k).map((x) => [x.name, x.path] as [string, string])]} />
+		<h1>{m.h1 || k.name}</h1>
+		<p class="meta"><span>{pocet(vse.length, 'recenze', 'recenze', 'recenzí')}</span>{zmena && <span>Aktualizováno <time datetime={zmena}>{datum(zmena)}</time></span>}<a href="/jak-hodnotime/">Jak hodnotíme</a></p>
+		{D.length > 0 && <ul class="podkat">{D.map((d) => <li><a href={d.path}>{d.name}<span>{pocetV(d.id)}</span></a></li>)}</ul>}
+		{k.uvod && <div class="text kat__uvod" set:html={odstavce(k.uvod)} />}
+		{hodn.length > 0 && <ol class="zebricek">{hodn.map((r, i) => (
+			<li>
+				<span class="zebricek__n">{i + 1}</span><Znak r={r} />
+				<div class="zebricek__co"><h2><a href={r.path}>{r.nazev}</a></h2>
+					{r.klady[0] && <p class="plus">{r.klady[0]}</p>}{r.zapory[0] && <p class="minus">{r.zapory[0]}</p>}</div>
+				<Skore n={r.skore} /><a class="tlacitko tlacitko--druhe" href={r.path} aria-label={`Recenze ${r.nazev}`}>Recenze</a>
+			</li>))}</ol>}
+		<p class="male provize">Pořadí určuje skóre redakce. Část odkazů v recenzích je partnerská, na pořadí to nemá vliv.</p>
+		{hodn.length >= 3 && <section class="text sirsi"><h2>Srovnání: {n} {ROK}</h2><div class="tabulka"><table><thead><tr><th>Název</th><th>Skóre</th>{hodn[0].kriteria.slice(0, 4).map((x) => <th>{x.nazev}</th>)}</tr></thead><tbody>{hodn.slice(0, 15).map((r) => <tr><td><a href={r.path}>{r.nazev}</a></td><td><b>{r.skore ? cislo(r.skore) : '–'}</b></td>{hodn[0].kriteria.slice(0, 4).map((x) => { const v = r.kriteria.find((y) => y.nazev === x.nazev)?.hodnota; return <td>{v == null ? '–' : cislo(v)}</td>; })}</tr>)}</tbody></table></div></section>}
+		{k.pruvodce && <section class="text"><h2>{D.length ? 'Jak se zorientovat' : 'Jak vybrat'}: {n}</h2><Fragment set:html={odstavce(k.pruvodce)} /></section>}
+		{faq.length > 0 && <section class="faq"><h2>Časté otázky</h2>{faq.map((f) => <details><summary>{f.otazka}</summary><div class="text" set:html={odstavce(f.odpoved)} /></details>)}</section>}
+		{k.zaver && <section class="text"><h2>Shrnutí</h2><Fragment set:html={odstavce(k.zaver)} /></section>}
+		{ost.length > 0 && <section class="text"><h2>Další články v kategorii</h2><ul>{ost.map((r) => <li><a href={r.path}>{r.title}</a></li>)}</ul></section>}
+	</div>
+</Base>

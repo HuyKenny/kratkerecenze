@@ -1,0 +1,53 @@
+name: build-deploy
+
+# Static site → Cloudflare Pages (project "kratkerecenze"). Comments approved in /sprava/ are baked into HTML by the nightly run.
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md']
+  schedule:
+    - cron: '23 1 * * *'
+  workflow_dispatch:
+    inputs:
+      quick:
+        description: 'Rychlá oprava (CSS/JS/text): build + deploy bez kontroly parity a secret scanu'
+        type: boolean
+        default: true
+permissions:
+  contents: read
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      PUBLIC_TURNSTILE_KEY: ${{ vars.PUBLIC_TURNSTILE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: ${{ inputs.quick && 1 || 0 }}
+      - name: Secret scan
+        if: ${{ !inputs.quick && github.event_name != 'schedule' }}
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Reader comments
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "::warning::CLOUDFLARE_API_TOKEN not set — build only"; exit 0; fi
+          node scripts/pull-comments.mjs
+      - run: npm run build
+      - if: ${{ !inputs.quick }}
+        run: npm run check
+      - name: Deploy
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then exit 0; fi
+          npx wrangler pages deploy --branch=main --commit-hash="$(git rev-parse HEAD)" --commit-dirty=true

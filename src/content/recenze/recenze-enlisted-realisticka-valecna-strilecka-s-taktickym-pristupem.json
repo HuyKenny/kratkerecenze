@@ -1,0 +1,99 @@
+{
+ "id": 3510,
+ "path": "/recenze-enlisted-realisticka-valecna-strilecka-s-taktickym-pristupem/",
+ "title": "Recenze: Enlisted – Realistická válečná střílečka s taktickým přístupem",
+ "date": "2023-11-28T16:37:54Z",
+ "modified": "2026-10-11T16:45:37Z",
+ "cover": {
+  "src": "/wp-content/uploads/2024/12/Enlisted.jpg",
+  "alt": "",
+  "w": 616,
+  "h": 353
+ },
+ "nazev": "Enlisted",
+ "cats": [
+  140
+ ],
+ "tags": [],
+ "skore": 6,
+ "shrnuti": "Realistická válečná střílečka s taktickým tempem, která sedne fanouškům Hell Let Loose nebo starších dílů Call of Duty. Recenze ale u free-to-play hry neuvádí jedinou částku ani to, jestli se dá koupit výhoda v boji.",
+ "klady": [
+  "Realistické a taktické pojetí boje",
+  "Sedne fanouškům Hell Let Loose a starších válečných stříleček",
+  "Vstup do hry je zdarma"
+ ],
+ "zapory": [
+  "U free-to-play hry recenze neuvádí jedinou konkrétní částku",
+  "Není jasné, jestli placení přináší výhodu v boji",
+  "Chybí údaj o velikosti hráčské základny"
+ ],
+ "kriteria": [
+  {
+   "nazev": "Užitek za peníze",
+   "hodnota": 6,
+   "zduvodneni": "Taktická válečná střílečka zdarma, která má svoje publikum. Ceny nákupů recenze neuvádí.",
+   "zdroj": "odhad redakce"
+  },
+  {
+   "nazev": "Jak to funguje v praxi",
+   "hodnota": 7,
+   "zduvodneni": "Taktické tempo a realistické pojetí boje fungují a mají svoje publikum.",
+   "zdroj": "odhad redakce"
+  },
+  {
+   "nazev": "Skryté podmínky",
+   "hodnota": 5,
+   "zduvodneni": "Jestli placení přináší výhodu v boji, si ověříte v obchodě hry.",
+   "zdroj": "odhad redakce"
+  },
+  {
+   "nazev": "Podpora a spolehlivost",
+   "hodnota": 5,
+   "zduvodneni": "O velikosti hráčské základny ani o podpoře hry se nic nepíše.",
+   "zdroj": "odhad redakce"
+  },
+  {
+   "nazev": "Pro koho to je",
+   "hodnota": 7,
+   "zduvodneni": "Pro fanoušky realistických válečných stříleček s trpělivostí. Ne pro rychlou akci.",
+   "zdroj": "text recenze"
+  }
+ ],
+ "zdroj": "prehled",
+ "odkaz": "https://espolupracecz.go2cloud.org/aff_c?offer_id=1428&aff_id=18313",
+ "toc": [
+  [
+   "hlavni-koncept-hry",
+   "Hlavní koncept hry"
+  ],
+  [
+   "herni-mechanismy",
+   "Herní mechanismy"
+  ],
+  [
+   "grafika-a-zvuk",
+   "Grafika a zvuk"
+  ],
+  [
+   "monetizace-a-free-to-play-model",
+   "Monetizace a free-to-play model"
+  ],
+  [
+   "na-co-si-dat-pozor",
+   "Na co si dát pozor"
+  ],
+  [
+   "kdy-sahnout-po-enlisted-a-kdy-radeji-ne",
+   "Kdy sáhnout po Enlisted a kdy raději ne"
+  ],
+  [
+   "na-co-si-dat-u-enlisted-pozor",
+   "Na co si dát u Enlisted pozor"
+  ],
+  [
+   "shrnuti-na-zaver",
+   "Shrnutí na závěr"
+  ]
+ ],
+ "body": "<p>Enlisted je multiplayerová střílečka z pohledu první osoby (FPS), která se odehrává během druhé světové války. Hru vytvořilo vývojářské studio Darkflow Software a vydalo Gaijin Entertainment, známé díky hitu War Thunder. Hlavním tahákem hry je její zaměření na realistickou válečnou atmosféru, týmovou hru a taktický přístup. Na rozdíl od mnoha jiných FPS her se Enlisted nesoustředí pouze na samotného hráče, ale i na řízení celé jednotky vojáků, což přináší zcela nový rozměr hraní.</p>\n<p>Hra nabízí intenzivní zážitek z bitev na známých historických bojištích druhé světové války, s detailně zpracovanými zbraněmi, vozidly a taktikami té doby. Enlisted kombinuje pohlcující akci s prvky strategie a týmové spolupráce, díky čemuž je zajímavou volbou pro hráče, kteří hledají něco mezi hardcore simulátorem a akční arkádou.<br/>\n<iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/34TB7NnfI9I?si=O5etaFNr_vTHQ7fb\" title=\"YouTube video player\"></iframe></p>\n<h2 id=\"hlavni-koncept-hry\">Hlavní koncept hry</h2>\n<p>Enlisted vás staví do role velitele jednotky vojáků, kteří bojují na frontě během druhé světové války. Hra je rozdělena do několika historických kampaní, z nichž každá se zaměřuje na konkrétní události a regiony války, například:</p>\n<ul>\n<li>Bitva o Moskvu: Boje mezi Německem a Sovětským svazem na východní frontě.</li>\n<li>Normandie: Vylodění spojenců a následné boje v severní Francii.</li>\n<li>Berlín: Poslední fáze války a dobytí německého hlavního města.</li>\n<li>Tunis: Konflikty v severní Africe mezi spojenci a osou.</li>\n</ul>\n<p>Každá kampaň má své unikátní mapy, vybavení, vojáky a taktiky, což zajišťuje rozmanitost a dlouhou herní dobu.</p>\n<h2 id=\"herni-mechanismy\">Herní mechanismy</h2>\n<h4>1. Squad systém</h4>\n<p>Enlisted přináší inovativní systém velení, kdy hráč neovládá pouze jednu postavu, ale celou jednotku vojáků. Každý hráč si vytvoří svůj squad (jednotku), která se skládá z několika vojáků různých specializací (např. střelec, kulometčík, odstřelovač, sapér).</p>\n<p>Herní dynamika: Během hry ovládáte jednoho vojáka z jednotky, zatímco ostatní vojáci jsou řízeni umělou inteligencí (AI). Pokud zemřete, můžete se okamžitě přepnout na jiného člena jednotky.</p>\n<p>Taktické možnosti: Velitel jednotky může dávat rozkazy ostatním vojákům, například se přesunout na určité místo, bránit pozici nebo zaútočit na nepřítele.</p>\n<p>Vylepšování jednotky: Každou jednotku můžete postupně vylepšovat – od zbraní a vybavení až po schopnosti vojáků.</p>\n<p>Tento systém přináší větší plynulost hry, protože po smrti se ihned můžete vrátit do akce, a zároveň umožňuje více taktického plánování.</p>\n<h4>2. Historická autenticita</h4>\n<p>Enlisted se snaží přiblížit realitě druhé světové války:</p>\n<p>Autentické zbraně: Hra nabízí pestrou nabídku historických zbraní, od pušek jako Kar98k nebo Mosin-Nagant, přes kulomety jako MG34, až po granátomety a plamenomety. Každá zbraň má své realistické vlastnosti, jako je zpětný ráz, přesnost a nabíjení.</p>\n<p>Vozidla: Hráči mohou ovládat tanky, letadla a další vojenskou techniku, což přidává nový rozměr do boje. Například v Normandii můžete usednout do amerického tanku Sherman nebo německého Panthera.</p>\n<p>Uniformy a vybavení: Každá kampaň má unikátní vojáky, kteří nosí autentické uniformy a vybavení z daného období.</p>\n<h4>3. Týmová spolupráce</h4>\n<p>Enlisted klade důraz na týmovou hru. Hráči musí spolupracovat, aby obsadili strategické body, bránili území nebo plnili úkoly mise. Samostatné hraní zde není tak efektivní jako koordinace s ostatními hráči.</p>\n<p>Režimy: Hra nabízí různé herní režimy, jako jsou útok, obrana, nebo boj o kontrolu nad určitými body na mapě.</p>\n<p>Komunikace: Hra podporuje hlasovou a textovou komunikaci, která je klíčová pro úspěšné plnění úkolů.</p>\n<h4>4. Postup a vylepšení</h4>\n<p>Enlisted má propracovaný systém postupu, který hráče motivuje k dalšímu hraní. Každý zápas vám přináší zkušenosti, které můžete využít k vylepšení své armády.</p>\n<p>Odemknutí nových jednotek: Jak postupujete kampaní, odemykáte nové jednotky, zbraně a vybavení.</p>\n<p>Vylepšení zbraní: Zbraně lze vylepšovat, aby měly lepší statistiky, jako je přesnost nebo rychlost střelby.</p>\n<p>Výzkum: Hráči mohou odemykat pokročilé techniky, které zlepšují jejich jednotky nebo zpřístupňují nové vybavení.</p>\n<h2 id=\"grafika-a-zvuk\">Grafika a zvuk</h2>\n<p>Enlisted se může pochlubit kvalitní grafikou, která je zaměřená na detailní zpracování prostředí, zbraní a postav. Mapy jsou vizuálně rozmanité a realistické, což přispívá k ponoření do hry. Výbuchy, kouř, trosky budov – vše působí realisticky a dynamicky.</p>\n<p>Zvukový design je další silnou stránkou hry. Zbraně zní přesvědčivě, od střelby po nabíjení. Výkřiky vojáků, exploze granátů a hluk bojového pole vytvářejí autentickou válečnou atmosféru.</p>\n<h2 id=\"monetizace-a-free-to-play-model\">Monetizace a free-to-play model</h2>\n<p>Enlisted je free-to-play hra, což znamená, že si ji můžete zahrát zdarma. Monetizace je založena na mikrotransakcích, které zahrnují:</p>\n<ul>\n<li>Premium účet: Umožňuje rychlejší získávání zkušeností.</li>\n<li>Nákup kosmetických předmětů: Hráči si mohou zakoupit unikátní skiny nebo ozdoby pro své vojáky a zbraně.</li>\n<li>Premium jednotky: Nabízejí speciální jednotky s unikátním vybavením.</li>\n</ul>\n<p>I když hra obsahuje mikrotransakce, není přímo „pay-to-win“ – hráči si mohou vše odemknout také hraním, ale proces je časově náročnější.</p>\n<h2 id=\"na-co-si-dat-pozor\">Na co si dát pozor</h2>\n<h4>Výhody:</h4>\n<ul>\n<li>Historická přesnost: Detailní zpracování zbraní, vozidel a prostředí z druhé světové války.</li>\n<li>Inovativní systém jednotek: Možnost ovládat squad a přepínat mezi vojáky přináší svěžest do žánru FPS.</li>\n<li>Kvalitní grafika a zvuk: Vizuální zpracování a autentický zvuk vytvářejí pohlcující válečnou atmosféru.</li>\n<li>Dynamické bitvy: Akce je rychlá, intenzivní a nutí hráče takticky přemýšlet.</li>\n<li>Free-to-play: Hru si můžete zahrát zdarma, což je velké plus.</li>\n</ul>\n<h4>Nevýhody:</h4>\n<ul>\n<li>AI jednotky: Umělá inteligence může být občas nevyzpytatelná a méně efektivní.</li>\n<li>Opakující se gameplay: Po delším hraní mohou některé mise působit repetitivně.</li>\n<li>Mikrotransakce: Nákupy mohou poskytnout výhodu hráčům, kteří investují reálné peníze.</li>\n</ul>\n<h2 id=\"kdy-sahnout-po-enlisted-a-kdy-radeji-ne\">Kdy sáhnout po Enlisted a kdy raději ne</h2>\n<p>Enlisted je ideální pro fanoušky válečných stříleček, kteří hledají větší realističnost a strategii. Hráči, kteří mají rádi hry jako Battlefield, Call of Duty: World at War nebo Hell Let Loose, si zde přijdou na své.</p>\n<h2 id=\"na-co-si-dat-u-enlisted-pozor\">Na co si dát u Enlisted pozor</h2>\n<p>Free-to-play u válečné střílečky znamená jednu konkrétní otázku: dá se za peníze koupit lepší výbava? Recenze má o monetizaci vlastní kapitolu, ale ani jednu částku a ani jednu větu o tom, jestli placený hráč získává výhodu v boji. Právě to rozhoduje, jestli má smysl začínat.</p>\n<p>Realistický a taktický přístup je hlavní přednost, ale zároveň to znamená pomalejší tempo a vyšší nároky na trpělivost. Kdo přichází z rychlých stříleček, bude první hodiny umírat, aniž by pochopil proč.</p>\n<p>Chybí i údaj o velikosti hráčské základny. U online hry rozhoduje o čekání na zápas i o tom, jestli hra bude žít za rok.</p>\n<p>Sami jsme to nezkoušeli. Podklad k téhle recenzi tvoří veřejně dostupné podmínky a parametry.</p>\n<h2 id=\"shrnuti-na-zaver\">Shrnutí na závěr</h2>\n<p>Enlisted je vynikající válečná střílečka, která kombinuje akční a taktický přístup s historickou autentičností. Hra nabízí nový pohled na žánr FPS díky systému squadů a realistickému zpracování. I přes drobné nedostatky si hra zaslouží pozornost a je dobrou volbou pro hráče, kteří hledají něco mezi arkádou a simulátorem.</p>"
+}

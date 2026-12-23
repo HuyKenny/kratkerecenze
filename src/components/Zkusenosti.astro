@@ -1,0 +1,32 @@
+---
+import { type Clanek, cislo, datum, komentareK, pocet, souhrn } from '../lib/data';
+const { r } = Astro.props as { r: Clanek };
+const vse = komentareK(r.id).sort((a, b) => (a.datum < b.datum ? 1 : -1));
+const hl = vse.filter((k) => !k.parent);
+const s = souhrn(r.id);
+const slovy = ['', 'Špatné', 'Slabé', 'Průměrné', 'Dobré', 'Výborné'];
+---
+<section class="zkusenosti" id="zkusenosti" data-post={r.id}>
+	<h2>Zkušenosti čtenářů</h2>
+	{s && <div class="zk-souhrn"><p><b>{cislo(s.prumer)}</b> z 5<span>{pocet(s.pocet, 'hodnocení', 'hodnocení', 'hodnocení')}</span></p><ul>{s.rozpad.map(([n, p]) => <li><span>{n} ★</span><span class="pruh"><i style={`width:${(p / s.pocet) * 100}%`} /></span><span>{p}</span></li>)}</ul></div>}
+	<ol class="zk-seznam">{hl.map((k) => <li id={`zkusenost-${k.id}`} data-id={k.id}>
+		<p class="zk-kdo"><b>{k.jmeno}</b>{k.redakce ? <em>redakce</em> : null}{k.hvezdy && <span class="hvezdy" role="img" aria-label={`${k.hvezdy} z 5`}>{'★'.repeat(k.hvezdy)}<i>{'★'.repeat(5 - k.hvezdy)}</i></span>}<time datetime={k.datum}>{datum(k.datum)}</time></p>
+		<div class="zk-text">{k.text.split(/\n+/).map((x) => <p>{x}</p>)}</div>
+		<p class="zk-akce"><button type="button" data-hlas="1">Užitečné <span>{k.ano || ''}</span></button><button type="button" data-hlas="-1">Neužitečné <span>{k.ne || ''}</span></button><button type="button" data-odpovedet>Odpovědět</button></p>
+		{vse.some((x) => x.parent === k.id) && <ol>{vse.filter((x) => x.parent === k.id).reverse().map((o) => <li id={`zkusenost-${o.id}`} data-id={o.id}><p class="zk-kdo"><b>{o.jmeno}</b>{o.redakce ? <em>redakce</em> : null}<time datetime={o.datum}>{datum(o.datum)}</time></p><div class="zk-text">{o.text.split(/\n+/).map((x) => <p>{x}</p>)}</div></li>)}</ol>}
+	</li>)}</ol>
+	{!hl.length && <p class="zk-prazdno">Zatím tu nikdo nic nenapsal. Pokud máte vlastní zkušenost, budete první.</p>}
+	<form class="zk-form" id="napsat" novalidate>
+		<h3>Napište svoji zkušenost</h3>
+		<p class="zk-odpoved" hidden>Odpovídáte: <b></b> <button type="button">Zrušit</button></p>
+		<fieldset class="zk-hvezdy"><legend>Jak jste spokojeni?</legend><div>{[5, 4, 3, 2, 1].map((n) => <><input type="radio" id={`h${n}`} name="hvezdy" value={n} /><label for={`h${n}`} title={slovy[n]}><span class="skryte">{n} z 5, {slovy[n]}</span>★</label></>)}</div></fieldset>
+		<label>Vaše zkušenost<textarea name="text" rows="6" required maxlength="4000" placeholder="Co se povedlo, co ne a co byste poradili dalším?"></textarea></label>
+		<div class="zk-dve"><label>Jméno nebo přezdívka<input name="jmeno" required maxlength="60" autocomplete="nickname" /></label><label>E-mail (nezveřejníme)<input name="email" type="email" required maxlength="100" autocomplete="email" /></label></div>
+		<div class="past" aria-hidden="true"><label>Toto pole nevyplňujte<input name="kr_poznamka" tabindex="-1" autocomplete="off" /></label></div>
+		<div class="zk-turnstile"></div>
+		<button class="tlacitko">Odeslat zkušenost</button>
+		<p class="male">První zkušenost od nového jména schvalujeme ručně. Odesláním berete na vědomí <a href="/podminky-ochrany-osobnich-udaju/">zpracování osobních údajů</a>.</p>
+		<p class="zk-stav" role="status"></p>
+	</form>
+</section>
+<script src="../lib/zkusenosti.ts"></script>

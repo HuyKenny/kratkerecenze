@@ -1,0 +1,96 @@
+{
+ "id": 5109,
+ "path": "/recenze-temu/",
+ "title": "Temu recenze: tržiště s vrácením do 90 dnů, doprava a podpora",
+ "date": "2026-10-13T20:35:35Z",
+ "modified": "2026-12-16T13:58:01Z",
+ "cover": {
+  "src": "/wp-content/uploads/2026/10/temu-homepage-2026-10.webp",
+  "alt": "Temu: úvodní stránka webu, stav k 13. 10. 2026",
+  "w": 1100,
+  "h": 619
+ },
+ "nazev": "Temu",
+ "cats": [
+  118
+ ],
+ "tags": [],
+ "skore": 6,
+ "shrnuti": "Tržiště, které v Evropě provozuje irská firma Whaleco Technology Limited. Nabízí vrácení do 90 dnů, první vrácení objednávky zdarma a dopravu zdarma nad minimem, ale podmínky se liší podle prodejce a produktu.",
+ "klady": [
+  "Dobrovolné vrácení do 90 dnů od nákupu",
+  "První vrácení každé objednávky zdarma",
+  "Zákonných 14 dnů na odstoupení od smlouvy je popsáno podrobně",
+  "Doprava zdarma nad minimální hodnotou objednávky",
+  "Telefon i e-mail a chat zákaznického servisu"
+ ],
+ "zapory": [
+  "Smlouvu uzavíráte s prodejcem, ne s Temu",
+  "Dodací lhůtu a cenu dopravy uvidíte až po potvrzení objednávky",
+  "Druhé a další vrácení z objednávky platíte sami",
+  "Refundace může být snížena u použitého zboží",
+  "Seznam platebních metod web neuvádí textem",
+  "Hodiny telefonní podpory web neuvádí"
+ ],
+ "kriteria": [
+  {
+   "nazev": "Užitek za peníze",
+   "hodnota": 6,
+   "zduvodneni": "Doprava zdarma nad minimem, které se liší podle zboží, a minimální objednávka 220 Kč. Ceny zboží jsme nesrovnávali.",
+   "zdroj": "temu.com (informace o dopravě), 13. 10. 2026"
+  },
+  {
+   "nazev": "Jak to funguje v praxi",
+   "hodnota": 6,
+   "zduvodneni": "Zboží posílají různí prodejci a lhůty se liší, objednávku jsme sami nevyzkoušeli.",
+   "zdroj": "temu.com (doprava, podmínky), 13. 10. 2026"
+  },
+  {
+   "nazev": "Skryté podmínky",
+   "hodnota": 6,
+   "zduvodneni": "Různé podmínky podle produktu, výjimky z vrácení a snížení refundace u použitého zboží.",
+   "zdroj": "temu.com (vrácení), 13. 10. 2026"
+  },
+  {
+   "nazev": "Podpora a spolehlivost",
+   "hodnota": 6,
+   "zduvodneni": "Provozovatel uveden, kontakty jsou, ale hodiny podpory ne a odpovědnost nese prodejce.",
+   "zdroj": "temu.com (údaje o společnosti), 13. 10. 2026"
+  },
+  {
+   "nazev": "Pro koho to je",
+   "hodnota": 6,
+   "zduvodneni": "Pro drobný nákup, kde nevadí variabilní doručení.",
+   "zdroj": "temu.com, 13. 10. 2026"
+  }
+ ],
+ "zdroj": "reserse",
+ "odkaz": "https://www.temu.com/",
+ "toc": [
+  [
+   "jak-nakup-funguje",
+   "Jak nákup funguje"
+  ],
+  [
+   "doprava-a-platby",
+   "Doprava a platby"
+  ],
+  [
+   "vraceni-zbozi",
+   "Vrácení zboží"
+  ],
+  [
+   "podpora",
+   "Podpora"
+  ],
+  [
+   "pro-koho-je-temu-vhodne",
+   "Pro koho je Temu vhodné"
+  ],
+  [
+   "verdikt",
+   "Verdikt"
+  ]
+ ],
+ "body": "<p>Temu je online tržiště, kde si zákazník kupuje zboží od prodejců uvedených u nabídky. Podle údajů o společnosti na webu ho pro Evropu provozuje irská firma Whaleco Technology Limited (Dublin, registrační číslo 723548). Podmínky dopravy, vrácení a kontaktu jsme 13. 10. 2026 ověřili na české verzi temu.com. Nákup jsme sami neobjednávali.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Téma</th>\n<th>Co web uvádí</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Provozovatel</td>\n<td>Whaleco Technology Limited, Dublin (reg. č. 723548); smlouva vzniká s prodejcem u nabídky</td>\n</tr>\n<tr>\n<td>Doprava</td>\n<td>u většiny produktů zdarma nad minimální hodnotou (web uvádí 220 Kč); zpracování 1–3 dny; lhůtu a cenu uvidíte po potvrzení objednávky</td>\n</tr>\n<tr>\n<td>Platby</td>\n<td>seznam metod ve formě textu web neuvádí, v patičce jsou jen loga</td>\n</tr>\n<tr>\n<td>Vrácení</td>\n<td>zákonných 14 dnů + dobrovolně 90 dnů od nákupu (45 nebo 60 dnů u některých elektronických zařízení a velkých spotřebičů); první vrácení z objednávky zdarma</td>\n</tr>\n<tr>\n<td>Reklamace</td>\n<td>web neuvádí samostatný postup; nedoručený balík řešit se zákaznickým servisem do 90 dnů od objednávky</td>\n</tr>\n<tr>\n<td>Kontakt a podpora</td>\n<td>+420 210 012 910 (hodiny web neuvádí), contact-us@emea.temu.com, chat</td>\n</tr>\n</tbody>\n</table><figcaption>Přehled na jednu stránku, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"jak-nakup-funguje\">Jak nákup funguje</h2>\n<p>Temu není klasický e-shop s vlastním skladem. Podmínky používání uvádějí, že smlouva o koupi vzniká mezi vámi a prodejcem uvedeným u nabídky a ten nese konečnou odpovědnost za její splnění. Temu zprostředkovává platformu a pomáhá s dotazy. Zboží se pozná podle detailu produktu, kde web ukazuje dostupné způsoby dopravy i minimální hodnotu objednávky pro dopravu zdarma. Podobně funguje tržiště Joom, jeho podmínky rozebírá <a href=\"/recenze-joom/\">Joom recenze</a>.</p>\n<h2 id=\"doprava-a-platby\">Doprava a platby</h2>\n<p>Standardní doprava je u většiny produktů zdarma nad minimální hodnotou objednávky, která se liší podle zboží. Web uvádí minimální objednávku 220 Kč, kromě zboží od prodejců, na něž se nevztahuje. Zpracování objednávky podle webu trvá 1 až 3 dny, poté dostanete zprávu s dodací lhůtou a později sledovací číslo. Web upozorňuje, že sledování nemusí být dostupné v každém kroku a že datum dodání může ovlivnit například počasí. Konkrétní dodací lhůtu a cenu dopravy uvidíte až po potvrzení objednávky. Seznam platebních metod jsme ve formě textu nenašli, v patičce jsou jen loga.</p>\n<figure><img alt=\"Informace o dopravě na Temu, stav k 17. 10. 2026\" height=\"923\" src=\"/wp-content/uploads/2026/10/tm-ship-2026-10.webp\" width=\"1100\"/><figcaption>Temu – informace o dopravě a minimální hodnota objednávky, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"vraceni-zbozi\">Vrácení zboží</h2>\n<p>Platí zákonné právo odstoupit od smlouvy do 14 dnů od obdržení zboží. Zboží pak musíte poslat zpět do 14 dnů po podání žádosti. Navíc Temu nabízí dobrovolné vrácení do 90 dnů od nákupu, u některých elektronických zařízení a velkých spotřebičů jen 45 nebo 60 dnů podle detailu produktu. První vrácení každé objednávky je zdarma, při druhém a dalším z téže objednávky platíte přímé náklady. Při odstoupení se vrací původní poplatek za dopravu. Peníze mají být vráceny do 14 dnů od informování prodejce a stejným způsobem platby. Pro plnou refundaci musí být zboží ve stavu, v jakém jste ho dostali, jinak může být refundace snížena. Vrátit nelze například zboží s ohledem na hygienu po rozbalení, zboží na míru nebo rychle se kazící zboží. Dobrovolné vrácení je tedy delší než zákonné, ale pozor na podmínky stavu zboží.</p>\n<figure><img alt=\"Zásady dobrovolného vrácení zboží na Temu, stav k 17. 10. 2026\" height=\"369\" src=\"/wp-content/uploads/2026/10/tm-ret-2026-10.webp\" width=\"1100\"/><figcaption>Temu – zásady vrácení a refundace (dobrovolná lhůta 90 dnů), stav k 17. 10. 2026</figcaption></figure>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Typ vrácení</th>\n<th>Lhůta / podmínky</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Zákonné odstoupení</td>\n<td>14 dnů od obdržení zboží, zpět odeslat do 14 dnů po podání žádosti</td>\n</tr>\n<tr>\n<td>Dobrovolné vrácení</td>\n<td>90 dnů od nákupu</td>\n</tr>\n<tr>\n<td>Některá elektronická zařízení a velké spotřebiče</td>\n<td>45 nebo 60 dnů podle detailu produktu</td>\n</tr>\n<tr>\n<td>První vrácení z objednávky</td>\n<td>zdarma</td>\n</tr>\n<tr>\n<td>Druhé a další vrácení z téže objednávky</td>\n<td>kupující platí přímé náklady</td>\n</tr>\n<tr>\n<td>Vrácení peněz</td>\n<td>do 14 dnů od informování prodejce, stejným způsobem platby</td>\n</tr>\n</tbody>\n</table><figcaption>Lhůty pro vrácení, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"podpora\">Podpora</h2>\n<p>Web uvádí telefon +420 210 012 910 každý den (hodiny neuvádí), e-mail contact-us@emea.temu.com, právní dotazy v angličtině na legal@eur.temu.com a chat se zástupcem zákaznického servisu. Pokud balík nedorazí, má se zákazník obrátit na zákaznický servis do 90 dnů od data objednávky.</p>\n<h2 id=\"pro-koho-je-temu-vhodne\">Pro koho je Temu vhodné</h2>\n<p>Pro ty, kdo nakupují drobné zboží a smíří se s tím, že zboží posílá více prodejců a lhůty se liší podle položky. Před objednávkou si prohlédněte dopravu a lhůtu u konkrétního produktu. U dražších věcí nebo když potřebujete zboží v pevném termínu je vhodné počítat s větší nejistotou.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Temu má podrobně popsané vrácení včetně dobrovolné lhůty 90 dnů a prvního vrácení zdarma. Slabiny jsou odpovědnost jednotlivých prodejců, různé podmínky podle produktu, nejistá dodací lhůta do chvíle objednání, platby jen jako loga a snížená refundace u použitého zboží.</p>"
+}

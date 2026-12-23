@@ -1,0 +1,101 @@
+{
+ "id": 5162,
+ "path": "/recenze-forge-of-empires/",
+ "title": "Forge of Empires recenze: cena diamantů, požadavky a mikrotransakce",
+ "date": "2026-10-14T05:34:15Z",
+ "modified": "2026-10-17T20:20:40Z",
+ "cover": {
+  "src": "/wp-content/uploads/2026/10/forge-of-empires-homepage-2026-10.webp",
+  "alt": "Forge of Empires: úvodní stránka webu, stav k 14. 10. 2026",
+  "w": 1100,
+  "h": 447
+ },
+ "nazev": "Forge of Empires",
+ "cats": [
+  43
+ ],
+ "tags": [],
+ "skore": 7,
+ "shrnuti": "Dlouho provozovaná budovatelská hra zdarma s češtinou, českým fórem a PEGI 7. Prémiové diamanty stojí v App Storu od 79 do 499 Kč a podmínky InnoGames vyžadují věk 16 let.",
+ "klady": [
+  "Hra je zdarma ke stažení i ke hraní",
+  "České rozhraní a české fórum",
+  "Stále aktualizovaná (aktualizace 8. 10. 2026)",
+  "Hraje se v prohlížeči i na Androidu a iOS se stejným účtem",
+  "Ceny diamantů jsou veřejně vidět v obchodě",
+  "Provozovatel a obchodní rejstřík zveřejněné"
+ ],
+ "zapory": [
+  "Prémiová měna se prodává za skutečné peníze (79 až 499 Kč za balíček)",
+  "Apple upozorňuje na loot boxy s náhodným obsahem",
+  "Podmínky vyžadují věk 16 let, obchody uvádějí PEGI 7 a 9+",
+  "Podpora a e-mail provozovatele jen anglicky nebo německy",
+  "Provozovatel může hru nebo její části ukončit bez udání důvodu",
+  "Minimální požadavky na Android a prohlížeč web neuvádí"
+ ],
+ "kriteria": [
+  {
+   "nazev": "Užitek za peníze",
+   "hodnota": 7,
+   "zduvodneni": "Hra je zdarma, diamanty stojí od 79 Kč a nákup není nutný pro vyzkoušení. Herní zážitek nehodnotíme.",
+   "zdroj": "App Store CZ, 14. 10. 2026"
+  },
+  {
+   "nazev": "Jak to funguje v praxi",
+   "hodnota": 8,
+   "zduvodneni": "Česká vstupní stránka, aplikace na Androidu a iOS, jeden účet, aktuální aktualizace.",
+   "zdroj": "Google Play, App Store, 14. 10. 2026"
+  },
+  {
+   "nazev": "Skryté podmínky",
+   "hodnota": 6,
+   "zduvodneni": "Věk 16 let v podmínkách vs. PEGI 7, loot boxy, poplatek 4 eur při stornu platby a možnost ukončit hru bez důvodu.",
+   "zdroj": "VOP InnoGames z 10. 6. 2025"
+  },
+  {
+   "nazev": "Podpora a spolehlivost",
+   "hodnota": 8,
+   "zduvodneni": "Česká herní podpora, české fórum, provozovatel v rejstříku, ale e-mail jen anglicky nebo německy.",
+   "zdroj": "support.innogames.com, legal.innogames.com"
+  },
+  {
+   "nazev": "Pro koho to je",
+   "hodnota": 7,
+   "zduvodneni": "Pro hráče, které baví dlouhodobé budování a neřeší občasné nákupy.",
+   "zdroj": "Google Play, App Store"
+  }
+ ],
+ "zdroj": "reserse",
+ "odkaz": "https://cz-play.forgeofempires.com/",
+ "toc": [
+  [
+   "o-cem-hra-je-a-jak-se-hraje",
+   "O čem hra je a jak se hraje"
+  ],
+  [
+   "platformy-a-pozadavky",
+   "Platformy a požadavky"
+  ],
+  [
+   "penize-a-mikrotransakce",
+   "Peníze a mikrotransakce"
+  ],
+  [
+   "komunita-a-podpora",
+   "Komunita a podpora"
+  ],
+  [
+   "podminky-ktere-stoji-za-precteni",
+   "Podmínky, které stojí za přečtení"
+  ],
+  [
+   "pro-koho-je-vhodna",
+   "Pro koho je vhodná"
+  ],
+  [
+   "verdikt",
+   "Verdikt"
+  ]
+ ],
+ "body": "<p>Forge of Empires je strategická budovatelská hra v prohlížeči a v mobilu, ve které rozvíjíte město od doby kamenné dál napříč dobami. Provozuje ji německá InnoGames GmbH. Pro tuto recenzi jsme 14. 10. 2026 prošli českou vstupní stránku hry, obchody Google Play a App Store v české verzi, všeobecné obchodní podmínky InnoGames, rozcestník podpory a české fórum. Hru jsme sami nehráli, popisujeme jen to, co je veřejně vidět v popisech a podmínkách.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Podle webu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Provozovatel</td>\n<td>InnoGames GmbH, Friesenstraße 13, 20097 Hamburk, HRB 108973</td>\n</tr>\n<tr>\n<td>Cena hraní</td>\n<td>zdarma; prémiová měna Diamanty se kupuje za peníze, v App Storu od 79 Kč</td>\n</tr>\n<tr>\n<td>Věk</td>\n<td>podmínky: starší 16 let; Google Play PEGI 7; App Store 9+</td>\n</tr>\n<tr>\n<td>Platby a odstoupení</td>\n<td>prémiové služby se platí předem; 14denní právo odstoupit zaniká, pokud se plnění začne se souhlasem hráče; poplatek 4 eur při stornu nebo vrácení platby</td>\n</tr>\n<tr>\n<td>Podpora</td>\n<td>support.innogames.com (česká verze po výběru hry), české fórum; obecný e-mail pro herní podporu neslouží, jen anglicky nebo německy</td>\n</tr>\n<tr>\n<td>Dostupnost služby</td>\n<td>podmínky zaručují 98 % v ročním průměru</td>\n</tr>\n</tbody>\n</table><figcaption>Přehled Forge of Empires na jednu stránku, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"o-cem-hra-je-a-jak-se-hraje\">O čem hra je a jak se hraje</h2>\n<p>Podle popisu v Google Play stavíte město, zkoumáte technologie, vyrábíte zásoby, obchodujete se sousedy, dobýváte provincie a bojujete s ostatními hráči. Hra podle téhož popisu vychází z prohlížečové hry, kterou InnoGames vydala v létě 2012. Stejný účet slouží v prohlížeči i v aplikaci. Česká vstupní stránka (cz-play.forgeofempires.com) je v češtině a herní svět má adresu cz0.forgeofempires.com. Poslední oznámení na českém fóru, které jsme našli, je Aktualizace 1.345 z 5. 10. 2026, takže hra je aktivně udržovaná.</p>\n<h2 id=\"platformy-a-pozadavky\">Platformy a požadavky</h2>\n<p>Hra je zdarma ke stažení a ke hraní a vyžaduje připojení k internetu. Android: Google Play uvádí poslední aktualizaci z 8. 10. 2026, PEGI 7 (násilí v mírné míře, interakce uživatelů, nákupy ve hře) a upozornění, že aplikace obsahuje reklamy a nákupy v aplikaci. V obchodě je uvedena i dostupnost pro Windows. iPhone a iPad: v české verzi App Storu je hra zdarma s nákupy v aplikaci, vyžaduje iOS 13.0 nebo novější, zabírá 494,9 MB a má věkové hodnocení 9+. Obchod uvádí 21 jazyků včetně češtiny. Minimální verzi Androidu ani požadavky na prohlížeč jsme na veřejných stránkách nenašli. Podmínky jen obecně říkají, že si hráč zajišťuje zařízení, prohlížeč a internet sám a podpora se na něj nevztahuje.</p>\n<figure><img alt=\"Forge of Empires v českém App Storu: zdarma s nákupy v aplikaci, hodnocení 4,7, věk 9+, stav k 17. 10. 2026\" height=\"300\" src=\"/wp-content/uploads/2026/10/forge-of-empires-app-store-2026-10.webp\" width=\"638\"/><figcaption>Forge of Empires v českém App Storu, stav k 17. 10. 2026</figcaption></figure>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Platforma</th>\n<th>Cena</th>\n<th>Věk</th>\n<th>Požadavky a jazyk</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Prohlížeč (cz-play.forgeofempires.com)</td>\n<td>zdarma</td>\n<td>podmínky 16+</td>\n<td>požadavky na prohlížeč web neuvádí; čeština</td>\n</tr>\n<tr>\n<td>Android (Google Play)</td>\n<td>zdarma, reklamy a nákupy v aplikaci</td>\n<td>PEGI 7</td>\n<td>minimální verzi Androidu web neuvádí; aktualizace 8. 10. 2026</td>\n</tr>\n<tr>\n<td>iPhone a iPad (App Store)</td>\n<td>zdarma, nákupy v aplikaci</td>\n<td>9+</td>\n<td>iOS 13.0 nebo novější, 494,9 MB, 21 jazyků včetně češtiny</td>\n</tr>\n</tbody>\n</table><figcaption>Platformy, věk a požadavky Forge of Empires, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"penize-a-mikrotransakce\">Peníze a mikrotransakce</h2>\n<p>Hra je zdarma, plní se ale prémiovou měnou Diamanty, kterou lze koupit za skutečné peníze. V české verzi App Storu jsme 14. 10. 2026 viděli tyto balíčky: 110 diamantů za 79 Kč, 220 diamantů za 129 Kč, 530 diamantů za 249 Kč, 600 diamantů za 249 Kč, 1 250 diamantů za 499 Kč, 1 500 diamantů za 499 Kč a Army Pack za 99 Kč. Obchod ukazuje jen deset nejčastějších položek, takže výběr nemusí být úplný a ceny se podle akcí mění. Podle podmínek InnoGames jsou prémiové body službou, ne penězi: zpětná výměna za peníze je možná jen při úplném a trvalém vypnutí her. Prémiové služby se platí předem a mobilní nákupy se řídí cenami v obchodě. Apple u hry uvádí upozornění na „loot boxes“, tedy balíčky s náhodným obsahem.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Balíček</th>\n<th>Cena v českém App Storu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>110 diamantů</td>\n<td>79 Kč</td>\n</tr>\n<tr>\n<td>220 diamantů</td>\n<td>129 Kč</td>\n</tr>\n<tr>\n<td>530 diamantů</td>\n<td>249 Kč</td>\n</tr>\n<tr>\n<td>600 diamantů</td>\n<td>249 Kč</td>\n</tr>\n<tr>\n<td>1 250 diamantů</td>\n<td>499 Kč</td>\n</tr>\n<tr>\n<td>1 500 diamantů</td>\n<td>499 Kč</td>\n</tr>\n<tr>\n<td>Army Pack</td>\n<td>99 Kč</td>\n</tr>\n</tbody>\n</table><figcaption>Ceny balíčků Forge of Empires, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"komunita-a-podpora\">Komunita a podpora</h2>\n<p>Pro Českou republiku je k dispozici české fórum (forum.cz.forgeofempires.com) a herní podpora na support.innogames.com, kde se po výběru hry otevře česká verze. Na stránce s právním upozorněním InnoGames výslovně uvádí, že obecná e-mailová adresa není určena pro herní podporu a komunikuje se tam jen anglicky nebo německy. Provozovatel: InnoGames GmbH, Friesenstraße 13, 20097 Hamburk, Německo, obchodní rejstřík Hamburk HRB 108973, jednatelé Christian Reshöft a Michael Zillmer. Všeobecné obchodní podmínky mají poslední aktualizaci z 10. června 2025.</p>\n<h2 id=\"podminky-ktere-stoji-za-precteni\">Podmínky, které stojí za přečtení</h2>\n<p>Podle podmínek poskytuje InnoGames hry jen osobám starším 16 let, přitom Google Play uvádí PEGI 7 a App Store 9+. Rodiče by si tedy měli rozdíl mezi věkovým hodnocením a podmínkami služby uvědomit. U prémiových služeb mají spotřebitelé 14denní právo odstoupit od smlouvy, to ale zaniká, pokud se plnění začne se souhlasem hráče dříve. Provozovatel si vyhrazuje právo ukončit provoz her nebo jejich částí bez udání důvodu a zaručuje dostupnost 98 % v ročním průměru. Při stornu platby nebo jejím vrácení z účtu může účtovat poplatek 4 eur. Vícenásobné účty na jednom herním světě jsou zakázané.</p>\n<h2 id=\"pro-koho-je-vhodna\">Pro koho je vhodná</h2>\n<p>Hodí se lidem, které baví dlouhodobé budování města a hra v češtině s českým fórem. Na začátek ji můžete vyzkoušet zdarma, počítejte ale s tím, že hra nabízí pravidelné nákupy diamantů a časově omezené nabídky. Rodiče malých dětí by měli řešit nákupy v aplikaci nastavením zařízení, což doporučuje i samotný popis v Google Play.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Forge of Empires je dlouho provozovaná a stále aktualizovaná hra s českým rozhraním, českým fórem a transparentně zveřejněnými podmínkami. Zdarma ji lze hrát, ale herní měna se prodává od 79 Kč a podmínky mají vyšší věkovou hranici (16) než obchody. Hodnotíme jen to, co lze ověřit z veřejných stránek: cenu, dostupnost, jazyk, věkové hodnocení a podporu. Herní zážitek nehodnotíme.</p>"
+}

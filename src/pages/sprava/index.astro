@@ -1,0 +1,32 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base m={{ title: 'Správa komentářů', desc: '', robots: 'noindex, nofollow', canonical: '' }} path="/sprava/" hledani={false}>
+	<div class="obal clanek sprava"><h1>Správa komentářů</h1>
+		<form id="login" class="zk-form" hidden><label>Heslo<input type="password" name="heslo" autocomplete="current-password" required /></label><p><button class="tlacitko">Přihlásit</button></p></form>
+		<div id="panel" hidden><ul class="podkat">{[['ceka', 'Čekají'], ['ok', 'Zveřejněné'], ['spam', 'Spam']].map(([s, n]) => <li><a href={`#${s}`}>{n}</a></li>)}<li><a href="#odhlasit">Odhlásit</a></li></ul><ol id="seznam" class="zk-seznam"></ol></div>
+		<p id="zprava" class="zk-stav" role="status"></p></div>
+	<script>
+		const $ = (i: string) => document.getElementById(i)!, L = $('login') as HTMLFormElement, P = $('panel'), Z = $('zprava'), O = $('seznam');
+		const mk = (t: string, x = '', c = '') => { const e = document.createElement(t); e.textContent = x; e.className = c; return e; };
+		const api = async (u: string, b?: unknown) => { const r = await fetch('/api/sprava/' + u, b ? { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(b) } : {}); const d = await r.json(); if (r.status === 401) { L.hidden = false; P.hidden = true; } if (!r.ok) throw new Error(d.chyba); return d; };
+		const err = (e: unknown) => { Z.textContent = (e as Error).message; Z.classList.add('chyba'); };
+		async function nacti() {
+			const s = location.hash.slice(1) || 'ceka'; Z.textContent = ''; Z.classList.remove('chyba');
+			if (s === 'odhlasit') { await api('odhlasit', {}); location.hash = ''; }
+			const { komentare } = await api('seznam?stav=' + s); L.hidden = true; P.hidden = false;
+			O.replaceChildren(...komentare.map((k: any) => {
+				const li = mk('li'), h = mk('p', '', 'zk-kdo'), a = mk('a', k.nazev) as HTMLAnchorElement, t = mk('div', '', 'zk-text'), A = mk('p', '', 'zk-akce'); a.href = k.cesta + '#zkusenosti'; a.target = '_blank';
+				h.append(mk('b', k.jmeno), mk('span', k.email), mk('span', k.hvezdy ? k.hvezdy + ' z 5' : ''), mk('time', new Date(k.datum).toLocaleString('cs-CZ')), a); t.append(...k.text.split(/\n+/).map((x: string) => mk('p', x)));
+				const tl = (n: string, f: () => Promise<unknown>) => { const b = mk('button', n) as HTMLButtonElement; b.onclick = async () => { b.disabled = true; try { await f(); await nacti(); } catch (e) { err(e); b.disabled = false; } }; A.append(b); };
+				if (k.stav !== 'ok') tl('Schválit', () => api('stav', { id: k.id, stav: 'ok' })); else tl('Skrýt', () => api('stav', { id: k.id, stav: 'ceka' }));
+				if (k.stav !== 'spam') tl('Spam', () => api('stav', { id: k.id, stav: 'spam' }));
+				let jiste = false; const d = mk('button', 'Smazat') as HTMLButtonElement; d.onclick = async () => { if (!jiste) { jiste = true; d.textContent = 'Opravdu smazat?'; return; } try { await api('smazat', { id: k.id }); await nacti(); } catch (e) { err(e); } }; A.append(d);
+				const f = mk('form', '', 'zk-odp') as HTMLFormElement, x = mk('textarea') as HTMLTextAreaElement, o = mk('button', 'Odpovědět jako redakce', 'tlacitko tlacitko--druhe'); x.rows = 2; x.setAttribute('aria-label', 'Odpověď redakce'); f.append(x, o); f.onsubmit = async (e) => { e.preventDefault(); try { await api('odpovedet', { id: k.id, text: x.value }); await nacti(); } catch (y) { err(y); } };
+				li.append(h, t, A, f); return li;
+			})); if (!komentare.length) O.append(mk('li', 'Nic tu není.'));
+		}
+		L.onsubmit = async (e) => { e.preventDefault(); try { await api('prihlasit', { heslo: new FormData(L).get('heslo') }); L.reset(); await nacti(); } catch (x) { err(x); } };
+		addEventListener('hashchange', () => nacti().catch(err)); nacti().catch((e) => { if (L.hidden) err(e); });
+	</script>
+</Base>

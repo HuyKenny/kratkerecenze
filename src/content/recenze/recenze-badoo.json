@@ -1,0 +1,105 @@
+{
+ "id": 5156,
+ "path": "/recenze-badoo/",
+ "title": "Badoo recenze: cena v aplikaci, automatická obnova a zrušení",
+ "date": "2026-10-14T05:33:59Z",
+ "modified": "2026-10-17T20:20:33Z",
+ "cover": {
+  "src": "/wp-content/uploads/2026/10/badoo-homepage-2026-10.webp",
+  "alt": "Badoo: úvodní stránka webu, stav k 14. 10. 2026",
+  "w": 1100,
+  "h": 619
+ },
+ "nazev": "Badoo",
+ "cats": [
+  100
+ ],
+ "tags": [],
+ "skore": 6,
+ "shrnuti": "Základ je zdarma, placené funkce se kupují po registraci a ceny veřejně neuvedené. Předplatné se automaticky obnovuje, zrušit je třeba 24 hodin předem. Vrácení peněz do 6 dnů u týdenního a do 14 dnů u delšího.",
+ "klady": [
+  "Registrace a základní používání bez předplatného",
+  "Podmínky výslovně popisují zrušení a obnovu",
+  "Vrácení peněz do 14 dnů u měsíčního a delšího předplatného",
+  "Profil jde smazat v nastavení a 28 dnů obnovit",
+  "Centrum nápovědy a bezpečnosti v češtině",
+  "Ověření fotky nebo dokladu je dostupné"
+ ],
+ "zapory": [
+  "Konkrétní ceny veřejně neuvedeny",
+  "Předplatné se automaticky obnovuje",
+  "Automatické dobíjení kreditů je ve výchozím stavu zapnuté",
+  "Uživatelé nejsou prověřováni",
+  "Podmínky jsou jen v angličtině",
+  "Za obnovení předplatného se peníze nevracejí"
+ ],
+ "kriteria": [
+  {
+   "nazev": "Užitek za peníze",
+   "hodnota": 6,
+   "zduvodneni": "Základ je zdarma, ale ceny placených funkcí web nezveřejňuje a mění se podle regionu a nabídky.",
+   "zdroj": "badoo.com/terms, 14. 10. 2026"
+  },
+  {
+   "nazev": "Jak to funguje v praxi",
+   "hodnota": 7,
+   "zduvodneni": "Mezinárodní aplikace s ověřením fotek a nástroji pro hlášení. Aplikaci jsme sami nepoužívali.",
+   "zdroj": "badoo.com, support.badoo.com, 14. 10. 2026"
+  },
+  {
+   "nazev": "Skryté podmínky",
+   "hodnota": 5,
+   "zduvodneni": "Automatická obnova předplatného a výchozí dobíjení kreditů. Pravidla jsou ale v podmínkách popsána.",
+   "zdroj": "badoo.com/terms, 14. 10. 2026"
+  },
+  {
+   "nazev": "Podpora a spolehlivost",
+   "hodnota": 7,
+   "zduvodneni": "Zveřejněný provozovatel, česká nápověda a kontaktní formulář. Telefon web neuvádí.",
+   "zdroj": "badoo.com/terms, support.badoo.com, 14. 10. 2026"
+  },
+  {
+   "nazev": "Pro koho to je",
+   "hodnota": 7,
+   "zduvodneni": "Pro dospělé, kteří chtějí zkusit seznamku zdarma a dobrovolně přikoupit funkce.",
+   "zdroj": "badoo.com, 14. 10. 2026"
+  }
+ ],
+ "zdroj": "reserse",
+ "odkaz": "https://badoo.com/cs/",
+ "toc": [
+  [
+   "co-seznamka-nabizi",
+   "Co seznamka nabízí"
+  ],
+  [
+   "jak-funguje-registrace-a-profil",
+   "Jak funguje registrace a profil"
+  ],
+  [
+   "cena-a-placene-funkce",
+   "Cena a placené funkce"
+  ],
+  [
+   "bezpecnost-a-soukromi",
+   "Bezpečnost a soukromí"
+  ],
+  [
+   "podpora-a-zruseni-uctu",
+   "Podpora a zrušení účtu"
+  ],
+  [
+   "provozovatel",
+   "Provozovatel"
+  ],
+  [
+   "pro-koho-je-vhodna",
+   "Pro koho je vhodná"
+  ],
+  [
+   "verdikt",
+   "Verdikt"
+  ]
+ ],
+ "body": "<p>Badoo je mezinárodní seznamovací web a aplikace, která je dostupná i v češtině. Podle úvodní stránky chce klást důraz na důvěru a boj proti falešným účtům. Používat ji mohou jen lidé od 18 let. Údaje níže jsme ověřili 14. 10. 2026 na veřejných stránkách badoo.com (úvod, obchodní podmínky, zásady ochrany soukromí, centrum nápovědy). Aplikaci jsme sami nepoužívali, nic jsme se neregistrovali ani neplatili, popisujeme jen to, co uvádí provozovatel.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Podle webu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Provozovatel</td>\n<td>Badoo Trading Limited, reg. č. 07540255, 1 Blossom Yard, Fourth Floor, London E1 6RS</td>\n</tr>\n<tr>\n<td>Minimální věk</td>\n<td>18 let</td>\n</tr>\n<tr>\n<td>Cena</td>\n<td>základ bez předplatného; české ceny předplatného veřejné stránky neuvádějí</td>\n</tr>\n<tr>\n<td>Platba</td>\n<td>Apple App Store, Google Play, karta, PayPal nebo jiná dostupná metoda</td>\n</tr>\n<tr>\n<td>Automatická obnova</td>\n<td>ano; zrušit nejméně 24 hodin před koncem období; smazání účtu nebo aplikace předplatné nezruší</td>\n</tr>\n<tr>\n<td>Vrácení peněz</td>\n<td>obecně ne; týdenní předplatné do 6 dnů, měsíční a delší do 14 dnů od začátku, s odečtením využité části</td>\n</tr>\n<tr>\n<td>Podpora</td>\n<td>centrum nápovědy česky, formulář Kontaktujte nás; telefon web neuvádí</td>\n</tr>\n<tr>\n<td>Smazání profilu</td>\n<td>v nastavení „delete profile“; deaktivovaný účet jde obnovit do 28 dnů</td>\n</tr>\n<tr>\n<td>Podmínky</td>\n<td>anglicky, poslední změna 28. 10. 2025</td>\n</tr>\n</tbody>\n</table><figcaption>Přehled Badoo na jednu stránku, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"co-seznamka-nabizi\">Co seznamka nabízí</h2>\n<p>Podmínky popisují Badoo jako místo pro seznamování, diskuse a sdílení fotek. Úvodní stránka slibuje, že můžete začít přímo konverzací, aniž byste čekali na vzájemnou shodu. Provozovatel o sobě tvrdí, že spojuje lidi od roku 2006, a uvádí „100M+“ stažení v obchodě Google Play. Jde o jeho vlastní tvrzení, nezávisle jsme je neověřovali. Příběhy úspěchu na úvodní straně jsou ilustrace provozovatele, s upozorněním, že modelky a modelové jsou jen pro ilustraci.</p>\n<h2 id=\"jak-funguje-registrace-a-profil\">Jak funguje registrace a profil</h2>\n<p>Registrovat se jde přímo z úvodní stránky. Podmínky uvádějí, že registrací s nimi souhlasíte. Zásady ochrany soukromí říkají, že pro bezpečnost můžete být vyzváni k ověření účtu telefonním číslem a v některých případech také ověřením fotky nebo dokladu totožnosti. Ověření fotky používá podle zásad skenování obličeje a sběr biometrických údajů. Provozovatel uvádí, že externí služba Veriff smaže selfie, snímek dokladu i biometrická data do 72 hodin a nejpozději do 30 dnů. Pokud si ověření nevyberete, ověřit se dá podle zásad i dobrovolně. Do profilu nesmíte podle podmínek vkládat kontaktní ani bankovní údaje, jako jsou telefon, e-mail nebo adresa.</p>\n<h2 id=\"cena-a-placene-funkce\">Cena a placené funkce</h2>\n<p>Základní aplikaci lze podle podmínek používat bez předplatného. Placené „Premium Services“ se kupují až po registraci a zahrnují další možnosti, jak najít a poznat lidi, upravit profil a zvýraznit jej. Lze také koupit kredity, které se uplatňují na placené funkce.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Položka</th>\n<th>Podle webu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Základní používání</td>\n<td>bez předplatného</td>\n</tr>\n<tr>\n<td>Premium Services (předplatné)</td>\n<td>týdenní, měsíční, tříměsíční; cena podle regionu, délky a akcí, česká cena web neuvádí</td>\n</tr>\n<tr>\n<td>Kredity</td>\n<td>ano; propadají po 6 měsících od nákupu (kromě nákupů přes Apple App Store), nelze je vyplatit</td>\n</tr>\n<tr>\n<td>Automatické dobíjení kreditů</td>\n<td>ve výchozím stavu zapnuté; při 200 kreditech nebo méně se doplní částka rovná původní platbě</td>\n</tr>\n</tbody>\n</table><figcaption>Ceny a platby Badoo, stav k 17. 10. 2026</figcaption></figure>\n<p>Konkrétní české ceny a délky předplatného <strong>veřejné stránky neuvádějí</strong>. Podmínky píší, že ceny se liší podle řady faktorů, jako jsou region, délka předplatného, velikost balíčku a akční nabídky. Příklady délek, které podmínky zmiňují, jsou týdenní, měsíční a tříměsíční předplatné. Skutečnou cenu proto uvidíte až v aplikaci před platbou. Platit lze přes Apple App Store, Google Play, kartou, PayPalem nebo jinou dostupnou metodou.</p>\n<h3>Automatické prodlužování a kredity</h3>\n<p>Předplatné se podle podmínek <strong>automaticky obnovuje</strong> za tehdy aktuální cenu, pokud ho nezrušíte. Zrušit je třeba nejméně 24 hodin před koncem období. Smazání účtu nebo aplikace předplatné nezruší. Zkušební období se po skončení změní na placené předplatné, pokud ho nezrušíte. U kreditů je ve výchozím nastavení zapnuté automatické dobíjení: když zůstane 200 kreditů nebo méně, doplní se částka rovnající se původní platbě. Vypnout ho jde v nastavení plateb. Nevyužité kredity propadají po 6 měsících od nákupu, kromě nákupů přes Apple App Store, a nejsou vyplatitelné v penězích.</p>\n<figure><img alt=\"Badoo: obchodní podmínky, platby, automatické dobíjení kreditů a zrušení obnovy předplatného (anglicky), stav k 17. 10. 2026\" height=\"880\" src=\"/wp-content/uploads/2026/10/badoo-platby-a-obnova-2026-10.webp\" width=\"636\"/><figcaption>Obchodní podmínky Badoo, část o platbách a zrušení obnovy (anglicky), stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"bezpecnost-a-soukromi\">Bezpečnost a soukromí</h2>\n<p>Provozovatel uvádí kombinaci automatických systémů, hlášení uživatelů a moderátorů. Profil lze nahlásit přímo z jeho stránky. Podpora zveřejňuje návody k ověření fotek, hlášení a osobním schůzkám a odkazuje na centrum bezpečnosti. Zároveň podmínky výslovně říkají, že ostatní uživatelé <strong>nejsou prověřováni</strong>, provozovatel neověřuje jejich tvrzení ani nedělá běžně prověrky a za jejich chování neodpovídá. Zásady soukromí uvádějí funkci s nápovědami ke zprávám od poskytovatele OpenAI, který údaje uchovává 30 dnů. U některých údajů, například e-mailu, telefonu, města nebo data narození, je lhůta uchování šest let od smazání účtu.</p>\n<p>Obecně u seznamek platí: nepřipouštějte, aby vás někdo tlačil k platbě mimo aplikaci nebo k rychlému sdílení osobních údajů, a při prvním setkání zvolte veřejné místo. Falešné profily provozovatel řeší tvrzením o technologii proti nim, jejich výskyt ale nemáme jak ověřit.</p>\n<h2 id=\"podpora-a-zruseni-uctu\">Podpora a zrušení účtu</h2>\n<p>Centrum nápovědy je v češtině a pro dotazy má formulář Kontaktujte nás. Telefon ani pracovní dobu podpory jsme na veřejných stránkách nenašli. Profil jde smazat v nastavení volbou „delete profile“. Deaktivovaný účet lze obnovit do 28 dnů. Samotné zrušení předplatného profil neodstraní. Pro vrácení peněz platí: obecně se platby nevrací, mimo týdenní předplatné do 6 dnů a měsíční nebo delší do 14 dnů od začátku, vždy s odečtením využité části. Za obnovení předplatného se peníze nevracejí. Nákupy přes Apple nebo Google se vracejí přes ně.</p>\n<h2 id=\"provozovatel\">Provozovatel</h2>\n<p>Web je podle podmínek vlastněn a provozován společností Badoo Trading Limited, registrovanou v Anglii pod číslem 07540255, se sídlem 1 Blossom Yard, Fourth Floor, London E1 6RS. Badoo je součástí Bumble Inc. Podmínky jsou na webu v angličtině, poslední změna 28. 10. 2025.</p>\n<h2 id=\"pro-koho-je-vhodna\">Pro koho je vhodná</h2>\n<p>Hodí se dospělým, kteří chtějí vyzkoušet velkou mezinárodní seznamku zdarma a platit až podle toho, zda jim placené funkce stojí za to. Nehodí se tomu, kdo chce předem znát přesnou cenu, ani tomu, kdo nechce řešit automatické obnovy a nákup kreditů.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p><strong>Verdikt:</strong> Badoo má zveřejněné podmínky, jasné pravidlo o zrušení 24 hodin před obnovou a lhůty pro vrácení. Slabinou je, že cena a délky předplatného jsou známé až v aplikaci, a že podmínky počítají s automatickým obnovením i dobíjením kreditů. Před platbou si zkontrolujte cenu, délku a to, kde předplatné zrušíte.</p>"
+}

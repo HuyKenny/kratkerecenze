@@ -1,0 +1,7 @@
+---
+import Vypis from '../../components/Vypis.astro';
+import { recenze, stitky } from '../../lib/data';
+export const getStaticPaths = () => stitky.filter((s) => !['dasdasd', 'how-you-feel'].includes(s.slug) && recenze.some((r) => r.tags.includes(s.id))).map((s) => ({ params: { slug: s.slug }, props: { s } }));
+const { s } = Astro.props;
+---
+<Vypis path={`/tag/${s.slug}/`} nadpis={s.name} polozky={recenze.filter((r) => r.tags.includes(s.id))} />

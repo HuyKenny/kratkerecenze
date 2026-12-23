@@ -1,0 +1,8 @@
+---
+import Base from '../layouts/Base.astro';
+import Radky from '../components/Radky.astro';
+import { jeHazard, recenze } from '../lib/data';
+---
+<Base m={{ title: 'Stránka nenalezena - Krátké recenze', desc: '', robots: 'noindex, follow', canonical: '' }} path="/404/">
+	<div class="obal kat"><h1>Tuhle stránku jsme nenašli</h1><p>Možná se přestěhovala. Zkuste ji najít přes hledání nahoře, nebo se podívejte do <a href="/kategorie/">přehledu kategorií</a>.</p><div class="siroky"><h2>Nejnovější recenze</h2><Radky polozky={recenze.filter((r) => r.skore && !jeHazard(r)).slice(0, 6)} cislovat={false} /></div></div>
+</Base>

@@ -1,0 +1,1508 @@
+[
+ {
+  "id": 111,
+  "slug": "ai",
+  "name": "AI aplikace",
+  "path": "/sluzby/ai/",
+  "parent": 48,
+  "description": "",
+  "uvod": "Kategorie AI aplikací zatím nemá žádnou naši recenzi. Až se objeví, budeme u každé aplikace popisovat, co umí, kolik stojí a jak nakládá s vašimi daty. Do té doby se vyplatí číst podmínky použití a ptát se, kam se vaše vstupy ukládají. Zatím tu proto najdete jen obecné rady, jak aplikace posuzovat.",
+  "pruvodce": "",
+  "zaver": "Recenze AI aplikací zatím nemáme. Až přibudou, najdete je tady s popisem funkcí, ceny a podmínek. Do té doby ověřujte výstupy a nesvěřujte aplikacím citlivé údaje. Platí to i pro bezplatné služby.",
+  "faq": [
+   {
+    "otazka": "Na co se dívat u AI aplikace?",
+    "odpoved": "Na cenu a limity bezplatné verze, na způsob nakládání s vašimi daty a na to, zda výstupy ověřujete. Aplikace může psát přesvědčivě a přesto se mýlit, proto důležité údaje vždy zkontrolujte. Zvlášť opatrní buďte u zdravotních, právních a finančních informací."
+   },
+   {
+    "otazka": "Mám AI aplikaci svěřovat osobní údaje?",
+    "odpoved": "Zvažte to opatrně. Přečtěte si zásady ochrany soukromí a zjistěte, zda se vstupy ukládají nebo používají k dalšímu učení. Citlivé údaje, hesla a důvěrné dokumenty raději nevkládejte. Zeptejte se také, zda můžete svá data později smazat."
+   }
+  ]
+ },
+ {
+  "id": 134,
+  "slug": "apple",
+  "name": "Apple iPhone",
+  "path": "/elektronika/mobil/apple/",
+  "parent": 40,
+  "description": "",
+  "uvod": "U iPhonů se vybírá hlavně mezi základním a Pro modelem a mezi kapacitami úložiště. Rozdíly mezi generacemi jsou často menší, než naznačuje marketing, zatímco cena roste s každým krokem. Tři recenze sledují, co je skutečný rozdíl a co se platí za značku. Skóre u každé recenze tak ukazuje, jak dobře iPhone obhájí svou cenu. Cílem je pomoci vám vybrat model bez zbytečného přeplácení.",
+  "pruvodce": "<h3>1. Základní, nebo Pro model</h3>\nPro modely nabízejí lepší displej a fotoaparát, ale pro běžné používání se rozdíl projeví méně. Ptejte se, zda skutečně potřebujete focení a natáčení na vyšší úrovni. Pokud ne, základní model může stačit. Pro většinu lidí to znamená spíše úsporu než ztrátu, pokud nepotřebujete konkrétní funkci. <h3>2. Kapacita úložiště</h3>\nCena roste s kapacitou strmě a vyšší paměť nelze dodatečně přidat. Zvolte takovou, aby vám vystačila na období, po které chcete telefon používat. U nejvyšších kapacit se ptejte, zda je opravdu využijete. Nezapomeňte, že velká kapacita zvyšuje i celkovou cenu při výměně za novější model. <h3>3. Rozdíl mezi generacemi</h3>\nMezi sousedními generacemi bývá rozdíl malý: pár gramů na váze, nový konektor nebo drobné vylepšení. Starší model s nižší cenou tak může být rozumnější volba, pokud vám nová funkce nechybí. Při rozhodování zvažte i to, jak často telefon vyměňujete a zda se vám rozdíly v praxi vyplatí. <h3>4. Velikost, hmotnost a displej</h3>\nVětší telefon znamená větší displej i hmotnost. Rozdíly se vyplatí vyzkoušet v ruce. Displej s adaptivní frekvencí šetří baterii a zlepšuje plynulost, ale není u všech modelů. Pokud hledáte kompaktní telefon, dobře porovnejte i hmotnost jednotlivých modelů před koupí. <h3>5. Celkové náklady</h3>\nK ceně telefonu přidejte příslušenství a případné pojištění. Při porovnání cen mezi obchody sledujte i to, co je v balení. Recenze, které cenu neuvádějí, berte jako informaci o parametrech, ne o výhodnosti. Zvažte, zda se vyplatí platit za výbavu, kterou nevyužijete, a zda nestačí starší model.",
+  "zaver": "Vyberte podle toho, co od telefonu skutečně potřebujete: základní model pro běžné použití, Pro pro focení. Vyšší kapacitu volte s rozmyslem. Skóre z našich recenzí vám pomůže porovnat jednotlivé modely, cenu si ověřte sami. Cenu vždy ověřte u více prodejců, protože se liší podle kapacity a akce. Rozmyslete si také, jak dlouho chcete telefon používat.",
+  "faq": [
+   {
+    "otazka": "Vyplatí se příplatek za Pro model?",
+    "odpoved": "Záleží na tom, co od telefonu chcete. Pro modely nabízejí lepší displej a fotoaparát, ale pro běžné používání se rozdíl projeví méně. Pokud nefotíte a netočíte videa, základní model často stačí. Počítejte, že za víc paměti obvykle zaplatíte mnohem víc."
+   },
+   {
+    "otazka": "Kolik paměti si vybrat?",
+    "odpoved": "Takovou kapacitu, která vám vystačí po celou dobu používání, protože paměť nelze později rozšířit. Vyšší kapacity jsou výrazně dražší, takže si předem spočítejte, kolik fotek, videí a aplikací uložíte. Dobře si rozmyslete, zda opravdu chybí funkce, které nový model přináší."
+   },
+   {
+    "otazka": "Stojí za to kupovat nejnovější generaci?",
+    "odpoved": "Rozdíly mezi generacemi bývají malé, jak uvádíme v recenzích. Starší model za nižší cenu může být rozumnější. Pokud ale nová generace přináší funkci, kterou potřebujete, připlatit se může vyplatit. Zkuste si porovnat konkrétní cenu u několika prodejců a v různých kapacitách."
+   },
+   {
+    "otazka": "Proč recenze neuvádějí cenu iPhonů?",
+    "odpoved": "Cena se mění podle obchodu, kapacity a akce. Před nákupem ji proto ověřte u více prodejců. Pokud nechcete dopředu platit víc, vyberte starší model."
+   }
+  ]
+ },
+ {
+  "id": 81,
+  "slug": "audio-a-video",
+  "name": "Audio a video",
+  "path": "/elektronika/audio-a-video/",
+  "parent": 5,
+  "description": "",
+  "uvod": "Sluchátka, soundbary i projektory se prodávají přes parametry, které se v obchodě těžko ověří. Zajímá nás proto, co z nich opravdu dává smysl: výdrž naměřená při poslechu, hmotnost, komfort, funkce a také údaje, bez kterých se výběr dělat nedá. U projektoru jde třeba o svítivost a rozlišení, u soundbaru o výkon a konfiguraci kanálů. Skóre u každého produktu proto bereme jako orientaci a nikdy ne jako jediné kritérium.",
+  "pruvodce": "<h3>1. Výdrž: naměřená, ne inzerovaná</h3>\nU sluchátek se dívejte, zda výrobce uvádí výdrž s aktivním potlačením hluku a zda platí i s pouzdrem. Rozdíl mezi číslem z krabice a naměřeným výsledkem bývá znát. Nabíjení v pouzdře navíc nemusí dobít sluchátka beze zbytku při každém cyklu. <h3>2. Komfort a hmotnost</h3>\nNěkolik gramů navíc u náušních sluchátek znamená únavu po hodině poslechu, u špuntů zase to, zda drží při pohybu. Pro sport hledejte odolnost proti vodě a potu, pro cestování lehkost. Zkuste si je před koupí vyzkoušet nebo zjistěte, jak funguje vrácení zboží. Pokud sluchátka používáte denně, vyplatí se hlídat i životnost akumulátoru. <h3>3. Potlačení hluku a ekosystém</h3>\nAktivní potlačení hluku nefunguje rovnoměrně: nízké tóny, třeba z dopravy, snižuje hůř než střední. Zároveň platí, že některé funkce sluchátek fungují naplno jen v ekosystému jejich výrobce. Zkontrolujte, co vám zůstane s vaším telefonem. Ptejte se také na funkce, které se bez ekosystému výrobce nedají použít. <h3>4. Projektor: lumeny a rozlišení</h3>\nU projektoru jsou rozhodující svítivost v lumenech a skutečné rozlišení panelu. Podpora 4K ještě neznamená 4K obraz. Úhlopříčka, kterou výrobce slibuje, platí při určité vzdálenosti od plátna, takže si změřte místnost. Do místnosti si přeměřte i vzdálenost od zdi, ze které budete promítat. <h3>5. Soundbar: kanály, výkon a prostor</h3>\nU soundbaru se vyplatí vědět, kolik kanálů nabízí a jaký je jeho výkon. Prostorový zvuk závisí na tvaru místnosti i na zdroji obsahu. Ověřte také, jaké vstupy televize má a zda se dá soundbar propojit bez adaptéru. Stejně tak je rozumné srovnat hlasitost a čistotu zvuku při tichém a hlasitém poslechu.",
+  "zaver": "Vybírejte podle toho, kde zařízení opravdu použijete: do ucha při sportu, do pokoje, nebo na zeď. Hlídejte údaje, které se v krabici skrývají, a při porovnání vždy počítejte s cenou. Pokud recenze některý ze zásadních údajů nemá, doptejte se na něj u prodejce.",
+  "faq": [
+   {
+    "otazka": "Je výdrž uvedená výrobcem sluchátek spolehlivá?",
+    "odpoved": "Bývá to nejlepší možné číslo za ideálních podmínek. Skutečná výdrž závisí na hlasitosti, zapnutém potlačení hluku a funkcích. V recenzích proto upřednostňujeme naměřené hodnoty a porovnáváme výdrž sluchátek samotných i s nabíjecím pouzdrem. Dobrý postup je porovnávat nejvyšší výdrž a výdrž při běžném používání."
+   },
+   {
+    "otazka": "Na co se dívat při koupi projektoru?",
+    "odpoved": "Zjistěte svítivost v lumenech, rozlišení panelu a vzdálenost, ze které dosáhnete požadované úhlopříčky. Bez těchto údajů se projektory nedají férově srovnat. Podpora 4K ještě neznamená, že je obraz ve 4K, takže hledejte nativní rozlišení. Zvažte i to, jak se produkt vede po delším používání a jak funguje záruka."
+   },
+   {
+    "otazka": "Proč některé recenze soundbarů hodnocení neuvádějí?",
+    "odpoved": "Pokud recenze neuvádí cenu, konfiguraci kanálů ani výkon, nelze soundbar fundovaně porovnat s ostatními. V takovém případě na to u recenze upozorňujeme a nepřeháníme pochvalu zvuku, která není ničím podložená. Pokud rozhodujete mezi několika kusy, porovnejte je podle stejných kritérií."
+   },
+   {
+    "otazka": "Potlačí aktivní potlačení hluku všechno?",
+    "odpoved": "Ne. Nejhůř si poradí s nízkými tóny, například z dopravy nebo hučení. U některých modelů výrobce uvádí i omezení, například provozní teplotu. Pokud sluchátka potřebujete do hlučného prostředí, dívejte se na recenze, které se potlačení věnují podrobně. Některé funkce navíc nemusí fungovat naplno s každým telefonem."
+   }
+  ]
+ },
+ {
+  "id": 104,
+  "slug": "audioknihy",
+  "name": "Audioknihy",
+  "path": "/zabava/audioknihy/",
+  "parent": 113,
+  "description": "Audioknihy si v posledních letech získaly obrovskou popularitu. Nabízejí možnost ponořit se do příběhů, naučit se nové věci nebo relaxovat, a to vše bez nutnosti držet knihu v ruce. Jsou ideální pro poslouchání při cestování, během cvičení, při domácích pracích nebo jen při odpočinku. Díky široké nabídce žánrů a interpretů si dnes na trhu vybere opravdu každý.",
+  "uvod": "V kategorii audioknih hodnotíme především obsah knihy a kvalitu poslechu: srozumitelnost, přednes, hudební podkres a to, jak se dá poslouchat mimo čtení. Pokud recenze neuvádí délku nahrávky, cenu nebo interpreta, píšeme to. Hodí se těm, kdo si chtějí vybrat, co poslouchat při cestě, běhu nebo domácích pracích, a nechtějí kupovat naslepo. Hodnocení vychází z obsahu a poslechu, ne z reklamních popisů. U každé nahrávky se snažíme říct, komu se bude líbit a komu ne.",
+  "pruvodce": "<h3>1. Rozhoduje interpret</h3>\nStejný text může znít skvěle nebo unaveně podle toho, kdo ho čte. Poslechněte si ukázku. Přednes, tempo a práce s hlasem určí, jestli vydržíte celou knihu. Rozlišujte i to, zda je kniha namluvená jedním hercem, nebo v obsazení více hlasů. <h3>2. Zjistěte délku nahrávky</h3>\nDélka se pohybuje od několika hodin po desítky. Podle ní odhadnete, kolik času věnujete a jak cenu rozpočítáte. Pokud ji vydavatel neuvede, vyžádejte si ji před nákupem. Při poslechu při běhu nebo řízení se kratší kapitoly hodí lépe než dlouhé úseky bez pauzy. <h3>3. Zvažte, jaký žánr se dobře poslouchá</h3>\nPříběhy, rozhovory a populárně-naučné knihy se obvykle poslouchají snadno. Odborné texty s čísly a grafy se špatně sledují bez obrazu. U naučných knih zvažte, zda ji budete chtít mít zároveň v tištěné podobě. Teprve po ukázce se rozhodněte, zda nahrávku koupit, nebo si ji půjčit v knihovně. <h3>4. Ověřte formát a platformu</h3>\nAudioknihy se prodávají jednotlivě, v předplatném nebo jako stahovatelné soubory. Zjistěte, kde ji přehrajete, zda ji můžete stáhnout offline a jestli se po zrušení předplatného ztratí přístup. Pokud předplatné nabízí slevu na první měsíc, zkontrolujte, kdy se mění na plnou cenu. <h3>5. Nespoléhejte jen na slavné jméno</h3>\nBestseller nemusí sedět každému. Čtěte, co kniha řeší, jestli se v půlce neopakuje a zda je aktualizovaná pro dnešního čtenáře. Hodnocení ostatních berte jen jako doplněk. Zkuste si u knihy všimnout, zda se téma rozvíjí, nebo jen opakuje, a čtěte i kritické recenze.",
+  "zaver": "Audioknihu vybírejte podle interpreta a žánru, ne jen podle titulu. Před nákupem si poslechněte ukázku a ověřte délku, cenu i formát. Skóre v žebříčku ukazuje, jak knihu hodnotíme, a pomůže s prvním výběrem. Pokud vás ukázka nezaujme, hledejte další, ať si nekoupíte to, co nedoposloucháte. Skóre doplní váš vlastní vkus.",
+  "faq": [
+   {
+    "otazka": "Vyplatí se poslouchat naučnou knihu?",
+    "odpoved": "Ano, pokud kniha stojí na myšlenkách a příbězích, ne na tabulkách. Poslech se hodí při cestování nebo domácích pracích. Zkuste ukázku a zvažte, zda si budete chtít dělat poznámky. Dobrým testem je, zda si z ukázky odnesete myšlenku, kterou chcete rozvíjet."
+   },
+   {
+    "otazka": "Na co se dívat u hlasu interpreta?",
+    "odpoved": "Na srozumitelnost, tempo a práci s intonací. Pomůže poslech ukázky v rychlosti, v jaké budete poslouchat. Pokud interpretace unavuje už v ukázce, celá kniha vás pravděpodobně také unaví. Každý vnímá hlasy jinak, proto je ukázka jediný spolehlivý test."
+   },
+   {
+    "otazka": "Jak zjistím cenu a délku audioknihy?",
+    "odpoved": "Údaje najdete u prodejce nebo vydavatele. Pokud je nenajdete, zeptejte se předem. V recenzích u každé knihy píšeme, zda tyto informace chybí, aby si je čtenář ověřil sám. Při větším výběru se vyplatí porovnat i předplatné proti nákupu jednotlivě."
+   },
+   {
+    "otazka": "Je lepší číst, nebo poslouchat?",
+    "odpoved": "Záleží na situaci. Audiokniha se hodí, když máte volné ruce a čas navíc, tištěná kniha lépe funguje, pokud si chcete dělat poznámky nebo se vracet. Mnoho lidí kombinuje obojí. Oba způsoby se navzájem nevylučují a záleží na vašem zvyku."
+   }
+  ]
+ },
+ {
+  "id": 129,
+  "slug": "auta-a-doprava",
+  "name": "Auta a doprava",
+  "path": "/sluzby/auta-a-doprava/",
+  "parent": 48,
+  "description": "",
+  "uvod": "Nákup ojetého auta přes online platformu přináší pohodlí, ale k ceně vozu se přidávají poplatky: prověrka, doprava, případně prodloužená záruka. Důležité je také vědět, kdo je prodávající a co platí po převzetí. V recenzích hodnotíme poplatky, platební metody, dodací lhůty, záruku a podmínky vrácení. V kategorii zatím máme jednu recenzi a postupně ji doplňujeme.",
+  "pruvodce": "",
+  "zaver": "U nákupu ojetého auta online počítejte celkovou cenu včetně prověrky a dopravy. Ověřte záruku, dodací lhůtu a podmínky vrácení a nechte si je potvrdit písemně. Zkontrolujte i způsob platby a doložte si stav vozu.",
+  "faq": [
+   {
+    "otazka": "Jaké poplatky se přidávají k ceně ojetého auta online?",
+    "odpoved": "Mohou to být prověrka vozu, doprava a případně prodloužená záruka. V recenzi uvádíme, které z nich jsou nad cenou vozu. Před objednávkou si spočítejte celkovou cenu včetně všech položek, ne jen cenu vozu v nabídce. Zeptejte se také na platební podmínky."
+   },
+   {
+    "otazka": "Na co se zeptat před koupí auta přes platformu?",
+    "odpoved": "Zjistěte, kdo je prodávající, jaká je dodací lhůta, jaká záruka platí a jaké jsou podmínky vrácení. Ověřte také, jaké platební metody jsou dostupné. Údaje, které web uvádí nejednotně, si nechte potvrdit písemně. Důležitá je i dostupnost informací."
+   }
+  ]
+ },
+ {
+  "id": 135,
+  "slug": "bankovni-pujcky",
+  "name": "Bankovní půjčky",
+  "path": "/finance/pujcky/bankovni-pujcky/",
+  "parent": 91,
+  "description": "",
+  "uvod": "Bankovní půjčka bývá nejlevnější způsob, jak si půjčit, ale inzerovaná sazba často platí jen pro malou část klientů. Banky samy někdy zveřejňují, kolik žadatelů nejnižší úrok skutečně dostane. V téhle kategorii najdete naše recenze bankovních půjček a konsolidací. U každé píšeme, jaké je RPSN, kolik celkem zaplatíte a co se v podmínkách skrývá za reklamní sazbou. Cílem je, abyste dokázali odlišit reklamní číslo od ceny, kterou skutečně zaplatíte.",
+  "pruvodce": "<h3>1. Inzerovaná sazba je spodní hranice</h3>\nSlogan „od 3,9 %\" říká, jakou sazbu dostanou nejlepší žadatelé. Hledejte v detailu nabídky reprezentativní příklad a statistiku, kolik klientů dostalo jaký úrok. Pokud ji banka uvádí, je to dobrý signál otevřenosti. Pokud je sazba pro většinu klientů vyšší, počítejte se spíš s vyšší hodnotou. <h3>2. Porovnávejte RPSN a celkovou částku</h3>\nRPSN zahrnuje poplatky a umožňuje srovnání. Ještě názornější je celková částka k úhradě. Příklad si přepočtěte na svou částku a splatnost, protože RPSN se mění podle nich. Banky bývají u větších částek otevřenější než u malých půjček. <h3>3. Ověřte slevy a bonusy za splácení</h3>\nNižší úrok za včasné splácení nebo odpuštěné splátky bývají podmíněné bezchybným splácením. Zjistěte, co se stane po jedné zpožděné splátce, a spočítejte cenu i bez bonusu. Bonus je příjemný, ale nespoléhejte na něj při rozhodování. <h3>4. Dlouhá splatnost zvyšuje cenu</h3>\nNižší měsíční splátka vypadá lákavě, ale prodlužuje dobu, po kterou platíte úrok. Vyberte splátku, kterou zvládnete, a nejdelší splatnost nechte jako pojistku. Spočítejte si obě varianty na papíře vedle sebe a vyberte tu, kterou zvládnete splácet klidně. <h3>5. U konsolidace počítejte celkově</h3>\nSloučení půjček sníží počet splátek, ne vždy ale celkové náklady. Porovnejte, kolik zaplatíte za původní závazky a kolik za novou půjčku, včetně poplatků za předčasné splacení. Dobrá konsolidace je ta, která se vyplatí i po započtení všech poplatků.",
+  "zaver": "Bankovní půjčku vybírejte podle RPSN a celkové zaplacené částky, ne podle nejnižší reklamní sazby. Zjistěte, jaký podíl klientů ji skutečně dostane, a spočítejte si cenu i bez bonusů za splácení. U jednotlivých recenzí píšeme, kde je rozdíl mezi nabídkou a realitou.",
+  "faq": [
+   {
+    "otazka": "Proč dostanu vyšší sazbu, než banka inzeruje?",
+    "odpoved": "Nejnižší sazba je určena klientům s nejlepší bonitou. Výsledná sazba závisí na příjmu, závazcích a úvěrové historii. Někteří poskytovatelé uvádějí, kolik klientů dosáhlo na jaký úrok, a tato čísla jsou realističtější než reklamní sazba. Ptejte se přímo a požadujte čísla."
+   },
+   {
+    "otazka": "Co je důležitější, RPSN, nebo měsíční splátka?",
+    "odpoved": "Pro porovnání nabídek je důležitější RPSN a celková částka k úhradě. Měsíční splátka ukáže, zda půjčku zvládnete, ale při delší splatnosti může skrýt vyšší celkové náklady."
+   },
+   {
+    "otazka": "Dá se bankovní půjčka splatit předčasně?",
+    "odpoved": "U spotřebitelských úvěrů máte na předčasné splacení nárok. Konkrétní podmínky a případné poplatky si ověřte ve smlouvě, protože se mohou lišit podle poskytovatele a typu produktu. Některé banky předčasné splacení zpoplatňují jen v omezené výši nebo vůbec."
+   },
+   {
+    "otazka": "Pomůže konsolidace vždy ušetřit?",
+    "odpoved": "Ne vždy. Ušetříte, pokud je nová půjčka levnější než součet dosavadních. Delší splatnost ale může celkovou zaplacenou částku zvýšit i při nižší splátce. Před podpisem porovnejte celkové náklady obou variant."
+   }
+  ]
+ },
+ {
+  "id": 115,
+  "slug": "banky",
+  "name": "Banky a účty",
+  "path": "/finance/banky/",
+  "parent": 49,
+  "description": "",
+  "uvod": "Běžný účet je dnes skoro všude zdarma, takže se rozhoduje jinde: v poplatcích za výběry, v podmínkách uvítacího bonusu a v tom, jestli inzerovaná sazba na spoření platí déle než tři měsíce. Najdete tu 5 recenzí bank a platebních služeb, u kterých jsme tyhle podmínky dohledali až pod čáru.",
+  "pruvodce": "<h3>„Vedení zdarma\" už není rozdíl</h3>\nZdarma vede účet většina bank. Zajímavější je, co zdarma není: výběry z cizích bankomatů, výběry v zahraničí, okamžité platby nebo vedení karty. Právě tam se banky liší nejvíc. <h3>Bonus pro nové klienty má vždy podmínku</h3>\nTypicky počet plateb kartou měsíčně po dobu několika měsíců a status nového klienta. Inzerovaná horní částka bývá navázaná na variantu s útratou u vyjmenovaných obchodů; zaručená varianta bývá výrazně nižší. V recenzích uvádíme obě. <h3>Spořicí sazba je marketingový nástroj</h3>\nU spořicích účtů k běžnému účtu platí „až\" skoro vždycky jen za podmínek: pravidelné platby kartou, investování, nebo jen první tři měsíce. Sazbu proto vždy čtěte s dobou, po kterou platí. <h3>Aplikace rozhoduje víc než ceník</h3>\nS bankou se potkáváte přes telefon několikrát týdně. Přihlášení, okamžité platby a QR platby jsou věci, které se v ceníku neobjeví a přitom určují, jestli vás banka bude bavit.",
+  "zaver": "U bank se rozhodujte podle toho, co děláte každý měsíc: kolikrát vybíráte hotovost, kolik plateb kartou zvládnete a jestli máte rezervu, která by měla něco vynášet. Bonus pro nové klienty je příjemný jednou — poplatky a sazba s vámi zůstanou.",
+  "faq": [
+   {
+    "otazka": "Vyplatí se mít účty u dvou bank?",
+    "odpoved": "Často ano. Jedna banka mívá lepší podmínky pro výběry a platby, druhá pro spoření — a uvítací bonusy jsou určené novým klientům, takže je lze využít jen jednou. Nevýhodou je, že si musíte hlídat podmínky u obou."
+   },
+   {
+    "otazka": "Jsou peníze na účtu pojištěné?",
+    "odpoved": "Vklady u bank působících v Česku jsou ze zákona pojištěné do výše 100 000 eur na klienta a banku. U platebních služeb a fintechů, které nemají bankovní licenci, toto pojištění neplatí — peníze bývají oddělené, ale krytí je jiné."
+   },
+   {
+    "otazka": "Kdy se vyplatí banku měnit?",
+    "odpoved": "Když platíte za něco, co jinde nestojí nic — typicky za vedení, výběry nebo kartu — nebo když máte větší rezervu na účtu s nulovým úrokem. Uvítací bonus sám o sobě důvod ke změně není, protože je jednorázový."
+   }
+  ]
+ },
+ {
+  "id": 126,
+  "slug": "bazar-a-renovovane",
+  "name": "Bazar a repasované",
+  "path": "/e-shopy/bazar-a-renovovane/",
+  "parent": 92,
+  "description": "",
+  "uvod": "",
+  "pruvodce": "",
+  "zaver": "",
+  "faq": []
+ },
+ {
+  "id": 131,
+  "slug": "bonusove-portaly",
+  "name": "Bonusové portály",
+  "path": "/zabava/bonusove-portaly/",
+  "parent": 113,
+  "description": "",
+  "uvod": "Bonusové portály jsou informační weby o casinech, free spinech a bonusech. Hodnotíme, jak přehledně uvádějí provozovatele, licenci, způsob výdělku a upozornění na rizika hazardu. Hazard je určený lidem od 18 let a může být návykový. Bonus není peníze zdarma, vždy má podmínky. Doporučujeme ověřit licenci provozovatele u Ministerstva financí ČR.",
+  "pruvodce": "",
+  "zaver": "Hazard je od 18 let a může způsobit závislost. Bonus není peníze zdarma a vždy má podmínky. Ověřte licenci MF ČR a nastavte si limity. Při problémech vyhledejte pomoc. Hrajte zodpovědně.",
+  "faq": [
+   {
+    "otazka": "Jak ověřím, že je casino legální?",
+    "odpoved": "Zkontrolujte licenci Ministerstva financí ČR, kterou lze dohledat v seznamu povolených provozovatelů. Hazard je od 18 let a může být návykový. Pokud licenci nenajdete, u provozovatele nehrajte. Seznam je veřejný a jeho kontrola trvá několik minut."
+   },
+   {
+    "otazka": "Je bonus peníze zdarma?",
+    "odpoved": "Ne. Bonus bývá podmíněný obratem, časovým limitem a omezením her, takže jej nelze jen vybrat. Před přijetím si přečtěte podmínky a hrajte jen s částkou, jejíž ztrátu si můžete dovolit. Hazard může být návykový, proto si stanovte limit a při potížích vyhledejte pomoc."
+   }
+  ]
+ },
+ {
+  "id": 137,
+  "slug": "brokeri",
+  "name": "Brokeři a akcie",
+  "path": "/finance/investice/brokeri/",
+  "parent": 107,
+  "description": "",
+  "uvod": "Broker je zprostředkovatel obchodování s akciemi, ETF a dalšími nástroji. Rozdíly mezi nimi se skrývají v poplatcích, regulaci a v tom, jaké produkty nabízejí. Investice nesou riziko ztráty a hodnota může klesnout i pod investovanou částku. V téhle kategorii najdete naše recenze brokerů. Píšeme u nich, kdo nad nimi dohlíží, kolik stojí obchodování a čeho se v nabídce držet opatrně. Nejde o investiční poradenství. Cílem je pomoci vám pochopit, za co platíte a jaká rizika obchodování nese.",
+  "pruvodce": "<h3>1. Ověřte, kdo broker je a kdo nad ním dohlíží</h3>\nZjistěte, jaká finanční instituce brokera reguluje a zda smí působit v České republice, například podle informací České národní banky. Seriózní broker dohled uvádí otevřeně a snadno dohledatelně, nejlépe přímo v patičce webu nebo v obchodních podmínkách. Pokud informaci nenajdete, vezměte to jako důvod ke zvýšené opatrnosti. <h3>2. Spočítejte všechny poplatky</h3>\nKromě poplatku za obchod platí řada brokerů za převod měny, spready, poplatky za neaktivitu nebo za výběr. Při častém obchodování se drobné položky sečtou, při pasivním investování zase hrají roli poplatky za držení. Doporučujeme spočítat si poplatky na příkladu, který odpovídá vašemu způsobu investování. <h3>3. Rozlište akcie a ETF od CFD</h3>\nRozdílové smlouvy jsou pákový nástroj a mohou vést k rychlé ztrátě. Mnoho brokerů zveřejňuje, jaký podíl retailových účtů na nich ztrácí. Tento údaj čtěte jako varování, ne jako detail. U začátečníků je lepší raději volit jednodušší produkty. <h3>4. Zjistěte, jak jsou chráněné vaše prostředky</h3>\nChráněné jsou jen do stanovené hranice a podmínky ochrany se liší podle země. Ověřte, kde jsou aktiva uložená a co se stane, pokud broker zkrachuje. Rozdíl mezi bankovní ochranou a ochranou investic je podstatný a často se zaměňuje. <h3>5. Zvažte, co skutečně potřebujete</h3>\nPro dlouhodobé investování nepotřebujete pákové produkty ani časté obchody. Vyberte nabídku, které rozumíte, a daňové zacházení si ověřte u odborníka. Čím jednodušší nabídka, tím snáze poznáte, zda vám sedí.",
+  "zaver": "Při výběru brokera začněte u regulace, poplatků a rozsahu produktů, které opravdu potřebujete. Nepodléhejte reklamě na nízké ceny, počítejte všechny náklady a pamatujte, že investice mohou přinést ztrátu. V recenzích u každého brokera píšeme, co v jeho nabídce stojí za pozornost. Pokud si nejste jistí, poraďte se s licencovaným odborníkem.",
+  "faq": [
+   {
+    "otazka": "Jak poznám regulovaného brokera?",
+    "odpoved": "Zkontrolujte, kterým orgánem je broker regulován, a ověřte jeho zápis v registru dohledu, například České národní banky nebo zahraničního regulátora. Regulace neznamená záruku zisku, ale znamená povinnosti vůči klientům. Chybějící údaj o dohledu je varovný signál. Pozor na bezpečnost."
+   },
+   {
+    "otazka": "Jaké poplatky u brokera sledovat?",
+    "odpoved": "Poplatek za obchod, převod měny, spready, neaktivitu, vklady a výběry. Některé nabídky „bez poplatku\" mají náklady jinde. Spočítejte si je pro svůj způsob investování, tedy zda nakupujete jednou měsíčně, nebo obchodujete často. Ověřte aktuální ceník."
+   },
+   {
+    "otazka": "Jsou CFD vhodné pro začátečníka?",
+    "odpoved": "Obecně ne. Jsou to pákové nástroje, u kterých může ztráta vzniknout velmi rychle. Brokeři sami uvádějí podíl účtů, které na nich ztrácejí. Pokud investujete poprvé, zvažte raději akcie a ETF a nejdřív pochopte rizika. Nejde o drobnost."
+   },
+   {
+    "otazka": "Mohu při investování přijít o peníze?",
+    "odpoved": "Ano. Hodnota investic kolísá a můžete získat méně, než jste vložili. Výnosy z minulosti nezaručují budoucí. Investujte jen prostředky, které nepotřebujete v blízké době, a nic na této stránce nepovažujte za doporučení k nákupu. Rozhodujte se klidně."
+   }
+  ]
+ },
+ {
+  "id": 117,
+  "slug": "reality",
+  "name": "Bydlení a reality",
+  "path": "/sluzby/reality/",
+  "parent": 48,
+  "description": "",
+  "uvod": "Tady najdete recenze služeb kolem bydlení: pronájem bez makléře, správa bytu za majitele, zprostředkování prodeje i garantovaný nájem. U každé služby sledujeme, co přesně dělá, kolik stojí a kdo nese riziko, když se něco pokazí. Žebříček je pro majitele, kteří chtějí byt pronajmout nebo prodat, i pro nájemce a kupující, kteří chtějí vědět, s kým jednají. Body odrážejí to, co služba o sobě doložila, ne to, co slibuje. Pokud služba některý důležitý údaj nezveřejňuje, píšeme to výslovně.",
+  "pruvodce": "<h3>1. Zjistěte, kolik služba skutečně stojí</h3>\nProvize, srážka z nájmu, poplatek za inzerci nebo měsíční správa se u každé služby počítají jinak. Pokud cenu nenajdete na webu, vyžádejte si ji písemně a spočítejte, kolik zaplatíte za rok. Služba, která cenu tají, vám nedovolí porovnání. Do roční ceny započítejte i vedlejší položky, jako jsou poplatky za správu nebo drobné opravy. <h3>2. Ptejte se, kdo nese riziko</h3>\nNejdůležitější rozdíl je v tom, co se stane, když podnájemník přestane platit nebo byt poškodí. Zjistěte, jestli vám nájem chodí dál, za jakých podmínek a jak dlouho. Garance bývá v různých balíčcích různá, proto čtěte smlouvu, ne reklamní slogan. Zeptejte se také, zda se pojištění domácnosti a odpovědnosti vztahuje na podnájemníka a kdo ho platí. <h3>3. Zkontrolujte smlouvu a výpovědní podmínky</h3>\nPodívejte se na délku smlouvy, výpovědní lhůtu a sankce za předčasné ukončení. Služba, která je rozumná, tyto údaje zveřejňuje nebo je ochotně sdělí před podpisem. Pokud smlouva obsahuje lhůty, ve kterých musíte byt předat nebo opravit, ověřte, zda jsou splnitelné. <h3>4. Ověřte, kdo službu provozuje</h3>\nProvozovatele dohledáte v obchodním rejstříku nebo v ARES. Zajímá vás název firmy, IČ, kontakt a to, jak dlouho funguje. Důvěryhodná firma neskrývá, kdo za ní stojí. Dohledatelný provozovatel s kontaktem a delší historií je lepší výchozí bod než anonymní inzerce. <h3>5. Zjistěte, jak se prověřují zájemci</h3>\nU pronájmu se vyplatí vědět, zda služba kontroluje bonitu a historii zájemce a zda zajišťuje pojištění. Sami se také ptejte, co vše si budete muset zařídit: prohlídky, vyjednávání a papírování. U prodeje se zeptejte i na to, co dělá služba, když se zájem o nemovitost zpomalí.",
+  "zaver": "Vybírejte podle toho, co potřebujete předat: hledání nájemců, správu, nebo jen inzerci. Před podpisem si nechte potvrdit cenu, kdo nese riziko neplacení a jak lze smlouvu ukončit. Porovnejte nejméně dvě služby a rozhodujte se podle podmínek ve smlouvě, ne podle reklamy. Nejistotu raději vyřešte před podpisem než po něm. Dobrá služba na tyto otázky odpoví bez vyhýbání.",
+  "faq": [
+   {
+    "otazka": "Vyplatí se pronajímat přes službu, nebo samostatně?",
+    "odpoved": "Záleží na tom, kolik času a starostí chcete převzít. Samostatný pronájem je levnější na poplatcích, ale prohlídky, prověření zájemců i opravy řešíte sami. Služba tyto starosti odebere, ale část nájmu nebo poplatek si vezme. Vždy porovnejte celkový roční náklad."
+   },
+   {
+    "otazka": "Na co si dát pozor u garantovaného nájmu?",
+    "odpoved": "Hlavně na výši srážky z nájmu, délku smlouvy a výpovědní lhůtu. Zjistěte také, co firma platí, když je byt prázdný, protože podle balíčku se to může lišit od symbolické částky po plné nájemné. Vše si nechte potvrdit ve smlouvě."
+   },
+   {
+    "otazka": "Je zprostředkování zdarma opravdu zdarma?",
+    "odpoved": "Pro jednu stranu může být zdarma, ale někdo službu platí, často druhá strana nebo makléř z provize. Zeptejte se přímo, kdo platí a za co. Pokud odpověď nedostanete, zvažte jinou službu. Cenu a podmínky vždy požadujte písemně, ať je můžete porovnat."
+   },
+   {
+    "otazka": "Jak poznám, že je realitní služba důvěryhodná?",
+    "odpoved": "Má dohledatelného provozovatele v obchodním rejstříku, uvádí kontakt, cenu a podmínky smlouvy a umí odpovědět na konkrétní otázky. Chybějící ceny, nejasná rizika a neurčité sliby jsou důvod k opatrnosti a k dalšímu srovnání. Při pochybnostech si nechte smlouvu přečíst nezávislým právníkem."
+   }
+  ]
+ },
+ {
+  "id": 69,
+  "slug": "cbd",
+  "name": "CBD a doplňky",
+  "path": "/zdravi/cbd/",
+  "parent": 68,
+  "description": "",
+  "uvod": "V kategorii CBD a doplňky popisujeme produkty tak, jak je výrobce nebo prodejce prezentuje: formu, uvedené složení a to, jaké informace chybí. Nehodnotíme zdravotní účinky a žádné nepřipisujeme. Hodí se těm, kdo chtějí před nákupem vědět, co výrobce zveřejnil, a umět rozpoznat, kterým údajům věřit a na co se zeptat. Informace o složení přebíráme od výrobce a upozorňujeme na to, co chybí. U každého produktu píšeme, které údaje výrobce zveřejnil a které je potřeba si vyžádat.",
+  "pruvodce": "<h3>1. Hledejte laboratorní rozbor šarže</h3>\nSerióznější výrobce zveřejňuje rozbor konkrétní šarže od nezávislé laboratoře. Bez něj se uvedený obsah kanabinoidů nedá ověřit. Rozbor by měl odpovídat číslu šarže na obalu. Číslo šarže na obalu a v rozboru by se mělo shodovat, jinak rozbor nemá s produktem souvislost. <h3>2. Sledujte obsah THC</h3>\nObsah THC je důležitý právně i praktický. Pokud jej výrobce neuvádí, zeptejte se. Neuvedený údaj je důvod k opatrnosti, ne k domněnkám. Pokud se uvádí limit THC, porovnejte jej s tím, co povoluje zákon pro daný typ výrobku. <h3>3. Porovnávejte cenu za dávku</h3>\nCena balení sama o sobě nestačí. Potřebujete znát objem nebo počet kusů a obsah kanabinoidů v jedné dávce. Teprve pak můžete produkty porovnat. Rozdíly v ceně jsou často způsobené koncentrací, proto vždy porovnávejte stejné množství kanabinoidů. <h3>4. Rozlišujte formu produktu</h3>\nOleje, kapky, kapsle a žvýkací bonbony se liší dávkováním i složením. Zvolte takovou formu, která vám vyhovuje a kterou umíte přesně odměřit, a ověřte v popisu doporučené dávkování. Zvažte, zda vám vyhovuje forma, kterou lze snadno přesně dávkovat a vzít s sebou. <h3>5. Nevěřte slibům a osobním dojmům</h3>\nTvrzení o účincích nebo o přírodním původu bez dokladů berte jako reklamu. Popis účinku od jednoho uživatele není měření. U zdravotních potíží se poraďte s lékařem nebo lékárníkem. Pokud užíváte léky, jste těhotná nebo kojíte, před jakýmkoli doplňkem se poraďte s lékařem. Důvěryhodný prodejce ochotně odpoví na dotazy k původu suroviny a výrobě.",
+  "zaver": "Před nákupem si ověřte rozbor šarže, obsah kanabinoidů a THC a cenu za dávku. Slibům o účincích nevěřte a při zdravotních otázkách se poraďte s odborníkem. Recenze berte jako přehled zveřejněných údajů, ne jako doporučení k užívání. Pokud některé údaje chybí, zeptejte se prodejce a rozhodujte se až po odpovědi.",
+  "faq": [
+   {
+    "otazka": "Na co se u CBD výrobku dívat jako první?",
+    "odpoved": "Na laboratorní rozbor šarže, obsah kanabinoidů a THC a na uvedené složení. Pokud tyto údaje chybí, nelze produkt snadno porovnat s jiným. Ptejte se prodejce, nebo vyberte transparentnějšího výrobce. Porovnávejte vždy stejné údaje u každého výrobku."
+   },
+   {
+    "otazka": "Proč nehodnotíte účinky CBD?",
+    "odpoved": "Nemáme k tomu podklady a nechceme připisovat žádné zdravotní účinky. V recenzích popisujeme formu, složení a informace, které výrobce uvedl. Máte-li zdravotní otázky, obraťte se na lékaře. Rozhodující je rada odborníka, ne popis na obalu."
+   },
+   {
+    "otazka": "Jak porovnám cenu různých CBD produktů?",
+    "odpoved": "Spočítejte cenu za dávku. Potřebujete znát obsah balení a množství kanabinoidů v jedné dávce. Pokud výrobce některý údaj neuvádí, porovnání nebude spolehlivé a je lepší se zeptat prodejce. Počítejte také s poštovným a případnými slevami při větším balení."
+   },
+   {
+    "otazka": "Je rozdíl mezi olejem, kapslemi a bonbony?",
+    "odpoved": "Liší se hlavně pohodlím a dávkováním. Olej a kapky dávkujete po kapkách, kapsle a bonbony po kusech. Složení, obsah kanabinoidů a doporučené dávkování se ale liší u každého výrobku, proto je čtěte na obalu. Pro děti, těhotné a kojící ženy a osoby užívající léky je vhodná konzultace s lékařem."
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "slug": "cestovani",
+  "name": "Cestování a zážitky",
+  "path": "/cestovani/",
+  "parent": 0,
+  "description": "",
+  "uvod": "Dovolenou si můžete vybrat přes srovnávač zájezdů, u cestovní kanceláře nebo přes portál s poukazy na pobyty. Každá cesta má jiné podmínky: srovnávač vás odkáže na partnera, kancelář odpovídá za zájezd, poukaz se rezervuje dodatečně. V této kategorii najdete průvodce výběrem dovolené a odkazy na podkategorie s recenzemi pobytů, zájezdů a zážitkových poukazů. U každé recenze píšeme, co se v podmínkách dá najít a co chybí.",
+  "pruvodce": "<h3>1. Rozlište srovnávač, kancelář a portál s poukazy</h3>\nSrovnávač zájezdů zobrazuje nabídky více kanceláří, ale smlouvu uzavíráte s partnerem. U cestovní kanceláře nakupujete zájezd přímo od ní. Poukaz na pobyt je voucher, který se teprve rezervuje. Od toho se liší, na koho se obrátíte při potížích. <h3>2. Ověřte cenu u partnera</h3>\nCena ve srovnávači nemusí odpovídat ceně u kanceláře, protože se mění a data se aktualizují s časovou prodlevou. Před platbou porovnejte konečnou cenu včetně poplatků na stránce, kde objednáváte. <h3>3. Zjistěte storno podmínky</h3>\nPřed zaplacením si přečtěte, do kdy a za kolik lze zájezd zrušit, a zda se peníze vracejí, nebo se mění na kredit. U poukazů zkontrolujte platnost a podmínky změny termínu. <h3>4. Pojištění proti úpadku kanceláře</h3>\nCestovní kancelář musí mít zákonné pojištění pro případ úpadku. Hledejte jeho doklad na webu nebo ve smlouvě. Pokud ho nenajdete, zeptejte se před platbou. <h3>5. Počítejte s komfortem dopravy</h3>\nU levných zájezdů autobusem může být doba jízdy delší a komfort slabší. Zjistěte, jak dlouho cesta trvá, kde jsou zastávky a co je v ceně. <h3>6. Neřiďte se přeškrtnutými cenami</h3>\nSlevy v řádu desítek procent nemají vždy uvedený základ. Porovnávejte konečné částky za stejný termín, hotel a stravování. Nakonec si uložte potvrzení rezervace, kontakt na podporu a podmínky zrušení. Při problému v zahraničí je budete potřebovat a bez nich se spor řeší hůř.",
+  "zaver": "Při výběru dovolené rozhodněte nejdřív, zda kupujete zájezd, nebo poukaz, a podle toho čtěte podmínky. Ověřte konečnou cenu u partnera, storno a doklad o pojištění. Konkrétní recenze najdete v podkategoriích. Doporučujeme začít porovnáním na srovnávači, nabídky ověřit u partnera a teprve potom platit. Skóre u recenzí vám pomůže vybrat službu, ale podmínky konkrétního zájezdu si vždy přečtěte sami. Cestovní pojištění si sjednejte zvlášť.",
+  "faq": [
+   {
+    "otazka": "Je výhodnější koupit zájezd přes srovnávač, nebo přímo?",
+    "odpoved": "Srovnávač usnadní porovnání více kanceláří, ale konečnou cenu určuje partner, kde objednávku dokončíte. Proto ji ověřte na jeho stránce. Přímý nákup u kanceláře může mít stejnou cenu, ale vy sami musíte porovnat nabídky různých kanceláří."
+   },
+   {
+    "otazka": "Co je pojištění proti úpadku cestovní kanceláře?",
+    "odpoved": "Je to zákonem požadovaná ochrana, která má zákazníkovi pomoci, pokud kancelář zkrachuje. Doklad o ní by měl být uvedený ve smlouvě nebo na webu kanceláře. Pokud ho nenajdete, zeptejte se před platbou a nezaplaťte celou částku dopředu bez ověření."
+   },
+   {
+    "otazka": "Mohu zájezd nebo pobyt zrušit a získat peníze zpět?",
+    "odpoved": "Záleží na storno podmínkách. Některé nabídky umožňují zrušení do určitého termínu, ale peníze se mohou vracet jako kredit. U každého poskytovatele proto čtěte podmínky storna a platnosti poukazů ještě před zaplacením."
+   },
+   {
+    "otazka": "Jak poznám, že je cena zájezdu konečná?",
+    "odpoved": "Porovnejte, co je zahrnuto: doprava, strava, transfery a poplatky. Ve srovnávači bývá uvedena jen základní cena a doplňkové položky se objeví až u partnera. Před platbou si projděte rekapitulaci objednávky a vyžádejte si potvrzení."
+   }
+  ]
+ },
+ {
+  "id": 82,
+  "slug": "chytre-hodinky",
+  "name": "Chytré hodinky",
+  "path": "/elektronika/chytre-hodinky/",
+  "parent": 5,
+  "description": "",
+  "uvod": "U chytrých hodinek a fitness náramků se lidé nejvíc ptají, co vydrží, co změří a co bude stát navíc. Výdrž z krabice bývá vyšší než ta reálná, měření nemusí být přesné a některé funkce jsou za předplatné. V recenzích sledujeme displej, výdrž, hmotnost, velikost pouzdra a kompatibilitu.",
+  "pruvodce": "<h3>1. Výdrž: kolik dnů a při jaké zátěži</h3>\nSlibovaná výdrž platí obvykle při nízké zátěži a vypnutých funkcích. Každá další funkce, od stálého zobrazení po GPS, ji zkracuje. Menší pouzdro navíc znamená menší baterii. Dívejte se na reálný provoz, ne na údaj z obalu. Zapněte si proto při testu doma funkce, které budete používat, a výdrž sledujte týden. <h3>2. Přesnost měření</h3>\nHodinky ani náramky nejsou zdravotnický prostředek. Hodnoty tepu, spánku nebo kyslíku berte jako orientační. Pokud recenze sama připouští nepřesnost měření, má to váhu pro výběr, zejména pokud sportujete s přesnými cíli. Při sportu se vyplatí porovnat výsledky s jiným zařízením nebo s hrudním pásem. <h3>3. Velikost, hmotnost a displej</h3>\nZápěstí a pouzdro se musí k sobě hodit. Menší varianty jsou vhodnější pro štíhlé zápěstí, ale mají kratší výdrž. Displej s vysokým jasem je důležitý na slunci. Lehký náramek se hodí na spaní, větší hodinky nabízejí víc funkcí. <h3>4. Ekosystém a kompatibilita</h3>\nHodinky fungují nejlépe s telefonem stejné značky. Ověřte, co vám zůstane na vašem telefonu, a jaké aplikace jsou k dispozici. Užší nabídka aplikací může omezit, co s hodinkami v praxi uděláte. Zkontrolujte i to, zda se obrazovka dobře čte na přímém slunci. <h3>5. Předplatné a skryté náklady</h3>\nNěkteré značky účtují měsíční nebo roční poplatek za pokročilé funkce. Dívejte se i na cenu příslušenství a na to, zda je řemínek standardní, nebo se dá sehnat jen od výrobce. Samotná cena hodinek často není celková. Zjistěte také, jak složité je řemínek vyměnit a kolik takový náhradní kus stojí.",
+  "zaver": "Nejdřív si vyjasněte, jestli chcete náramek na sport, nebo hodinky s funkcemi chytrého telefonu. Potom sledujte výdrž při skutečném provozu a skryté náklady. Skóre v našich recenzích slouží jako orientace a měření berte jako přibližné. Cenu a předplatné vždy ověřte u prodejce před objednávkou, protože se mohou lišit. Vyzkoušejte hodinky, pokud to půjde, před koupí v obchodě.",
+  "faq": [
+   {
+    "otazka": "Proč reálná výdrž hodinek neodpovídá slibované?",
+    "odpoved": "Výrobci uvádějí výdrž při nízké zátěži. Zapnutý displej, GPS nebo hudba ji výrazně zkracují. U menších pouzder je baterie menší, takže rozdíl bývá patrný."
+   },
+   {
+    "otazka": "Jsou hodinky přesné při měření tepu a spánku?",
+    "odpoved": "Hodnoty jsou orientační a nejsou náhradou zdravotnického vyšetření. Některé recenze přímo uvádějí, že měření není stoprocentně přesné. Pokud potřebujete zdravotní údaje, poraďte se s lékařem, ne s hodinkami. Pokud sportujete s jasnými cíli, hodnoty si ověřte i jinou cestou."
+   },
+   {
+    "otazka": "Je u hodinek potřeba předplatné?",
+    "odpoved": "U některých ano. Pokročilejší funkce mohou být za měsíční nebo roční poplatek, jak uvádíme u konkrétních recenzí. Před nákupem ověřte, co je v ceně hodinek, a spočítejte celkové náklady za rok provozu. Výdrž i cenu ověřte před koupí."
+   },
+   {
+    "otazka": "Jakou velikost pouzdra zvolit?",
+    "odpoved": "Řiďte se zápěstím a stylem používání. Menší pouzdro sedne lépe na menší ruku, ale znamená kratší výdrž. Větší nabízí víc baterie a prostor pro displej. Pokud je to možné, vyzkoušejte si velikost v obchodě. Pokud váháte, vyzkoušejte obě velikosti v obchodě."
+   }
+  ]
+ },
+ {
+  "id": 122,
+  "slug": "darky-a-slevy",
+  "name": "Dárky a slevové portály",
+  "path": "/e-shopy/darky-a-slevy/",
+  "parent": 92,
+  "description": "",
+  "uvod": "Dárkové e-shopy, bazary a slevové portály fungují každý jinak: někdo vyrábí zboží na zakázku, jiný jen zprostředkovává a u dalšího kupujete voucher s omezenou platností. Z toho plynou rozdíly v záruce, vrácení i reklamacích. V recenzích hodnotíme dopravu, platby, podmínky vrácení a reklamace i to, jestli jsou uváděné ceny a lhůty srozumitelné. Kategorie je určená všem, kdo hledají dárek, osobní potisk nebo zvýhodněnou nabídku a chtějí vědět, co se skrývá v podmínkách.",
+  "pruvodce": "<h3>1. Zjistěte, kdo je prodávající</h3>\nU bazarů a zprostředkovatelů často kupujete od třetí strany. Reklamace a záruka se pak řeší u prodejce uvedeného na faktuře, ne u provozovatele webu. Dohledejte si to před nákupem. <h3>2. Personalizované zboží se obvykle nevrací</h3>\nZboží vyrobené podle vašeho zadání nemusí jít vrátit ve lhůtě pro odstoupení. Před objednávkou si pozorně zkontrolujte návrh, text i velikost. U příplatků za kontrolu návrhu počítejte s tím, že zvyšují konečnou cenu. <h3>3. Počítejte s dobou výroby</h3>\nZakázkový dárek se vyrábí až po objednávce. Pokud ho potřebujete na konkrétní datum, zeptejte se na dobu výroby a doručení. Web, který ji neuvádí, vás nechává hádat. <h3>4. Voucher má omezenou platnost</h3>\nU zážitkových a slevových poukazů se podívejte na datum, do kdy musí být uplatněn, a jak se rezervuje termín. Dostupnost se někdy ověří až po nákupu. Dárek bez pevného termínu může obdarovaný využít později. <h3>5. Ověřte původní cenu slevy</h3>\nPřeškrtnutá cena není vždy cena, za kterou se zboží skutečně prodávalo. Porovnejte nabídku s ostatními prodejci a se samotným dodavatelem. <h3>6. Sečtěte dopravu a dobírku</h3>\nU bazarů se poštovné může účtovat opakovaně u větších objednávek a dobírka bývá dražší. Přečtěte si ceník a limit počtu kusů. Dárek k narozeninám či Vánocům objednávejte s předstihem. Počítejte s časem na výrobu, dopravu i případnou reklamaci, protože práce na zakázku se špatně opakuje. Při objednávce si uložte potvrzení.",
+  "zaver": "U dárků a slev rozhoduje, kdo prodává, jaká je lhůta a co platí při vrácení. Zakázkové zboží si před objednávkou pečlivě zkontrolujte a vouchery uplatněte včas. Slevu vždy porovnejte s jinou nabídkou. U každého dárku si položte tři otázky: kdo prodává, co platí při vrácení a dokdy se musí využít. Jakmile znáte odpovědi, je nákup pro vás jistější.",
+  "faq": [
+   {
+    "otazka": "Kdo odpovídá za záruku u bazaru nebo outletu?",
+    "odpoved": "Zpravidla prodejce, od kterého zboží pochází, ne provozovatel webu. Pokud web sám neprodává, záruku uplatňujete podle faktury. V recenzích upozorňujeme, když se text o záruce na webu liší od obchodních podmínek, a doporučujeme zjistit to před nákupem."
+   },
+   {
+    "otazka": "Mohu vrátit dárek s vlastním potiskem?",
+    "odpoved": "Obvykle ne, pokud je vyrobený podle vašeho zadání. Vrácení řídí obchodní podmínky a zákon u takto zhotovených věcí výjimku připouští. Před objednávkou si proto důkladně zkontrolujte návrh a zjistěte, jestli obchod nabízí opravu nebo reklamaci při vadě."
+   },
+   {
+    "otazka": "Jak ověřím, že je sleva na portálu skutečná?",
+    "odpoved": "Porovnejte cenu s přímou nabídkou dodavatele a s dalšími prodejci. Původní cena u slevových portálů pochází od dodavatele a nemusí odpovídat tomu, co jste za službu dříve platili. Neřiďte se jen procentem slevy, ale konečnou cenou."
+   },
+   {
+    "otazka": "Co dělat, když mi voucher brzy vyprší?",
+    "odpoved": "Zjistěte, jestli podmínky dovolují prodloužení nebo výměnu a jestli jsou placené. Zakoupený voucher je vhodné uplatnit včas, protože termín se rezervuje až po nákupu. U zprostředkovatele se reklamace řeší přes něj, ne přímo u dodavatele."
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "slug": "domaci-spotrebice",
+  "name": "Domácí spotřebiče",
+  "path": "/elektronika/domaci-spotrebice/",
+  "parent": 5,
+  "description": "Zde najdete objektivní a upřímné recenze různých vysavačů, abyste mohli snadno porovnat jejich výhody a nevýhody a vybrat ten nejlepší pro vaše potřeby. Díky našim recenzím budete informováni o výkonu, funkcích a ceně jednotlivých vysavačů, což vám pomůže při rozhodování o nákupu. Přejeme vám příjemné čtení a doufáme, že naše recenze budou pro vás užitečné.",
+  "uvod": "Domácí spotřebiče tvoří široký výběr: tyčové vysavače, kávovary, fény i chytrá osvětlení. Společné mají to, že se používají denně, takže drobnosti jako hluk, údržba nebo doba nabíjení se projeví rychle. U každé píšeme, pro jaký typ domácnosti se hodí. Kde recenze některý údaj vynechala, upozorňujeme na to přímo u hodnocení. Hodnocení má pomoci vybrat spotřebič, který se hodí vašemu bytu a stylu života.",
+  "pruvodce": "<h3>1. Výdrž baterie a režimy výkonu</h3>\nU akumulátorových vysavačů výdrž platí obvykle v úsporném režimu. Při plném výkonu je kratší. Pokud máte větší byt, zvažte vyměnitelnou baterii a započítejte dobu nabíjení, která může trvat několik hodin. Ptejte se také na to, jak se vyměňuje baterie a zda se dá dokoupit. <h3>2. Hluk a hmotnost</h3>\nHlasitost se při výběru často přehlíží, přitom ovlivňuje, jak často přístroj zapnete. Lehčí spotřebič se lépe nese i drží v ruce, ale může mít horší zpracování. Pokud recenze hlučnost neuvádí, hledejte jiný zdroj nebo si spotřebič vyzkoušejte. Pokud máte malé děti nebo domácího mazlíčka, hlučnost ocení víc, než čekáte. <h3>3. Údržba a čištění</h3>\nAutomatický kávovar s mléčnou karafou chce po každém použití ruční čištění. Vysavače potřebují čištění filtrů, fény údržbu nástavců. Spočítejte si čas, který budete údržbě věnovat, protože ten rozhodne o tom, zda spotřebič používáte. Rozhodujte se i podle toho, kolik času jste ochotni čištění věnovat každý týden. <h3>4. Provozní náklady a příslušenství</h3>\nSáčky, filtry, kapsle nebo druhá baterie se platí zvlášť. Cena druhé baterie nebo vyšší verze bez vysvětlení rozdílu jsou časté skryté položky. Při porovnání počítejte s rozšířením i s tím, co v balení chybí. Zjistěte také, zda se spotřební materiál dá snadno sehnat a kolik stojí. <h3>5. Rozměry a prostor</h3>\nSpotřebič, který se nevejde do kuchyně nebo na uložení, zůstane nepoužívaný. Změřte si prostor, výšku nádoby pod výpustí a místo pro uložení. U kávovarů jsou rozměry často rozhodující. Změřte si i dosah kabelu nebo vzdálenost k zásuvce, pokud jde o síťový spotřebič.",
+  "zaver": "Vybírejte podle toho, co spotřebič dělá denně, a započítejte údržbu, hluk i náklady na spotřební materiál. Skóre v našich recenzích vám pomůže porovnat jednotlivé kusy. Cena a velikost vašeho domova ale rozhodnou o tom, zda se vám konkrétní volba vyplatí. Zvažte i to, jestli by se vám nehodilo koupit starší model za nižší cenu.",
+  "faq": [
+   {
+    "otazka": "Proč je výdrž tyčového vysavače v praxi kratší?",
+    "odpoved": "Uváděných šedesát minut platí jen v úsporném režimu. Při plném výkonu je výdrž kratší. U recenzovaných modelů navíc nabíjení trvá několik hodin. Pro větší byt proto zvažte vyměnitelnou baterii nebo výdrž s rezervou. Dobrým pravidlem je zvolit rezervu nad vlastními potřebami."
+   },
+   {
+    "otazka": "Je u automatického kávovaru potřeba ruční čištění?",
+    "odpoved": "Ano. Mléčnou karafu je potřeba po každém použití vyčistit a uložit do lednice, což u recenzovaného modelu zmiňujeme. Počítejte s tím, že údržba je součástí používání, a vybírejte podle toho, kolik času jí chcete věnovat."
+   },
+   {
+    "otazka": "Na co si dát pozor u dražších fénů a vysavačů?",
+    "odpoved": "Na to, co dostanete za příplatek. U některých verzí recenze nevysvětluje rozdíl proti levnější variantě a chybějí údaje o hlučnosti nebo spotřebě. Bez těchto údajů je srovnání obtížné, a proto na to upozorňujeme. Proto se vyplatí zvážit i cenu spotřebního materiálu."
+   },
+   {
+    "otazka": "Jaká je rozumná cena za spotřebič?",
+    "odpoved": "Obecnou odpověď nelze dát. Vždy porovnávejte celkové náklady včetně spotřebního materiálu, ne jen cenu spotřebiče. Hodnocení je tedy orientační a cenu je potřeba ověřit zvlášť."
+   }
+  ]
+ },
+ {
+  "id": 120,
+  "slug": "drogerie-a-kosmetika",
+  "name": "Drogerie a kosmetika",
+  "path": "/e-shopy/drogerie-a-kosmetika/",
+  "parent": 92,
+  "description": "",
+  "uvod": "Drogerie, parfémy a šperky se nakupují často a v menších částkách, takže rozhodují detaily: poštovné, hranice dopravy zdarma, lhůta na vrácení a to, jak rychle zboží dorazí. Slevy v bannerech nemusí odpovídat skutečné úspoře. V recenzích čtyř obchodů hodnotíme cenu a dopravu, vrácení, reklamace i to, na jaké srovnání se slevy odvolávají. Kategorie je určená všem, kdo nakupují kosmetiku, čisticí prostředky či šperky online a chtějí vědět, kde jsou podmínky jasné.",
+  "pruvodce": "<h3>1. Ptejte se, s čím se sleva porovnává</h3>\nSleva proti kamenné prodejně není totéž co sleva proti nejlevnější nabídce na internetu. Před nákupem si ověřte alespoň u jednoho dalšího obchodu, kolik zboží stojí. Doložená srovnání jsou užitečná, ale jen když víte, s čím porovnávají. <h3>2. Sečtěte dopravu a platbu</h3>\nU lehkého zboží může poštovné a poplatek za dobírku snadno přesáhnout rozdíl v ceně. Hledejte hranici dopravy zdarma a ceny jednotlivých dopravců. Platba kartou nebo převodem bývá levnější než dobírka. <h3>3. Zkontrolujte lhůtu na vrácení</h3>\nZákonných 14 dnů je minimum. Některé obchody nabízejí delší lhůtu, ale zeptejte se, zda platí i pro rozbalené zboží. U kosmetiky a parfémů se z hygienických důvodů často omezuje vrácení po otevření. <h3>4. U parfémů a šperků ověřte původ</h3>\nPři nákupu parfémů a šperků online si všímejte údajů o původu, ryzosti kovu nebo hmotnosti. Pokud jsou v popisu produktu jen fotografie a text bez parametrů, nemáte co porovnat. <h3>5. Věrnostní programy počítejte konkrétně</h3>\nBody a kredity mají hodnotu jen tehdy, když znáte jejich přepočet a platnost. Než kvůli nim nakoupíte víc, zjistěte, kolik opravdu ušetříte. <h3>6. Sledujte podporu a reklamace</h3>\nPodpora, která funguje jen v pracovních hodinách, může být u akutního problému pomalá. Prověřte, jak se podává reklamace a zda se dá odeslat online s fotografiemi. U šperků a parfémů je rozumné ukládat doklad o koupi, protože při reklamaci nebo pochybnostech o původu jím prokazujete, odkud zboží je. Pro kosmetiku platí, že složení najdete na obalu i na webu, a pokud ho obchod neuvádí, zeptejte se.",
+  "zaver": "U drogerie a kosmetiky ušetříte, když porovnáte konečnou cenu včetně dopravy, ne jen cenu zboží. Ověřte lhůtu na vrácení a to, zda platí i pro rozbalené zboží. Kde obchod důležité údaje neuvádí, raději se zeptejte před objednávkou. Doporučujeme sestavit košík ve dvou obchodech a porovnat konečné částky včetně dopravy a platby. U parfémů a šperků si navíc ověřte podmínky reklamace.",
+  "faq": [
+   {
+    "otazka": "Je levnější koupit parfém online než v parfumerii?",
+    "odpoved": "Často ano, ale záleží na obchodu a značce. V recenzích uvádíme, s čím se sleva porovnává a zda je srovnání doložené. Doporučujeme porovnat konečnou cenu včetně dopravy u více obchodů, protože ušetřená částka se může po připočtení poštovného zmenšit."
+   },
+   {
+    "otazka": "Platí 60denní nebo delší lhůta na vrácení i pro rozbalené zboží?",
+    "odpoved": "Nemusí. Prodloužená lhůta může mít podmínky, například původní obal nebo neotevřený produkt. U kosmetiky a parfémů to bývá běžné. V recenzích upozorňujeme, pokud obchod neuvádí, zda lhůta platí i po rozbalení, a doporučujeme to zjistit před nákupem. U dražšího zboží se ptejte raději předem."
+   },
+   {
+    "otazka": "Proč se vyplatí číst podmínky doručení?",
+    "odpoved": "U drogerie se objednávky skládají z levných položek, takže doprava i dobírka tvoří velkou část konečné ceny. V podmínkách najdete ceník dopravců, hranici dopravy zdarma a odeslání. Rozdíl mezi uvedenou a skutečnou dobou odeslání je častým zdrojem nespokojenosti."
+   },
+   {
+    "otazka": "Jak poznám kvalitní stříbrný šperk v e-shopu?",
+    "odpoved": "Podle údajů v popisu: ryzost kovu, hmotnost a rozměry. Pokud je uvedeno jen to, jak šperk vypadá, nemůžete ho s jinou nabídkou porovnat. Zjistěte také podmínky vrácení a reklamace, protože u šperků se hodnota při vrácení posuzuje podrobněji."
+   }
+  ]
+ },
+ {
+  "id": 119,
+  "slug": "dum-a-zahrada",
+  "name": "Dům, nábytek a zahrada",
+  "path": "/e-shopy/dum-a-zahrada/",
+  "parent": 92,
+  "description": "",
+  "uvod": "Nábytek, zahradní vybavení a grily jsou objemné zboží, u kterého se kromě ceny řeší hlavně doprava, termín odeslání a to, kdo zaplatí případné vrácení. Rozdíl mezi dvěma obchody může být právě v těchto poplatcích. V recenzích hodnotíme dopravu, lhůty pro odstoupení a reklamace, způsoby platby i srozumitelnost podmínek. Kategorie je určená každému, kdo zařizuje dům nebo zahradu a chce vědět, jaké náklady se k ceně zboží přidají. Rozdíl mezi obchody bývá hlavně v dopravě.",
+  "pruvodce": "<h3>1. Rozlište cenu zboží a cenu dopravy</h3>\nObjemné zásilky se často posílají na paletě nebo zvláštním dopravcem a přepravné se liší od běžného balíku. Hledejte ceník dopravy a limit pro dopravu zdarma. Pokud ho obchod neuvádí, zeptejte se předem. <h3>2. Zjistěte, kdo platí vrácení</h3>\nU velkých kusů může zpáteční doprava stát výrazně víc než u drobného zboží. Podle zákona běží lhůta pro odstoupení 14 dnů, ale náklady na vrácení bez vady zpravidla nese kupující. Přečtěte si obchodní podmínky dřív, než objednáte. <h3>3. Sledujte dobu odeslání</h3>\nZboží skladem a zboží na objednávku se liší termínem. U zahradního nábytku před sezonou se zdržení projeví nejvíc. U nabídky hledejte konkrétní dodací lhůtu, ne jen slovo „skladem“. <h3>4. Ověřte záruku a postup reklamace</h3>\nZákonná záruka je 24 měsíců, ale důležité je, jak se reklamace podává: formulářem, e-mailem, nebo poštou. U objemného zboží se vyplatí ptát se i na způsob odvozu k posouzení vady. <h3>5. Vybírejte způsob platby podle rizika</h3>\nKarta nebo platba na třetiny se hodí u dražších nákupů, protože se dá snáz řešit spor. Dobírka je pohodlná, ale vrácení peněz pak jde přes převod. Před platbou u splátek si přečtěte jejich podmínky. <h3>6. Hledejte osobní odběr a showroom</h3>\nPokud si zboží chcete prohlédnout, zjistěte, jestli obchod provozuje výdejnu nebo showroom. Bez něj kupujete jen podle fotografií a popisu. Nezapomeňte na převzetí zásilky: objemné balíky si prohlédněte před podpisem dopravce a poškození zapište do protokolu. Později se škoda dokládá hůř a prodejce může reklamaci zpochybnit.",
+  "zaver": "U nábytku a zahradního vybavení se rozhodujte podle celkových nákladů: cena zboží, doprava, případné vrácení. Před objednávkou si přečtěte podmínky vrácení a termín odeslání. Skóre z našich recenzí vám pomůže s porovnáním obchodů. Při dražším nákupu si schovejte potvrzení objednávky, fotografie zboží při převzetí a komunikaci s obchodem. Pomohou vám, kdybyste potřebovali reklamovat vadu nebo zásilku vrátit. Doporučujeme také porovnat alespoň dva obchody se stejným typem zboží.",
+  "faq": [
+   {
+    "otazka": "Kdo platí vrácení nábytku, když si ho rozmyslím?",
+    "odpoved": "Při odstoupení od smlouvy do 14 dnů obvykle platí zpáteční dopravu kupující, pokud obchod nenabídne jinak. U velkých kusů může být částka vysoká. V recenzích u každého obchodu uvádíme, co z podmínek vyplývá, ale před nákupem si je přečtěte přímo na webu."
+   },
+   {
+    "otazka": "Jak dlouho se čeká na zahradní nábytek?",
+    "odpoved": "Termín se liší podle toho, zda je zboží skladem a jaký dopravce zásilku doručuje. U některých obchodů je doba odeslání uvedená u produktu, u jiných v podmínkách. Pokud potřebujete zboží na konkrétní datum, zeptejte se před objednávkou na závazný termín."
+   },
+   {
+    "otazka": "Je dobré platit na splátky nebo třetiny?",
+    "odpoved": "Může to pomoci rozložit větší výdaj, ale záleží na podmínkách poskytovatele splátek. Zjistěte, jestli účtuje úrok nebo poplatky, a hlídejte termíny splátek. Pokud si nejste jistí, raději platte kartou nebo převodem a nezatěžujte rozpočet navíc. Splátky jsou závazek."
+   },
+   {
+    "otazka": "Na co si dát pozor u zboží od distributora jedné značky?",
+    "odpoved": "Zjistěte, kdo odpovídá za záruku a jak probíhá reklamace. Distributor značky může nabízet užší sortiment, ale servis bývá jednodušší. Všimněte si také, zda je v podmínkách uvedené sídlo, kontakt a způsob podání reklamace. Ptejte se i na dostupnost náhradních dílů."
+   }
+  ]
+ },
+ {
+  "id": 92,
+  "slug": "e-shopy",
+  "name": "E-shopy",
+  "path": "/e-shopy/",
+  "parent": 0,
+  "description": "",
+  "uvod": "E-shop se pozná až ve chvíli, kdy něco nedorazí nebo potřebujete vrátit zboží. Proto se u těchhle recenzí méně věnujeme šířce sortimentu a víc tomu, jak se e-shop chová, když něco nevyjde: doprava, lhůty, vrácení, komunikace. Najdete tu 10 recenzí českých obchodů od parfémů po hudební nástroje.",
+  "pruvodce": "<h3>Podmínky vrácení čtěte dřív než recenze</h3>\nČtrnáctidenní lhůta na odstoupení je zákonná a platí v každém e-shopu. Rozdíl je v tom, kdo platí zpáteční poštovné a jak dlouho trvá vrácení peněz — a to už zákon neurčuje. <h3>Cena na štítku není cena v košíku</h3>\nU části obchodů se rozhoduje až dopravou a platbou. Před porovnáním dvou e-shopů si vždy naklikejte objednávku až do posledního kroku; rozdíl v ceně dopravy umí smazat celou úsporu. <h3>Prověřte, kdo zboží doopravdy prodává</h3>\nU tržišť typu Allegro nakupujete od jednotlivých prodejců, ne od provozovatele. Reklamaci pak řešíte s nimi a zkušenost se kus od kusu liší — to je věc, kterou hodnocení celého webu nikdy nezachytí.",
+  "zaver": "Dobrý e-shop poznáte podle tří věcí: cena v košíku odpovídá ceně na štítku, lhůty jsou uvedené konkrétně, a vrácení zboží je popsané bez vykrucování. Obchod, který v některé z těch tří věcí mlží, obvykle mlží i jinde.",
+  "faq": [
+   {
+    "otazka": "Nakupovali jste v těch e-shopech doopravdy?",
+    "odpoved": "U každé recenze je uvedeno, jestli vychází z vlastního nákupu, nebo z rešerše veřejně dostupných podmínek a zkušeností. Nepředstíráme test tam, kde jsme netestovali."
+   },
+   {
+    "otazka": "Co dělat, když e-shop nereaguje na reklamaci?",
+    "odpoved": "Reklamaci uplatněte písemně a uschovejte si potvrzení o odeslání. Pokud obchod do 30 dnů nerozhodne, máte stejná práva jako při neodstranitelné vadě. Spory s českými e-shopy řeší mimosoudně Česká obchodní inspekce."
+   },
+   {
+    "otazka": "Proč tu není víc velkých e-shopů?",
+    "odpoved": "Přidáváme je postupně a jen tam, kde máme co říct. Recenze, která zopakuje informace z patičky e-shopu, nikomu nepomůže."
+   }
+  ]
+ },
+ {
+  "id": 125,
+  "slug": "elektro-a-gadgety",
+  "name": "Elektro a gadgety",
+  "path": "/e-shopy/elektro-a-gadgety/",
+  "parent": 92,
+  "description": "",
+  "uvod": "",
+  "pruvodce": "",
+  "zaver": "",
+  "faq": []
+ },
+ {
+  "id": 5,
+  "slug": "elektronika",
+  "name": "Elektronika a technika",
+  "path": "/elektronika/",
+  "parent": 0,
+  "description": "",
+  "uvod": "V elektronice se recenze nejrychleji kazí — model, který byl před rokem skvělá koupě, může být dnes přeplacený jen proto, že vyšel nástupce. Máme tu 56 testů a recenzí od mobilů po domácí spotřebiče a u každého píšeme, komu se hodí a komu ne. To druhé bývá užitečnější.",
+  "pruvodce": "<h3>Cena sama o sobě nic neříká</h3>\nU techniky se vyplatí uvažovat v ceně za rok používání. Telefon za 15 000 Kč, který dostává aktualizace pět let, vyjde líp než telefon za 9 000 Kč s dvouletou podporou — a u robotického vysavače rozhoduje dostupnost náhradních kartáčů a filtrů víc než počet pascalů v katalogu. <h3>Parametry, které jdou marketingově nafouknout</h3>\nMegapixely u fotoaparátů, sací výkon u vysavačů, počet jader u notebooků. Žádné z těch čísel samo nerozhoduje o tom, jak se s přístrojem žije. V recenzích se proto ptáme na věci, které se špatně měří a hodně poznají: hlučnost, výdrž po roce, jak rychle se rozhraní zasekne. <h3>Kdy počkat</h3>\nU mobilů a herního hardwaru se vyplatí koupit model půl roku po uvedení — do té doby padne cena a zmizí dětské nemoci prvních sérií. U spotřebičů to neplatí, tam se generace mění pomalu. <h3>Kde v sekci hledat</h3>\n<strong>Mobily a tablety</strong> jsou nejobsáhlejší (21 recenzí), následují <strong>Robotické vysavače</strong> (9). Menší kategorie — <strong>Počítače a komponenty</strong>, <strong>Audio a video</strong>, <strong>Herní hardware</strong>, <strong>Chytré hodinky</strong>, <strong>Foto a drony</strong> a <strong>Domácí spotřebiče</strong> — pokrývají zbytek.",
+  "zaver": "Když váháte mezi dvěma kusy techniky, rozhodněte se podle toho, co budete používat denně: displej, klávesnice, hlučnost, výdrž baterie. Parametry, které vypadají dobře v tabulce, si po měsíci nevšimnete — ty, které vás štvou při každém zapnutí, si budete pamatovat celou dobu.",
+  "faq": [
+   {
+    "otazka": "Kupujete testovanou techniku sami?",
+    "odpoved": "Část ano, část jsme měli zapůjčenou a u části vycházíme z rešerše. U každé recenze je uvedeno, odkud poznatky pocházejí — je to pole, které ovlivňuje i výsledné skóre."
+   },
+   {
+    "otazka": "Proč tu chybí nejnovější modely?",
+    "odpoved": "Protože nepíšeme recenze z tiskových zpráv. Model se sem dostane, až o něm máme co říct — a starší recenze necháváme dostupné, protože ty přístroje se pořád prodávají, často se slevou."
+   },
+   {
+    "otazka": "Je vyšší skóre vždycky lepší koupě?",
+    "odpoved": "Ne. Skóre říká, jak dobrý je produkt vzhledem ke své ceně a kategorii, ne jestli se hodí vám. Levný telefon se skóre 8 a vlajková loď se skóre 6 nejsou srovnatelné přístroje — jsou to různě dobře odvedené práce v různých cenách."
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "slug": "finance",
+  "name": "Finance",
+  "path": "/finance/",
+  "parent": 0,
+  "description": "V dnešní době, kdy je správná správa financí klíčem k finančnímu zdraví a budoucnosti, roste popularita různých finančních služeb. Ať už hledáte půjčky, investice, spoření, pojištění nebo služby finančního poradenství, je důležité vybrat si poskytovatele, který vám nabídne spolehlivost, transparentnost a výhodné podmínky. V této recenzi se podíváme na různé typy finančních služeb, jejich výhody, nevýhody a tipy, jak si vybrat tu správnou.",
+  "uvod": "Finance jsou jediná kategorie na webu, kde špatná volba stojí přímo peníze — a často opakovaně, každý měsíc. Proto se u nich držíme čísel: úroková sazba, RPSN, poplatek za vedení, podmínka, kterou inzerát zamlčel. Najdete tu 67 recenzí ve třech světech, které se pletou dohromady: bankovní produkty, investice a hazard. Každý z nich má jiná pravidla a jiné riziko.",
+  "pruvodce": "<h3>Nejdřív si ujasněte, co vlastně řešíte</h3>\nPotřebujete peníze teď hned? Jděte na <strong>Půjčky</strong> — a čtěte RPSN, ne sazbu. Rozdíl mezi bankovní a nebankovní půjčkou je u nás vidět na skóre: bankovní vycházejí 6,5–8,5, krátkodobé nebankovní 2,5–4,5. Není to náhoda, je to cena za rychlost. <h3>Účet, spoření a investice nejsou totéž</h3>\n<strong>Banky a účty</strong> řeší, kde máte peníze uložené a kolik vás to stojí. <strong>Investice a spoření</strong> řeší, kde je necháváte růst — s rizikem, že klesnou. Kdo tyhle dvě věci smíchá, obvykle skončí s penězi na spořicím účtu, o kterém si myslí, že vydělává, a s investicí, na kterou sáhne v nejhorší chvíli. <h3>Pozor na slovo „až\"</h3>\nU bonusů a spořicích sazeb je „až\" skoro vždycky podmínka schovaná pod čarou: počet plateb kartou měsíčně, útrata u vyjmenovaných obchodů, první tři měsíce. V recenzích tu podmínku dopisujeme k číslu, protože bez ní je to číslo k ničemu. <h3>Hazard sem patří, ale je to jiná disciplína</h3>\n<strong>Online kasina</strong> a <strong>sázkové kanceláře</strong> nejsou finanční produkt. U nich hlídáme hlavně licenci ministerstva financí a podmínky bonusu, ne výnos.",
+  "zaver": "Ve financích se vyplatí jedno pravidlo: než se podíváte na výhodu, najděte si podmínku. U půjčky je to RPSN, u účtu poplatek za výběr, u bonusu počet plateb kartou, u spoření doba, po kterou sazba platí. Všechny naše recenze v této sekci jsou postavené tak, aby tuhle podmínku nešlo přehlédnout.",
+  "faq": [
+   {
+    "otazka": "Proč mají nebankovní půjčky tak nízká hodnocení?",
+    "odpoved": "Protože je počítáme ze stejných pěti kritérií jako všechno ostatní a u krátkodobých nebankovních půjček vychází cena za peníze řádově hůř než u bank. Neznamená to, že je nesmíte použít — znamená to, že za rychlost a dostupnost platíte hodně, a chceme, aby to bylo vidět na první pohled."
+   },
+   {
+    "otazka": "Jak poznám, že je inzerovaná sazba skutečná?",
+    "odpoved": "Podle RPSN a podle reprezentativního příkladu, který musí poskytovatel uvádět. Sazba „od\" platí pro nejbonitnější žadatele; RPSN zahrnuje i poplatky a je to jediné číslo, kterým jdou nabídky poctivě porovnat."
+   },
+   {
+    "otazka": "Ověřujete si, že je poskytovatel legální?",
+    "odpoved": "U hazardu ano, na každé recenzi — licenci porovnáváme se seznamem provozovatelů ministerstva financí a v textu uvádíme i IČO. U úvěrů a investic uvádíme, kdo produkt poskytuje a pod jakým dohledem."
+   },
+   {
+    "otazka": "Dostáváte provizi z produktů, které doporučujete?",
+    "odpoved": "U části odkazů ano a píšeme to na každé stránce. Skóre se počítá z kritérií, ne z výše provize, a v recenzích s nejvyšší provizí najdete stejně tak sepsané zápory jako všude jinde."
+   }
+  ]
+ },
+ {
+  "id": 87,
+  "slug": "foto-a-drony",
+  "name": "Foto a drony",
+  "path": "/elektronika/foto-a-drony/",
+  "parent": 5,
+  "description": "",
+  "uvod": "Foto a drony jsou kategorie, kde je levný vstup lákavý a skutečné náklady přijdou potom: filmové kazety, objektivy, karty, náhradní baterie. U dronů k tomu přibývají pravidla, která musí provozovatel znát dřív, než vzlétne. U tří recenzí je to často cena nebo povinnosti uživatele.",
+  "pruvodce": "<h3>1. Čemu chcete rozumět: pořizujete zábavu, nebo nástroj?</h3>\nInstantní fotoaparát dá fotku hned do ruky, zrcadlovka vás naučí základy a dron přinese pohled shora. Každé zařízení řeší něco jiného a nelze je zaměnit. Než začnete porovnávat, určete, co budete fotit a natáčet nejčastěji. Hodí se také ověřit, zda se vám zařízení do ruky a do tašky pohodlně vejde. <h3>2. Provozní náklady jsou skutečná cena</h3>\nInstantní fotoaparát stojí méně než kazety, které do něj budete kupovat, a každý snímek se tak stává výdajem. U zrcadlovek přidejte objektivy, karty a brašnu. U dronu počítejte s náhradními bateriemi a příslušenstvím v sadách. Ptejte se i na náklady, které se objevují až po prvním měsíci používání. <h3>3. Hmotnost a pravidla u dronů</h3>\nHmotnost dronu ovlivňuje, jaké povinnosti vás čekají. Pod hranicí 249 gramů platí mírnější pravidla, přesto se provozovatel musí registrovat. Před prvním letem si ověřte aktuální pravidla v místě, kde budete létat. Zvažte i to, kde budete létat, protože některá místa jsou pro drony omezená. <h3>4. RAW, barvy a ovládání</h3>\nPokud chcete snímky později upravovat, zvolte přístroj s formátem RAW. U fotoaparátů se dívejte i na věrnost barev a na to, jak snadno se ovládá. Pro začátečníka je jednoduché ovládání větší výhoda než dlouhý seznam funkcí. Při výběru zohledněte i to, kolik času chcete věnovat úpravě snímků. <h3>5. Nové vs. starší model</h3>\nRozdíl mezi generacemi bývá malý. Porovnejte hmotnost, výbavu a skutečné vylepšení, ne marketing. Starší model může být rozumný nákup, pokud se vám nová generace nic podstatného nepřináší. Občas se vyplatí prostě počkat na slevu nebo starší model.",
+  "zaver": "Vyberte zařízení podle toho, co chcete tvořit, a spočítejte celkové náklady včetně spotřebního materiálu a příslušenství. U dronu si předem ověřte povinnosti a registraci. Skóre v recenzích potom použijte jako vodítko, ne jako náhradu za vlastní rozpočet. Pak teprve porovnávejte konkrétní modely a jejich skóre u našich recenzí. Rozpočet plánujte včetně příslušenství.",
+  "faq": [
+   {
+    "otazka": "Kolik stojí provoz instantního fotoaparátu?",
+    "odpoved": "Hlavní náklad tvoří filmové kazety, ne samotný přístroj. Každý snímek má svou cenu, což podle recenze ubírá fotografování spontánnost. Před nákupem si spočítejte, kolik fotek měsíčně uděláte a kolik vás budou stát kazety. Spočítejte si proto předem měsíční rozpočet, který jste ochotni na snímky vydat."
+   },
+   {
+    "otazka": "Je zrcadlovka vhodná pro začátečníka?",
+    "odpoved": "Jednoduchý model s jasným ovládáním se na učení základů hodí a formát RAW dává prostor pro úpravu snímků. Rozdíl proti předchůdci ale bývá minimální, takže starší model za nižší cenu může stačit. Vždy počítejte i s objektivy a doplňky. Před koupí si ověřte i záruční podmínky a dostupnost příslušenství."
+   },
+   {
+    "otazka": "Musím se s dronem pod 249 gramů registrovat?",
+    "odpoved": "Nižší hmotnost znamená mírnější pravidla, ale provozovatel se i tak musí registrovat. V našich recenzích na to upozorňujeme, pokud je v textu zmíněno. Aktuální podmínky si vždy ověřte u příslušného úřadu před prvním letem. Ověřte si je na stránkách úřadu."
+   },
+   {
+    "otazka": "Proč recenze často nemají cenu?",
+    "odpoved": "Cena se u foto a dronů navíc liší podle sad a příslušenství. Při porovnání sledujte, co všechno je v balení a co musíte dokoupit."
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "slug": "herni-hardware",
+  "name": "Herní hardware",
+  "path": "/elektronika/herni-hardware/",
+  "parent": 5,
+  "description": "",
+  "uvod": "Herní hardware se nekupuje jen kvůli výkonu. Konzole, handheld nebo VR brýle mění způsob, jakým hrajete, kde a jak dlouho. Cena zařízení je navíc jen začátek, protože hry a příslušenství se platí zvlášť. V pěti recenzích sledujeme cenu, displej, výdrž, rozměry i omezení. U každé píšeme, co je u zařízení kompromis a komu se hodí. Skóre pak ukazuje, jak velké kompromisy u zařízení vidíme. Přidáváme i to, komu se které zařízení hodí a komu ne.",
+  "pruvodce": "<h3>1. Konzole, handheld, nebo VR</h3>\nKonzole zapnete a hrajete, handheld vezmete s sebou a VR brýle vás přenesou do jiného prostředí. Rozhodněte se podle toho, kde a s kým hrajete, ne podle výkonu. Každý typ má jiné nároky na prostor i čas. Pokud hrajete s dětmi nebo v rodině, zohledněte i to, kdo bude zařízení používat. <h3>2. Celková cena včetně her</h3>\nK ceně zařízení připočtěte hry, předplatné a příslušenství. U některých platforem můžete využít stávající knihovnu, u jiných ne. Pokud se nechcete vázat na jednu platformu, nezapomeňte, že cena vzroste. Ptejte se i na to, jak často bude potřeba doplatit za služby nebo příslušenství. <h3>3. Displej a výdrž</h3>\nU přenosných zařízení rozhoduje velikost displeje, rozlišení a obnovovací frekvence, ale hlavně výdrž baterie. Ve výdrži se projeví nejen kapacita, ale i to, jak náročné hry hrajete. Uvedená kapacita v Wh sama o sobě nic neříká o hodinách provozu. Zeptejte se, kolik času za jedno nabití opravdu odehrajete, ne jen kolik Wh baterie nabízí. <h3>4. Pohodlí a ergonomie</h3>\nRozměry a hmotnost rozhodují o tom, jak dlouho vydržíte hrát. Delší sezení může unavit ruce i u lehčích zařízení. U VR dbejte na vyvážení brýlí a na to, zda je jedna obrazovka pro obě oči omezením. Před koupí je dobré zjistit, jak se zařízení nosí a zda je pohodlné i při delším hraní. <h3>5. Kompatibilita her a softwarové chyby</h3>\nU zařízení s otevřenou knihovnou nemusí všechny hry běžet bez kompromisů. Zkontrolujte, zda recenze zmiňuje známé chyby a zda je výrobce opravil. Nová revize modelu po roce může změnit hodnotu starší verze. Sledujte také, zda výrobce vydává opravy softwaru a jak často.",
+  "zaver": "Vyberte typ zařízení podle způsobu hraní a spočítejte celkovou investici včetně her. Pak porovnejte displej, výdrž a pohodlí. Skóre v recenzích vám pomůže srovnat jednotlivé kusy, ale rozhodnutí o tom, co a kde hrajete, je na vás. Před koupí si ověřte aktuální cenu a podporované hry v českém obchodě. Nakonec porovnejte nabídku v několika obchodech.",
+  "faq": [
+   {
+    "otazka": "Je lepší konzole, nebo handheld?",
+    "odpoved": "Konzole je vhodná pro hraní u televize bez nastavování. Handheld má smysl, pokud hrajete na cestách nebo nemáte čas sedět u stolu. Obě varianty vyžadují další investici do her, takže porovnávejte celkové náklady. Pokud váháte, rozhoduje to, kde a s kým obvykle hrajete."
+   },
+   {
+    "otazka": "Potřebuji pro VR brýle výkonný počítač?",
+    "odpoved": "Samostatné VR brýle fungují bez počítače, ale podle recenzí mají omezení, jako výdrž kolem dvou hodin. Pokud chcete hrát náročnější hry, můžete brýle propojit s počítačem. Hodnotíme také výdrž, obnovovací frekvenci a pohodlí. Pro začátek se hodí zkusit zařízení u kamaráda nebo v prodejně."
+   },
+   {
+    "otazka": "Proč recenze zmiňují, že hra nepoběží?",
+    "odpoved": "U zařízení s otevřenou knihovnou, například handheldu, může část her běžet s kompromisy nebo vůbec. V recenzích na to upozorňujeme. Před nákupem ověřte, zda vaše oblíbené hry zařízení podporují. Nejistotu odstraní seznam kompatibilních her od výrobce nebo komunity."
+   },
+   {
+    "otazka": "Jak se do skóre promítá chybějící cena?",
+    "odpoved": "Cena je u herního hardwaru zásadní, protože na ní stojí poměr ceny a hodnoty. Výsledné hodnocení je tak zatím férové, ale vždy si cenu ověřte."
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "slug": "hry",
+  "name": "Hry",
+  "path": "/zabava/hry/",
+  "parent": 113,
+  "description": "Herní průmysl dnes nabízí nepřeberné množství titulů, které uspokojí potřeby jak příležitostných hráčů, tak zkušených fanoušků herních sérií. Ať už preferujete akční střílečky, strategické simulace, RPG plné epických příběhů, nebo relaxační hry na odreagování, recenze her vám pomohou zorientovat se v nabídce. Díky nim se můžete lépe rozhodnout, zda daný titul stojí za váš čas i peníze.",
+  "uvod": "V této kategorii hodnotíme free-to-play hry mimo válečný žánr. U každé sledujeme, co hra nabízí zdarma, kde začíná placený obsah a jak moc čekání a náhoda ovlivňují postup. Hodí se hráčům, kteří chtějí hru zkusit bez rizika, ale nechtějí narazit na zeď, za kterou se bez placení nedostanou. Skóre odráží to, co jsme o hře napsali v recenzi, včetně toho, co chybí. Hry mají zpravidla velmi podobný vstup zdarma, a proto se zaměřujeme na rozdíly v tom, co přijde potom.",
+  "pruvodce": "<h3>1. Zjistěte, jak hra vydělává</h3>\nZdarma ke stažení neznamená zdarma ke hraní bez omezení. Podívejte se, co se prodává: kosmetika, urychlení postupu, nebo síla postavy. Hry, kde platba mění výsledek souboje, mohou frustrovat hráče, kteří neplatí. Ptejte se také, zda hra nabízí časově omezené akce, které vyvolávají tlak rychle nakoupit. <h3>2. Všímejte si čekání a náhody</h3>\nStavění a vylepšování často stojí na čekacích dobách, které se zkracují penězi. Sbírání postav bývá postavené na náhodě a konkrétní postavu si nekoupíte. Zvažte, zda vás takový systém bude bavit i po týdnech. Pokud vás čekání netrápí, bude vám systém méně vadit než hráči, který chce postupovat rychle. <h3>3. Zkuste hru bez útraty a stanovte limit</h3>\nPrvní hodiny hrajte bez placení a sledujte, kdy se tempo zpomalí. Pokud se rozhodnete platit, stanovte si měsíční limit předem. Nákupy ve hře se špatně sledují. Dobrý zvyk je dívat se do historie plateb v obchodě své platformy, kde uvidíte skutečné útraty. <h3>4. Ověřte velikost hráčské základny</h3>\nU online her s týmovými zápasy záleží na tom, kolik lidí hraje. Malá komunita znamená delší čekání na zápas. Zjistíte ji z diskuzí a oficiálních stránek hry. Velikost komunity se mění a mezi servery nebo regiony se může lišit. <h3>5. Hlídejte věk a ochranu dětí</h3>\nPokud hru bude hrát dítě, vypněte nákupy na zařízení nebo nastavte heslo. Zkontrolujte, zda hra neobsahuje chat s cizími lidmi a jaké věkové hodnocení má. U dětských účtů se vyplatí používat rodičovské nastavení platformy.",
+  "zaver": "Free-to-play hru zkoušejte nejdřív bez útraty a sledujte, kdy se zpomalí postup a kde hra začne tlačit na platbu. Pokud se rozhodnete utratit, nastavte si limit. Skóre v žebříčku berte jako vodítko, ne jako slib zábavy. Pokud vás hra baví i bez nákupů, je to dobré znamení, že stojí za čas.",
+  "faq": [
+   {
+    "otazka": "Je free-to-play hra opravdu zdarma?",
+    "odpoved": "Stáhnout a zahájit hru můžete zdarma, ale obvykle obsahuje nákupy za reálné peníze. Mohou zkracovat čekání, odemykat obsah nebo posilovat postavu. Zdarma můžete hrát dál, ale postup bývá pomalejší. Vždy proto čtěte popis nákupů v obchodě s aplikacemi."
+   },
+   {
+    "otazka": "Jak poznám, že hra nutí platit?",
+    "odpoved": "Typickým znakem je výrazné zpomalení postupu po úvodních hodinách a souboje, které vyhrávají hráči s koupenou výbavou. Sledujte také, jak často vám hra nabízí nákupy. Pomůže vyzkoušet ji bez útraty. Rozhodnutí je na vás, protože hra se dá zkoušet i bez placení."
+   },
+   {
+    "otazka": "Mám dítěti dovolit hrát free-to-play hry?",
+    "odpoved": "Záleží na věku a dohledu. Vypněte nákupy v zařízení nebo je zajistěte heslem, vysvětlete rozdíl mezi herními penězi a skutečnými a ověřte věkové hodnocení hry včetně možnosti chatu. Rodičovská kontrola většiny platforem umožňuje nastavit i měsíční limit."
+   },
+   {
+    "otazka": "Co znamená, že hra stojí na náhodě?",
+    "odpoved": "U některých her získáváte postavy nebo vybavení losováním. Konkrétní výsledek nelze koupit, jen opakovat pokusy. Počítejte s tím, že vzácné položky můžete získat pomalu a že platba nemusí výsledek přinést. Rozdíl mezi náhodou a koupí je důležitý u her, kde vám jde o konkrétní postavu."
+   }
+  ]
+ },
+ {
+  "id": 105,
+  "slug": "hypoteky",
+  "name": "Hypotéky",
+  "path": "/finance/hypoteky/",
+  "parent": 49,
+  "description": "Plánujete pořízení vlastního bydlení, rekonstrukci nebo investici do nemovitostí? Hypotéka je jedním z nejčastějších řešení, jak financovat vaše sny o vlastním bydlení. Na trhu existuje mnoho bank a finančních institucí, které hypotéky nabízejí, a vybrat tu správnou může být náročné. V této recenzi vám přinášíme kompletní informace o hypotékách, včetně klíčových parametrů, které byste měli sledovat, výhod a nevýhod jednotlivých nabídek, a praktických tipů, jak si zajistit tu nejvýhodnější hypotéku.",
+  "uvod": "Hypotéka je nejdelší a nejdražší závazek, jaký většina lidí podepisuje. Rozdíl v sazbě o desetinu procentního bodu se za desítky let promítne do statisíců, proto má smysl nabídky porovnávat důkladně. V téhle kategorii najdete naše recenze bank i online zprostředkovatelů hypoték. U každé píšeme, co firma slibuje, co z toho se dá doložit a jaké podmínky jsou schované v detailu nabídky. Nejde o doporučení konkrétní banky, ale o pomoc zorientovat se v nabídkách dřív, než podepíšete smlouvu na desítky let.",
+  "pruvodce": "<h3>1. Rozlište banku a zprostředkovatele</h3>\nBanka nabízí jen vlastní produkty. Zprostředkovatel porovnává víc bank, ale platí ho banky provizí, a ta může ovlivnit pořadí doporučených nabídek. Zeptejte se, kolik bank srovnává, a ověřte si, že je zapsaný v registru České národní banky. Obě varianty mají své místo a nejlepší postup bývá porovnat nabídky z obou stran. <h3>2. Sledujte sazbu i RPSN</h3>\nInzerovaná sazba bývá „od\" a platí jen pro nejlepší klienty. RPSN zahrnuje i poplatky, ale vedlejší náklady, jako je odhad nemovitosti nebo pojištění, v něm nemusí být. Chtějte konkrétní nabídku pro svou situaci, ne reprezentativní příklad. Čím víc podmínek si necháte potvrdit písemně, tím menší prostor pro překvapení. <h3>3. Promyslete fixaci a výši zástavy</h3>\nKratší fixace znamená nejistotu, co bude po jejím konci, delší vás váže. Čím vyšší část hodnoty nemovitosti financujete úvěrem, tím horší sazbu obvykle dostanete. Spočítejte si, jak by vás zasáhla vyšší splátka. Fixace a výše zástavy zásadně ovlivňují, jak se s hypotékou budete cítit za pět let. <h3>4. Počítejte vedlejší náklady</h3>\nKe splátkám přibývá odhad ceny nemovitosti, pojištění, správa úvěru a případné právní služby. Poplatky zprostředkovatelů a placené balíčky srovnávejte stejně pečlivě jako sazbu. Zeptejte se předem a výsledek zahrňte do celkového srovnání, ne jen do měsíční splátky. <h3>5. Ověřte slogany o úspoře</h3>\n„O půl procenta níže\" nebo „ušetříte statisíce\" se vždy k něčemu vztahuje, třeba k průměru trhu. Zjistěte, k čemu přesně, a nechte si úsporu spočítat na vlastní hypotéce. Dobrý poradce nebo banka vám úsporu rád předvede na čísle, které se dá ověřit.",
+  "zaver": "Hypotéku nevybírejte podle jednoho čísla v reklamě. Vyžádejte si konkrétní nabídky od banky i od zprostředkovatele, porovnejte RPSN, vedlejší náklady a podmínky fixace a ptejte se na provize. Recenze na téhle stránce vám pomohou zjistit, co které firmě chybí, než se pustíte do jednání. Nespěchejte, protože hypotéka je rozhodnutí na dlouhá léta.",
+  "faq": [
+   {
+    "otazka": "Je lepší hypotéka přes zprostředkovatele, nebo přímo v bance?",
+    "odpoved": "Záleží na tom, kolik času chcete věnovat porovnávání. Zprostředkovatel vám ušetří obcházení bank, ale jeho odměnu platí banky a může ovlivnit doporučení. Přímo v bance dostanete jen její nabídku. Porovnat se vyplatí obojí. Počítejte s pár dny na porovnání."
+   },
+   {
+    "otazka": "Stačí při výběru hypotéky porovnat úrokovou sazbu?",
+    "odpoved": "Nestačí. Sazba je jen část ceny. Sledujte RPSN, poplatky, náklady na odhad a pojištění i podmínky předčasného splacení. Inzerovaná sazba navíc často platí jen pro vybrané žadatele, vaše konkrétní číslo poznáte až po posouzení. Rozdíly v ceně vynikají až při detailním přepočtu."
+   },
+   {
+    "otazka": "Jak ověřím, že je zprostředkovatel důvěryhodný?",
+    "odpoved": "Zkontrolujte jeho zápis v registru České národní banky, provozovatele v obchodním rejstříku a ceník služeb. Důvěru snižují nejasná tvrzení typu „celý trh\" bez uvedeného počtu bank nebo úspora bez vysvětlené metodiky. Ptát se je v pořádku."
+   },
+   {
+    "otazka": "Co mám mít připravené před žádostí?",
+    "odpoved": "Doklady o příjmech, údaje o stávajících závazcích a o nemovitosti. Dopředu si spočítejte, kolik zvládnete splácet i při vyšší sazbě po konci fixace. Banky hodnotí příjmy, úvěrovou historii i vlastní vklad žadatele. Příprava urychlí celý proces."
+   }
+  ]
+ },
+ {
+  "id": 93,
+  "slug": "tarify",
+  "name": "Internet a mobilní tarify",
+  "path": "/sluzby/tarify/",
+  "parent": 48,
+  "description": "",
+  "uvod": "Recenze internetu a mobilních tarifů se soustředí na to, co si za měsíční cenu opravdu odnesete: objem dat, rychlost, síť, závazek a poplatky za položky, které tarif nekryje. Čísla z webu vždy porovnáváme s tím, co se skrývá v drobném písmu. Hodí se každému, kdo mění operátora nebo zprostředkovatele a nechce zjistit až z první faktury, že neomezený tarif není neomezený ve všem. Ceny a podmínky přebíráme z webů poskytovatelů a upozorňujeme, kde údaje chybí.",
+  "pruvodce": "<h3>1. Neomezená data neznamenají neomezenou rychlost</h3>\nU některých tarifů je objem dat neomezený, ale rychlost je zastropovaná. Hledejte uvedenou rychlost v Mb/s a zjistěte, zda ji lze dočasně zvýšit. Při vyšší rychlosti stojí za to ověřit, jestli ji dostanete trvale. Jedna věc je cena, druhá, co se stane při překročení limitu nebo po vyčerpání rychlých dat. <h3>2. Zjistěte, v které síti tarif běží</h3>\nZprostředkovatelé a virtuální operátoři často využívají síť jiného operátora. Na webu proto hledejte jméno sítě a mapu pokrytí a ověřte signál tam, kde bydlíte a pracujete. Pokud tyto údaje chybí, zeptejte se předem. Na mapě pokrytí hledejte kromě venkovního signálu i pokrytí uvnitř budov, pokud ho operátor uvádí. <h3>3. Hlídejte závazek a podmínky slevy</h3>\nSleva na telefon obvykle znamená závazek. Cena uvedená jen při ročním předplatném se po měsíčním zaplacení liší. Čtěte, co přesně sleva podmiňuje a kolik byste zaplatili za předčasné ukončení. U tarifů s kartou za slevu zjistěte, kolik budete platit po skončení zvýhodněného období. <h3>4. Počítejte položky mimo tarif</h3>\nSMS, MMS, volání do zahraničí nebo roaming se mohou účtovat zvlášť. Pokud tyto služby používáte, spočítejte je do měsíční ceny. Nejlevnější tarif s malým objemem dat může vyjít dráž než o stupeň vyšší. Pokud voláte nebo píšete do zahraničí, ověřte ceny i v případě, že je tarif jinak neomezený. <h3>5. Zkontrolujte podmínky objednávky</h3>\nNěkteří poskytovatelé neumožní objednávku při záznamu v registrech dlužníků. Také ověřte, zda je přenos čísla zdarma, jak se objednává a jak funguje podpora v případě problému. Dobrý poskytovatel uvádí obchodní podmínky a kontakt na podporu na viditelném místě.",
+  "zaver": "Tarif vybírejte podle skutečné spotřeby a signálu u vás doma. Porovnejte měsíční cenu včetně položek mimo tarif, zkontrolujte závazek a rychlost a teprve pak se rozhodněte. Pokud poskytovatel základní údaje neuvádí, zeptejte se ho před objednávkou. Teprve pak smlouvu uzavřete. Pokud čekáte změnu spotřeby, zvolte tarif, který lze měnit bez pokuty.",
+  "faq": [
+   {
+    "otazka": "Je lepší mobilní tarif bez závazku?",
+    "odpoved": "Bez závazku můžete operátora kdykoli změnit, což se hodí, když si nejste jistí spotřebou nebo kvalitou signálu. Závazek bývá spojený se slevou na telefon. Spočítejte si, zda sleva převáží případné platby za předčasné ukončení. Záleží i na tom, jak dlouho plánujete zůstat."
+   },
+   {
+    "otazka": "Jak zjistím, jestli bude u mě fungovat signál?",
+    "odpoved": "Najděte na webu operátora mapu pokrytí a zadejte svou adresu. Zeptejte se také známých, kteří bydlí poblíž. Pokud zprostředkovatel nesděluje, v které síti tarify běží, ověřte to před objednávkou. Totéž platí pro připojení k internetu v domácnosti."
+   },
+   {
+    "otazka": "Stojí za to platit za neomezená data?",
+    "odpoved": "Záleží na tom, kolik dat opravdu spotřebujete. Pokud často streamujete nebo sdílíte připojení, neomezený objem se vyplatí. U ostatních postačí menší tarif. Sledujte ale, zda je rychlost zastropovaná. Zkontrolujte, kolik by vás stálo nižší pásmo, kdybyste limit překračovali jen výjimečně."
+   },
+   {
+    "otazka": "Mohu si při změně operátora ponechat číslo?",
+    "odpoved": "Ano, přenos čísla je možný a řada poskytovatelů ho nabízí zdarma. Podmínky se ale liší, proto před objednávkou zkontrolujte poplatky, termín přenosu a to, zda nehrozí penále u starého operátora. Poskytovatel by vám měl postup přenosu i lhůty srozumitelně popsat."
+   }
+  ]
+ },
+ {
+  "id": 107,
+  "slug": "investice",
+  "name": "Investice a spoření",
+  "path": "/finance/investice/",
+  "parent": 49,
+  "description": "",
+  "uvod": "Investiční platformy se navenek liší hlavně vzhledem aplikace, ve skutečnosti ale poplatky, nabídkou a tím, kdo za ně ručí. Najdete tu 12 recenzí od klasických brokerů přes robo-poradce po crowdfunding a kryptoměnové směnárny — tedy produkty s velmi rozdílným rizikem, které marketing rád staví vedle sebe.",
+  "pruvodce": "<h3>Nejdřív si ujasněte, co vlastně kupujete</h3>\nU brokera kupujete akcie nebo ETF, u robo-poradce hotové portfolio, u crowdfundingu podíl na konkrétní půjčce nebo projektu, u směnárny kryptoměnu. První tři mají regulaci a dohled, čtvrtá je kategorie sama pro sebe. Rozdíl v riziku je mnohem větší než rozdíl v poplatcích. <h3>Poplatek se skrývá i tam, kde je „nula\"</h3>\nObchodování zdarma obvykle znamená, že se platforma živí na měnové konverzi, spreadu nebo poplatku za nečinnost. U každé recenze proto hledáme celkovou cenu za rok při běžném používání, ne jen sazbu za jeden pokyn. <h3>Crowdfunding není spoření</h3>\nInzerované roční zhodnocení u P2P a projektového financování je výnos <em>při splacení</em>. Kdo nesplatí, ten výnos nepřinese — a peníze obvykle nejsou likvidní, takže se z investice nedá jen tak vystoupit. <h3>Daně a měna</h3>\nU zahraničních platforem počítejte s převodem měny v obou směrech a s tím, že si zisky budete muset zdanit sami. U české platformy to bývá jednodušší, byť za cenu užší nabídky.",
+  "zaver": "Platformu vybírejte podle tří věcí: kdo ji reguluje, kolik stojí za celý rok běžného používání a jak rychle se z ní dostanete ven. Výnos, který inzeruje, je jediný ze čtyř údajů, který vám nikdo negarantuje.",
+  "faq": [
+   {
+    "otazka": "Jaký je rozdíl mezi brokerem a robo-poradcem?",
+    "odpoved": "U brokera si vybíráte konkrétní akcie nebo fondy sami a platíte za obchody. Robo-poradce za vás sestaví a průběžně vyvažuje portfolio a účtuje si roční procento z objemu. Pro někoho, kdo nechce nic řešit, bývá druhá varianta levnější, než vypadá — a naopak."
+   },
+   {
+    "otazka": "Jsou peníze na investiční platformě pojištěné?",
+    "odpoved": "Investice nespadají pod pojištění vkladů. U regulovaných obchodníků existuje garanční systém pro případ krachu obchodníka, ale nekryje ztrátu z poklesu hodnoty investice. U kryptoměnových směnáren a crowdfundingu takové krytí zpravidla není vůbec."
+   },
+   {
+    "otazka": "Proč tu jsou kryptoměny dohromady s investicemi?",
+    "odpoved": "Protože je lidé porovnávají vedle sebe a odděleně by to byly dvě velmi tenké kategorie. V jednotlivých recenzích ale rozdíl v regulaci a riziku pojmenováváme výslovně."
+   },
+   {
+    "otazka": "Doporučujete konkrétní investice?",
+    "odpoved": "Ne. Hodnotíme platformy — poplatky, nabídku, použitelnost a to, kdo za ně ručí. Co si na nich koupíte, je vaše rozhodnutí a naše skóre o tom nic neříká."
+   }
+  ]
+ },
+ {
+  "id": 139,
+  "slug": "investicni-platformy",
+  "name": "Investiční platformy",
+  "path": "/finance/investice/investicni-platformy/",
+  "parent": 107,
+  "description": "",
+  "uvod": "Investiční platformy lákají nízkým vstupem a vyššími výnosy než spořicí účet. Za výnosem ale stojí riziko, že úvěr nebo projekt selže a o část peněz přijdete. Výnos nikdo nezaručuje. V této kategorii najdete naše recenze crowdfundingových a investičních platforem. Píšeme u nich, kolik stojí poplatky, co se stane při selhání a pod jakým dohledem platforma působí. Nejde o investiční poradenství. Cílem je pomoci vám rozpoznat, co se za slibovaným výnosem skrývá, než se rozhodnete cokoli vložit.",
+  "pruvodce": "<h3>1. Čtěte výnos před poplatky i po nich</h3>\nInzerovaný výnos bývá před poplatkem platformy a před daněmi. Zjistěte, zda je poplatek z výnosu, nebo z celé investice, protože druhý platíte i při ztrátě. Hledejte čistý výnos. Rozdíl mezi nominálním a čistým výnosem může být za několik let značný. <h3>2. Hledejte statistiku selhání</h3>\nSeriózní platforma zveřejňuje, kolik projektů nebo úvěrů neskončilo podle plánu. Pokud číslo chybí, zeptejte se, proč. Vysoký slibovaný výnos obvykle odpovídá vyššímu riziku. Vyšší selhání neznamená automaticky špatnou platformu, ale měla by o něm otevřeně mluvit. <h3>3. Ověřte licenci a ochranu</h3>\nZjistěte, zda platforma má povolení České národní banky a zda spadá pod garanční fond. Ochrana nemusí platit pro každý typ investice, proto si ji ověřte pro konkrétní produkt. Každá investice nese riziko a ochrana nikdy nenahrazuje obezřetnost. <h3>4. Zeptejte se na likviditu</h3>\nNěkteré investice se vážou na roky a výstup není vždy možný, případně se platí. Zjistěte, zda existuje sekundární trh, jaký je poplatek za předčasný výstup a kolik trvá vyplacení. Právě tato informace bývá v recenzích a na webech nejhůře dohledatelná. <h3>5. Rozlište aktivní a pasivní přístup</h3>\nU některých platforem vybíráte projekty sami, jiné portfolio spravují za vás a vy do něj nezasáhnete. Hodí se každý typ jinému člověku, ale vždy si ujasněte, kdo nese rozhodnutí a jak se platí správa. Pokud tomu nerozumíte, počkejte, dokud si na všechny otázky neodpovíte.",
+  "zaver": "Investiční platformu vybírejte podle poplatků, dohledu, likvidity a otevřené statistiky selhání, ne podle nejvyššího slibovaného výnosu. Počítejte s možností ztráty a investujte jen volné peníze. V recenzích u každé platformy píšeme, co se v jejích materiálech dozvíte a co chybí. Pokud si nejste jistí, poraďte se s licencovaným odborníkem.",
+  "faq": [
+   {
+    "otazka": "Jak rozumět výnosu uvedenému platformou?",
+    "odpoved": "Zjistěte, zda je před poplatky, před daněmi a zda jde o skutečný, nebo simulovaný minulý výnos. Výnosy z minulosti nezaručují budoucí. Hledejte čistý výnos a údaj o tom, jaký podíl investic nedopadl podle plánu. Nevěřte slibům bez podkladů."
+   },
+   {
+    "otazka": "Jsou peníze na investiční platformě chráněné?",
+    "odpoved": "Záleží na typu platformy a produktu. Ne každá je členem garančního fondu a ochrana se týká jen určitých situací, ne ztráty z investice. Ověřte licenci České národní banky a podmínky ochrany přímo u platformy. Zjistěte si podrobnosti."
+   },
+   {
+    "otazka": "Co když projekt nebo dlužník přestane platit?",
+    "odpoved": "Můžete přijít o část investice nebo o celou. Platforma obvykle vymáhání zajišťuje, ale náklady a čas mohou nést investoři. Před investicí si přečtěte, jak se postup upravuje a co platíte při vymáhání. Čtěte smlouvu pečlivě."
+   },
+   {
+    "otazka": "Jak dlouho jsou prostředky vázané?",
+    "odpoved": "Liší se podle platformy a produktu, často jde o roky. Předčasný výstup může být zpoplatněn nebo nemožný. Ověřte si dobu, poplatek za výstup a existenci sekundárního trhu a investujte jen peníze, které v době vázanosti nebudete potřebovat. Plánujte s předstihem."
+   }
+  ]
+ },
+ {
+  "id": 138,
+  "slug": "krypto-a-penezenky",
+  "name": "Krypto a peněženky",
+  "path": "/finance/investice/krypto-a-penezenky/",
+  "parent": 107,
+  "description": "",
+  "uvod": "Kryptoměny jsou volatilní a jejich hodnota může klesnout během dnů. K nákupu potřebujete směnárnu nebo burzu a pro dlouhodobé uložení často hardwarovou peněženku. Obojí má svá rizika, od poplatků po ztrátu přístupu. V této kategorii najdete naše recenze burz, směnáren a peněženek. Píšeme u nich, co stojí nákup, pod jakým dohledem služba působí a co hrozí při chybě. Nejde o investiční poradenství. Cílem je pomoci vám rozpoznat, kde jsou skryté náklady a kde se dá udělat nevratná chyba.",
+  "pruvodce": "<h3>1. Poplatky jsou víc než provize</h3>\nKromě poplatku za obchod platíte kurzové rozpětí, poplatek za nákup kartou nebo za výběr. U směnáren bývá hlavní náklad ukrytý v kurzu. Chtějte všechny položky uvedené číslem a porovnejte je pro svou částku. Pokud poplatky nelze dohledat, počítejte s tím, že nebudou nízké. <h3>2. Zjistěte, pod jakým dohledem služba působí</h3>\nU kryptoslužeb se regulace liší podle země. Zjistěte, kdo provozovatele registruje, a ověřte si provozovatele v obchodním rejstříku. Služba, která dohled neuvádí, vám nedává jistotu. Zeptejte se, kde je provozovatel registrován a komu se můžete v případě sporu obrátit. <h3>3. Rozlište držení na burze a vlastní peněženku</h3>\nNa burze má přístup k prostředkům provozovatel. Ve vlastní peněžence je máte pod kontrolou sami, ale také sami zodpovídáte za zabezpečení. Žádný model nezbavuje rizika. Nejde o to, která varianta je správná, ale kterou dokážete spravovat bez chyby. <h3>4. Zálohovací fráze je jediná pojistka</h3>\nU hardwarové peněženky je klíčová zálohovací fráze. Kdo ji ztratí, přijde o prostředky nevratně, kdo ji prozradí, o ně může přijít kdykoli. Uchovávejte ji offline a nikdy ji nefotografujte. Chyba při opisování je největší riziko, které žádná peněženka nevyřeší. <h3>5. Počítejte s ověřením identity a limity</h3>\nVětšina regulovaných služeb vyžaduje ověření identity a může mít limity. Zjistěte předem, jak probíhá výběr a jaká je podpora, protože právě tady uživatelé narážejí nejčastěji. Zkuste předem malý výběr, abyste věděli, jak služba funguje, než na ni svěříte větší částku.",
+  "zaver": "Než koupíte kryptoměny nebo peněženku, ověřte si poplatky, dohled nad službou a způsob zálohování. Počítejte s tím, že cena může prudce klesnout, a nevkládejte víc, než unesete ztratit. Recenze vám ukážou, jaké údaje u konkrétních služeb chybí. Zálohujte pečlivě, protože tohle po vás nikdo neudělá.",
+  "faq": [
+   {
+    "otazka": "Je bezpečnější nechat kryptoměny na burze, nebo v peněžence?",
+    "odpoved": "Každá varianta má jiné riziko. Na burze závisíte na provozovateli, ve vlastní peněžence na vlastní péči o zálohu a přístup. Hardwarová peněženka chrání před krádeží na dálku, ne před vlastní chybou při zadání adresy nebo ztrátou fráze. Opatrnost nikdy nezaškodí."
+   },
+   {
+    "otazka": "Co je zálohovací fráze?",
+    "odpoved": "Je to sada slov, ze které jde obnovit přístup k peněžence. Kdo ji zná, může s prostředky nakládat, a kdo ji ztratí bez kopie, přijde o ně nevratně. Uchovávejte ji offline na bezpečném místě a nikomu ji neposílejte. Záloha je nejdůležitější."
+   },
+   {
+    "otazka": "Jaké náklady mám při nákupu kryptoměn čekat?",
+    "odpoved": "Obchodní provizi, kurzové rozpětí, poplatek za platební metodu, například kartou, a poplatky za výběr. Nákup kartou bývá obvykle dražší než převod. Přesné hodnoty si u konkrétní služby vždy ověřte, protože se mění. Ceníky se mění často."
+   },
+   {
+    "otazka": "Mohu u kryptoměn přijít o celou investici?",
+    "odpoved": "Ano. Ceny kolísají a jejich hodnota může klesnout výrazně, případně k nule. Investujte jen takové prostředky, jejichž ztrátu unesete, a nepovažujte tuto stránku za doporučení nákupu. Zvažte také daňové dopady a ověřte si je. Nezvyšujte riziko zbytečně."
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "slug": "mobil",
+  "name": "Mobily a tablety",
+  "path": "/elektronika/mobil/",
+  "parent": 5,
+  "description": "",
+  "uvod": "Telefon dnes vydrží tři až pět let, takže rozdíl mezi dobrou a špatnou volbou se počítá v tisícikorunách i v tom, jak vás bude přístroj štvát každý den. Většina lidí přeplácí za parametry, které nikdy nevyužije — a naopak šetří na tom, co používá pořád: na displeji, výdrži baterie a na tom, jak dlouho bude výrobce posílat aktualizace. Najdete tu recenze telefonů a tabletů. U každého píšeme, co se povedlo, co ne a pro koho se hodí — a hlavně pro koho ne.",
+  "pruvodce": "<h3>1. Určete si rozpočet dřív, než začnete číst parametry</h3>\nTabulky parametrů umí prodat i telefon, který budete po měsíci nenávidět. Nejdřív si řekněte, kolik chcete utratit, a teprve v té hladině porovnávejte. Pod pěti tisíci se hledí hlavně na výdrž a plynulost systému, mezi pěti a patnácti tisíci se rozhoduje displej a fotoaparát, nad patnáct tisíc platíte hlavně za zpracování a dlouhou podporu. <h3>2. Podpora aktualizací je důležitější než čip</h3>\nZeptejte se, jak dlouho bude výrobce dodávat bezpečnostní aktualizace. U levnějších značek to bývají dva roky, u lepších pět a víc. Telefon bez aktualizací funguje dál, ale je z něj postupně bezpečnostní riziko — a to je horší než o deset procent pomalejší procesor. <h3>3. Výdrž se nepozná z kapacity baterie</h3>\nMiliampérhodiny samy o sobě nic neříkají. Stejně velká baterie vydrží v jednom telefonu den a v jiném dva, protože rozhoduje úspornost čipu a displeje. Hledejte v recenzích, kolik hodin vydržel displej rozsvícený při běžném používání. <h3>4. Fotoaparát: počet megapixelů je marketing</h3>\nO výsledné fotce rozhoduje velikost snímače, světelnost objektivu a hlavně software. Telefon s dvanácti megapixely od dobrého výrobce fotí lépe než stomegapixelový od slabšího. Dívejte se na ukázkové fotky, ne na čísla. <h3>5. Na co se ptát, než zaplatíte</h3>\nMá telefon paměťovou kartu, pokud ji potřebujete? Je vodotěsný? Podporuje bezdrátové nabíjení a rychlé nabíjení, a je nabíječka v balení? U českých sítí ověřte podporu pásem — u telefonů z dovozu se stává, že některé nefungují.",
+  "zaver": "Když se rozhodujete mezi dvěma telefony a nevíte, vyberte ten s delší podporou aktualizací a lepším displejem. Jsou to dvě věci, které budete používat každý den po celou dobu životnosti přístroje — na rozdíl od několika procent výkonu navíc, kterých si po týdnu nikdo nevšimne.",
+  "faq": [
+   {
+    "otazka": "Vyplatí se kupovat vlajkovou loď, nebo stačí střední třída?",
+    "odpoved": "Pro většinu lidí stačí vyšší střední třída. Vlajkové lodě se od ní liší hlavně kvalitou zpracování, fotoaparátem za horšího světla a delší podporou. Pokud telefon používáte na volání, zprávy, sociální sítě a občasné focení, rozdíl v běžném provozu skoro nepoznáte."
+   },
+   {
+    "otazka": "Jak dlouho by měl telefon dostávat aktualizace?",
+    "odpoved": "Minimum jsou dva roky bezpečnostních aktualizací, rozumné je čtyři a víc. Výrobci to dnes uvádějí přímo u produktu. Čím déle telefon plánujete používat, tím důležitější to je."
+   },
+   {
+    "otazka": "Má smysl kupovat repasovaný telefon?",
+    "odpoved": "Ano, pokud prodejce dává záruku aspoň dvanáct měsíců a uvádí stav baterie. Repasovaný telefon z předloňské vlajkové řady bývá lepší koupě než nový přístroj za stejné peníze — jen počítejte s tím, že podpora aktualizací už část životnosti spotřebovala."
+   },
+   {
+    "otazka": "Poznám kvalitu displeje z parametrů?",
+    "odpoved": "Částečně. Typ panelu (AMOLED vs. LCD) a obnovovací frekvence se změřit dají, ale jas na přímém slunci a věrnost barev ne. To se pozná až z recenze nebo osobní zkušenosti."
+   }
+  ]
+ },
+ {
+  "id": 124,
+  "slug": "moda-a-obuv",
+  "name": "Móda a obuv",
+  "path": "/e-shopy/moda-a-obuv/",
+  "parent": 92,
+  "description": "",
+  "uvod": "Při nákupu oblečení a obuvi online se nejčastěji řeší velikost, vrácení a doprava. Jeden špatně zvolený rozměr znamená zpáteční zásilku, proto jsou podmínky vrácení stejně důležité jako cena. V recenzích hodnotíme dopravu, lhůty pro vrácení a reklamace, způsoby platby i srozumitelnost podmínek. V této kategorii zatím máme jednu recenzi a postupně ji doplňujeme. Hodnotíme i to, jak jasně obchod popisuje své podmínky.",
+  "pruvodce": "",
+  "zaver": "U módy rozhoduje lhůta pro vrácení a cena dopravy, hlavně když objednáváte několik velikostí. Před nákupem si přečtěte podmínky vrácení a dobu doručení. Doporučujeme porovnat velikostní tabulky a zjistit, jak se vrací online objednávka. Skóre z recenze pomůže se srovnáním.",
+  "faq": [
+   {
+    "otazka": "Jak dlouho mám na vrácení oblečení z e-shopu?",
+    "odpoved": "Zákonná lhůta je 14 dnů od převzetí. Některé obchody nabízejí delší, například pro členy věrnostního klubu. U partnerských produktů, které prodává třetí strana, mohou platit jiné podmínky, takže si je zkontrolujte u nabídky. Zkontrolujte také, jak se vrací online objednávka."
+   },
+   {
+    "otazka": "Kdo platí vrácení při špatné velikosti?",
+    "odpoved": "Při odstoupení od smlouvy bez udání důvodu obvykle platí zpáteční dopravu kupující, pokud obchod nenabízí vrácení zdarma. Zjistěte to před objednávkou a při nákupu více velikostí počítejte s tím, že část vrátíte. Pod hranicí pro dopravu zdarma navíc zaplatíte poštovné."
+   }
+  ]
+ },
+ {
+  "id": 114,
+  "slug": "nastroje",
+  "name": "Nástroje pro podnikání a web",
+  "path": "/nastroje/",
+  "parent": 0,
+  "description": "",
+  "uvod": "Nástroje pro podnikání a web se nevybírají na týden — jednou nasazená e-shopová platforma nebo účetní služba s vámi zůstane roky a přestěhovat se od ní bolí. Proto se u těchhle recenzí ptáme hlavně na to, co se stane, až budete chtít odejít. Zatím tu jsou 3 recenze a sekce poroste.",
+  "pruvodce": "<h3>Ptejte se na data, ne na funkce</h3>\nFunkce jde doplnit, data ne. Než si vyberete platformu, zjistěte, v jakém formátu z ní dostanete objednávky, zákazníky a obsah — a jestli vůbec. <h3>Ceník má obvykle druhé patro</h3>\nU služeb pro podnikatele bývá základní tarif nastavený tak, aby stačil zhruba na první rok. Rozhodující je cena tarifu, ve kterém skončíte, ne toho, kterým začnete. <h3>Podpora je součást produktu</h3>\nU nástroje, na kterém vám stojí tržby, není podpora bonus. Zjistěte si, v jakém čase odpovídají a jestli je podpora v češtině — je to údaj, který v ceníku nenajdete a v praxi rozhoduje.",
+  "zaver": "U nástrojů, na kterých stojí podnikání, je nejdražší chyba ta, která se projeví za dva roky. Vybírejte podle exportu dat, ceny vyššího tarifu a dostupnosti podpory — ne podle seznamu funkcí na úvodní stránce.",
+  "faq": [
+   {
+    "otazka": "Co v této sekci časem přibude?",
+    "odpoved": "Chybí nám webhosting, nástroje pro tvorbu webu a e-mailový marketing. Kategorie zakládáme, až na ně máme alespoň tři recenze — prázdné kategorie do zásoby nevytváříme."
+   },
+   {
+    "otazka": "Hodnotíte i to, jak se ze služby odchází?",
+    "odpoved": "Ano, u služeb s předplatným je způsob ukončení jedním z bodů, které v recenzi hlídáme. Skryté nebo komplikované ukončení je červený praporek, který se promítne do skóre."
+   }
+  ]
+ },
+ {
+  "id": 136,
+  "slug": "nebankovni-pujcky",
+  "name": "Nebankovní půjčky",
+  "path": "/finance/pujcky/nebankovni-pujcky/",
+  "parent": 91,
+  "description": "",
+  "uvod": "Nebankovní půjčky jsou dostupnější než bankovní, ale cena se může lišit i o několik řádů. Za shodnou částku vrátíte podle poskytovatele o desítky procent více, někde i několikanásobek. V téhle kategorii najdete naše recenze nebankovních poskytovatelů. U každé píšeme RPSN, kolik celkem zaplatíte podle jejich vlastního příkladu, a na co si dát pozor dřív, než smlouvu podepíšete. Cílem je ukázat skutečnou cenu, kterou za titulkem o rychlém vyřízení často nenajdete.",
+  "pruvodce": "<h3>1. Začněte RPSN a celkovou částkou</h3>\nU krátkých půjček vychází RPSN často v tisících procent, protože se počítá na rok. Reálnější představu dá, kolik Kč vrátíte za kolik půjčených. Poskytovatel musí uvést reprezentativní příklad, který si přepočtěte na svou částku. Tak si můžete porovnat i půjčky, které mají zcela odlišnou splatnost. <h3>2. Nízký úrok nemusí znamenat levnou půjčku</h3>\nU některých firem je úrok nízký, nebo nulový, ale cenu tvoří poplatek za poskytnutí nebo zpracování. Rozhoduje celková cena, ne titulek v reklamě. Proto se vždy ptejte, z čeho se konečná částka skládá. <h3>3. Zjistěte cenu prodloužení a odkladu</h3>\nU krátkodobých půjček se zdražuje hlavně zpožděním nebo prodloužením. Pokud v podmínkách cena odkladu chybí, zeptejte se na ni předem a nechte si ji potvrdit. Je to položka, která může půjčku zdvojnásobit, a přitom bývá v podmínkách schovaná. <h3>4. Ověřte licenci a roli firmy</h3>\nSpotřebitelské úvěry smí poskytovat jen firma s licencí České národní banky. Zjistěte také, zda jde o věřitele, nebo jen zprostředkovatele, protože smlouvu pak podepisujete s jinou firmou. V případě pochybností se zeptejte přímo a požadujte odpověď písemně. <h3>5. Rozmyslete zástavu a dobu neurčitou</h3>\nPůjčka zajištěná nemovitostí znamená, že při nesplácení můžete přijít o bydlení. Úvěr na dobu neurčitou zase sám od sebe neskončí. Obě varianty vyžadují zvláštní opatrnost. Žádná z nich není pro běžnou potřebu vhodná, a pokud půjčku opravdu potřebujete, nejdřív zkuste banku.",
+  "zaver": "U nebankovní půjčky se nejvíc ušetří čtením čísel. Před podpisem si ověřte licenci České národní banky, RPSN, celkovou splatnou částku a cenu odkladu. Pokud poskytovatel nic z toho neuvádí srozumitelně, vyberte jiného. U každé recenze píšeme, jak drahá půjčka podle vlastního příkladu skutečně je. A pokud to jde, nejdřív zkuste bankovní variantu, která bývá výrazně levnější.",
+  "faq": [
+   {
+    "otazka": "Proč je RPSN u krátkých půjček tak vysoké?",
+    "odpoved": "RPSN se počítá jako roční hodnota. Když si půjčíte na několik týdnů a zaplatíte poplatek, přepočet na rok vyjde v tisících procent. Číslo není chyba, ale ukazuje, jak drahá je půjčka v poměru ke své délce. Vždy ověřte skutečnou cenu."
+   },
+   {
+    "otazka": "Je první půjčka zdarma skutečně zdarma?",
+    "odpoved": "Záleží na podmínkách konkrétního poskytovatele. U některých vrátíte přesně tolik, kolik si půjčíte, u jiných se cena skrývá v poplatku. Přečtěte si reprezentativní příklad a podmínky opakované půjčky, protože právě ta bývá výrazně dražší. Čísla se u každého poskytovatele liší."
+   },
+   {
+    "otazka": "Jak poznám, že je půjčka nebezpečná?",
+    "odpoved": "Varovné jsou chybějící licence České národní banky, poplatek předem, nátlak na rychlé podepsání a nejasná celková částka. Pozor také na rozpor mezi kalkulačkou a reprezentativním příkladem. Takovou nabídku nepodepisujte, dokud si čísla nenecháte potvrdit. Raději se zeptejte dvakrát."
+   },
+   {
+    "otazka": "Kdy se vyplatí nebankovní půjčka místo bankovní?",
+    "odpoved": "Když vám banka půjčku neschválí a rozumíte celkové ceně. Nebankovní půjčka je dražší, proto ji zvažte jen na nutný výdatek. Nejlevnější nebankovní poskytovatelé se bankám přibližují, nejdražší jsou desítky či stovky procent nad nimi. Alternativy zvažte vždy."
+   }
+  ]
+ },
+ {
+  "id": 101,
+  "slug": "online-kasina",
+  "name": "Online kasina",
+  "path": "/finance/online-kasina/",
+  "parent": 49,
+  "description": "Vítejte ve světě online kasín, kde vzrušení a štěstí čekají na každém rohu! Pokud přemýšlíte o tom, kde si zahrát své oblíbené kasinové hry, jste na správném místě. Naše online kasino recenze vám poskytnou podrobný pohled na nejlepší herní platformy na internetu, abyste mohli vybrat to nejlepší pro své individuální preference.",
+  "uvod": "O tom, jestli bonus něco znamená, rozhoduje jediné číslo: kolik musíte protočit, než si výhru smíte vyplatit. A právě tohle číslo **polovina českých kasin vůbec nezveřejňuje** — Betano, Tipsport, Chance ani Fortuna ho na webu neuvádějí, ukážou ho až po registraci. Proto u každé z třinácti recenzí píšeme podmínky protočení tam, kde je známe, a nahlas říkáme, kde chybí. U všech třinácti jsme navíc ověřili povolení proti měsíčnímu seznamu provozovatelů ministerstva financí. Hraní není způsob, jak si vydělat peníze. Tyhle stránky pomáhají porovnat podmínky, ne přesvědčit vás, abyste hráli.",
+  "pruvodce": "<h3>1. Nejdřív povolení, teprve pak bonus</h3>\nV Česku smí online kasino provozovat jen firma se souhlasem ministerstva financí. Seznam je veřejný a aktualizuje se každý měsíc. U všech kasin, která tu máme, jsme povolení ověřili a v recenzi uvádíme i IČO provozovatele, abyste si to mohli zkontrolovat sami. Kasino, které v seznamu není, neřešte dál — ať slibuje cokoli. <h3>2. „Bonus až 100 000 Kč\" není nabídka, je to strop</h3>\nČíslo v reklamě je skoro vždy horní hranice, na kterou musíte vložit odpovídající částku vlastních peněz. U LuckyBetu je vstupní bonus 200 % ke vkladu, nejvýš 100 000 Kč — abyste na ten strop dosáhli, musíte vložit padesát tisíc svých. Počítejte s částkou, kterou reálně vložíte, ne s tou v banneru. <h3>3. Podmínky protočení rozhodují o tom, jestli je bonus k něčemu</h3>\nBonus obvykle nejde vybrat — musíte ho nejdřív několikrát prosázet. Čím vyšší násobek a čím kratší lhůta, tím menší šance, že se k penězům dostanete. U MerkurXtipu je uvítací mise za vklad 500 Kč podmíněná protočením 4 000 Kč. Tam, kde kasino podmínky nezveřejňuje, to v recenzi říkáme rovnou — bonus, jehož cenu se dozvíte až po registraci, se nedá s ničím porovnat. <h3>4. Registrační bonus a vkladový bonus jsou dvě různé věci</h3>\nRegistrační dostanete bez vkladu a bývá malý (u Fortuny 1 000 Kč, u Star Casina 100 Kč a free spiny). Vkladový je ten velký z reklamy a váže se na vaše peníze. V recenzích je držíme oddělené, protože se často sčítají do jednoho lákavého čísla. <h3>5. Podívejte se, jak rychle se vyplácí</h3>\nVýběr do jednoho až dvou pracovních dnů je u zavedených značek běžný. Pomalé výplaty a nejasná pravidla ověření totožnosti jsou častější důvod k nespokojenosti než samotné kurzy nebo výběr her.",
+  "zaver": "Když porovnáváte dvě kasina, projděte si tři věci v tomhle pořadí: je provozovatel v seznamu ministerstva financí, kolik musíte protočit, než si bonus smíte vyplatit, a jak rychle se vyplácejí výhry. Číslo z reklamy je až čtvrté v pořadí — a u poloviny českých kasin se to podstatné z webu stejně nedozvíte.",
+  "faq": [
+   {
+    "otazka": "Jak si ověřím, že je kasino v Česku legální?",
+    "odpoved": "Ministerstvo financí vede veřejný seznam provozovatelů se souhlasem k provozování hazardních her a každý měsíc ho aktualizuje. U všech třinácti kasin v této sekci jsme povolení proti tomu seznamu ověřili a v recenzi uvádíme IČO provozovatele, takže si to můžete zkontrolovat sami. Kasino bez souhlasu v Česku provozovat nesmí."
+   },
+   {
+    "otazka": "Co znamená „podmínky protočení\" a proč na nich tolik záleží?",
+    "odpoved": "Bonus si většinou nemůžete jen tak vybrat — musíte ho nejdřív několikanásobně prosázet, často do určité lhůty. Násobek a lhůta rozhodují o tom, jestli má bonus vůbec nějakou hodnotu. Je to u hazardu totéž, co RPSN u půjčky: jediné číslo, kterým jdou nabídky poctivě porovnat."
+   },
+   {
+    "otazka": "Proč mají některá kasina tak nízké hodnocení?",
+    "odpoved": "Skóre počítáme z pěti pevných kritérií a jedním z nich jsou skryté podmínky. Kasino, které nezveřejní, kolik musíte protočit, na tom kritériu ztrácí — a to bez ohledu na to, jak dobře vypadá jeho nabídka her. Hodnocení nezvedáme kvůli partnerské provizi."
+   },
+   {
+    "otazka": "Vyplatí se registrovat u víc kasin kvůli bonusům?",
+    "odpoved": "Registrační bonusy jsou jednorázové a platí pro nové hráče, takže je z podstaty využijete jen jednou. Z pohledu podmínek to ale nic nemění: rozhoduje pořád protočení a lhůta. Víc účtů znamená víc míst, kde si musíte hlídat podmínky."
+   },
+   {
+    "otazka": "Kde hledat pomoc, když se hraní vymkne z rukou?",
+    "odpoved": "Zdarma a anonymně pomůže Národní linka pro odvykání na čísle 800 350 000, která od roku 2023 pokrývá i hazard. Do rejstříku vyloučených osob vedeného ministerstvem financí se navíc můžete nechat zapsat sami — pak vás žádné licencované kasino v Česku nevpustí."
+   }
+  ]
+ },
+ {
+  "id": 127,
+  "slug": "pobyty-a-zajezdy",
+  "name": "Pobyty a zájezdy",
+  "path": "/cestovani/pobyty-a-zajezdy/",
+  "parent": 42,
+  "description": "",
+  "uvod": "Pobyty a zájezdy se kupují přes srovnávače, cestovní kanceláře i portály s poukazy a každá cesta má jiná pravidla. Rozhoduje, kdo je prodávající, jak se ruší rezervace a zda se uvedená cena shoduje s cenou při platbě. V recenzích hodnotíme přehlednost nabídky, ceny, storno podmínky a to, co poskytovatel uvádí o platnosti poukazů či ochraně zákazníka. Kategorie je určená všem, kdo plánují dovolenou a chtějí vědět, kde jsou podmínky jasné.",
+  "pruvodce": "<h3>1. Ověřte cenu před platbou</h3>\nU srovnávačů se cena u partnera může lišit od zobrazené, proto před platbou porovnejte konečnou částku. Rozdíl může vzniknout z aktualizace dat nebo z poplatků. Kontrolujte i datum aktualizace, pokud ho web uvádí. <h3>2. Prověřte storno a vrácení peněz</h3>\nStorno zdarma bývá omezené na označené nabídky a lhůtu před nástupem. Zjistěte také, zda se peníze vracejí na účet, nebo jako kredit. Obchodní podmínky si otevřete, než zaplatíte. <h3>3. Sledujte platnost poukazů</h3>\nPokud kupujete poukaz na pobyt, zjistěte, do kdy musíte termín rezervovat a jak dlouho platí. Chybějící údaj o platnosti je důvod k dotazu na podporu. <h3>4. Hledejte pojištění pro případ úpadku</h3>\nCestovní kancelář má zákonnou povinnost pojištění pro případ svého úpadku. Doklad o něm si vyžádejte nebo ho dohledejte na webu. U levných zájezdů to platí dvojnásob. <h3>5. Sjednoťte porovnání</h3>\nPorovnávejte stejný termín, stejné stravování, stejné odletové místo nebo dopravu. Odlišné parametry dělají srovnání zavádějící, zvlášť u přeškrtnutých cen se slevami bez uvedeného základu. <h3>6. Zjistěte, kdo vás podpoří</h3>\nPodpora jen v pracovní dny může být problém, když cestujete o víkendu. Před odjezdem si poznamenejte kontakt a dobu, kdy je k zastižení. Před platbou si udělejte snímek obrazovky s cenou, termínem a obsahem služeb. Pokud se později objeví rozpor, máte důkaz. Sledujte také, kdy dojde potvrzení rezervace, protože zaplacená objednávka ještě nemusí být potvrzená.",
+  "zaver": "U pobytů a zájezdů ověřte konečnou cenu u partnera, storno podmínky a platnost poukazů. U kanceláře se ptejte na doklad o pojištění. Slevy porovnávejte podle stejných termínů a parametrů, ne podle procent. V recenzích u každého poskytovatele píšeme, které údaje web uvádí a co chybí. Doporučujeme začít porovnáním a platit teprve po ověření podmínek. Pokud je něco nejasné, napište nebo zavolejte podpoře ještě před platbou.",
+  "faq": [
+   {
+    "otazka": "Proč se cena na srovnávači liší od ceny u cestovky?",
+    "odpoved": "Data se aktualizují s časovou prodlevou a cena se mění podle obsazenosti. V recenzích upozorňujeme na případy, kdy se cena u partnera lišila. Před zaplacením proto vždy zkontrolujte částku na stránce, kde objednávku dokončujete. Platí to i pro odletová místa."
+   },
+   {
+    "otazka": "Vrátí se mi peníze při storně pobytu?",
+    "odpoved": "Záleží na podmínkách konkrétní nabídky. U některých pobytů je storno zdarma do určité lhůty, ale peníze se mohou vracet ve formě kreditu. Před objednávkou si přečtěte obchodní podmínky a ověřte platnost kreditu. Podmínky si raději uložte."
+   },
+   {
+    "otazka": "Na co se zaměřit u levných zájezdů autobusem?",
+    "odpoved": "Zjistěte dobu jízdy, zastávky, komfort sedadel a co je zahrnuto v ceně. Ověřte také storno podmínky a doklad o pojištění proti úpadku. Nízká cena je výhoda, pokud víte, co za ni dostanete. Zeptejte se na cenu vedlejších služeb."
+   },
+   {
+    "otazka": "Jak poznám, že je sleva na pobyt reálná?",
+    "odpoved": "Hledejte, z jaké ceny se sleva počítá. Přeškrtnutá cena bez uvedeného základu je informace, kterou nelze ověřit. Porovnejte stejný hotel a termín u jiného prodejce a řiďte se konečnou částkou. Porovnávejte i vybavení hotelu a stravování."
+   }
+  ]
+ },
+ {
+  "id": 83,
+  "slug": "pocitace",
+  "name": "Počítače a komponenty",
+  "path": "/elektronika/pocitace/",
+  "parent": 5,
+  "description": "",
+  "uvod": "Počítače a komponenty mají jedno společné: nejlevnější cesta bývá zároveň nejméně prozíravá. Disk s nízkým garantovaným zápisem, grafická karta s nedostatkem paměti nebo notebook, který nejde později rozšířit, se projeví až po roce používání. V recenzích proto kromě rychlosti sledujeme záruku, limity zápisu, příkon, porty i možnost rozšíření. Kde recenze cenu neuvádí nebo ji udává pro jiný trh, upozorňujeme na to. Skóre pak ukazuje, jak dobře se komponenta vyplatí i po stránce omezení, ne jen v benchmarku.",
+  "pruvodce": "<h3>1. Disk SSD: rychlost není všechno</h3>\nU SSD se dívejte na garantovaný objem zápisu (TBW) a na to, jak se disk chová po vyčerpání rychlé vyrovnávací paměti. Výkon po jejím naplnění může prudce klesnout. Menší kapacity navíc bývají s nižším TBW, takže záruka se může vyčerpat dřív než čas. Doplňte k tomu i otázku, jak dlouho vám disk vydrží při vašem způsobu práce. <h3>2. Rozhraní a kompatibilita</h3>\nRychlý disk v počítači, který podporuje starší rozhraní, svůj výkon nevyužije. Ověřte, jakou generaci PCIe základní deska nabízí, a u konzolí nebo notebooků zkontrolujte, zda je potřeba chladič. Stejně tak u karty ověřte slot, rozměry a konektory napájení. <h3>3. Grafická karta: paměť a zdroj</h3>\nPro Full HD obvykle stačí skromnější karty, ve vyšším rozlišení začne vadit nedostatek paměti a úzká sběrnice. Zkontrolujte příkon karty a doporučený výkon zdroje, aby vás nepřekvapil nutný upgrade. Příplatek za značkovou variantu často platíte za chlazení a vzhled, ne za výkon. Pokud sestavu stavíte poprvé, ověřte si i rozměry skříně a dostupné konektory. <h3>4. Notebook: porty, paměť a rozšiřitelnost</h3>\nU notebooků zjistěte, kolik portů dostanete a kolik z nich zabere nabíječka. Důležité je, zda se operační paměť a úložiště dají později vyměnit. U některých modelů je to znemožněno a konfigurace, kterou koupíte, je konečná. Při výběru se hodí zvážit, k čemu počítač používáte, a podle toho rozložit rozpočet. <h3>5. Cena vs. hodnota</h3>\nPorovnávejte celkovou cenu sestavy nebo konfigurace, ne jen cenu jedné části. Při srovnání s konkurencí pomůže hlídat záruku, výkon při trvalé zátěži a to, co v balení chybí. Ceny v zahraničních textech neodpovídají českému trhu.",
+  "zaver": "Než si vyberete komponentu, ověřte kompatibilitu s tím, co už máte, a zkontrolujte záruční podmínky včetně limitu zápisu. U notebooků počítejte s tím, že konfigurace se nemusí dát rozšířit. Skóre u recenzí pak porovnejte s cenou, kterou si sami ověříte u českých obchodů. Ceny v zahraničních textech nemusí odpovídat českému trhu, proto je vždy ověřte u tuzemských prodejců.",
+  "faq": [
+   {
+    "otazka": "Co znamená TBW u SSD disku?",
+    "odpoved": "TBW je výrobcem garantovaný objem dat, který lze na disk zapsat, než skončí záruka. Platí to i obráceně: záruka běží do uplynutí doby nebo do vyčerpání TBW, podle toho, co nastane dřív. U menší kapacity bývá TBW nižší než u větší verze téhož disku."
+   },
+   {
+    "otazka": "Stačí mi na hraní ve Full HD základní grafická karta?",
+    "odpoved": "Pro Full HD často ano, ale ve vyšším rozlišení může být limitem paměť a šířka sběrnice. Vždy zkontrolujte příkon karty a doporučený zdroj. Přeplácet značkovou variantu se vyplatí jen tehdy, pokud vám vadí hluk a potřebujete lepší chlazení."
+   },
+   {
+    "otazka": "Proč řešit rozšiřitelnost notebooku?",
+    "odpoved": "Protože u části notebooků nelze paměť po koupi zvětšit. Konfigurace, kterou zvolíte při nákupu, pak zůstane až do konce životnosti. Pokud počítač plánujete používat několik let, raději si připlaťte za větší paměť rovnou, než abyste ji dodatečně hledali."
+   },
+   {
+    "otazka": "Jak hodnotíte počítače v recenzích?",
+    "odpoved": "V recenzích hodnotíme vlastnosti, které uživatel opravdu pocítí: výkon, záruku, příkon, porty a poměr ceny a hodnoty."
+   }
+  ]
+ },
+ {
+  "id": 106,
+  "slug": "pojisteni",
+  "name": "Pojištění",
+  "path": "/finance/pojisteni/",
+  "parent": 49,
+  "description": "Pojištění je nezbytnou součástí moderního života, které chrání vás, váš majetek i vaše blízké před neočekávanými událostmi. Na českém trhu existuje řada pojišťoven, které nabízejí širokou škálu produktů – od povinného ručení, přes cestovní pojištění až po životní nebo majetkové pojištění. Jak ale vybrat tu správnou pojišťovnu a produkt, který bude skutečně odpovídat vašim potřebám? Připravili jsme pro vás podrobnou recenzi nejvýznamnějších poskytovatelů pojištění v ČR, včetně jejich výhod, nevýhod a praktických tipů na výběr.",
+  "uvod": "Pojištění se kupuje kvůli situaci, kterou doufáte nikdy nezažít, a právě proto se jeho kvalita pozná až při škodě. Cena je viditelná hned, rozsah krytí a výluky schované v podmínkách ne. V této kategorii najdete naše recenze pojišťoven, srovnávačů a pojištění pro konkrétní situace. U každé píšeme, co služba nabízí, co se z recenze nedozvíte, a na co se před podpisem zeptat. Cílem není říct, které pojištění koupit, ale ukázat, jaké otázky si před sjednáním položit.",
+  "pruvodce": "<h3>1. Nejdřív rozsah krytí, potom cena</h3>\nLevnější pojištění často kryje méně. Porovnávejte, co přesně je pojištěno, do jaké výše plní pojišťovna a pro které situace. Srovnání řazené jen podle ceny proto ukazuje jen polovinu obrazu. Dobrá otázka na pojišťovnu zní, v jaké situaci by vám plnění naopak odmítla. <h3>2. Přečtěte si výluky</h3>\nVýluky určují, kdy pojišťovna plnit nebude. Jsou v pojistných podmínkách, ne v reklamě. Hledejte zejména omezení podle věku, zdravotního stavu, činností nebo místa události. Čím specifičtější pojištění, tím víc se vyplatí číst podmínky pečlivě. <h3>3. Zjistěte spoluúčast a čekací doby</h3>\nSpoluúčast znamená, že část škody zaplatíte vždy sami, a to buď částkou, nebo procentem. Některá pojištění plní až po uplynutí čekací doby od uzavření smlouvy. Obojí se v nabídce snadno přehlédne. Při větší škodě se právě tato částka objeví ve vašem rozpočtu. <h3>4. U srovnávačů ověřte, jak vydělávají</h3>\nSrovnávač bývá pro vás zdarma, protože platí pojišťovny provizí. Zeptejte se, kolik pojišťoven porovnává, zda pokrývá celý trh a zda je zprostředkovatel zapsaný v registru České národní banky. Důvěryhodný zprostředkovatel tyto údaje uvádí bez vyzvání. <h3>5. Hlídejte data a podmínky slev</h3>\nOdměny za zdravý životní styl a podobné bonusy mají podmínky. Zjistěte, jaké údaje o sobě pojišťovně předáváte a kdy o slevu přijdete. Před podpisem si také ujasněte, jak se smlouva prodlužuje a jak ji ukončit. Pokud některou podmínku nechápete, nechte si ji vysvětlit písemně před podpisem.",
+  "zaver": "Pojištění vybírejte podle toho, co skutečně kryje a co vylučuje, ne podle nejnižší ceny. Použijte srovnávač jako výchozí bod, ověřte si podmínky přímo v pojistné smlouvě a ptejte se na výluky, spoluúčast a čekací doby. V recenzích u každé služby píšeme, co v nabídce chybí. Pokud něčemu v podmínkách nerozumíte, zeptejte se, než smlouvu podepíšete.",
+  "faq": [
+   {
+    "otazka": "Na co se u pojistné smlouvy dívat jako na první?",
+    "odpoved": "Na pojistné krytí, limity plnění, spoluúčast a výluky. Cena je až poslední položka. Dvě pojištění se stejnou cenou se mohou lišit tím, co skutečně uhradí. Pojistné podmínky si přečtěte celé, ne jen shrnutí v nabídce. Rozdíly mohou být zásadní."
+   },
+   {
+    "otazka": "Je srovnávač pojištění spolehlivý?",
+    "odpoved": "Je užitečný pro první orientaci, ale nemusí zahrnovat všechny pojišťovny a bývá financovaný provizemi. Zjistěte, kolik společností porovnává a podle čeho řadí výsledky. Před podpisem si finální podmínky ověřte u pojišťovny. Vždy si ověřte aktuální podmínky."
+   },
+   {
+    "otazka": "Co je spoluúčast?",
+    "odpoved": "Je to část škody, kterou při pojistné události zaplatíte sami. Může být stanovena pevnou částkou, nebo procentem. Vyšší spoluúčast obvykle snižuje pojistné, ale znamená vyšší výdaj při škodě. Zvažte, jakou částku zvládnete zaplatit bez potíží. Zvažte vlastní rozpočet."
+   },
+   {
+    "otazka": "Jak poznám, že je zprostředkovatel pojištění v pořádku?",
+    "odpoved": "Ověřte si jeho registraci v seznamu České národní banky a zjistěte, pro které pojišťovny pracuje. Seriózní zprostředkovatel má také srozumitelně uvedené, jak je placený. Chybějící nebo nejasné údaje berte jako důvod k opatrnosti. Ověření trvá jen chvíli."
+   }
+  ]
+ },
+ {
+  "id": 121,
+  "slug": "potraviny-a-rozvoz",
+  "name": "Potraviny, nápoje a rozvoz",
+  "path": "/e-shopy/potraviny-a-rozvoz/",
+  "parent": 92,
+  "description": "",
+  "uvod": "Online nákup potravin a rozvoz jídla se liší od běžných e-shopů tím, že rozhodují minimální objednávka, časové okno a členské programy. Lákavá měsíční cena předplatného může vypadat jinak, když se počítá po roce. V recenzích tří služeb hodnotíme podmínky objednávky a doručení, reklamace, podporu a srozumitelnost cen. Kategorie je určená všem, kdo zvažují online supermarket, e-shop se specializovaným sortimentem nebo předplatné u rozvozu jídla. Rozvoz potravin se hodí hlavně těm, kdo objednávají pravidelně.",
+  "pruvodce": "<h3>1. Zjistěte minimální objednávku</h3>\nU online supermarketů bývá nejnižší hodnota objednávky bez dopravy, takže na malý nákup se služba nemusí hodit. Přečtěte si, co se do minima počítá a kolik stojí doprava pod ním. <h3>2. Počítejte předplatné na rok i na měsíc</h3>\nČlenství, které ruší dopravu, se vyplatí jen při pravidelném objednávání. Porovnejte měsíční cenu s roční a zjistěte, jestli se zkušební období po skončení samo prodlouží. Cena „od“ nemusí platit pro měsíční platbu. <h3>3. Rozlište rychlost a dostupnost</h3>\nHodinová okna, expres a vyzvednutí na výdejním místě nejsou dostupné všude. Před registrací si ověřte, jestli služba funguje ve vašem městě a které možnosti jsou jen pro členy. <h3>4. Podívejte se na reklamace čerstvého zboží</h3>\nU potravin se kvalita řeší hned po doručení. Zjistěte, jestli se reklamace podává v účtu, do kdy a zda se vrací peníze, nebo kredity. Kredity se nedají vždy převést zpět na peníze. <h3>5. U alkoholu sledujte ověření věku</h3>\nProdej alkoholu je od 18 let. Hledejte, jak e-shop věk ověřuje a kdo zásilku převezme. Alkohol také patří k dárkům, ale nekupujte ho pro nezletilé. <h3>6. Porovnejte ceny s obchodem</h3>\nU specializovaného sortimentu, například malých palíren, jde často o zážitek, ne o nejnižší cenu. Rozhodněte, jestli kupujete běžný nákup, nebo dárek. Nakonec zkontrolujte sortiment a dostupnost: online supermarket nemusí mít všechno, co znáte z kamenné prodejny, a některé zboží bývá vyprodané. Zboží s krátkou trvanlivostí si po převzetí hned prohlédněte, protože reklamace se podává ve stanovené lhůtě.",
+  "zaver": "U potravin a rozvozu rozhodují minimum objednávky, cena členství a podmínky reklamace. Než se zaregistrujete, spočítejte si roční náklady a ověřte, jestli služba funguje ve vašem městě. Zkušební členství si zrušte včas, pokud ho nechcete. Doporučujeme zkusit službu na jedné nebo dvou objednávkách a teprve poté se rozhodnout, zda se předplatné vyplatí. Sledujte, kolik za dopravu a poplatky skutečně zaplatíte. U alkoholu počítejte s ověřením věku.",
+  "faq": [
+   {
+    "otazka": "Vyplatí se předplatné u online supermarketu?",
+    "odpoved": "Záleží na tom, jak často objednáváte. Předplatné obvykle ruší dopravu nebo snižuje minimum, ale platí se pravidelně. Spočítejte si, kolik byste za rok zaplatili za dopravu bez něj, a ověřte, zda se zkušební členství po skončení samo prodlouží."
+   },
+   {
+    "otazka": "Proč je cena předplatného u služeb rozdílná?",
+    "odpoved": "Nižší měsíční částka často vychází z ročního tarifu placeného najednou. Při měsíční platbě je cena vyšší. V recenzích upozorňujeme, pokud se uváděná měsíční cena liší od ceny, kterou při měsíčním placení skutečně zaplatíte. Rozdíl se projeví hlavně u měsíčních plateb."
+   },
+   {
+    "otazka": "Dostanu při reklamaci potravin peníze zpět?",
+    "odpoved": "Záleží na službě. Některé vrací peníze, jiné kredity do účtu. Kredit se pak dá použít jen u téhož obchodu. U každé recenze uvádíme, co z podmínek vyplývá, ale konkrétní postup si před objednávkou ověřte v nápovědě služby."
+   },
+   {
+    "otazka": "Jak e-shop ověřuje věk u alkoholu?",
+    "odpoved": "Způsob ověření určuje provozovatel a mělo by být popsáno, co platí při převzetí zásilky. Pokud to e-shop neuvádí, je to slabé místo. Alkohol se prodává od 18 let a kupující nebo příjemce by měl být schopný se při převzetí prokázat."
+   }
+  ]
+ },
+ {
+  "id": 91,
+  "slug": "pujcky",
+  "name": "Půjčky",
+  "path": "/finance/pujcky/",
+  "parent": 49,
+  "description": "Hledáte výhodnou půjčku, ale nevíte, kterou si vybrat? V dnešní době je na trhu nespočet poskytovatelů půjček, ať už se jedná o bankovní nebo nebankovní společnosti. Každá půjčka má svá specifika, podmínky a náklady, které je důležité zvážit. Právě proto jsme pro vás připravili <strong>kompletní recenze půjček</strong>, které vám pomohou najít tu nejvýhodnější a nejspolehlivější nabídku.",
+  "uvod": "U půjčky nerozhoduje úroková sazba, kterou vidíte v reklamě, ale <strong>RPSN</strong> — roční procentní sazba nákladů. Ta jediná zahrnuje všechny poplatky a jde podle ní porovnávat nabídky mezi sebou. Dvě půjčky se stejným úrokem se můžou v celkové zaplacené částce lišit o desítky tisíc. V téhle kategorii najdete naše recenze poskytovatelů půjček. Píšeme u nich, co je v podmínkách schované a na co si dát pozor, než podepíšete.",
+  "pruvodce": "<h3>1. Porovnávejte RPSN, ne úrok</h3>\nÚroková sazba je jen část ceny. RPSN zahrnuje poplatky za sjednání, vedení účtu i povinné pojištění, a proto je to jediné číslo, kterým se dají nabídky poctivě srovnat. Poskytovatel ho musí uvést ze zákona. <h3>2. Dívejte se na celkovou zaplacenou částku</h3>\nProdloužení splatnosti sníží měsíční splátku, ale zvýší to, co nakonec zaplatíte. Vždy si najděte údaj „celková částka k úhradě\" a porovnávejte ten. <h3>3. Pozor na poplatky, které nejsou v sazbě vidět</h3>\nPoplatek za předčasné splacení, za změnu termínu splátky, za upomínku, za vedení úvěrového účtu. U některých poskytovatelů tvoří tyhle položky významnou část ceny. Najdete je v sazebníku, ne v nabídce. <h3>4. Ověřte si licenci poskytovatele</h3>\nPoskytovat spotřebitelské úvěry smí jen firma s licencí České národní banky. Seznam je veřejný na webu ČNB a trvá to minutu. Půjčka od nelicencovaného subjektu je varovný signál sám o sobě. <h3>5. Přečtěte si, co se stane, když nezaplatíte</h3>\nSmluvní pokuty, úroky z prodlení a náklady na vymáhání se velmi liší. Tohle je část smlouvy, kterou nikdo nečte, a přitom rozhoduje o tom, jak drahá bude jedna zmeškaná splátka.",
+  "zaver": "Půjčka je produkt, kde se nejvíc peněz ušetří přečtením podmínek, ne vyjednáváním. Než podepíšete, mějte před sebou tři čísla: RPSN, celkovou zaplacenou částku a výši sankce za zmeškanou splátku. Pokud je poskytovatel neuvádí srozumitelně, je to odpověď sama o sobě.",
+  "faq": [
+   {
+    "otazka": "Co je RPSN a proč je důležitější než úrok?",
+    "odpoved": "RPSN je roční procentní sazba nákladů — souhrnné číslo, které kromě úroku zahrnuje i všechny povinné poplatky. Umožňuje porovnat nabídky, které mají různě rozloženou cenu. Poskytovatel ji musí uvádět ze zákona."
+   },
+   {
+    "otazka": "Můžu půjčku splatit dřív?",
+    "odpoved": "U spotřebitelských úvěrů máte na předčasné splacení zákonný nárok. Poskytovatel si smí účtovat jen náhradu účelně vynaložených nákladů, která je zákonem omezená. Konkrétní podmínky si ale ověřte ve smlouvě."
+   },
+   {
+    "otazka": "Jak poznám nebezpečnou nabídku?",
+    "odpoved": "Varovné signály: poskytovatel bez licence ČNB, požadavek na poplatek předem, nátlak na rychlé podepsání, nejasná celková částka nebo ručení nemovitostí u malé půjčky. Kterýkoli z nich stačí k tomu, aby se nabídka nechala být."
+   },
+   {
+    "otazka": "Ovlivní odmítnutá žádost moji úvěrovou historii?",
+    "odpoved": "Dotaz do registru se zaznamenává a větší počet žádostí v krátké době působí u dalších poskytovatelů nepříznivě. Nemá proto smysl podávat žádosti hromadně „na zkoušku\"."
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "slug": "roboticke-vysavace",
+  "name": "Robotické vysavače",
+  "path": "/elektronika/roboticke-vysavace/",
+  "parent": 5,
+  "description": "",
+  "uvod": "U robotických vysavačů se rozhoduje o víc věcech než o sacím výkonu. Záleží na navigaci, na tom, jestli si robot poradí s mopováním, a na tom, kolik práce zůstane na vás: vyprazdňování, praní mopů, výměna sáčků. V devíti recenzích sledujeme výdrž baterie, rozměry robotu i základny, výšku prahů, které zvládne, a hlavně cenu včetně spotřebního materiálu. Kde recenze cenu neuvádí, píšeme to otevřeně. Cílem je, abyste před koupí věděli, co robot umí a kde narazí.",
+  "pruvodce": "<h3>1. Navigace: kamera, nebo LiDAR</h3>\nKamerová navigace mapuje pomaleji a překážkám se vyhýbá hůř, LiDAR bývá rychlejší a přesnější. Rozdíl pocítíte hlavně v bytě s množstvím nábytku a kabelů. Některé kamerové systémy navíc potřebují denní světlo. Podívejte se také, o kolik LiDAR vystupuje z těla robotu, protože to ovlivňuje, kam se vejde. <h3>2. Rozměry robotu i základny</h3>\nVýška robotu rozhodne o tom, jestli projede pod postel a pohovku. Stejně důležitá je základna: ta s vyprazdňováním nebo praním mopů umí být vysoká i široká a zabere v bytě pevné místo. Změřte si volný prostor dřív, než se zamilujete do funkcí. Nezapomeňte, že navigace ovlivňuje i to, jak dlouho úklid trvá. <h3>3. Prahy, koberce a mopování</h3>\nRobot, který nepřejede práh vyšší než dva centimetry, vám v bytě s přechody mezi místnostmi nepomůže. U mopování zjistěte, jestli se mop na koberci zvedne a jestli lze mopovat samostatně, bez vysávání. Čistě pro tvrdé podlahy a čistě pro koberce se hodí jiné modely. Pokud máte doma zvířata, ptejte se i na to, jak si kartáč poradí se srstí. <h3>4. Baterie a doba nabíjení</h3>\nUváděný dosah platí často jen v nejnižším výkonovém režimu. Výdrž v minutách je užitečná jen ve spojení s dobou nabíjení: robot, který se z vybitého stavu nabíjí několik hodin, se ve velkém bytě nestihne vrátit do práce. Ptejte se, kolik metrů čtverečních zvládne reálně na jedno nabití. <h3>5. Skutečné náklady provozu</h3>\nSáčky do stanice, filtry, kartáče a čisticí prostředek se platí průběžně. Zvažte, zda vám stanice na samovyprazdňování ušetří tolik práce, aby se vyplatil její příplatek. Ověřte i připojení: část robotů se přihlásí jen k wi-fi na 2,4 GHz. Hodí se také zjistit, jak snadno se vyměňují a čistí filtry a kartáče.",
+  "zaver": "Nejdřív si změřte byt, prahy a prostor pro základnu, potom vybírejte navigaci a mopování. Teprve nakonec řešte příplatek za automatické vyprazdňování. Skóre v našich recenzích porovnejte s cenou a s náklady na provoz, protože ty rozhodují o tom, zda robot šetří čas, nebo jen peníze. Pokud recenze některý důležitý údaj neuvádí, doptejte se u prodejce, než objednáte.",
+  "faq": [
+   {
+    "otazka": "Stačí mi robot bez samovyprazdňovací stanice?",
+    "odpoved": "Pro menší byt často ano. Stanice odpadá vynášení nádoby, ale zvyšuje cenu, zabírá místo a spotřebovává sáčky. Pokud vysypat nádobu po každém úklidu nevadí, ušetříte. U větších domácností, zvířat nebo hodně vlasů se stanice obvykle vyplatí víc."
+   },
+   {
+    "otazka": "Je lepší kamerová navigace, nebo LiDAR?",
+    "odpoved": "LiDAR podle našich recenzí mapuje rychleji a překážkám se vyhýbá spolehlivěji. Kamerová navigace bývá levnější, ale pomalejší a u některých modelů vyžaduje denní světlo. Pro přehledný byt může stačit, pro zařízený s kabely a drobnostmi na zemi je LiDAR jistější."
+   },
+   {
+    "otazka": "Zvládne robot koberce a prahy?",
+    "odpoved": "Záleží na modelu. Někteří roboti koberec rozpoznají a mop nad ním zvednou, jiní ne. Prahy vyšší než dva centimetry v recenzích u některých robotů nepřejedou. Před nákupem si proto změřte nejvyšší práh v bytě a ověřte, co výrobce uvádí."
+   },
+   {
+    "otazka": "Proč se v recenzích u robotů často neuvádí cena?",
+    "odpoved": "U části robotů recenze cenu nezmiňuje a my to u každé recenze píšeme. Ceny se navíc často mění podle akcí. Proto při porovnávání počítejte i s tím, co se platí po koupi: sáčky, filtry, čisticí prostředek a náhradní mopy."
+   }
+  ]
+ },
+ {
+  "id": 132,
+  "slug": "samsung",
+  "name": "Samsung",
+  "path": "/elektronika/mobil/samsung/",
+  "parent": 40,
+  "description": "",
+  "uvod": "Telefony Samsung pokrývají širokou škálu od základních po vlajkové modely a vybrat si mezi nimi není snadné. Rozdíl neurčuje jen jméno řady, ale i výbava: displej, paměť, baterie, nabíjení, odolnost a délka podpory. V pěti recenzích sledujeme, co telefon nabízí za svou cenu a co chybí. Skóre u každé recenze pak shrnuje, jak dobře telefon svou cenu obhájí.",
+  "pruvodce": "<h3>1. Řada a rozpočet</h3>\nSamsung nabízí telefony od levných po vlajkové a rozdíly mezi řadami jsou značné. Nejdřív si stanovte částku, kterou chcete utratit, a teprve v ní porovnávejte. Lepší bývá telefon z nižší řady s dobrou výbavou než vlajková loď zakoupená ve slevě bez rozmyslu. Při srovnání proto stavte vedle sebe konkrétní parametry, ne jen názvy řad. <h3>2. Displej, paměť a plynulost</h3>\nVysoká obnovovací frekvence displeje ještě neznamená plynulé rozhraní. Důležité je i množství operační paměti: u nižší kapacity se projeví omezený multitasking. Dívejte se také na úložiště a na to, zda jde rozšířit paměťovou kartou. Pokud jde o plynulost, neřiďte se jen číslem na displeji, ale i pamětí a procesorem. <h3>3. Baterie a nabíjení</h3>\nKapacita baterie a rychlost nabíjení jsou dvě různé věci. Kompaktní model má menší baterii, a pokud nabíjí pomalu, konkurence může být výrazně rychlejší. U některých telefonů navíc nabíječka v balení není, což zvyšuje celkovou cenu. Při výběru zvažte také, zda nabíječku, kterou už doma máte, telefon podporuje. <h3>4. Odolnost a konstrukce</h3>\nOdolnost proti vodě se liší: u některých modelů platí jen pro sladkou vodu a omezenou dobu, u jiných chybí úplně. Pokud telefon používáte venku, ověřte přesné parametry. Důležitá je také velikost, hmotnost a 3,5mm konektor, pokud ho využíváte. Pokud často cestujete nebo trávíte čas venku, odolnost proti vodě a prachu má větší váhu. <h3>5. Aktualizace a podpora</h3>\nDélka bezpečnostních aktualizací rozhoduje o tom, jak dlouho bude telefon bezpečný. Údaj výrobce si vždy ověřte před koupí, protože nemusí být v recenzi uveden. Při stejné ceně dejte přednost telefonu s delší podporou. Kromě toho zjistěte, zda výrobce slibuje aktualizace i pro model, který kupujete.",
+  "zaver": "Nejdřív si určete rozpočet a pak v něm porovnejte displej, paměť, baterii a délku podpory. U telefonů bez ceny v recenzi si ji ověřte sami. Skóre v našich recenzích vám pomůže zúžit výběr, konečné rozhodnutí ale závisí na tom, co od telefonu čekáte. Cenu i délku podpory ověřte u prodejce, než se rozhodnete.",
+  "faq": [
+   {
+    "otazka": "Jak poznám, zda je telefon z nižší řady dostatečný?",
+    "odpoved": "Podívejte se na paměť, úložiště, baterii a displej. Pro běžné používání často stačí základní výbava, pokud nemáte velké nároky na focení nebo výkon. Pozor na malou operační paměť, která omezuje práci s více aplikacemi najednou."
+   },
+   {
+    "otazka": "Co znamená odolnost proti vodě u telefonu?",
+    "odpoved": "Konkrétní údaj uvádí výrobce a platí za určitých podmínek, například pro sladkou vodu a omezený čas. Neznamená to, že s telefonem můžete plavat. U modelů bez odolnosti se vyhýbejte dešti a vlhku. Rozhodující je, zda to, co vám chybí, nepotřebujete každý den."
+   },
+   {
+    "otazka": "Je v balení nabíječka?",
+    "odpoved": "U některých modelů ne, jak uvádíme v recenzích. Počítejte proto s dodatečným nákupem nabíječky. Při porovnání cen to zahrňte do celkové částky a ověřte, jaký výkon nabíjení váš telefon podporuje. Před koupí si to ověřte na krabici nebo u prodejce."
+   },
+   {
+    "otazka": "Jak dlouho dostanu aktualizace?",
+    "odpoved": "Délku podpory uvádí výrobce a bývá se u modelů liší. U některých recenzí tento údaj chybí, a proto ho před nákupem ověřte u výrobce. Delší podpora znamená delší bezpečné používání telefonu. Před nákupem si tento údaj ověřte přímo u výrobce a při ceně hrajte na jistotu."
+   }
+  ]
+ },
+ {
+  "id": 108,
+  "slug": "sazkova-kancelar",
+  "name": "Sázkové kanceláře",
+  "path": "/finance/sazkova-kancelar/",
+  "parent": 49,
+  "description": "Sázení na sportovní události, kasinové hry nebo e-sporty se stalo oblíbenou formou zábavy pro miliony lidí. Na českém trhu najdete mnoho sázkových kanceláří, které nabízejí širokou škálu možností a funkcí. Jak si ale vybrat tu správnou? Přinášíme vám podrobnou recenzi nejpopulárnějších sázkových kanceláří v ČR, abyste si mohli vybrat tu nejlepší pro své potřeby.",
+  "uvod": "Upozornění 18+: hazard může být návykový a nikdy nejde o způsob, jak si vydělat. Tato kategorie shrnuje základní informace o sázkových kancelářích a o tom, na co si dát pozor, a nikoho k sázení nevyzývá. Pokud se rozhodnete sázkové kanceláře posuzovat, začněte ověřením licence Ministerstva financí ČR. Zde nenajdete žebříček ani doporučení.",
+  "pruvodce": "",
+  "zaver": "Hazard je rizikový a může být návykový. Sázejte jen, pokud je vám alespoň 18 let, ověřte si licenci Ministerstva financí ČR a berte případné bonusy jako podmíněnou nabídku, ne jako dar.",
+  "faq": [
+   {
+    "otazka": "Jak ověřím, že je sázková kancelář legální?",
+    "odpoved": "Provozovatel musí mít licenci Ministerstva financí ČR. Seznam povolených provozovatelů je veřejný na webu ministerstva. Pokud kancelář v seznamu nenajdete, nepoužívejte ji. Hrajete jen v případě, že je vám alespoň 18 let. Hazard není vhodný pro nikoho, kdo má finanční potíže."
+   },
+   {
+    "otazka": "Je bonus od sázkové kanceláře zadarmo?",
+    "odpoved": "Nikdy. Bonus je vázán podmínkami, například požadavkem na obrat před výběrem. Přečtěte si je celé a nepovažujte bonus za volné peníze. Hazard může být návykový, a pokud cítíte, že nad hrou ztrácíte kontrolu, vyhledejte odbornou pomoc."
+   }
+  ]
+ },
+ {
+  "id": 100,
+  "slug": "seznamky",
+  "name": "Seznamky",
+  "path": "/sluzby/seznamky/",
+  "parent": 48,
+  "description": "Hledáte partnera či partnerku a rozhodli jste se vyzkoušet online seznamky? Není divu – seznamovací platformy dnes nabízejí snadný způsob, jak potkat nové lidi a najít ideální protějšek. S narůstajícím počtem seznamek se ale objevuje otázka: která seznamka je ta nejlepší? V této kategorii vám přinášíme <strong>komplexní recenze seznamek</strong>, abyste měli přehled o výhodách, nevýhodách a specifikách jednotlivých platforem.",
+  "uvod": "Seznamka se nevybírá podle reklamy, ale podle toho, co hledáte: vážný vztah, flirt, nebo diskrétní známost. Každá služba má jiné publikum, jiný způsob párování a hlavně jiný způsob placení. Najdete tu krátké recenze osmi seznamek, aktualizované v říjnu 2026. Od té doby, co jsme je psali poprvé, se toho dost změnilo: Rich Meet Beautiful skončil a Yellobar se profiluje jako seznamka pro vážný vztah bez měsíčních poplatků. Pokud chcete všechny seznamky porovnat vedle sebe podle ceny, věku uživatelů a zaměření, podívejte se na <a href=\"https://sbalit.cz/seznamky/\" rel=\"nofollow\">nezávislý žebříček seznamek 2026</a>.",
+  "pruvodce": "<h3>1. Ujasněte si, co hledáte</h3>\nSeznamky s testem osobnosti párují lidi, kteří chtějí dlouhodobý vztah. Na flirt a rychlé seznámení jsou lepší jednodušší služby a diskrétní seznamky řeší hlavně soukromí. Špatně zvolený typ seznamky je nejčastější důvod zklamání. <h3>2. Zjistěte, co je opravdu zdarma</h3>\nRegistrace bývá zdarma skoro všude, psaní zpráv ale většinou ne. Než zaplatíte, vyzkoušejte, kolik aktivních lidí je ve vašem okolí. <h3>3. Hlídejte automatické prodlužování</h3>\nPředplatné se u většiny seznamek po skončení samo obnoví. Zrušte obnovování hned po zaplacení, pokud si nejste jistí, že budete pokračovat. <h3>4. Dbejte na bezpečnost</h3>\nNeposílejte nikomu peníze, první schůzku domluvte na veřejném místě a dejte o ní vědět někomu blízkému.",
+  "zaver": "Nejlepší seznamka je ta, kde jsou lidé, kteří hledají totéž co vy. Začněte registrací zdarma, podívejte se, kolik aktivních profilů je ve vašem okolí, a teprve pak se rozhodněte, jestli zaplatíte.",
+  "faq": [
+   {
+    "otazka": "Která seznamka je nejlepší na vážný vztah?",
+    "odpoved": "Pro lidi po třicítce fungují nejlépe seznamky s testem osobnosti a ověřováním profilů, například EliteDate, Academic Singles, Be2 nebo eDarling. Seznamka bez měsíčních poplatků je Yellobar."
+   },
+   {
+    "otazka": "Jsou seznamky zdarma?",
+    "odpoved": "Registrace a prohlížení profilů bývají zdarma. Za plnohodnotné psaní a další funkce se u většiny seznamek platí předplatné nebo kredity."
+   },
+   {
+    "otazka": "Co se stalo s Rich Meet Beautiful?",
+    "odpoved": "Seznamka Rich Meet Beautiful v roce 2026 ukončila provoz. Podrobnosti a alternativy najdete v její recenzi."
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "slug": "sluzby",
+  "name": "Služby a předplatné",
+  "path": "/sluzby/",
+  "parent": 0,
+  "description": "",
+  "uvod": "U služeb se nekupuje krabice, ale vztah na několik měsíců nebo let — a právě proto se u nich nejvíc vyplatí číst podmínky. Rozdíl mezi dobrou a špatnou službou nebývá v ceníku, ale v tom, co se stane, když chcete odejít, něco nefunguje nebo potřebujete pomoc. Najdete tu 27 recenzí rozdělených podle toho, co řešíte: streamování a předplatné, VPN, seznamky, bydlení a reality, internet a mobilní tarify. U každé služby píšeme, jak funguje v praxi a co je v podmínkách schované.",
+  "pruvodce": "<h3>1. Zjistěte, jak se služba ruší, ještě než ji zaplatíte</h3>\nU předplatného je nejdůležitější informace ta, kterou nikdo nehledá: jak se odhlásit. Automatické prodlužování je běžné a výpovědní lhůta se liší od okamžitého zrušení až po měsíce. Tohle si ověřte první. <h3>2. Rozlišujte zaváděcí a běžnou cenu</h3>\nAkční cena na první období bývá zlomek té běžné. Počítejte s cenou, kterou budete platit ve druhém roce — to je skutečná cena služby. <h3>3. Ověřte, co se stane s vašimi daty při odchodu</h3>\nJde exportovat, co jste do služby nahráli? Zůstane vám přístup k historii? U služeb, kam ukládáte dokumenty, fotky nebo účetnictví, je tohle zásadní a často se na to přijde pozdě. <h3>4. Podpora se pozná podle toho, jak jde kontaktovat</h3>\nTelefon a e-mail s garantovanou dobou odpovědi jsou jiná liga než formulář bez potvrzení. U služeb, na kterých vám záleží, si zkuste podporu napsat ještě před objednávkou — odpověď (nebo mlčení) vám řekne dost. <h3>5. Přečtěte si negativní recenze, ne ty nadšené</h3>\nU hodnocení služeb jsou nejužitečnější tři- a dvouhvězdičkové recenze. Popisují konkrétní problémy, zatímco nejlepší a nejhorší bývají emotivní a málo konkrétní.",
+  "zaver": "U služby se rozhoduje dřív, než ji začnete používat — v podmínkách. Zjistěte si tři věci: kolik bude stát po skončení akce, jak se ruší a co se stane s vašimi daty. Zbytek už je jen otázka toho, jestli vám vyhovuje ovládání.",
+  "faq": [
+   {
+    "otazka": "Můžu předplatné zrušit kdykoli?",
+    "odpoved": "Záleží na podmínkách. U měsíčního předplatného obvykle ano k datu dalšího zúčtování, u ročních smluv bývá výpovědní lhůta. Podstatné je, že se předplatné většinou prodlužuje automaticky, dokud ho aktivně nezrušíte."
+   },
+   {
+    "otazka": "Mám nárok na vrácení peněz, když mi služba nevyhovuje?",
+    "odpoved": "U služeb objednaných na dálku máte obecně čtrnáctidenní lhůtu na odstoupení, ale existují výjimky — zejména když jste souhlasili se zahájením plnění před jejím uplynutím. U digitálního obsahu se tohle uplatňuje často, takže si to ohlídejte při objednávce."
+   },
+   {
+    "otazka": "Je bezpečné platit kartou u menší služby?",
+    "odpoved": "Bezpečnější je platba přes ověřenou platební bránu než zadávání karty přímo poskytovateli. Pokud chcete mít kontrolu nad opakovanými platbami, hodí se virtuální karta s limitem, kterou jde snadno zrušit."
+   },
+   {
+    "otazka": "Co dělat, když služba přestane fungovat?",
+    "odpoved": "Nejdřív písemně reklamujte u poskytovatele a uschovejte si komunikaci. Pokud nereaguje, dá se u spotřebitelských sporů obrátit na Českou obchodní inspekci, která vede mimosoudní řešení sporů."
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "slug": "sport",
+  "name": "Sport a pohyb",
+  "path": "/zdravi/sport/",
+  "parent": 68,
+  "description": "",
+  "uvod": "V kategorii sport a pohyb hodnotíme elektrokola, elektrické koloběžky a další vybavení pro každodenní pohyb. U každého produktu sledujeme cenu, váhu, výbavu, nabíjení a kompromisy, které si musíte přiznat před koupí. Žebříček je pro ty, kdo hledají dopravní prostředek do práce, na výlet nebo po městě a chtějí vědět, co v parametrech opravdu znamená. Hodnocení bere v úvahu kompromisy, které výrobce v propagaci nezdůrazňuje. Skóre vychází z toho, co v recenzích píšeme.",
+  "pruvodce": "<h3>1. Rozhodněte, k čemu to budete používat</h3>\nDojíždění po městě, výlety v terénu nebo kombinace s MHD vyžadují jiné vlastnosti. Pro cesty s přestupem rozhoduje váha a velikost po složení, pro delší trasy výbava a komfort. Ptejte se také, zda je při dojíždění k dispozici bezpečné odstavení nebo nabíjení. <h3>2. Počítejte s hmotností</h3>\nElektrické stroje bývají těžké. Zvažte, zda je budete nosit do schodů nebo vozit v autě. Rozdíl několika kilogramů se při nošení rychle projeví. Pokud stroj nosíte do bytu nebo do schodů, zvažte i velikost po složení a rukojeti. <h3>3. Ověřte dojezd a dobu nabíjení</h3>\nDojezd se v praxi mění podle váhy jezdce, terénu a počasí. Pokud ho výrobce neuvádí, počítejte s rezervou. Zeptejte se také na dobu plného nabití, abyste věděli, zda se vám hodí. U baterie zjistěte, zda je výměnná a kde se prodávají náhradní, protože na ní stojí životnost celého stroje. <h3>4. Prohlédněte brzdy a komponenty</h3>\nHydraulické brzdy jsou pohodlnější než mechanické, ale stojí víc. U kola sledujte vidlici, pláště a ráfky, u koloběžky nosnost a nastavitelnost řídítek. Hledejte kompromis mezi cenou a výbavou. Při vyšší hmotnosti jezdce zvažte i nosnost a výkon motoru do kopců. <h3>5. Zjistěte pravidla a servis</h3>\nElektrokola a koloběžky mají pravidla pro provoz, výkon i povinnou výbavu. Ověřte si je před koupí. Zeptejte se také, kde bude servis a jak dlouhá je záruka. Vyplatí se projít si i nabídku příslušenství, jako jsou blatníky, světla nebo zámek.",
+  "zaver": "Nejdřív určete, k čemu vozidlo využijete, a podle toho vybírejte váhu, dojezd a výbavu. Počítejte s kompromisy a ověřte nosnost, servis a pravidla provozu. Skóre v žebříčku vám pomůže, rozhodnout musí vaše trasa. Teprve po porovnání nabídky nakupujte u prodejce se servisem v dosahu. Nabídku porovnejte nejméně u dvou prodejců.",
+  "faq": [
+   {
+    "otazka": "Elektrokolo, nebo elektrická koloběžka?",
+    "odpoved": "Koloběžka je skladnější a hodí se na kratší trasy s přestupem na MHD. Elektrokolo je stabilnější, má větší komfort a hodí se na delší trasy a terén. Záleží na tom, kde a jak často budete jezdit. Pro nepravidelné jízdy se skladnost obvykle cení víc než maximální výkon."
+   },
+   {
+    "otazka": "Na co se dívat u dojezdu?",
+    "odpoved": "Na to, jak výrobce dojezd měří, a na vlastní podmínky: hmotnost jezdce, terén, převýšení a počasí. Skutečný dojezd bývá jiný než katalogový. Pokud údaj chybí, ptejte se prodejce. Rozdíl bývá zvlášť znát při jízdě do kopce."
+   },
+   {
+    "otazka": "Jak velkou váhu unese koloběžka nebo kolo?",
+    "odpoved": "Každý stroj má maximální zatížení, které zahrnuje i zavazadla. Najdete ho v technických údajích. Pokud jej přesáhnete, hrozí poškození a ztráta záruky. Před koupí si ho vždy ověřte. Při nákupu na splátky ověřte i podmínky záruky."
+   },
+   {
+    "otazka": "Co kontrolovat po koupi?",
+    "odpoved": "Přečtěte návod, nabijte baterii podle pokynů, zkontrolujte brzdy, pneumatiky a upevnění šroubů a vyzkoušejte jízdu na klidném místě. Pravidelně kontrolujte stav baterie a nabíjejte ji dle doporučení výrobce. Při větším zatížení kontrolujte častěji i tlak v pneumatikách."
+   }
+  ]
+ },
+ {
+  "id": 123,
+  "slug": "sport-a-hobby",
+  "name": "Sport, hudba a knihy",
+  "path": "/e-shopy/sport-a-hobby/",
+  "parent": 92,
+  "description": "",
+  "uvod": "Sportovní vybavení, hudební nástroje a knihy se prodávají v různých režimech: u objemného zboží vás zajímá doprava, u knih balné a vrácení, u nástrojů lhůta na rozmyšlenou. Rozdíly jsou v podmínkách, ne v tom, co je v nabídce. V recenzích tří obchodů hodnotíme dopravu a poplatky, lhůty pro vrácení, reklamace a srozumitelnost podmínek. Kategorie je určená všem, kdo vybavují sportovní zázemí, hudební kout nebo domácí knihovnu a chtějí vědět, jak to funguje při vrácení.",
+  "pruvodce": "<h3>1. Hlídejte balné a dopravu</h3>\nU knih a drobností se konečná cena skládá z dopravy, dobírky i balného. Hledejte tabulku poplatků a limit dopravy zdarma. Pokud ho obchod neuvádí, spočítejte celou objednávku v košíku. <h3>2. Porovnejte lhůtu na vrácení</h3>\nZákonných 14 dnů je minimum. Některé obchody nabízejí 30 dnů nebo víc. U nástrojů a vybavení, které chcete vyzkoušet doma, se delší lhůta hodí, ale ověřte, jak se vrací a kdo platí zpáteční dopravu. <h3>3. Zkuste srovnat ceny</h3>\nDoložené slevy v řádu jednotek procent nejsou dramatické, takže u dražších nákupů se vyplatí porovnat alespoň tři obchody. Ptejte se i na to, s čím se sleva srovnává. <h3>4. Ověřte způsob reklamace</h3>\nU některých obchodů se reklamace i vrácení vyřizují přes formulář poštou, u jiných online. Papírový postup je pomalejší. Sledujte, jestli obchod uvádí kontakt a provozní dobu podpory. <h3>5. Informace o produktu musí být úplné</h3>\nU hudebních nástrojů a sportovního vybavení záleží na parametrech, velikosti a stavu. Popis produktu a fotografie by měly stačit k rozhodnutí. Pokud ne, zeptejte se podpory před koupí. <h3>6. Zjistěte, jaké platební metody obchod nabízí</h3>\nPokud jsou k dispozici jen dvě možnosti, může vám to omezit výběr. Při dražším nákupu je výhodnější karta, kde se spor dá řešit snáz. Uvažujte také o použití: sportovní vybavení vybírejte podle své úrovně a ne podle nejvyšší ceny, u nástrojů se poraďte s někým zkušeným a u knih zkontrolujte vydání. Stejný titul se může lišit vazbou i rozsahem.",
+  "zaver": "Při nákupu sportovního vybavení, nástrojů a knih porovnávejte celkovou cenu včetně dopravy a balného. Delší lhůta pro vrácení je výhoda jen tehdy, když je jasné, kdo ji platí. Při dražším nákupu ověřte slevu u konkurence. Před koupí si zapište, kolik zaplatíte celkem a do kdy můžete zboží vrátit. U dražších nástrojů nebo vybavení srovnejte aspoň tři obchody.",
+  "faq": [
+   {
+    "otazka": "Kdy se vyplatí osobní odběr knih?",
+    "odpoved": "Pokud máte prodejnu poblíž, bývá osobní odběr levnější než doprava na adresu. U některých obchodů se při doručení přes kurýra balné neúčtuje. Konkrétní poplatky se liší, proto si je u každého obchodu ověřte v tabulce dopravy a při dokončení objednávky."
+   },
+   {
+    "otazka": "Je delší lhůta na vrácení vždy výhoda?",
+    "odpoved": "Ano, dává vám víc času na vyzkoušení, ale ověřte podmínky: kdo platí zpáteční dopravu, v jakém stavu má být zboží a jak se vrací. Lhůta, která je uvedená v reklamě, ale v podmínkách chybí, nemusí platit."
+   },
+   {
+    "otazka": "Jak ověřit, že je sleva na sportovní vybavení pravdivá?",
+    "odpoved": "Porovnejte cenu u dvou nebo tří dalších obchodů. Slevy kolem několika procent nejsou výjimečné a srovnání s konkurencí není srovnáním s nejnižší cenou. V recenzích uvádíme, na jakém základě je sleva doložena. Ptejte se i na dobu platnosti slevy."
+   },
+   {
+    "otazka": "Co dělat, když obchod neuvádí cenu dopravy?",
+    "odpoved": "Přidejte zboží do košíku a zjistěte konečnou cenu před zadáním osobních údajů. U objemného vybavení může být doprava znatelná položka. Pokud ji obchod neuvádí předem, je to slabé místo, které v recenzích zaznamenáváme. Slevy bývají časově omezené."
+   }
+  ]
+ },
+ {
+  "id": 116,
+  "slug": "streamovani",
+  "name": "Streamování a předplatné",
+  "path": "/sluzby/streamovani/",
+  "parent": 48,
+  "description": "",
+  "uvod": "Streamovacích služeb je v Česku tolik, že si většina domácností platí víc, než skutečně sleduje. U těchhle 6 recenzí proto řešíme hlavně cenu za to, co opravdu využijete: kolik zařízení současně, jestli je v tarifu reklama a jak snadné je předplatné ukončit.",
+  "pruvodce": "<h3>Cena za měsíc není cena za rok</h3>\nČeské streamovací služby zdražují pravidelně a často jen u nových objednávek. U recenzí proto uvádíme datum, ke kterému cena platí — starší srovnání bývají po pár měsících k ničemu. <h3>Levnější tarif obvykle něco ubírá</h3>\nTypicky reklamu, počet souběžných zařízení, rozlišení nebo možnost stahovat offline. Rozdíl mezi tarify si spočítejte podle toho, kolik lidí v domácnosti kouká najednou — to bývá jediný parametr, který skutečně rozhoduje. <h3>Ukončení předplatného je součást produktu</h3>\nU služeb, kde se ruší hůř než objednává, to píšeme přímo v recenzi. Je to jeden z bodů, které se promítají do skóre. <h3>Sdílené účty jsou riziko</h3>\nSlužby, které prodávají levnější přístup formou sdíleného účtu, se pohybují na hraně podmínek poskytovatelů. Funguje to, dokud to funguje — a v recenzi to říkáme nahlas.",
+  "zaver": "Před další objednávkou si projděte, co jste na svých současných službách sledovali za poslední měsíc. U většiny domácností stačí jedna služba naplno a zbytek objednávat na měsíc podle toho, co zrovna běží.",
+  "faq": [
+   {
+    "otazka": "Která služba je nejlevnější?",
+    "odpoved": "Záleží na tom, co sledujete. Nejlevnější tarif bývá s reklamou a jedním zařízením; pro domácnost, která kouká na dvou televizích najednou, je často levnější dražší tarif jedné služby než dvě levné."
+   },
+   {
+    "otazka": "Jak často ceny kontrolujete?",
+    "odpoved": "U každé recenze je datum poslední kontroly ceníku. Ceny streamovacích služeb se v Česku mění několikrát ročně, takže je to údaj, který hlídáme přednostně."
+   },
+   {
+    "otazka": "Dá se předplatné mít jen na měsíc?",
+    "odpoved": "U většiny služeb ano a bývá to nejrozumnější způsob použití — předplatit si měsíc, dokoukat, co chcete, a zrušit. Roční tarify vycházejí levněji jen tehdy, když službu skutečně sledujete celý rok."
+   }
+  ]
+ },
+ {
+  "id": 118,
+  "slug": "trziste",
+  "name": "Tržiště a marketplace",
+  "path": "/e-shopy/trziste/",
+  "parent": 92,
+  "description": "",
+  "uvod": "Na tržišti nenakupujete od provozovatele, ale od jednotlivých prodejců, které platforma jen zprostředkovává. Z toho plyne většina překvapení: kdo řeší reklamaci, kdo platí vrácení a kdy dorazí zboží ze zahraničního skladu. V recenzích tří tržišť hodnotíme dopravu, lhůty pro vrácení a reklamace, ochranu při nedoručení a to, jak srozumitelně jsou podmínky popsané. Kategorie je určená všem, kdo chtějí nakupovat levněji, ale nechtějí řešit spor naslepo. Tržiště se hodí k nákupu drobností i specifického zboží.",
+  "pruvodce": "<h3>1. Zjistěte, kdo je opravdu prodávající</h3>\nU tržiště se smlouva uzavírá s konkrétním prodejcem, ne s platformou. Před platbou si u nabídky přečtěte, kdo prodává, odkud posílá a podle čí smlouvy nakupujete. Od toho se odvíjí, na koho se obrátíte při potížích. <h3>2. Ověřte, co platí při nedoručení</h3>\nPlatformy často nabízejí vlastní ochranu kupujícího, ale lhůty a podmínky se liší. Hledejte, do kolika dnů musí zboží dorazit, kdy můžete žádat vrácení peněz a jestli se musíte nejdřív obrátit na prodejce. Bez uvedených lhůt je ochrana jen slib. <h3>3. Počítejte celkovou cenu včetně dopravy a poplatků</h3>\nPoštovné se někdy ukáže až v košíku a u zboží dováženého ze zemí mimo EU se mohou přidávat poplatky za položku. Porovnávejte konečnou částku, ne cenu v nabídce. <h3>4. Zkontrolujte podmínky vrácení</h3>\nOdstoupení do 14 dnů se týká nákupu od obchodníka; od soukromé osoby ho uplatnit nelze. Zjistěte také, kdo platí zpáteční dopravu a kam se zboží posílá. Vrácení do zahraničí bývá dražší než zásilka po Česku. <h3>5. Počítejte s delším dodáním</h3>\nPři odeslání ze zahraničního skladu trvá doručení déle než u českého e-shopu. Pokud zboží potřebujete na konkrétní datum, volte prodejce s uvedeným skladem a termínem. Poslední rada: ukládejte si potvrzení objednávky a komunikaci s prodejcem, protože při sporu s ní budete dokládat, co bylo domluveno. U zahraničního zboží si ověřte, zda cena obsahuje clo a daně, a nepodceňujte čas na vyřízení reklamace. Bez těchto dokladů je spor složité vyhrát.",
+  "zaver": "Tržiště se vyplatí, když víte, od koho kupujete, a znáte celkovou cenu i lhůty pro vrácení. Před objednávkou si ověřte prodejce, dopravu a postup při nedoručení. Při větším nákupu raději volte prodejce s uvedeným skladem a termínem dodání. Skóre z recenzí používejte jako rychlé srovnání tržišť, ne jako náhradu za přečtení podmínek u konkrétní nabídky. U dražšího zboží raději volte prodejce, u kterého jsou lhůty jasně uvedené.",
+  "faq": [
+   {
+    "otazka": "Kdo řeší reklamaci, když kupuji přes tržiště?",
+    "odpoved": "Zpravidla prodejce, od kterého zboží kupujete, ne provozovatel platformy. Ten většinou pomáhá až ve sporu nebo nabízí vlastní ochranu kupujícího. U každé recenze píšeme, kdo reklamaci řeší a jaké jsou uvedené lhůty, ale konkrétní podmínky si před nákupem ověřte v nabídce."
+   },
+   {
+    "otazka": "Mohu u tržiště vrátit zboží do 14 dnů bez udání důvodu?",
+    "odpoved": "Záleží na tom, kdo prodává. Od obchodníka ano, od soukromé osoby ne, a tržiště obojí propojuje. Zkontrolujte u nabídky, jestli prodává obchodník. Zjistěte i to, kdo platí zpáteční dopravu, protože u vrácení bez vady ji často hradí kupující."
+   },
+   {
+    "otazka": "Proč mi v košíku přibyly poplatky, které nebyly v nabídce?",
+    "odpoved": "Poštovné a poplatky za položku se u některých tržišť počítají až v košíku. Cena v nabídce tak nemusí být konečná. Před zaplacením proto porovnejte celkovou částku s jinými nabídkami a všimněte si i toho, zda se poplatek účtuje za každou položku zvlášť."
+   },
+   {
+    "otazka": "Jak poznám, že je ochrana při nedoručení skutečná?",
+    "odpoved": "Má jasně uvedené lhůty, postup žádosti a způsob vrácení peněz. U tržišť v recenzích sledujeme, jestli jsou tyto údaje na webu popsané konkrétně. Pokud se podmínky dají zjistit jen dotazem na podporu, bereme to jako slabinu."
+   }
+  ]
+ },
+ {
+  "id": 140,
+  "slug": "valecne-hry",
+  "name": "Válečné hry zdarma",
+  "path": "/zabava/hry/valecne-hry/",
+  "parent": 43,
+  "description": "",
+  "uvod": "Žebříček válečných her zdarma sdružuje free-to-play tituly od realistických stříleček po tankové a lodní bitvy. U každé hry popisujeme, jak vypadá boj, kde hra zpomaluje postup a jestli se platba promítá do síly ve hře. Hodí se hráčům, kteří chtějí nové válečné hry zkusit bez poplatku a předem vědět, co je čeká. Skóre odráží, co v recenzi o hře píšeme, včetně toho, co jsme se nedozvěděli. Každá recenze uvádí, co je zdarma a kde se objeví omezení.",
+  "pruvodce": "<h3>1. Vyberte si styl boje</h3>\nVálečné hry zdarma zahrnují realistické pěší střílečky, tankové a lodní bitvy i hry o stavbě vlastních vozidel. Rozhodněte se, zda chcete rychlou akci, nebo pomalejší taktiku. Pomalé tempo bitev část hráčů odradí. Kdo chce pohodovou hru na jednu hodinu denně, vybere jinak než ten, kdo hledá turnajové tempo. <h3>2. Ověřte, co platba mění v boji</h3>\nU některých her si lze koupit technikou nebo zbraně, které mění výsledek souboje. Prémiový účet obvykle zrychluje postup. Zjistěte, zda je platba jen urychlením, nebo skutečnou výhodou proti ostatním. Hodnoťte i to, zda jsou prémiové stroje označené jasně, aby bylo vidět, co je za peníze. <h3>3. Počítejte s tím, že postup se zpomaluje</h3>\nNa začátku se odemyká rychle, na vyšších úrovních se vylepšování výrazně protahuje a hra začne tlačit k prémiovému účtu. Zkuste ji hrát bez placení, dokud nepoznáte, kde nastane zlom. Často se dá hrát i zdarma, jen déle, a to záleží na tom, kolik času jste ochotni věnovat. <h3>4. Zkontrolujte složitost a nároky</h3>\nSložitější systémy, například stavba vlastních vozidel, vyžadují učení. Mrkněte na tutoriály a komunitu. Ověřte také, zda hra zvládne váš počítač nebo telefon a jak velká je instalace. Hardwarové nároky a velikost instalace najdete na stránce hry nebo v obchodě s aplikacemi. <h3>5. Všímejte si komunity a spolehlivosti</h3>\nU týmových her rozhoduje počet aktivních hráčů a způsob párování. Pročtěte diskuze a poslední aktualizace, abyste věděli, zda se hra vyvíjí. Pravidelné aktualizace jsou známkou, že vývojáři o hru pečují, nezaručují však její kvalitu.",
+  "zaver": "Vyberte si žánr, který vás baví, a hru zkoušejte bez útraty. Sledujte, kde se postup zpomalí a zda platba mění výsledek bojů. Skóre v žebříčku vám pomůže s prvním výběrem, ale rozhodne vaše vlastní zkušenost. Pokud se hra po týdnu hraní stále baví, má smysl zvážit i drobný nákup, ale jen v rámci svého limitu.",
+  "faq": [
+   {
+    "otazka": "Jak realistická je válečná hra zdarma?",
+    "odpoved": "Záleží na žánru. Pěší střílečky mohou kopírovat taktické tempo reálných bojů, tankové a lodní hry staví na pomalejších bitvách a jiné tituly mají arkádový nádech. Pomůže přečíst si recenzi a zkusit hru bez útraty. Skóre v žebříčku s tím počítá."
+   },
+   {
+    "otazka": "Dá se v takové hře uspět bez placení?",
+    "odpoved": "Obvykle ano, ale postup je pomalejší. U některých her platba urychluje postup, u jiných dokonce mění výsledek souboje. Zkuste hru nejdřív hrát zdarma a sledujte, jak rychle se dostanete k dalším odměnám. Délka hraní tu rozhoduje víc než u jiných žánrů."
+   },
+   {
+    "otazka": "Co je prémiový účet?",
+    "odpoved": "Je to placená služba, která obvykle zrychluje sbírání zkušeností a herní měny. Nemusí nutně přinést výhodu v boji, ale rozdíl v tempu postupu bývá znát. Před nákupem si ověřte, co přesně obsahuje a na jak dlouho platí. Přesnou nabídku najdete v obchodě konkrétní hry."
+   },
+   {
+    "otazka": "Jak zjistím, kolik hra stojí?",
+    "odpoved": "Hra je zdarma ke stažení, ale nákupy ve hře mohou být drahé. Podívejte se do obchodu ve hře a sledujte, za co se platí. Pokud plánujete utrácet, stanovte si limit a zkontrolujte, jak snadno lze platby vypnout. Pro děti zvažte rodičovský zámek a kontrolu věkového hodnocení."
+   }
+  ]
+ },
+ {
+  "id": 102,
+  "slug": "vpn",
+  "name": "VPN",
+  "path": "/sluzby/vpn/",
+  "parent": 48,
+  "description": "Virtuální privátní síť (VPN) se stala nezbytným nástrojem pro ochranu soukromí, anonymní prohlížení internetu a obcházení geografických omezení. Na trhu existuje mnoho poskytovatelů VPN, ale ne všechny nabízejí stejnou úroveň zabezpečení, rychlosti nebo funkcí. V této recenzi se podíváme na klíčové aspekty, které byste měli při výběru VPN zvážit, a porovnáme nejpopulárnější služby.",
+  "uvod": "U VPN se skoro nikdy neplatí cena, kterou vidíte v reklamě. „Od 3,49 € měsíčně\" znamená, že zaplatíte celé dva roky dopředu — a po jejich uplynutí se předplatné obnoví za podstatně víc. Proton to na svém ceníku přiznává rovnou: 83,76 € za prvních 24 měsíců, pak 83,88 € za dalších dvanáct. Z 3,49 € je rázem 6,99 €. U WiTopie se po dvou letech přechází na sazbu 47 $ ročně. Proto u každé z osmi recenzí hlídáme dvě čísla vedle sebe: kolik zaplatíte teď a kolik po obnovení. Kde to poskytovatel neuvádí, říkáme to nahlas.",
+  "pruvodce": "<h3>1. Cena po obnovení, ne cena v banneru</h3>\nDlouhé tarify jsou skutečně levnější, ale platí se najednou a obnovují se za jinou sazbu. Než se rozhodnete, spočítejte si celkovou částku za celé období a zjistěte, co bude následovat po něm. Tohle je u VPN nejčastější nemilé překvapení. <h3>2. Záruka vrácení peněz je tu standard, využijte ji</h3>\nTřicetidenní záruka platí prakticky u všech — Proton, WiTopia, VeePN i Panda ji uvádějí. Je to nejlevnější způsob, jak zjistit, jestli vám služba sedne na vašem připojení a na vašich zařízeních, než se upíšete na dva roky. <h3>3. Počet zařízení bývá to, co rozhodne</h3>\nRozdíly jsou velké: Proton kryje 10 zařízení, VeePN podle tarifu 5, 10 nebo 20, Panda jen 1 nebo 5. Pro domácnost je to obvykle důležitější než rozdíl v rychlosti, který v běžném provozu nepoznáte. <h3>4. Bezplatná VPN má vždycky háček</h3>\nBuď datový limit (Panda 150 MB denně, což na nic nestačí), nebo omezení serverů. Výjimkou je Proton Free — nemá limit dat, zato jen deset náhodně přidělených zemí. Poskytovatel, který dává hodně zdarma a nevysvětlí čím to platí, si obvykle platí vašimi daty. <h3>5. Kde poskytovatel sídlí</h3>\nJurisdikce rozhoduje o tom, komu musí vydat data, když ho někdo požádá. Proton je ve Švýcarsku, což bývá uváděno jako výhoda. Slib „neukládáme žádné záznamy\" je bez nezávislého auditu jen slib — ptejte se, kdo ho ověřoval a kdy.",
+  "zaver": "Než se u VPN upíšete na dva roky, zjistěte si tři věci: celkovou částku za celé období, cenu po obnovení a počet zařízení. První číslo bývá v pořádku, druhé překvapí a třetí rozhoduje o tom, jestli vám služba bude k něčemu doma. A protože záruku vrácení peněz mají prakticky všichni, nejlevnější test je koupit nejkratší tarif a zkusit to.",
+  "faq": [
+   {
+    "otazka": "Proč je inzerovaná cena VPN tak nízká a po roce platím víc?",
+    "odpoved": "Protože nízká sazba platí jen pro první období placené dopředu. Proton u VPN Plus účtuje 83,76 € za prvních 24 měsíců (3,49 € měsíčně) a pak se předplatné obnovuje za 83,88 € na dvanáct měsíců, tedy 6,99 € měsíčně. Obnovovací cenu poskytovatelé uvádějí drobným písmem, pokud vůbec."
+   },
+   {
+    "otazka": "Jak VPN vyzkoušet, aniž bych se upsal na dva roky?",
+    "odpoved": "Využijte třicetidenní záruku vrácení peněz, kterou nabízí prakticky každá placená VPN. Kupte nejkratší tarif, vyzkoušejte ji na svém připojení a na zařízeních, která používáte, a pokud nevyhovuje, požádejte o vrácení peněz ve lhůtě."
+   },
+   {
+    "otazka": "Stačí bezplatná VPN?",
+    "odpoved": "Na občasné připojení k veřejné wi-fi možná ano. Bezplatné plány mají ale skoro vždy limit dat nebo serverů — Panda dává 150 MB denně, což vystačí sotva na načtení pár stránek. Proton Free je výjimka bez datového limitu, zato s omezením na deset náhodně přidělených zemí."
+   },
+   {
+    "otazka": "Co je Smart DNS a proč je levnější než VPN?",
+    "odpoved": "Smart DNS mění jen to, odkud se tváříte, ale provoz nešifruje. Unlocator ho prodává za 4,99 € měsíčně, zatímco kombinaci se skutečnou VPN za 9,99 €. Na odblokování streamování to stačí, na soukromí ne — to je rozdíl, kvůli kterému se ty dvě služby nedají zaměňovat."
+   },
+   {
+    "otazka": "Podle čeho hodnotíte?",
+    "odpoved": "Podle pěti pevných kritérií, stejně jako zbytek webu. U VPN váží nejvíc cena po obnovení, počet zařízení a to, jestli poskytovatel uvádí podmínky srozumitelně. Skóre nezvedáme kvůli partnerské provizi."
+   }
+  ]
+ },
+ {
+  "id": 130,
+  "slug": "vzdelavani",
+  "name": "Vzdělávání a jazyky",
+  "path": "/zabava/vzdelavani/",
+  "parent": 113,
+  "description": "",
+  "uvod": "V kategorii vzdělávání a jazyků hodnotíme kurzy a aplikace pro učení: co nabízejí, jak je učení postavené a kolik stojí celý postup, ne jen první balíček. Cenu zjišťujeme včetně podmínek předplatného. Hodí se těm, kdo se chtějí učit jazyk a před platbou chtějí vědět, co skutečně dostanou. Hodnotíme i to, co kurz neříká.",
+  "pruvodce": "",
+  "zaver": "Kurz si nejdřív vyzkoušejte zdarma a spočítejte, kolik stojí celá úroveň, ne jen jeden balíček. Zkontrolujte podmínky předplatného a vybírejte podle toho, kolik času budete učení věnovat. Rozhodujte se až po zkoušce.",
+  "faq": [
+   {
+    "otazka": "Vyplatí se platit za jazykovou aplikaci?",
+    "odpoved": "Záleží na tom, jak často se budete učit. Nejdřív využijte bezplatnou zkušební verzi a zjistěte, zda vám metoda sedí. Platit má smysl, pokud budete pravidelně pokračovat. Pozor na cenu celé úrovně a roční závazek. Doporučujeme zapsat si, kolik času týdně opravdu věnujete učení."
+   },
+   {
+    "otazka": "Na co si dát pozor u předplatného?",
+    "odpoved": "Na to, zda uvedená měsíční cena platí jen při ročním předplatném, zda se předplatné automaticky obnovuje a kolik stojí celý kurz. Čtěte podmínky před platbou a poznamenejte si datum obnovení. Pomůže i vyzkoušet zrušení předplatného ještě před koncem zkušební doby."
+   }
+  ]
+ },
+ {
+  "id": 133,
+  "slug": "xiaomi",
+  "name": "Xiaomi",
+  "path": "/elektronika/mobil/xiaomi/",
+  "parent": 40,
+  "description": "",
+  "uvod": "Telefony Xiaomi lákají poměrem výbavy a ceny, ale pod stejným jménem se skrývají velmi odlišné řady. Rozdíl mezi základním modelem a vybavenější verzí se projeví v procesoru, paměti, displeji i chybějící drobnosti. Čtyři recenze porovnávají, co dostanete za cenu a co vám chybí. Cílem je pomoci vám vybrat telefon bez zbytečného přeplácení.",
+  "pruvodce": "<h3>1. Řada, ne jen jméno</h3>\nXiaomi má několik řad s různou výbavou. Rozdíl mezi základním a vybavenějším modelem je často větší než rozdíl ve slevě. Porovnávejte konkrétní parametry, ne marketingový název, a sledujte, o kolik se vybavenější verze liší v ceně. Nezapomeňte, že vlajkové modely a základní řady mají odlišné cílové skupiny. <h3>2. Displej a baterie</h3>\nZa rozumnou cenu bývá k dispozici displej s vysokou obnovovací frekvencí a velká baterie. Rozdíl je v typu panelu a v tom, jak telefon baterii využije. Ověřte i to, zda nabíječka je v balení. Dívejte se i na hmotnost a velikost, protože větší displej znamená těžší telefon. <h3>3. Procesor a operační paměť</h3>\nSlabší procesor stačí pro běžné použití, ale náročnější úkoly zvládne hůř. Varianta s malou operační pamětí může být na hranici použitelnosti. Pokud telefon plánujete používat několik let, raději zvolte vyšší paměť. Pokud hrajete hry nebo hodně fotíte, počítejte s tím, že základní procesor to omezí. <h3>4. Drobnosti, které chybí</h3>\nU levnějších modelů mohou chybět věci, které si všimnete až doma: stereo reproduktory, senzor přiblížení nebo nabíječka v balení. Přečtěte si seznam nevýhod v recenzi a rozhodněte, zda vám to vadí. Pokud hledáte telefon pro dítě nebo rodiče, tyto drobnosti mohou být rozhodující. <h3>5. Slevy, aktualizace a software</h3>\nStarší model po slevě může být výhodný nákup, ale mimo slevu často ztrácí smysl. Ověřte délku podpory a mějte na paměti, že uživatelské rozhraní obsahuje prvky, které nemusí každému vyhovovat. Mimo to ověřte, zda je telefon dostupný v české distribuci.",
+  "zaver": "Porovnávejte konkrétní parametry, ne jen název řady, a nenechte se zlákat slevou, pokud telefon postrádá důležité funkce. Skóre v recenzích vám pomůže zúžit výběr. Délku podpory a cenu ověřte před nákupem u výrobce a v obchodě. Pokud vám jde o cenu, počkejte na akci, ale pouze u telefonu, který má parametry, které potřebujete.",
+  "faq": [
+   {
+    "otazka": "Proč se u telefonů Xiaomi tolik řeší cena?",
+    "odpoved": "Protože na poměru ceny a výbavy stojí jejich přitažlivost. Cena se mění podle slev: starší nebo vybavenější model může po zlevnění stát výrazně méně než při uvedení. Doporučujeme si ověřit cenu ve více obchodech a sledovat její vývoj."
+   },
+   {
+    "otazka": "Stačí varianta s nižší operační pamětí?",
+    "odpoved": "Pro základní použití možná ano, ale u některých recenzí je označena jako hraniční. Pokud chcete telefon používat několik let nebo hrát náročnější hry, zvolte raději vyšší paměť. Rozdíl v ceně bývá menší než rozdíl v komfortu."
+   },
+   {
+    "otazka": "Co často chybí u levných telefonů?",
+    "odpoved": "Podle našich recenzí třeba nabíječka v balení, senzor přiblížení nebo stereo reproduktory. Takové drobnosti se v cenovce neukážou, ale v praxi vadí. Před nákupem si pročtěte seznam nevýhod. Rozdíl ve funkcích pak poznáte hned po koupi, ne až za měsíc."
+   },
+   {
+    "otazka": "Je slevový model dobrá koupě?",
+    "odpoved": "Může být, pokud je zlevněný natolik, aby kompenzoval starší výbavu. Mimo slevu někdy smysl nedává. Vždy ověřte délku softwarové podpory, protože u starších modelů bývá kratší. Vždy si před koupí zkontrolujte, zda je i vybraný telefon takto zlevněný a jak dlouho bude podporovaný."
+   }
+  ]
+ },
+ {
+  "id": 113,
+  "slug": "zabava",
+  "name": "Zábava a volný čas",
+  "path": "/zabava/",
+  "parent": 0,
+  "description": "",
+  "uvod": "Zábava je jediná sekce na webu, kde se nerozhodujete podle parametrů, ale podle chuti. Přesto jde pár věcí porovnat poctivě: kolik to stojí, na jak dlouho se zavážete, jestli hra tlačí k nákupům a jestli se k obsahu dostanete i za rok. Najdete tu 19 recenzí her, audioknih a cestovních služeb.",
+  "pruvodce": "<h3>U her sledujte, kde je zpoplatněný postup</h3>\nVětšina her v naší sekci je zdarma ke stažení a vydělává na mikrotransakcích. Rozdíl je v tom, jestli placený obsah zrychluje postup, nebo ho podmiňuje. To druhé je důvod, proč tu část titulů má nízké skóre, přestože je technicky zvládnutá. <h3>U audioknih rozhoduje interpret</h3>\nStejná kniha načtená dvěma různými hlasy jsou dva různé zážitky. V recenzích proto píšeme, kdo knihu načetl a jak se poslouchá na delší trati. <h3>U zájezdů a zážitků čtěte storno podmínky</h3>\nCena bývá srovnatelná; co srovnatelné není, je možnost termín změnit nebo zrušit. U dárkových poukazů navíc hlídejte platnost — bývá kratší, než se čeká.",
+  "zaver": "U zábavy platí, že nejdražší volba bývá ta, kterou nepoužijete. Než si předplatíte službu nebo koupíte poukaz, zkuste odhadnout, kolikrát ho reálně využijete — a podle toho porovnávejte, ne podle ceníkové ceny.",
+  "faq": [
+   {
+    "otazka": "Proč hodnotíte hry zdarma tak přísně?",
+    "odpoved": "Protože „zdarma\" je vstupní cena, ne celková. Hodnotíme, kolik hra reálně stojí, když v ní chcete postupovat srovnatelně s platícími hráči — a u části titulů je to výrazně víc než cena plnocenné hry."
+   },
+   {
+    "otazka": "Kupujete zájezdy a zážitky, které recenzujete?",
+    "odpoved": "U každé recenze uvádíme, odkud poznatky pocházejí. Část vychází z vlastní objednávky, část z rešerše podmínek a dostupných zkušeností."
+   },
+   {
+    "otazka": "Aktualizujete ceny?",
+    "odpoved": "U předplatného a poukazů ano — je to údaj, který se mění nejčastěji. Datum poslední kontroly najdete u každé recenze."
+   }
+  ]
+ },
+ {
+  "id": 128,
+  "slug": "zazitky-a-darky",
+  "name": "Zážitky a dárky",
+  "path": "/cestovani/zazitky-a-darky/",
+  "parent": 42,
+  "description": "",
+  "uvod": "Zážitkový poukaz je dárek, jehož hodnota závisí na podmínkách: jak dlouho platí, co stojí prodloužení a jak se vyměňuje. Cena poukazu proto nemusí být konečnou cenou dárku. V recenzích hodnotíme nabídku, způsoby platby, platnost, výměnu a vrácení i to, jak jasně jsou podmínky popsané. Kategorie je určená všem, kdo hledají dárek pro někoho, kdo má rád zážitky, a chtějí vědět, co se děje, když poukaz nestihnou uplatnit.",
+  "pruvodce": "",
+  "zaver": "Před koupí poukazu zjistěte platnost, cenu prodloužení a pravidla výměny. Bez těchto údajů neznáte skutečnou hodnotu dárku. Pro jistotu si poukaz uložte a hlídejte datum jeho vypršení. Při výběru dárku zvažte, jestli obdarovaný stihne poukaz využít.",
+  "faq": [
+   {
+    "otazka": "Jak dlouho platí zážitkový poukaz?",
+    "odpoved": "Záleží na prodejci. U poskytovatele v naší recenzi je uvedená platnost 12 měsíců a prodloužení je placené. Před nákupem si ověřte platnost, cenu prodloužení a podmínky výměny, protože právě tyto údaje rozhodují o skutečné hodnotě dárku. Případně se zeptejte na pevný termín."
+   },
+   {
+    "otazka": "Mohu poukaz vrátit nebo vyměnit?",
+    "odpoved": "Možnost výměny nebo vrácení bývá omezená a někdy placená. Bez dodatečné služby platí zpravidla jen zákonná lhůta 14 dnů. Mějte na paměti, že výměna či vrácení může skončit jako kredit s omezenou platností. Dárek raději vybírejte s časovou rezervou."
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "slug": "zdravi",
+  "name": "Zdraví a životní styl",
+  "path": "/zdravi/",
+  "parent": 0,
+  "description": "",
+  "uvod": "U doplňků stravy a CBD produktů platí, že výrobce nesmí slibovat léčebný účinek — a přesto to většina marketingu dělá opisem. V recenzích v této sekci proto čteme hlavně složení, obsah účinné látky a to, co je na obalu doopravdy deklarované. Najdete tu 6 recenzí.",
+  "pruvodce": "<h3>Procenta na obalu nejsou dávka</h3>\nU CBD olejů se uvádí koncentrace, ne množství v jedné kapce. Než porovnáte dva produkty, přepočtěte si obsah účinné látky na celé balení a na jeho cenu — teprve pak jsou srovnatelné. <h3>Doplněk stravy není lék</h3>\nProdukty v téhle sekci jsou potraviny, ne léčiva. Nemají prokázaný léčebný účinek a výrobce ho podle zákona nesmí tvrdit. Pokud něco takového v popisu produktu narazíte, je to samo o sobě varovný signál o prodejci. <h3>U pohybu rozhoduje dojezd a servis</h3>\nU elektrokol a koloběžek je hlavní otázkou baterie: reálný dojezd bývá znatelně nižší než katalogový a po několika letech klesá. Dostupnost náhradní baterie a servisu je důležitější než rozdíl padesáti wattů ve výkonu.",
+  "zaver": "V téhle sekci se vyplatí větší nedůvěra než jinde. Produkt, který na obalu slibuje víc, než smí, obvykle šetří i na tom, co je uvnitř — a cena za gram účinné látky bývá výmluvnější než jakákoli recenze.",
+  "faq": [
+   {
+    "otazka": "Jsou CBD produkty v Česku legální?",
+    "odpoved": "Prodej CBD produktů s obsahem THC pod zákonným limitem legální je; produkty se prodávají jako doplňky stravy nebo kosmetika, ne jako léčiva. Konkrétní limity a kategorie uvádíme u jednotlivých recenzí."
+   },
+   {
+    "otazka": "Doporučujete doplňky stravy na konkrétní potíže?",
+    "odpoved": "Ne. Nejsme zdravotnický web a neradíme, co na co užívat. Hodnotíme produkt jako nákup: co je uvnitř, kolik to stojí a jestli obal odpovídá obsahu."
+   },
+   {
+    "otazka": "Proč je v této sekci tak málo recenzí?",
+    "odpoved": "Protože je to oblast, kde se dá snadno napsat nesmysl, a pomalu se v ní ověřuje. Přidáváme sem jen produkty, u kterých máme co doložit."
+   }
+  ]
+ }
+]

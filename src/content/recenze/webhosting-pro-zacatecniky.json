@@ -1,0 +1,72 @@
+{
+ "id": 5537,
+ "path": "/webhosting-pro-zacatecniky/",
+ "title": "Webhosting pro začátečníky 2027: na co se dívat, než si ho objednáte",
+ "date": "2026-12-16T14:14:28Z",
+ "modified": "2026-12-16T14:14:28Z",
+ "cover": {
+  "src": "/wp-content/uploads/2026/12/webhosting-pro-zacatecniky.webp",
+  "alt": "Serverové skříně v datovém centru, kde běží webhosting",
+  "w": 1200,
+  "h": 801
+ },
+ "nazev": "Webhosting pro začátečníky 2027: na co se dívat, než si ho objednáte",
+ "cats": [
+  114
+ ],
+ "tags": [],
+ "skore": null,
+ "shrnuti": "",
+ "klady": [],
+ "zapory": [],
+ "kriteria": [],
+ "zdroj": "",
+ "odkaz": "",
+ "toc": [
+  [
+   "shrnuti",
+   "Shrnutí"
+  ],
+  [
+   "jaky-typ-hostingu-vubec-potrebujete",
+   "Jaký typ hostingu vůbec potřebujete"
+  ],
+  [
+   "cena-rozhoduje-druhy-rok-ne-prvni-mesic",
+   "Cena: rozhoduje druhý rok, ne první měsíc"
+  ],
+  [
+   "technicke-minimum-php-databaze-a-https",
+   "Technické minimum: PHP, databáze a HTTPS"
+  ],
+  [
+   "zalohy-otazka-kterou-si-nikdo-nepolozi-vcas",
+   "Zálohy: otázka, kterou si nikdo nepoloží včas"
+  ],
+  [
+   "e-maily-na-vlastni-domene",
+   "E-maily na vlastní doméně"
+  ],
+  [
+   "kde-stoji-servery-a-kdo-vam-pomuze",
+   "Kde stojí servery a kdo vám pomůže"
+  ],
+  [
+   "limity-schovane-za-slovem-neomezeny",
+   "Limity schované za slovem „neomezený“"
+  ],
+  [
+   "jak-porovnat-konkretni-nabidky",
+   "Jak porovnat konkrétní nabídky"
+  ],
+  [
+   "caste-otazky",
+   "Časté otázky"
+  ],
+  [
+   "zaver",
+   "Závěr"
+  ]
+ ],
+ "body": "<p>Webhosting je pronájem místa na serveru, kde poběží vaše stránky, databáze a obvykle i e-mail. Nabídek jsou na českém trhu desítky a na první pohled vypadají skoro stejně: pár desítek korun měsíčně, „neomezený“ prostor a doména zdarma. Rozdíly se ukážou až za rok, při první havárii nebo ve chvíli, kdy web začne růst. Tenhle přehled je pro ty, kdo si zakládají první web, blog nebo malou firemní prezentaci a chtějí vědět, které řádky v ceníku a podmínkách opravdu rozhodují. Technické údaje o verzích PHP a požadavcích WordPressu jsme ověřili 16. 12. 2026 přímo u jejich autorů.</p>\n<h2 id=\"shrnuti\">Shrnutí</h2>\n<ul>\n<li>Porovnávejte cenu na celé období a hlavně cenu <strong>po prvním roce</strong>, ne akční měsíční částku.</li>\n<li>Hosting má nabízet aktuální PHP: <strong>PHP 8.2 přestává dostávat bezpečnostní opravy 31. 12. 2026</strong>, pro nový web chtějte 8.3 a novější.</li>\n<li>Automatické zálohy, bezplatný certifikát SSL a česká podpora by měly být samozřejmost, ne příplatek.</li>\n<li>„Neomezený“ tarif má vždy limity, jen jsou schované v podmínkách (výkon, počet souborů, e-maily).</li>\n<li>Doménu mějte registrovanou na sebe, ať můžete hosting kdykoli změnit.</li>\n</ul>\n<h2 id=\"jaky-typ-hostingu-vubec-potrebujete\">Jaký typ hostingu vůbec potřebujete</h2>\n<p><strong>Sdílený webhosting</strong> je výchozí volba pro většinu prvních webů. Na jednom serveru běží stovky webů, o server, aktualizace systému a zabezpečení se stará poskytovatel. Vy nahráváte jen svůj web, typicky WordPress nebo jiný redakční systém.</p>\n<p><strong>WordPress hosting</strong> je sdílený hosting vyladěný pro WordPress: instalace na jedno kliknutí, automatické aktualizace, někdy cache na straně serveru nebo testovací kopie webu. Pokud víte, že web poběží na WordPressu, vyplatí se o něm uvažovat, ale ověřte si, co přesně je navíc oproti běžnému tarifu.</p>\n<p><strong>VPS</strong> (virtuální server) dává víc výkonu a volnosti, ale i starostí. Bez zkušeností se správou Linuxu to není hosting pro začátečníky, pokud nejde o spravovanou variantu, kde server udržuje poskytovatel.</p>\n<p><strong>Hotová platforma</strong> je alternativa, kdy hosting neřešíte vůbec. U e-shopu může dávat větší smysl pronajatá platforma, kde je hosting v ceně; jak to funguje v praxi, popisuje naše <a href=\"/recenze-upgates-cz/\">recenze e-shopové platformy Upgates</a>.</p>\n<h2 id=\"cena-rozhoduje-druhy-rok-ne-prvni-mesic\">Cena: rozhoduje druhý rok, ne první měsíc</h2>\n<p>Nejčastější past je akční cena. Měsíční částka v reklamě obvykle platí jen při předplatném na rok či déle a jen pro první období. Prodloužení pak stojí podle běžného ceníku, který bývá i několikanásobně vyšší. Při porovnání si proto spočítejte, kolik zaplatíte za dva nebo tři roky dohromady.</p>\n<p>Dál si všímejte, jestli jsou ceny <strong>s DPH, nebo bez</strong>. Hostingy ceny často uvádějí bez DPH a neplátce zaplatí o 21 % víc. Doména „zdarma“ bývá zdarma jen první rok, pak se platí podle ceníku registrátora. Kolik stojí prodloužení domény .cz u velkých českých registrátorů, jsme rozebrali v článku <a href=\"/registrace-domeny-cz-srovnani-registratoru/\">registrace domény .cz a srovnání registrátorů</a>. Doménu a hosting přitom nemusíte mít u stejné firmy.</p>\n<h2 id=\"technicke-minimum-php-databaze-a-https\">Technické minimum: PHP, databáze a HTTPS</h2>\n<p>Většina malých webů běží na PHP, proto je verze PHP na hostingu důležitější, než se zdá. Starší verze přestávají dostávat bezpečnostní opravy a web na nich je zranitelnější. Podle oficiálního přehledu na php.net (stav k 16. 12. 2026) platí:</p>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Verze PHP</th>\n<th>Běžná podpora do</th>\n<th>Bezpečnostní opravy do</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>8.2</td>\n<td>skončila 31. 12. 2024</td>\n<td>31. 12. 2026</td>\n</tr>\n<tr>\n<td>8.3</td>\n<td>skončila 31. 12. 2025</td>\n<td>31. 12. 2027</td>\n</tr>\n<tr>\n<td>8.4</td>\n<td>31. 12. 2026</td>\n<td>31. 12. 2028</td>\n</tr>\n<tr>\n<td>8.5</td>\n<td>31. 12. 2027</td>\n<td>31. 12. 2029</td>\n</tr>\n<tr>\n<td>8.6</td>\n<td>31. 12. 2028</td>\n<td>31. 12. 2030</td>\n</tr>\n</tbody>\n</table></div>\n<p>Dobrý hosting nabízí několik verzí a umožní přepnout verzi v administraci, abyste mohli web před přechodem vyzkoušet. WordPress na svých stránkách doporučuje PHP 8.3 a novější, databázi MariaDB 10.11 nebo MySQL 8.4 a novější a podporu HTTPS. Když hosting tyhle verze v roce 2027 nenabízí, je to signál, že se o servery nikdo moc nestará.</p>\n<p>HTTPS je dnes nutnost: prohlížeče stránky bez certifikátu označují jako nezabezpečené. Bezplatný certifikát Let’s Encrypt s automatickým obnovováním by měl být součástí každého tarifu. Placený certifikát začátečník nepotřebuje.</p>\n<h2 id=\"zalohy-otazka-kterou-si-nikdo-nepolozi-vcas\">Zálohy: otázka, kterou si nikdo nepoloží včas</h2>\n<p>Zálohu oceníte ve chvíli, kdy se nepovede aktualizace, web napadne malware nebo omylem smažete stránku. U hostingu zjistěte tři věci: jak často se zálohuje (ideálně denně), jak dlouho se zálohy drží a jestli je obnova zdarma a jde udělat sami v administraci. Někde je obnova placená služba přes podporu. I s dobrým hostingem si jednou za čas stáhněte vlastní zálohu souborů a databáze, ať nejste závislí na jediném místě.</p>\n<h2 id=\"e-maily-na-vlastni-domene\">E-maily na vlastní doméně</h2>\n<p>Adresa info@vasefirma.cz působí důvěryhodněji než bezplatná schránka. Podívejte se, kolik schránek tarif obsahuje, jak jsou velké a jestli hosting nabízí antispam a nastavení záznamů SPF, DKIM a DMARC. Bez nich končí odeslané e-maily častěji ve spamu. Pokud čekáte hodně pošty nebo sdílené kalendáře, zvažte samostatnou e-mailovou službu a hosting nechte jen pro web.</p>\n<h2 id=\"kde-stoji-servery-a-kdo-vam-pomuze\">Kde stojí servery a kdo vám pomůže</h2>\n<p>Pro web s českými návštěvníky jsou výhodou servery v Česku nebo v blízké zemi EU: kratší odezva a jednodušší situace z pohledu GDPR, protože data neopouštějí Evropskou unii. Poskytovatel by měl nabízet smlouvu o zpracování osobních údajů.</p>\n<p>Podpora je pro začátečníka možná nejdůležitější parametr. Zjistěte, jestli odpovídá česky, jakými kanály (telefon, chat, e-mail) a v jakou dobu. Jednoduchý test: ještě před objednávkou pošlete dotaz, třeba jak přenést existující web. Rychlost a srozumitelnost odpovědi vypoví víc než jakákoli reklama.</p>\n<h2 id=\"limity-schovane-za-slovem-neomezeny\">Limity schované za slovem „neomezený“</h2>\n<p>Neomezený prostor ani přenos ve skutečnosti neexistují. Tarify mají limity výkonu (procesor, paměť, počet souběžných procesů), počtu souborů nebo databází a odeslaných e-mailů za hodinu. Pro blog nebo prezentaci to obvykle nevadí, ale u webu, který naroste, se limity projeví zpomalením nebo výzvou k přechodu na dražší tarif. Bezplatný webhosting se pro první pokusy hodí, pro web, na kterém vám záleží, většinou ne: bývá bez záloh, s reklamou nebo s cizí doménou.</p>\n<h2 id=\"jak-porovnat-konkretni-nabidky\">Jak porovnat konkrétní nabídky</h2>\n<p>Až budete vědět, co od hostingu chcete, vyberte si tři až čtyři poskytovatele a porovnejte je podle stejných kritérií. Konkrétní tarify českých poskytovatelů podle ceny, výkonu a podpory rozebírá podrobné <a href=\"https://najdihosting.cz/nejlepsi-webhosting-v-cesku-2026-kompletni-srovnani/\" rel=\"noopener\" target=\"_blank\">srovnání webhostingů v Česku</a>. Ceníky si pak vždy ověřte přímo u poskytovatele, protože akce se mění. Hodí se také kontrolní seznam:</p>\n<ol>\n<li>Celková cena za dva roky včetně prodloužení a DPH.</li>\n<li>Podporované verze PHP (8.3 a novější) a databáze.</li>\n<li>Bezplatný certifikát SSL s automatickou obnovou.</li>\n<li>Denní zálohy, doba uchování a obnova bez poplatku.</li>\n<li>Počet a velikost e-mailových schránek, antispam, SPF a DKIM.</li>\n<li>Umístění serverů a smlouva o zpracování osobních údajů.</li>\n<li>Česká podpora a její dostupnost.</li>\n<li>Limity výkonu v podmínkách a možnost přejít na vyšší tarif bez stěhování.</li>\n<li>Výpovědní lhůta a vrácení peněz, když hosting nesplní očekávání.</li>\n</ol>\n<h2 id=\"caste-otazky\">Časté otázky</h2>\n<h3>Kolik stojí webhosting pro první web?</h3>\n<p>Základní sdílené tarify vycházejí na desítky korun měsíčně, záleží ale na délce předplatného a na tom, jestli jde o akční cenu. Proto počítejte cenu za celé období včetně prodloužení.</p>\n<h3>Mohu hosting později změnit?</h3>\n<p>Ano. Web se dá přenést, u WordPressu na to existují pluginy a řada hostingů nabízí přenos zdarma. Výrazně to usnadní, když je doména registrovaná na vás a máte k ní přístup.</p>\n<h3>Potřebuji pro WordPress speciální hosting?</h3>\n<p>Nepotřebujete. Stačí běžný hosting s aktuálním PHP, databází MariaDB nebo MySQL a HTTPS. WordPress tarif přidává pohodlí, ne nutnou funkci.</p>\n<h3>Co dělat, až web poběží?</h3>\n<p>Zapněte automatické aktualizace, ověřte, že se zálohy opravdu dělají, a sledujte, jestli vás najde Google. Pro začátek stačí Google Search Console, další možnosti shrnuje náš přehled <a href=\"/seo-nastroje-pro-male-weby-srovnani/\">SEO nástrojů pro malé weby</a>.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Pro první web nepotřebujete nejvýkonnější ani nejdražší tarif. Potřebujete hosting s poctivou cenou i po prvním roce, aktuálním PHP, denními zálohami, bezplatným SSL a podporou, která odpoví česky a srozumitelně. Kdo si tyhle body ověří před objednávkou, ušetří si stěhování webu i nepříjemná překvapení na faktuře.</p>\n<p><small>Úvodní fotografie: panumas nikhomkhai / Pexels (licence Pexels).</small></p>"
+}

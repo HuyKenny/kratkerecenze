@@ -1,0 +1,7 @@
+---
+import { type Recenze, jeVyrobek, logo, obr } from '../lib/data';
+const { r } = Astro.props as { r: Recenze };
+const l = logo(r);
+const o = !l && r.cover && jeVyrobek(r) ? obr(r.cover.src) : null;
+---
+<span class="znak">{l ? <img src={l[0]} width={l[1]} height={l[2]} alt="" loading="lazy" decoding="async" /> : o ? <img class="znak__foto" src={o.maly} width="96" height="96" alt="" loading="lazy" decoding="async" /> : <span class="znak__text">{r.nazev.slice(0, 1)}</span>}</span>

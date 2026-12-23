@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import Radky from '../components/Radky.astro';
+import { blog, datum, head, hlavniKat, jeHazard, kategorie, recenze, vsechnyKomentare, zebricek } from '../lib/data';
+import { ldHome } from '../lib/schema';
+const m = head('/');
+const K = (p: string) => kategorie.find((k) => k.path === p)!;
+const top = (p: string) => zebricek(K(p).id).filter((r) => r.skore && !jeHazard(r)).slice(0, 5);
+// Sections by field; three rankings each. Gambling stays off the homepage (Kenny, 11. 10. 2026).
+const sekce = [
+	{ nazev: 'Peníze', vse: '/finance/', sloupce: [['Banky a účty', '/finance/banky/'], ['Nebankovní půjčky', '/finance/pujcky/nebankovni-pujcky/'], ['Investiční platformy', '/finance/investice/investicni-platformy/']], casto: [['Bankovní půjčky', '/finance/pujcky/bankovni-pujcky/'], ['Hypotéky', '/finance/hypoteky/'], ['Pojištění', '/finance/pojisteni/'], ['Brokeři', '/finance/investice/brokeri/'], ['Krypto a peněženky', '/finance/investice/krypto-a-penezenky/']] },
+	{ nazev: 'E-shopy', vse: '/e-shopy/', sloupce: [['Móda a obuv', '/e-shopy/moda-a-obuv/'], ['Dům a zahrada', '/e-shopy/dum-a-zahrada/'], ['Tržiště', '/e-shopy/trziste/']], casto: [['Drogerie a kosmetika', '/e-shopy/drogerie-a-kosmetika/'], ['Sport, hudba a knihy', '/e-shopy/sport-a-hobby/'], ['Potraviny a rozvoz', '/e-shopy/potraviny-a-rozvoz/'], ['Elektro a gadgety', '/e-shopy/elektro-a-gadgety/'], ['Bazar a renovované', '/e-shopy/bazar-a-renovovane/']] },
+	{ nazev: 'Elektronika', vse: '/elektronika/', sloupce: [['Mobily a tablety', '/elektronika/mobil/'], ['Robotické vysavače', '/elektronika/roboticke-vysavace/'], ['Domácí spotřebiče', '/elektronika/domaci-spotrebice/']], casto: [['Audio a video', '/elektronika/audio-a-video/'], ['Chytré hodinky', '/elektronika/chytre-hodinky/'], ['Počítače', '/elektronika/pocitace/'], ['Foto a drony', '/elektronika/foto-a-drony/'], ['Herní hardware', '/elektronika/herni-hardware/']] },
+	{ nazev: 'Služby a volný čas', vse: '/sluzby/', sloupce: [['Streamování', '/sluzby/streamovani/'], ['Seznamky', '/sluzby/seznamky/'], ['Hry', '/zabava/hry/']], casto: [['VPN', '/sluzby/vpn/'], ['Bydlení a reality', '/sluzby/reality/'], ['Audioknihy', '/zabava/audioknihy/'], ['Cestování', '/cestovani/'], ['Zdraví', '/zdravi/']] },
+] as { nazev: string; vse: string; sloupce: [string, string][]; casto: [string, string][] }[];
+const nove = recenze.filter((r) => r.skore && !jeHazard(r)).slice(0, 6);
+const nazor = vsechnyKomentare.filter((k) => !k.parent && !k.redakce).sort((a, b) => (a.datum < b.datum ? 1 : -1)).map((k) => ({ k, r: recenze.find((r) => r.id === k.post)! })).filter((x) => x.r && !jeHazard(x.r)).slice(0, 3);
+---
+<Base m={m} path="/" ld={ldHome(m.title)}>
+	<div class="obal uvod">
+		<h1>{m.h1}</h1>
+		<p>U každé recenze najdete skóre z 10, klady i zápory. A také pro koho se to nehodí.</p>
+	</div>
+	{sekce.map((s) => (
+		<section class="obal obor">
+			<div class="obor__hlava"><h2>{s.nazev}</h2><a href={s.vse}>Všechny recenze</a></div>
+			<div class="obor__sloupce">{s.sloupce.map(([n, p]) => <div><h3><a href={p}>{n}</a></h3><Radky polozky={top(p)} /></div>)}</div>
+			<p class="casto"><strong>Často hledáte</strong>{s.casto.filter(([, p]) => K(p)).map(([n, p]) => <a href={p}>{n}</a>)}</p>
+		</section>
+	))}
+	<section class="seda"><div class="obal dvojice">
+		<div><h2>Nejnovější recenze</h2><ul class="nove">{nove.map((r) => <li><a href={r.path}>{r.nazev}</a><span>{hlavniKat(r)?.name}, {datum(r.date)}</span><p>{r.zapory[0] && <><b>Hlavní zápor:</b> {r.zapory[0]}</>}</p></li>)}</ul></div>
+		<div>
+			{nazor.length > 0 && <><h2>Co píšou čtenáři</h2><ul class="nazory">{nazor.map(({ k, r }) => <li><blockquote>{k.text.length > 170 ? k.text.slice(0, 170).replace(/\s\S*$/, '') + '…' : k.text}</blockquote><span>{k.jmeno} k recenzi <a href={r.path + '#zkusenosti'}>{r.nazev}</a></span></li>)}</ul></>}
+			<h2>Z blogu</h2><ul class="nove">{blog.slice(0, 4).map((b) => <li><a href={b.path}>{b.title}</a><span>{datum(b.date)}</span></li>)}</ul>
+		</div>
+	</div></section>
+</Base>

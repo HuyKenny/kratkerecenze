@@ -1,0 +1,50 @@
+/** Post-build guard: every WordPress URL still answers, head parity (title/desc/robots/canonical/H1/JSON-LD), links, images, sitemaps, limits. --soft = report only. */
+import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
+import { seo } from '../src/lib/meta.mjs';
+const J = (f) => JSON.parse(readFileSync(f, 'utf8')), D = 'dist', B = 'https://kratkerecenze.cz', bad = {};
+const err = (k, m) => (bad[k] ??= []).push(m);
+const live = J('src/data/meta.json'), over = J('src/data/seo-overrides.json'), KAT = new Set(J('src/data/kategorie.json').map((k) => k.path));
+const files = readdirSync(D, { recursive: true, withFileTypes: true }).filter((f) => f.isFile()).map((f) => `${f.parentPath}/${f.name}`.slice(D.length));
+const F = new Set(files), red = new Map(), splat = [];
+for (const l of readFileSync('dist/_redirects', 'utf8').trim().split('\n')) { const [a, b, c] = l.split(' '); if (a.endsWith('*')) splat.push([a.slice(0, -1), b, +c]); else red.set(a, [b, +c]); }
+const R = (p) => red.get(p) || splat.find(([a]) => p.startsWith(a))?.slice(1);
+const je = (p) => F.has(p) || F.has(p.replace(/\/?$/, '/index.html'));
+const un = (s) => (s || '').replace(/&amp;/g, '&').replace(/&quot;|&#34;/g, '"').replace(/&#39;|&#x27;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;|\u00a0/g, ' ').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+// Deliberate changes: archives and pagination that WordPress generated and nobody needs → 301.
+const pryc = /^\/(testy\/page|blog_category|uncategorized)\/|^\/tag\/(asus|auto|kamera|dasdasd|how-you-feel)\/|^\/go-/;
+let n = 0;
+for (const [p, v] of Object.entries(live)) {
+	if (v.status === 200) {
+		if (!je(p)) { if (pryc.test(p) && R(p)) continue; err('missing page', p); continue; }
+		if (R(p)) err('page shadowed by redirect', p);
+		const h = readFileSync(D + p + 'index.html', 'utf8'), m = seo(p, live, over, KAT.has(p)), g = (re) => un((h.match(re) || [])[1]); n++;
+		const cmp = (k, a, b) => { if (un(a) !== b) err('diff ' + k, `${p}\n     live ${un(a)}\n     new  ${b}`); };
+		cmp('title', m.title, g(/<title>([^]*?)<\/title>/)); cmp('desc', m.desc, g(/<meta name="description" content="([^"]*)"/)); cmp('canonical', m.canonical, g(/<link rel="canonical" href="([^"]*)"/));
+		if (/noindex/.test(m.robots) !== /noindex/.test(g(/<meta name="robots" content="([^"]*)"/))) err('diff robots', p);
+		if (m.h1) cmp('h1', m.h1, g(/<h1[^>]*>([^]*?)<\/h1>/)); if ((h.match(/<h1[ >]/g) || []).length !== 1) err('h1 count', p);
+		const t = new Set([...h.matchAll(/"@type":"(\w+)"/g)].map((x) => x[1]));
+		for (const x of m.ld || []) if (!t.has(x) && !['WebPage', 'Article', 'BlogPosting', 'ImageObject', 'Person'].includes(x)) err('missing JSON-LD ' + x, p);
+	} else if (v.status >= 300 && v.status < 400) {
+		const r = R(p); if (!r) err('missing redirect', p); else { const a = new URL(v.to, B).href, b = new URL(r[0], B).href; if (a !== b) err('redirect target', `${p} ${a} → ${b}`); if (r[1] !== v.status) err('redirect code', `${p} ${v.status} → ${r[1]}`); }
+	}
+}
+for (const [a, [b, c]] of red) if (b.startsWith('/') && c !== 200 && !je(b) ) err('redirect to nowhere or chain', `${a} → ${b}`);
+const dead = new Map();
+for (const f of files.filter((x) => x.endsWith('.html'))) {
+	const h = readFileSync(D + f, 'utf8');
+	for (const [, u] of h.matchAll(/(?:href|src|content)="((?:https:\/\/kratkerecenze\.cz)?\/(?!\/)[^"#?]*)/g)) { const p = decodeURI(u.replace(B, '') || '/'); if (!je(p) && !R(p) && !p.startsWith('/_pagefind') && p !== '/404/') (dead.get(p) ?? dead.set(p, []).get(p)).push(f); else if (R(p)?.[1] === 301 && !p.endsWith('/feed/') && !/^\/(add-review)/.test(p)) err('internal link through 301', `${p} in ${f}`); }
+	if (/<(iframe|img)[^>]*src=""/.test(h)) err('empty src', f); if (/\[\/?(wpsm|rehub|vc_|su_|content-egg)/.test(h)) err('shortcode left', f);
+}
+for (const [p, w] of dead) err('dead link or image', `${p} (${w.length}×, ${w[0]})`);
+const vSitemape = new Set();
+for (const s of files.filter((f) => /sitemap\d?\.xml$/.test(f))) {
+	const now = new Set([...readFileSync(D + s, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((x) => x[1].replace(B, '')));
+	for (const p of now) if (!je(p) || /noindex/.test(live[p]?.robots || '')) err('sitemap URL not indexable', p);
+	now.forEach((p) => vSitemape.add(p));
+}
+for (const f of readdirSync('seed').filter((x) => /sitemap/.test(x))) for (const [u] of J('seed/' + f)) if (!vSitemape.has(u.replace(B, ''))) err('gone from sitemap', `${f} ${u}`);
+if (files.length > 19000) err('limit', files.length); for (const f of files) if (statSync(D + f).size > 25e6) err('file over 25 MB', f);
+if (/[\w.]+@(?!kratkerecenze)[\w-]+\.\w+/.test(existsSync('src/data/komentare.local.json') ? readFileSync('src/data/komentare.local.json', 'utf8') : '')) err('e-mail in comments', '');
+console.log(`checked ${n} pages, ${files.length} files, ${red.size + splat.length} redirects`);
+for (const [k, a] of Object.entries(bad)) { console.log(`\n${k}: ${a.length}`); a.slice(0, process.argv.includes('--all') ? 999 : 8).forEach((x) => console.log('  ', x)); }
+if (Object.keys(bad).length && !process.argv.includes('--soft')) process.exit(1);

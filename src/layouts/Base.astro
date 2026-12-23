@@ -1,0 +1,69 @@
+---
+import '@fontsource-variable/hanken-grotesk';
+import '../styles/web.css';
+import latin from '@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2?url';
+import ext from '@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-ext-wght-normal.woff2?url';
+import Logo from '../components/Logo.astro';
+import { deti, kategorie, pocetV } from '../lib/data';
+const { m, path, ld, typ = 'website', clanek, hledani = true } = Astro.props as { m: any; path: string; ld?: unknown; typ?: string; clanek?: { date: string; modified: string }; hledani?: boolean };
+const B = 'https://kratkerecenze.cz';
+const og = m.ogimg || `${B}/og.png`;
+const koreny = ['finance', 'e-shopy', 'elektronika', 'sluzby', 'cestovani', 'zabava', 'zdravi', 'nastroje'].map((s) => kategorie.find((k) => k.slug === s && !k.parent)!).filter((k) => k && pocetV(k.id));
+const kratce: Record<string, string> = { elektronika: 'Elektronika', sluzby: 'Služby', cestovani: 'Cestování', zabava: 'Zábava', zdravi: 'Zdraví', nastroje: 'Podnikání a web' };
+---
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{m.title}</title>
+{m.desc && <meta name="description" content={m.desc} />}
+<meta name="robots" content={m.robots || 'follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large'} />
+{m.canonical && <link rel="canonical" href={m.canonical} />}
+<meta property="og:locale" content="cs_CZ" />
+<meta property="og:type" content={typ} />
+<meta property="og:title" content={m.title} />
+{m.desc && <meta property="og:description" content={m.desc} />}
+<meta property="og:url" content={B + path} />
+<meta property="og:site_name" content="Krátké recenze" />
+<meta property="og:image" content={og} />
+{clanek && <><meta property="article:published_time" content={clanek.date} /><meta property="article:modified_time" content={clanek.modified} /></>}
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="/favicon.ico" sizes="32x32" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#0f5c43" />
+<link rel="alternate" type="application/rss+xml" title="Krátké recenze" href="/feed/" />
+<link rel="preload" as="font" type="font/woff2" href={latin} crossorigin />
+<link rel="preload" as="font" type="font/woff2" href={ext} crossorigin />
+{ld && <script is:inline type="application/ld+json" set:html={JSON.stringify(ld).replace(/</g, '\\u003c')} />}
+</head>
+<body>
+<a class="preskocit" href="#obsah">Přejít na obsah</a>
+<header class="hlava">
+	<div class="obal hlava__nahore">
+		<a class="logo" href="/" aria-label="Krátké recenze, úvodní stránka"><Logo /><span>krátké recenze</span></a>
+		{hledani && <form class="hledat" action="/hledat/" role="search"><label class="skryte" for="q">Hledat recenzi</label><input id="q" name="q" type="search" placeholder="Název obchodu, služby nebo výrobku" autocomplete="off" /><button aria-label="Hledat"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m13 13 5 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></form>}
+		<button class="menu-tl" aria-expanded="false" aria-controls="menu">Menu</button>
+	</div>
+	<nav class="menu" id="menu" aria-label="Hlavní menu"><ul class="obal">
+		{koreny.map((k) => { const d = deti(k.id); return (
+			<li class={d.length ? 'ma-deti' : undefined}><a href={k.path}>{kratce[k.slug] ?? k.name}</a>
+				{d.length > 0 && <><button class="rozbal" aria-expanded="false" aria-label={`Rozbalit ${k.name}`}><svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="m1.5 1.5 4.5 4.5 4.5-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+				<ul class="pod">{d.map((x) => <li><a href={x.path}>{x.name}</a></li>)}</ul></>}
+			</li>); })}
+		<li><a href="/blog/">Blog</a></li>
+	</ul></nav>
+</header>
+<main id="obsah"><slot /></main>
+<footer class="pata"><div class="obal pata__in">
+	<div class="pata__o"><a class="logo" href="/" aria-label="Krátké recenze, úvodní stránka"><Logo velikost={30} /><span>krátké recenze</span></a><p>Recenze píšeme od roku 2019. Hodnocení si u nás nekoupíte.</p><p class="pata__male">Část odkazů je partnerská. Když přes ně nakoupíte, můžeme získat provizi. Cenu vám to nezvýší a hodnocení to neovlivňuje.</p></div>
+	<div><h2>Kategorie</h2><ul>{[['Půjčky', '/finance/pujcky/'], ['Finance', '/finance/'], ['Mobilní telefony', '/elektronika/mobil/'], ['Robotické vysavače', '/elektronika/roboticke-vysavace/'], ['E-shopy', '/e-shopy/'], ['Služby', '/sluzby/'], ['Hry', '/zabava/hry/'], ['Online kasina', '/finance/online-kasina/'], ['Všechny kategorie', '/kategorie/']].map(([n, p]) => <li><a href={p}>{n}</a></li>)}</ul></div>
+	<div><h2>O webu</h2><ul><li><a href="/jak-hodnotime/">Jak hodnotíme</a></li><li><a href="/o-nas/">O nás</a></li><li><a href="/blog/">Blog</a></li><li><a href="/podminky-ochrany-osobnich-udaju/">Ochrana soukromí</a></li><li><a href="/o-nas/#kontakt" data-posta="zc.eznecerektark@eckader">Napište nám</a></li></ul></div>
+	</div>
+	<div class="obal pata__spodek"><span>© {new Date().getFullYear()} Krátké recenze</span><span>Proškolený affiliate partner dle <a href="https://www.iprh.cz/kodex-reklamy/#seznam" rel="noopener" target="_blank">Kodexu reklamy na hazardní hry (IPRH)</a></span></div>
+</footer>
+<script src="../lib/web.ts"></script>
+</body>
+</html>

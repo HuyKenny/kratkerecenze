@@ -1,0 +1,119 @@
+{
+ "id": 1882,
+ "path": "/test-a-recenze-uklidoveho-robota-roidmi-eve-plus/",
+ "title": "Test a recenze úklidového robota Roidmi Eve Plus",
+ "date": "2022-12-03T21:50:53Z",
+ "modified": "2026-09-15T13:39:22Z",
+ "cover": {
+  "src": "/wp-content/uploads/2022/12/Roidmi-Eve-Plus-Robot-10.jpg",
+  "alt": "",
+  "w": 1512,
+  "h": 2016
+ },
+ "nazev": "Roidmi Eve Plus",
+ "cats": [
+  57
+ ],
+ "tags": [
+  54
+ ],
+ "skore": 5,
+ "shrnuti": "Samostatný robot s automatickým vysypáváním do stanice: pokryje prostor už po 22 minutách, vydrží až 250 minut a sám se vrací nabíjet. Nabíjení ale trvá stejných 250 minut, návod i hlášky jsou v polštině a cenu recenze neuvádí.",
+ "klady": [
+  "Automatické vysypávání do dokovací stanice",
+  "Výdrž na jedno nabití až 250 minut",
+  "Celý prostor pokryl už po 22 minutách v ekonomickém režimu",
+  "Robot váží 3,5 kg a má nízkou výšku 100 mm"
+ ],
+ "zapory": [
+  "Návod je v polštině a robot mluví polsky",
+  "Nabíjení z nuly trvá 250 minut",
+  "Dokovací stanice zabere hodně místa (358 x 300 x 174 mm)",
+  "Cenu recenze neuvádí"
+ ],
+ "kriteria": [
+  {
+   "nazev": "Užitek za peníze",
+   "hodnota": 5,
+   "zduvodneni": "Cena chybí, a u robota s automatickým vysypáváním je právě ona tím, co ho odděluje od běžných modelů.",
+   "zdroj": "odhad redakce"
+  },
+  {
+   "nazev": "Jak to funguje v praxi",
+   "hodnota": 8,
+   "zduvodneni": "Celý prostor pokryl už po 22 minutách, výdrž až 250 minut a spolehlivý návrat do stanice.",
+   "zdroj": "text recenze"
+  },
+  {
+   "nazev": "Skryté podmínky",
+   "hodnota": 5,
+   "zduvodneni": "Polský návod a polské hlášky nejsou v parametrech vidět a poznáte je až doma.",
+   "zdroj": "text recenze"
+  },
+  {
+   "nazev": "Podpora a spolehlivost",
+   "hodnota": 4,
+   "zduvodneni": "Lokalizace do češtiny chybí a o servisu se recenze nezmiňuje.",
+   "zdroj": "text recenze"
+  },
+  {
+   "nazev": "Pro koho to je",
+   "hodnota": 7,
+   "zduvodneni": "Do většího bytu, kde se výdrž využije. Ne pro toho, komu vadí polština.",
+   "zdroj": "text recenze"
+  }
+ ],
+ "zdroj": "reserse",
+ "odkaz": "https://roboticke-vysavace.heureka.cz/roidmi-eve-plus-white/#prehled/?haff=175236&utm_medium=affiliate",
+ "toc": [
+  [
+   "unboxing-aneb-co-se-skryva-v-krabici",
+   "Unboxing aneb co se skrývá v krabicí"
+  ],
+  [
+   "a-pak-prijdu-ja-cela-v-bile-coz-je-design-roidmi-eve-plus",
+   "A pak přijdu já, celá v bílé, což je design Roidmi Eve Plus."
+  ],
+  [
+   "rozmery-a-hmotnost-robota",
+   "Rozměry a hmotnost robota"
+  ],
+  [
+   "ovladani-prostrednictvim-aplikace",
+   "Ovládání prostřednictvím aplikace"
+  ],
+  [
+   "test-kabelu",
+   "Test kabelu"
+  ],
+  [
+   "bezkolizni-radar",
+   "Bezkolizní radar"
+  ],
+  [
+   "tlakovy-rezim-pro-koberce",
+   "Tlakový režim pro koberce"
+  ],
+  [
+   "mopovani-s-roidmi-eve-plus",
+   "Mopování s Roidmi Eve Plus"
+  ],
+  [
+   "secteno-a-podtrzeno-koupit-ci-nekoupit",
+   "Sečteno a podtrženo – koupit či nekoupit?"
+  ],
+  [
+   "na-co-si-dat-u-roidmi-eve-plus-pozor",
+   "Na co si dát u Roidmi Eve Plus pozor"
+  ],
+  [
+   "pro-koho-je-roidmi-eve-plus-a-pro-koho-ne",
+   "Pro koho je Roidmi Eve Plus a pro koho ne"
+  ],
+  [
+   "jak-to-dopadlo",
+   "Jak to dopadlo"
+  ]
+ ],
+ "body": "<p>Abych zmírnil napětí, rovnou oznámím, že to nebude lapsus. Už samotný název úklidový robot má v sobě něco podmanivého. Vždyť co může být krásnějšího než sledovat z pohovky, jak malý bílý robot klouže po podlaze a sbírá drobky od večeře a kočičí chlupy? Tento pohled mě potěšil, ale než si povíme něco o samotném čištění a všech funkcích tohoto nenápadného přístroje, nejprve něco o prvních dojmech.</p>\n<h2 id=\"unboxing-aneb-co-se-skryva-v-krabici\">Unboxing aneb co se skrývá v krabicí</h2>\n<p>Když mi krabice s robotem dorazila na práh, okamžitě jsme se chtěli podívat, co se skrývá uvnitř. Po rozbalení první vrstvy kartonu jsme začali s další. Je to trochu jako hrát si s matrjoškou. Jakmile jednu otevřete, hned se objeví další. Vyhrnuli jsme si tedy rukávy a pustil se do dalšího objevování překvapení.</p>\n<p>Robot je umístěn v samostatné krabici, zatímco dokovací stanice a nádoba na prach jsou v druhé krabici. Zde se dozvíte, co dalšího se skrývá uvnitř:</p>\n<ul>\n<li>napájení</li>\n<li>dva boční kartáče</li>\n<li>5 sáčků na prach</li>\n<li>nádrž na vodu</li>\n<li>mop (utěrka z mikrovlákna)</li>\n<li>10 jednorázových návleků na mop</li>\n<li>2 HEPA filtry</li>\n<li>Návod k použití</li>\n</ul>\n<p><img alt=\"\" height=\"1024\" src=\"/wp-content/uploads/2022/12/roidmi-eve-plus-robot.jpg\" width=\"768\"/></p>\n<p>A právě zde je první plus. Nejenže sada vypadá velmi dobře a vybavení by mělo vystačit na minimálně několik měsíců bezproblémového úklidu, ale navíc dostaneme přehledný návod k použití v polštině. Při čtení se dozvíme obecné informace o zařízení, jak nainstalovat aplikaci a jak namontovat modul mopu. Vše je vysvětleno jasně a srozumitelně.</p>\n<h2 id=\"a-pak-prijdu-ja-cela-v-bile-coz-je-design-roidmi-eve-plus\">A pak přijdu já, celá v bílé, což je design Roidmi Eve Plus.</h2>\n<p>První dojem byl velmi dobrý. Úklidový robot Roidmi Eve Plus má minimalistický design a vypadá velmi elegantně. Koneckonců, jedná se o jedno z novějších dítek v ekosystému Xiaomi, takže za preciznost a smysl pro detail se platí. Dominantní barvou je bílá, ale celkový vzhled doplňují tmavší detaily. Rámeček a ostrůvek s tlačítky (bod, napájení a dok) jsou v klasické černé barvě.</p>\n<p>A co se skrývá pod ním? Najdeme zde dva boční kartáčky a hlavní kartáček. K dispozici je také odnímatelná nádržka na vodu a prostor pro mopovací podložku a HEPA filtr. Kromě toho jsou zde zabudována hnací kola a snímače hran. Ale o tom až později.</p>\n<p><img alt=\"\" height=\"1024\" src=\"/wp-content/uploads/2022/12/roidmi-eve-plus-robot-1.jpg\" width=\"768\"/></p>\n<p>Bílá barva robota může být po čase trochu problematická. Prach, šmouhy a další nečistoty jsou na lesklém panelu rychle vidět.</p>\n<p>Součástí balení je nabíjecí stanice se speciální nádobou na prach. To je poměrně výhodné, protože robot je sám vybaven 300ml nádobou na odpad. To není příliš působivé číslo, ale o zklamání nemůže být řeč, protože od toho je tu automatická čisticí stanice. Stačí tedy otevřít výklopné víko a nasadit sáček na prach. Ta pojme až 3 litry odpadu. Samotná instalace je velmi hladká a vakuové odsávání trvá přibližně 12 (hlučných) sekund. Mluvíme o hladině hluku vyšší než 80 dB.</p>\n<p><img alt=\"\" height=\"1024\" src=\"/wp-content/uploads/2022/12/roidmi-eve-plus-robot-2.jpg\" width=\"768\"/></p>\n<p>Když se koš robota naplní prachem až po okraj, zařízení samo najde stanici, zajede k ní, vyprázdní obsah a vrátí se na místo, kde práci přerušilo. Chytré, že? Na stejném principu funguje i při nízkém stavu nabití baterie. Rychlý návrat na základnu, čas na regeneraci (dobití energie) a akce „čistá podlaha“ pokračuje. Nejlepší na tom je, že si nikdy nestěžuje, že už to nechce dělat.</p>\n<p>Náš chytrý a neustále motivovaný robot je naprogramován tak, aby se po každém čištění vrátil do stanice a nasbírané nečistoty vysypal do sáčku. Může, ale nemusí se to podařit. Protože v případě malého bytu, který obývám, to vůbec není nutné. V aplikaci to lze rychle a bez námahy změnit. Prach lze sbírat po druhém nebo dokonce třetím čištění.</p>\n<p>Displej LED na stanici vypadá velmi pěkně. Nejde však jen o vzhled, protože kromě estetické funkce slouží také k tomu, aby vás informoval o úrovni výkonu, odpočítával čas potřebný k vyprázdnění vysavače nebo vám alespoň připomněl, kdy je nádoba na prach plná.</p>\n<p><img alt=\"\" height=\"1024\" src=\"/wp-content/uploads/2022/12/roidmi-eve-plus-robot-3.jpg\" width=\"768\"/></p>\n<h2 id=\"rozmery-a-hmotnost-robota\">Rozměry a hmotnost robota</h2>\n<p>Ještě chvíli o tvarech a odpálíme tento vesmírný talíř. Jeho hmotnost je 3,5 kg. Přesné rozměry jsou 355 x 355 x 100 mm. Velmi zajímavý je sací výkon, který dosahuje až 2 700 pa. Naštěstí můžete tuto bestii zkrotit přímo v aplikaci. Co se týče samotného automatického doku pro prachovou nádobu – zde se dostáváme na necelých 5 kg. A pokud jde o jejich přesné rozměry, jsou následující – 358x300x174 mm pro prachovou nádrž a 145x140x99 mm pro dokovací stanici.</p>\n<p><img alt=\"\" height=\"1613\" src=\"/wp-content/uploads/2022/12/roidmi-eve-plus-robot-4.jpg\" width=\"1210\"/></p>\n<h2 id=\"ovladani-prostrednictvim-aplikace\">Ovládání prostřednictvím aplikace</h2>\n<p>Dost bylo teorie. Je čas přejít k praxi a vyzkoušet, jak si úklidový robot Roidmi Eve Plus povede na vaší podlaze.</p>\n<h3>Kterou aplikaci zvolit?</h3>\n<p>Abyste to mohli udělat, musíte se nejprve vybavit některou ze specializovaných aplikací. Můžeme si vybrat mezi Roidmi Cleaner a Mi Home (Xiaomi Home). Ten slouží ke správě chytrých spotřebičů, které byly rovněž vyrobeny pod značkou Xiaomi. Existuje také třetí možnost. Jedná se o vydávání příkazů prostřednictvím asistenta Google nebo Amazon Alexa. Systém hlasového ovládání však není příliš přesný. Zatímco při spuštění vysávání a dokončení vysávání jsme dostali odpověď, když jsme chtěli, aby se robot vrátil do dokovací stanice nebo vyprázdnil nádobu na prach – zde jsme se setkali s chladným nezájmem. Stejné to bylo i s anglickými příkazy. Většinou mě asistent Google odkazoval na články nebo výsledky svého vyhledávače. Možná bych měl zapracovat na svém přízvuku.</p>\n<h3>Roidmi Cleaner</h3>\n<p>Nemám doma žádné jiné chytré zařízení, takže jsme se rozhodli pro první možnost a stáhl si z obchodu Play aplikaci Roidmi Cleaner. Byli jsme velmi překvapen, když jsme zjistili, že aplikace nemá příliš vysoké hodnocení a recenze. Myslíme, že jsme byli jedním z těch šťastlivců, kteří to zažili po aktualizacích.</p>\n<p>Samotné párování zařízení sice neproběhlo tak hladce, jak jsme doufali, ale alespoň se opět naplnilo rčení třikrát štěstí. Po instalaci aplikace a zadání kódu, který jsme obdrželi e-mailem, bylo třeba se k robotovi připojit. První dva pokusy se nezdařily, ale magické tři vyšly. Když jsme umístili Roidmi Eve Plus, router a smartphone na stejnou úroveň, velmi blízko u sebe, rychle našly společnou řeč a zbytek šel hladce. Aplikace má přehledné rozhraní a bez problémů spolupracuje s robotem. A co se týče jazyka – i v tomto případě jde o příjemné překvapení, protože když se trochu pohrabete v možnostech, můžete najít a nastavit polský (ženský) hlas a upravit hlasitost. Jaká další zařízení na vás v aplikaci čekají?</p>\n<h3>S aplikací nebo bez ní?</h3>\n<p>Ve skutečnosti se celé ovládání robota Roidmi Eve Plus provádí pomocí něj. Od nastavení frekvence sběru prachu (o které jsme se již zmínil), přes sledování archivovaných záznamů o úklidu až po možnost použití mopování. K dispozici je také funkce dálkového ovládání (podle našeho názoru přidaná hlavně pro zábavu). Robota tak můžeme řídit dopředu a do stran klikáním na příslušná tlačítka v aplikaci.</p>\n<p>Samozřejmě se můžete obejít i bez instalace aplikace a spustit robota tlačítkem napájení, aby zahájil cyklus čištění celého povrchu, ale pak jste sami ochuzeni o mnoho funkcí, které nabízí v kombinaci s aplikací.</p>\n<p>Bez instalace můžeme také vyčistit blízké okolí (kolem dokovací stanice). Po dokončení se robot sám zakóduje. Aby se tak stalo, musí být stanice připojena ke zdroji napájení. A tak dále pokaždé. A jak dlouho trvá plné nabití robota? Od úplného vybití trvá 250 minut, než dosáhne 100 %.</p>\n<h3>Čtyři pracovní režimy</h3>\n<p>V aplikaci Roidmi Cleaner můžeme nastavit režim robota. Na výběr jsou čtyři úrovně sání – tiché, standardní, výkonné a maximální. Bez ohledu na to, kterou možnost jsme si vybrali, robot mi dával pocit, že je mi blízký. Jednoduše nepatří mezi nejtišší spotřebiče. To je způsobeno sacím výkonem, který, dovolte mi znovu připomenout, dosahuje 2700 Pa. Každopádně nechť ten, o kterém se zde píše, mluví sám za sebe.</p>\n<h3>Mapa domu v aplikaci</h3>\n<p>První úklid s nainstalovanou aplikací je takzvaný průzkum oblasti. Po vyčištění všech prostor Roidmi Eve Plus zmapuje a automaticky uloží rozložení všech místností. V případě našeho lůžkového pokoje neměla moc prostoru k prozkoumání. Již po 22 minutách pokryla celý prostor, tj. něco přes 20 m2 (nepočítaje koupelnu a nábytek rozházený po bytě). Poté byl nastaven na tichý režim. Proti tomu, když jsme jej přepnul do režimu výkonu – doba čištění se prodloužila přesně o 10 minut.</p>\n<p>Na jedno nabití vydrží spotřebič pracovat až 250 minut, což je jistě výhodné pro ty, kteří žijí ve větších prostorách.</p>\n<h3>Územní plánování</h3>\n<p>Náš malý byt byl stejně rozdělen na několik menších zón robotem. Každá z nich byla označena jinou barvou, takže jsme si mohli kdykoli vybrat jednu z nich, stisknout tlačítko a společně s kočkami sledovat počínání této chytré a poněkud hlučné šelmy.</p>\n<p>V aplikaci můžeme také kombinovat nebo rozdělovat vybrané oblasti, vytvářet virtuální stěny a oddělovat prostory, do kterých se úklidový robot nemá dostat. Tato funkce se vztahuje i na vytírání.</p>\n<p>Roidmi Eve Plus nabízí rozdělení úklidu nejen na oddíly (tj. zóny rozdělené robotem). Pokud chcete, aby tento chytrý přístroj za vás posbíral prach z každého rohu – stačí vybrat funkci celé mapy. A to je vše.</p>\n<h3>Bodové čištění a oddělení ploch</h3>\n<p>A pokud chcete čistit rychle a selektivně, je tu možnost bodového čištění. Zde nemáme žádný manévrovací prostor, protože bod je předem definován a jeho rozměry jsou 1,6 × 1,6 metru. Pokud chceme čtverec zvětšit a volně manipulovat s jeho velikostí, je lepší kliknout na funkci plochy. Zde můžeme snadno vybrat konkrétní oblast, která se má vyčistit. Lze ji zvětšit nebo zmenšit. To je užitečné zejména v případě, že se něco vylije nebo vypadne – stačí sáhnout po telefonu a zavolat robota, aby si objednal.</p>\n<p>Když se zařízení ztratí v komorách, i když v mém případě je to spíše nemožné, jednoduše použijte polohování robota. Když na tuto možnost v aplikaci Roidmi klikneme, zavolá nám, abychom ji mohli rychle najít.</p>\n<h3>Naplánujte si úklid</h3>\n<p>Co dalšího můžeme v aplikaci dělat? Můžeme například nastavit plán úklidu. Jednoduše přejděte do nastavení a vyberte kartu pravidelné čištění. Nyní je čas udělat tu nejpříjemnější věc, a to předat domácí práce robotovi. Máme na výběr z následujících možností:</p>\n<ul>\n<li>jednou opakujte čištění</li>\n<li>vysávání každý den</li>\n<li>úklid od pondělí do pátku</li>\n<li>nebo možná jen o víkendech?</li>\n<li>výběr vlastních dnů</li>\n</ul>\n<p>Zbývá jen zvolit čas, režim čištění a oblast.</p>\n<p>Pokud se chceme zcela odříznout od všech zvuků, dokonce i od těch, které vydává náš nový přítel, stačí aktivovat možnost nerušit. Roidmi si pak v klidu sedne. Nebude automaticky pokračovat v provozu ani vydávat žádné zvuky.</p>\n<h2 id=\"test-kabelu\">Test kabelu</h2>\n<p>Ve specifikacích zařízení se uvádí, že robot snadno překoná 2 cm prahy. Jsme schopen věřit, že to opravdu zvládne, nicméně jsme to nemohl vyzkoušet v praxi. Důvod je velmi prozaický. V mém bytě prostě neexistují. Místo toho jsme nastražili jinou past. Konkrétně jsme před spuštěním nečistil kabely. Navíc jsme přidali další, abych trochu zvýšil laťku.</p>\n<p>Jak si robot s tímto úkolem poradil? Podle našeho názoru testem prošel. A přestože se kabelům nevyhnula, a dokonce přes ně úmyslně přejela, dokázala se z té změti vymotat. Sice mu to chvíli trvalo, ale po několika manévrech dozadu a ještě několika do stran se mu tento podivný tanec podařil.</p>\n<h2 id=\"bezkolizni-radar\">Bezkolizní radar</h2>\n<p>Robot je vybaven senzory pro detekci překážek, ale to není vše, protože nejpůsobivější funkcí je radar LDS neboli laserové skenování místnosti. Díky této inovaci získává Roidmi Eve Plus elegantní vzhled. Co to znamená v praxi? To znamená, že se pohybuje skutečně inteligentním způsobem.</p>\n<p>Čištění začíná podél stěn (pokud v aplikaci nezadáte jinou oblast). Kontakt se stěnou je velmi jemný. Přístroj přistupuje ke všem překážkám a hranám, na které narazí, s odpovídající citlivostí. Senzory jsou dostatečně citlivé na to, aby rozpoznaly objekt již z dostatečné vzdálenosti, takže robot se s ním nemusí srazit, aby si uvědomil, že by se měl vydat jiným směrem.</p>\n<p>Ale nebyl bych to já, kdybych nenastražil další past. Poté, co robot zmapoval celou oblast, jsme dostali chuť trochu ji přerovnat. Změnili jsme tedy polohu velkého květináče. Roidmi mě opět překvapil, respektive jeho chytré senzory, které rychle rozpoznaly překážku. Robot se mu jednoduše vyhnul a začal uklízet okolí.</p>\n<p>Nejlepší bylo, že když květináč přistál zpět na svém místě a já jsme robota spustil podruhé, robot si uvědomil, že překážka byla odstraněna, a vyčistil oblast, které se předtím vyhýbal.</p>\n<h2 id=\"tlakovy-rezim-pro-koberce\">Tlakový režim pro koberce</h2>\n<p>V aplikaci najdeme ještě jednu možnost. Jedná se o režim tlaku na koberec. Po aktivaci robot automaticky rozpozná, že se nachází na jiném povrchu než na deskách nebo dlaždicích, a zapne maximální sání. Po dokončení se vrátí do předchozího režimu. Ráda bych tuto možnost vyzkoušela, ale naše kočky mi daly důrazně najevo, že si tento typ obtěžování v domě nepřejí. Zbýval mi tedy jen malý chodníček v koupelně, ale test v tlakovém režimu nemohl být úspěšný kvůli jeho malým rozměrům. Než stačil čisticí robot Roidmi Eve Plus zrychlit, byl už za povrchem koberce.</p>\n<h2 id=\"mopovani-s-roidmi-eve-plus\">Mopování s Roidmi Eve Plus</h2>\n<p>Čištění pomocí Roidmi lze provádět za sucha i za mokra. Pokud chcete z podlahy odstranit prach, drobky, vlasy a další nečistoty i skvrny, jednoduše použijte funkci mopu. K tomu nasaďte utěrku z mikrovlákna nebo jednorázový návlek na mop a naplňte nádobu vodou (nádržka pojme až 250 ml).</p>\n<p><img alt=\"\" height=\"1024\" src=\"/wp-content/uploads/2022/12/roidmi-eve-plus-robot-5.jpg\" width=\"768\"/></p>\n<p>Na úrovni aplikace se vybírá provozní režim. Zde jsou k dispozici tři možnosti nastavení hladiny vody – nízká, optimální nebo vysoká. První možnost má velmi šetrný účinek, kdy je podlaha po vytření sotva vlhká. Druhá úroveň vytírání má viditelnější efekt, a když zvolíte třetí – pak je vidět, že podlaha je hotová „mokrá“. Podařilo se mi projít celým bytem, aniž bych doplnila vodu v nádobě (a dokonce jí tam docela dost zbylo). Nemuseli jsme také spouštět možnost opakovaného čištění, protože výsledek napoprvé splnil mé očekávání.</p>\n<h2 id=\"secteno-a-podtrzeno-koupit-ci-nekoupit\">Sečteno a podtrženo – koupit či nekoupit?</h2>\n<p>Podle našeho názoru stojí za to. Ačkoli jsme byli zpočátku k úklidovým robotům všeho druhu velmi skeptický, Roidmi Eve Plus o sobě dal vědět z velmi dobré stránky. A nejde jen o design, protože mě více zaujalo to, co je uvnitř. A uvnitř je toho hodně. Senzory LDS a radar například umožňují plynulý pohyb zařízení po celé ploše. Dokáže se vyhnout všem překážkám, ať už jsou nastražené záměrně, nebo ne, a nezamotává se do kabelů. Aplikace funguje bezchybně. Můžete v něm nastavit výkon zařízení, naplánovat další čištění a vybrat oblast, kterou je třeba vyčistit.</p>\n<p>Na vybavení robota si také není nač stěžovat. Dostaneme dva HEPA filtry (jeden je již k robotu připojen), utěrku z mikrovlákna, jednorázové mopovací polštářky, sáčky na prach a návod k použití, který je psán v polštině. Robot na nás může mluvit i polsky. Výhodou je také dokovací stanice s automatickou nádobou na prach. Robot je velmi samostatný. Ve větším prostoru by možná fungoval lépe, ale nevadilo by mi, kdyby tu se mnou zůstal déle (nebo nejlépe navždy).</p>\n<h3>Vývoj ceny</h3>\n<p>Získejte přehled o vývoji ceny ve vámi vybraném období.</p>\n<div class=\"heureka\" data-id=\"928237936\" data-pozice=\"175237\" data-typ=\"graf\"></div>\n<h2 id=\"na-co-si-dat-u-roidmi-eve-plus-pozor\">Na co si dát u Roidmi Eve Plus pozor</h2>\n<p>Návod k použití je v polštině a robot na vás polsky i mluví. U zařízení, které se ovládá hlasem a hlásí stav nahlas, to není kosmetická vada — je to věc, se kterou budete žít každý den.</p>\n<p>Nabíjení z nuly na sto procent trvá 250 minut. Když robot uprostřed úklidu dojede, čekáte na něj víc než čtyři hodiny.</p>\n<p>Dokovací stanice s automatickou nádobou na prach má 358 x 300 x 174 mm a s robotem váží dohromady necelých pět kilo. Je to kus nábytku, který musí někde trvale stát a mít přístup k zásuvce.</p>\n<p>Cenu recenze neuvádí. U robotů s automatickým vysypáváním je přitom právě cena to, co je odděluje od běžných modelů.</p>\n<h2 id=\"pro-koho-je-roidmi-eve-plus-a-pro-koho-ne\">Pro koho je Roidmi Eve Plus a pro koho ne</h2>\n<p>Sedí do většího bytu. Robot vydrží pracovat až 250 minut, sám se vysype do stanice a menší prostor pokryl už po 22 minutách.</p>\n<p>Nesedí tomu, komu vadí polský návod a polské hlášky, nebo kdo nemá kam postavit poměrně velkou dokovací stanici.</p>\n<h2 id=\"jak-to-dopadlo\">Jak to dopadlo</h2>\n<p>Samostatný robot, který se o sebe postará: vysype se do stanice, vrátí se nabít a v ekonomickém režimu pokryje prostor už po 22 minutách. Výdrž až 250 minut z něj dělá stroj do většího bytu.</p>\n<p>Sráží ho polský návod i polské hlášení a stejně dlouhé nabíjení, jako je doba provozu. Cenu recenze neuvádí, takže poměr k výkonu si musíte dopočítat sami.</p>"
+}

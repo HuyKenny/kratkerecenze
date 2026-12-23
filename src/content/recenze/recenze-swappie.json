@@ -1,0 +1,105 @@
+{
+ "id": 5141,
+ "path": "/recenze-swappie/",
+ "title": "Swappie recenze: záruka 12 měsíců, baterie a stavy iPhonů",
+ "date": "2026-10-13T20:40:38Z",
+ "modified": "2026-12-16T15:08:07Z",
+ "cover": {
+  "src": "/wp-content/uploads/2026/10/swappie-homepage-2026-10.webp",
+  "alt": "Swappie: úvodní stránka webu, stav k 13. 10. 2026",
+  "w": 1100,
+  "h": 619
+ },
+ "nazev": "Swappie",
+ "cats": [
+  126
+ ],
+ "tags": [],
+ "skore": 7.5,
+ "shrnuti": "Repasované iPhony s volbou stavu a baterie (od 86 %), 12měsíční zárukou a 14 dny na vrácení. Web ale v nápovědě neuvádí cenu dopravy ani kdo platí zpáteční dopravu a záruka nekryje běžné stárnutí baterie.",
+ "klady": [
+  "Čtyři popsané stavy vzhledu (Good až Premium)",
+  "Volba baterie: Standard od 86 %, Prime od 95 %, New 100 %",
+  "Záruka Swappie 12 měsíců od nákupu",
+  "Odstoupení od smlouvy do 14 dnů od přijetí",
+  "Platba kartou, Apple Pay, PayPal i Klarna na splátky",
+  "Doručení 1–7 pracovních dnů přes DHL a Zásilkovnu"
+ ],
+ "zapory": [
+  "Cenu dopravy a hranici dopravy zdarma web v nápovědě neuvádí",
+  "Nápověda neuvádí, kdo platí zpáteční dopravu při vrácení",
+  "Záruka nekryje běžné stárnutí baterie ani prasklé sklo",
+  "Podpora jen přes formulář a WhatsApp, v pracovní dny, web hlásí zpomalené zpracování",
+  "Před vrácením nutné vypnout Najít iPhone, jinak se peníze zdrží",
+  "Stav Good znamená viditelné škrábance a opotřebení"
+ ],
+ "kriteria": [
+  {
+   "nazev": "Užitek za peníze",
+   "hodnota": 7,
+   "zduvodneni": "Cenu iPhonů jsme nesrovnávali, web nabízí volbu stavu i baterie, příplatky ale nezveřejňuje.",
+   "zdroj": "swappie.com/cz, 13. 10. 2026"
+  },
+  {
+   "nazev": "Jak to funguje v praxi",
+   "hodnota": 8,
+   "zduvodneni": "Jasně popsané stavy, baterie, účet MySwappie pro reklamace a sledování. Nákup jsme sami neobjednávali.",
+   "zdroj": "help.swappie.com, 13. 10. 2026"
+  },
+  {
+   "nazev": "Skryté podmínky",
+   "hodnota": 7,
+   "zduvodneni": "Záruka vylučuje stárnutí baterie, cena dopravy a zpáteční doprava nejsou v nápovědě uvedeny.",
+   "zdroj": "help.swappie.com, obchodní podmínky, 13. 10. 2026"
+  },
+  {
+   "nazev": "Podpora a spolehlivost",
+   "hodnota": 6,
+   "zduvodneni": "Formulář a WhatsApp v pracovní dny, odpověď do 24 hodin, web hlásí pomalejší zpracování.",
+   "zdroj": "help.swappie.com/cs/kontaktujte-nas, 13. 10. 2026"
+  },
+  {
+   "nazev": "Pro koho to je",
+   "hodnota": 8,
+   "zduvodneni": "Pro zájemce o repasovaný iPhone se zárukou a známou kapacitou baterie.",
+   "zdroj": "swappie.com/cz, 13. 10. 2026"
+  }
+ ],
+ "zdroj": "reserse",
+ "odkaz": "https://swappie.com/cz/",
+ "toc": [
+  [
+   "jak-nakup-funguje",
+   "Jak nákup funguje"
+  ],
+  [
+   "baterie",
+   "Baterie"
+  ],
+  [
+   "doprava-a-platby",
+   "Doprava a platby"
+  ],
+  [
+   "vraceni-zbozi",
+   "Vrácení zboží"
+  ],
+  [
+   "reklamace-a-zaruka",
+   "Reklamace a záruka"
+  ],
+  [
+   "podpora",
+   "Podpora"
+  ],
+  [
+   "pro-koho-je-swappie-vhodny",
+   "Pro koho je Swappie vhodný"
+  ],
+  [
+   "verdikt",
+   "Verdikt"
+  ]
+ ],
+ "body": "<p>Swappie je web s repasovanými iPhony, iPady, MacBooky a AirPods. U iPhonů si vybíráte stav vzhledu i baterii a nakupujete s 12měsíční zárukou. Provozuje ho finská společnost Swappie Oy (sídlo Itämerenkatu 3 A, Helsinki, obchodní číslo 2692328-4). Úvodní stránku a nápovědu jsme prošli 13. 10. 2026. Nákup jsme sami neobjednávali.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Téma</th>\n<th>Co web uvádí</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Provozovatel</td>\n<td>Swappie Oy, Helsinki (obchodní číslo 2692328-4)</td>\n</tr>\n<tr>\n<td>Doprava</td>\n<td>DHL Express, DHL Parcel, Zásilkovna; dodání 1–7 pracovních dnů; cenu a hranici zdarma web v nápovědě neuvádí</td>\n</tr>\n<tr>\n<td>Platby</td>\n<td>karta, Apple Pay, PayPal, Klarna (i splátky)</td>\n</tr>\n<tr>\n<td>Vrácení</td>\n<td>14 dnů od přijetí; kdo platí zpáteční dopravu, nápověda neuvádí</td>\n</tr>\n<tr>\n<td>Reklamace a záruka</td>\n<td>Swappie Warranty 12 měsíců od nákupu; reklamace v účtu MySwappie, oprava obvykle kolem 10 pracovních dnů</td>\n</tr>\n<tr>\n<td>Kontakt a podpora</td>\n<td>formulář a WhatsApp +358 454 904 099, Po–Pá, odpověď do 24 hodin; v podmínkách telefon +420 228 889 365</td>\n</tr>\n</tbody>\n</table><figcaption>Přehled na jednu stránku, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"jak-nakup-funguje\">Jak nákup funguje</h2>\n<p>Zařízení vybíráte podle modelu, paměti, stavu vzhledu a baterie. Web uvádí čtyři stavy: Good (viditelné škrábance na displeji, opotřebený rám a záda), Very good (lehké škrábance viditelné na délku paže), Excellent (čistý displej, jen drobné stopy při pohledu zblízka) a Premium (téměř bez stop používání). Každý iPhone podle webu testují technici Swappie. V krabici je kabel a nástroj na SIM, nabíječka se prodává zvlášť. Zda jsou telefony odblokované, stránka s dotazy neuvádí.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Stav</th>\n<th>Popis</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Good</td>\n<td>viditelné škrábance na displeji, opotřebený rám a záda</td>\n</tr>\n<tr>\n<td>Very good</td>\n<td>lehké škrábance viditelné na délku paže</td>\n</tr>\n<tr>\n<td>Excellent</td>\n<td>čistý displej, jen drobné stopy při pohledu zblízka</td>\n</tr>\n<tr>\n<td>Premium</td>\n<td>téměř bez stop používání</td>\n</tr>\n</tbody>\n</table><figcaption>Stavy vzhledu iPhonů podle webu, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"baterie\">Baterie</h2>\n<p>Baterii volíte při objednávce: Standard má podle webu kapacitu alespoň 86 %, Prime alespoň 95 % a u varianty New je to 100 %. Příplatky za jednotlivé varianty jsme na stránkách nápovědy nenašli. Záruka se vztahuje na závady baterie, třeba s nabíjením, ale běžné stárnutí baterie vylučuje.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Varianta</th>\n<th>Kapacita</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Standard</td>\n<td>alespoň 86 %</td>\n</tr>\n<tr>\n<td>Prime</td>\n<td>alespoň 95 %</td>\n</tr>\n<tr>\n<td>New</td>\n<td>100 %</td>\n</tr>\n<tr>\n<td>Příplatky za varianty</td>\n<td>web v nápovědě neuvádí</td>\n</tr>\n</tbody>\n</table><figcaption>Varianty baterie, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"doprava-a-platby\">Doprava a platby</h2>\n<p>Odhadovaná doba dodání je 1 až 7 pracovních dnů podle způsobu dopravy, zpracování trvá obvykle 1–2 pracovní dny. Doručuje DHL Express, DHL Parcel a Zásilkovna. Cenu dopravy ani hranici dopravy zdarma web v nápovědě neuvádí, termín se ukáže v pokladně. Platit lze kartou, přes Apple Pay, PayPal nebo Klarnu, včetně nákupu na splátky. Objednávku jde zrušit v účtu MySwappie, dokud se nezpracovává.</p>\n<h2 id=\"vraceni-zbozi\">Vrácení zboží</h2>\n<p>Od nákupu můžete odstoupit do 14 dnů od přijetí a dostat peníze zpět. Vrací se i příslušenství a obal a při snížení hodnoty může být část částky odečtena. Před vrácením je nutné vypnout Najít iPhone, jinak se vrácení peněz zdrží. Peníze se podle nápovědy vrací do 1–5 pracovních dnů po kontrole zařízení. Kdo platí zpáteční dopravu, nápověda neuvádí.</p>\n<figure><img alt=\"Vrácení a záruka u Swappie, stav k 17. 10. 2026\" height=\"1015\" src=\"/wp-content/uploads/2026/10/sw-ret2-2026-10.webp\" width=\"768\"/><figcaption>Swappie – nápověda: vrácení zboží, refundace a záruka 12 měsíců, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"reklamace-a-zaruka\">Reklamace a záruka</h2>\n<p>Swappie Warranty trvá 12 měsíců od nákupu a podle podmínek je to dobrovolná záruka vedle zákonných práv (zákonná záruka je tam uvedena jako 1 rok od doručení). Vyloučené jsou poškození uživatelem, prasklé sklo, voda, software a neoprávněné opravy. Reklamace se podává v účtu MySwappie, oprava obvykle trvá kolem 10 pracovních dnů.</p>\n<h2 id=\"podpora\">Podpora</h2>\n<p>Kontakt je přes formulář a WhatsApp (+358 454 904 099), podpora je online od pondělí do pátku a odpovídá do 24 hodin. V podmínkách je také telefon +420 228 889 365. E-mail jsme ve čitelné podobě nenašli. Web upozorňuje, že zpracování je momentálně pomalejší než obvykle.</p>\n<h2 id=\"pro-koho-je-swappie-vhodny\">Pro koho je Swappie vhodný</h2>\n<p>Hodí se těm, kdo chtějí iPhone s deklarovanou kapacitou baterie a zárukou a nevadí jim stopy používání. Počítejte s tím, že stav Good znamená viditelné opotřebení a že vrácení se řídí podmínkami o stavu zařízení. Cenu je dobré porovnat s dalšími prodejci.</p>\n<p>Swappie ale není jediný obchod s repasy. Stejný model ve stejné kvalitě se mezi obchody liší i o tisíce korun, aktuální ceny MobileGear, JabkoLevně, iPhoneMarket a dalších porovnáte ve <a href=\"https://repasovanyiphone.cz/obchody/\" rel=\"nofollow noopener\" target=\"_blank\">srovnání obchodů s repasovanými iPhony</a>.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Swappie transparentně popisuje stavy a baterie a nabízí 12 měsíců záruky i 14 dní na vrácení. Slabší jsou kontakt přes formulář a WhatsApp, nejasná cena dopravy a to, že záruka nekryje opotřebení baterie.</p>"
+}

@@ -1,0 +1,101 @@
+{
+ "id": 5089,
+ "path": "/recenze-zalando-cz/",
+ "title": "Zalando recenze: doprava od 499 Kč, 30 dní na vrácení a partneři",
+ "date": "2026-10-13T20:39:39Z",
+ "modified": "2026-10-17T20:11:59Z",
+ "cover": {
+  "src": "/wp-content/uploads/2026/10/zalando-homepage-2026-10.webp",
+  "alt": "Zalando: úvodní stránka webu, stav k 13. 10. 2026",
+  "w": 1100,
+  "h": 370
+ },
+ "nazev": "Zalando",
+ "cats": [
+  124
+ ],
+ "tags": [],
+ "skore": 8.5,
+ "shrnuti": "Módní obchod s dopravou zdarma od 499 Kč a 30 dny na vrácení zdarma. Vady řeší vrácením peněz místo opravy a část zboží prodávají partneři.",
+ "klady": [
+  "Doprava zdarma od 499 Kč",
+  "30 dní na vrácení zdarma navíc k zákonným 14 dnům",
+  "Vratku založíte online a dostanete kód nebo štítek",
+  "Peníze zpět do 14 dnů od předání balíčku dopravci",
+  "Platba kartou, PayPal, GoPay, Apple Pay, převodem i na dobírku"
+ ],
+ "zapory": [
+  "Pod 499 Kč se platí doprava 49 Kč",
+  "Expres jen u některých objednávek a cenu uvidíte až v objednávce",
+  "Zalando neposílá náhradní zboží ani nenabízí opravy, vady řeší vrácením peněz",
+  "Dobrovolných 30 dní neplatí při platbě promo nebo dárkovým poukazem",
+  "Zboží od partnerů se vrací v samostatném balíčku",
+  "Zalando si vyhrazuje blokaci nákupů při neobvykle častém vracení až na 12 měsíců",
+  "Provozní dobu podpory web neuvádí"
+ ],
+ "kriteria": [
+  {
+   "nazev": "Užitek za peníze",
+   "hodnota": 8,
+   "zduvodneni": "Doprava zdarma od 499 Kč a vrácení zdarma. Ceny zboží jsme nesrovnávali.",
+   "zdroj": "zalando.cz (obchodní podmínky), 13. 10. 2026"
+  },
+  {
+   "nazev": "Jak to funguje v praxi",
+   "hodnota": 8,
+   "zduvodneni": "Online vratky, kód nebo štítek a popsaný postup refundace. Nákup jsme sami neobjednávali.",
+   "zdroj": "zalando.cz (nápověda), 13. 10. 2026"
+  },
+  {
+   "nazev": "Skryté podmínky",
+   "hodnota": 7,
+   "zduvodneni": "Omezení u poukazů, zboží na míru a zboží od partnerů jsou v podmínkách, ale je potřeba je dohledat.",
+   "zdroj": "zalando.cz (obchodní podmínky), 13. 10. 2026"
+  },
+  {
+   "nazev": "Podpora a spolehlivost",
+   "hodnota": 6,
+   "zduvodneni": "Provozovatel je jasně uvedený, ale provozní dobu podpory web v textu neuvádí a náhradu zboží nenabízí.",
+   "zdroj": "zalando.cz (podmínky, nápověda), 13. 10. 2026"
+  },
+  {
+   "nazev": "Pro koho to je",
+   "hodnota": 8,
+   "zduvodneni": "Pro nákup módy, kde se počítá s vrácením.",
+   "zdroj": "zalando.cz, 13. 10. 2026"
+  }
+ ],
+ "zdroj": "reserse",
+ "odkaz": "https://www.zalando.cz/",
+ "toc": [
+  [
+   "jak-nakup-funguje",
+   "Jak nákup funguje"
+  ],
+  [
+   "doprava-a-platby",
+   "Doprava a platby"
+  ],
+  [
+   "vraceni-zbozi",
+   "Vrácení zboží"
+  ],
+  [
+   "reklamace",
+   "Reklamace"
+  ],
+  [
+   "podpora",
+   "Podpora"
+  ],
+  [
+   "pro-koho-je-zalando-vhodne",
+   "Pro koho je Zalando vhodné"
+  ],
+  [
+   "verdikt",
+   "Verdikt"
+  ]
+ ],
+ "body": "<p>Zalando.cz je online obchod s oblečením, obuví a doplňky, na kterém prodává Zalando i další prodejci. Podle obchodních podmínek je vaším smluvním partnerem buď společnost Zalando SE, nebo partner Zalanda, podle toho, jaké zboží vyberete. Zalando SE sídlí na adrese Valeska-Gert-Str. 5, 10243 Berlín a je zapsaná v obchodním rejstříku v Charlottenburgu pod značkou HRB 158855 B.</p>\n<p>Obchodní podmínky a nápovědu na zalando.cz jsme si přečetli 13. 10. 2026. Nákup jsme sami neobjednávali, vycházíme z toho, co web uvádí.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Co web uvádí</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Provozovatel</td>\n<td>Zalando SE, Berlín, nebo partner Zalanda podle zboží</td>\n</tr>\n<tr>\n<td>Doprava</td>\n<td>Zdarma od 499 Kč, pod touto částkou 49 Kč včetně DPH</td>\n</tr>\n<tr>\n<td>Platby</td>\n<td>Karta, PayPal, GoPay, převod, Apple Pay, dárková karta, dobírka</td>\n</tr>\n<tr>\n<td>Vrácení</td>\n<td>Zákonných 14 dnů a 30 dní na vrácení zdarma; vratku zakládáte online</td>\n</tr>\n<tr>\n<td>Reklamace</td>\n<td>Online formulář, zákonná záruka 24 měsíců; bez opravy a bez náhradního zboží, řeší se vrácením peněz</td>\n</tr>\n<tr>\n<td>Kontakt a podpora</td>\n<td>0800 023592 a zruseni@zalando.cz pro odstoupení, ostatní dotazy přes kontaktní formulář; provozní dobu web neuvádí</td>\n</tr>\n</tbody>\n</table><figcaption>Zalando.cz: přehled na jednu stránku, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"jak-nakup-funguje\">Jak nákup funguje</h2>\n<p>Objednáváte na webu nebo v aplikaci a doručení si vybíráte z možností standardní, doručení na velké vzdálenosti a expresní. V odpovědích na dotazy web uvádí jen tyto názvy, běžnou dobu standardního doručení jsme nenašli. U zboží od partnera v účtu uvidíte označení „Prodává Partner“ a vracíte ho v samostatném balíčku.</p>\n<h2 id=\"doprava-a-platby\">Doprava a platby</h2>\n<p>Objednávky od <strong>499 Kč</strong> mají dopravu zdarma. U menších objednávek se platí poplatek <strong>49 Kč</strong> včetně DPH. Expres je jen u některých objednávek a jeho cenu uvidíte až při objednávce. Podmínky slibují doručení nejpozději druhý pracovní den, jinak vrátí zaplacené poštovné.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Doprava</th>\n<th>Co web uvádí</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Objednávka od 499 Kč</td>\n<td>doprava zdarma</td>\n</tr>\n<tr>\n<td>Objednávka pod 499 Kč</td>\n<td>49 Kč včetně DPH</td>\n</tr>\n<tr>\n<td>Expres</td>\n<td>jen u některých objednávek, cena až při objednávce</td>\n</tr>\n<tr>\n<td>Možnosti doručení</td>\n<td>standardní, doručení na velké vzdálenosti, expres</td>\n</tr>\n<tr>\n<td>Termín doručení</td>\n<td>nejpozději druhý pracovní den, jinak se vrací zaplacené poštovné</td>\n</tr>\n<tr>\n<td>Dopravci v patičce webu</td>\n<td>DHL, PPL, Zásilkovna</td>\n</tr>\n</tbody>\n</table><figcaption>Doprava na zalando.cz, stav k 17. 10. 2026</figcaption></figure>\n<p>Platit jde kartou, přes PayPal, GoPay, bankovním převodem, Apple Pay, dárkovou kartou nebo na dobírku. Web upozorňuje, že v době nákupu nemusí být dostupné všechny metody.</p>\n<figure><img alt=\"Zalando.cz: patička s logistickými partnery, způsoby platby a výhodami (doprava zdarma nad 499 Kč, vrácení do 30 dnů), stav k 17. 10. 2026\" height=\"440\" src=\"/wp-content/uploads/2026/10/zalando-vyhody-platby-2026-10.webp\" width=\"1100\"/><figcaption>Patička zalando.cz: dopravci, platby a výhody, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"vraceni-zbozi\">Vrácení zboží</h2>\n<p>Kromě zákonných 14 dnů nabízí Zalando <strong>30 dní na vrácení zdarma</strong> od doručení. Zboží musí být nenošené, s připevněnými štítky, vyzkoušení se za nošení nepočítá. Vratku založíte online a dostanete kód nebo štítek, kód platí 30 dní. Peníze se vracejí do 14 dnů od předání balíčku dopravci na původní platební metodu, u dobírky zadáváte číslo účtu.</p>\n<p>Má to i omezení. Dobrovolnou 30denní lhůtu nelze využít, pokud jste platili promo nebo dárkovým poukazem. Netýká se zboží na míru ani rozbaleného zboží, které nejde vrátit z hygienických důvodů. Zalando si také vyhrazuje právo zablokovat nákupy zákazníkům, kteří nápadně hodně a neobvykle vracejí, až na 12 měsíců.</p>\n<h2 id=\"reklamace\">Reklamace</h2>\n<p>Vadné nebo poškozené zboží reklamujete online přes formulář v rámci zákonné záruky, podmínky uvádějí 24 měsíců. Zalando ale <strong>nezasílá náhradní zboží ani nenabízí opravy</strong>. Řešením je vrácení peněz a případně nová objednávka stejné položky.</p>\n<h2 id=\"podpora\">Podpora</h2>\n<p>Nápověda je rozdělená do témat (objednávky, doprava, vrácení, platba, velikost). V podmínkách je pro odstoupení od smlouvy uvedena telefonní linka 0800 023592 a e-mail zruseni@zalando.cz, pro ostatní dotazy odkazují na kontaktní formulář. Provozní dobu podpory jsme na webu nenašli.</p>\n<h2 id=\"pro-koho-je-zalando-vhodne\">Pro koho je Zalando vhodné</h2>\n<p>Hodí se na nákup oblečení a obuvi, kde počítáte s tím, že něco vrátíte, protože vrácení je zdarma a lhůta delší než zákonná. Dejte pozor u menších objednávek pod 499 Kč a u zboží od partnerů, které se vrací v samostatném balíčku. Kdo při vadě chce opravu nebo stejný kus, musí si ho objednat znovu.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Zalando má jasně popsanou dopravu, 30denní vrácení zdarma a širokou nabídku plateb. Slabší je kontakt na podporu a to, že vady řeší vrácením peněz místo opravy či výměny. Před nákupem si ověřte, jestli zboží prodává Zalando, nebo partner.</p>"
+}

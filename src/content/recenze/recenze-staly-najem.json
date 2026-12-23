@@ -1,0 +1,113 @@
+{
+ "id": 4755,
+ "path": "/recenze-staly-najem/",
+ "title": "Stálý nájem recenze: garance nájmu, ale provizi neuvádí",
+ "date": "2026-10-10T16:06:46Z",
+ "modified": "2026-10-11T08:21:45Z",
+ "cover": {
+  "src": "/wp-content/uploads/2026/10/stalynajem-uvod-2026-10.webp",
+  "alt": "Úvodní stránka služby Stálý nájem (stalynajem.cz), snímek k 10. 10. 2026",
+  "w": 1100,
+  "h": 543
+ },
+ "nazev": "Stálý nájem",
+ "cats": [
+  117
+ ],
+ "tags": [],
+ "skore": 7,
+ "shrnuti": "Srozumitelná služba garantovaného nájmu s popsanými balíčky, kontrolami bytu i klientským portálem. Firma ale nezveřejňuje srážku z nájmu ani délku smlouvy a garance při prázdném bytě se podle balíčku liší od 1 Kč po plné nájemné.",
+ "klady": [
+  "Firma se podpisem stane nájemcem, takže garantované nájemné chodí i tehdy, když podnájemník neplatí (podle webu)",
+  "Tři balíčky s jasně popsanou platbou při prázdném bytě: 1 Kč, 50 % nebo celé nájemné",
+  "Technik kontroluje byt aspoň jednou za půl roku, z kontrol chodí reporty a fotografie",
+  "Podnájemníka firma osobně potká, prověří v registrech a zařídí mu pojištění domácnosti i odpovědnosti",
+  "Provozovatel je dohledatelný: Greenway s.r.o., IČ 29152127, v obchodním rejstříku od roku 2013",
+  "Klientský portál s přehledem nájmu, fotkami z kontrol a historií oprav"
+ ],
+ "zapory": [
+  "Srážku z nájmu web neuvádí, z kalkulačky vychází asi 12 %",
+  "Platba při prázdném bytě je u Garantu jen 1 Kč měsíčně, časté dotazy přitom slibují garanci bez rozlišení balíčků",
+  "Délku smlouvy a výpovědní lhůtu web nezveřejňuje",
+  "Služba funguje jen v Praze a Středočeském kraji",
+  "Vyúčtování a hlášení požadavků v portálu jsou zatím označené jako „připravujeme“",
+  "Podpora jen ve všední dny 9–17 h, chat funguje podle dostupných informací hlavně jako chatbot"
+ ],
+ "kriteria": [
+  {
+   "nazev": "Užitek za peníze",
+   "hodnota": 7,
+   "zduvodneni": "Garance příjmu i při neplatiči a práce navíc má cenu, kterou kalkulačka ukazuje jako zhruba 12 % z nájmu. Samotnou srážku ale web nezveřejňuje a nejvyšší jistotu dává až Premium.",
+   "zdroj": "kalkulačka stalynajem.cz/kalkulace, 10. 10. 2026"
+  },
+  {
+   "nazev": "Jak to funguje v praxi",
+   "hodnota": 7,
+   "zduvodneni": "Firma má přes 1 100 bytů, technik chodí aspoň jednou za půl roku a majitel dostává reporty. Vyúčtování a hlášení požadavků v portálu ale zatím chybí.",
+   "zdroj": "web firmy (portál, časté dotazy), 10. 10. 2026"
+  },
+  {
+   "nazev": "Skryté podmínky",
+   "hodnota": 5,
+   "zduvodneni": "Srážka z nájmu, délka smlouvy a výpovědní lhůta nejsou na webu. Garance při prázdném bytě se u Garantu liší od toho, co slibují časté dotazy.",
+   "zdroj": "web firmy (balíčky, časté dotazy), 10. 10. 2026"
+  },
+  {
+   "nazev": "Podpora a spolehlivost",
+   "hodnota": 6,
+   "zduvodneni": "Telefon a e-mail ve všední dny 9–17 h a klientský portál. Chat podle dostupných informací nedával podrobné odpovědi a dotazy se předávaly obchodnímu oddělení.",
+   "zdroj": "web firmy (kontakt)"
+  },
+  {
+   "nazev": "Pro koho to je",
+   "hodnota": 8,
+   "zduvodneni": "Cíl je jasný: majitelé bytů v Praze a Středočeském kraji, kteří chtějí pravidelný příjem bez starostí. Firma má samostatnou nabídku i pro majitele více bytů a developery.",
+   "zdroj": "web firmy, 10. 10. 2026"
+  }
+ ],
+ "zdroj": "reserse",
+ "odkaz": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=afb2ec2f",
+ "toc": [
+  [
+   "jak-staly-najem-funguje",
+   "Jak Stálý nájem funguje"
+  ],
+  [
+   "kolik-staly-najem-stoji",
+   "Kolik Stálý nájem stojí"
+  ],
+  [
+   "plati-garance-i-pri-prazdnem-byte",
+   "Platí garance i při prázdném bytě?"
+  ],
+  [
+   "jak-staly-najem-vybira-podnajemniky-a-stara-se-o-byt",
+   "Jak Stálý nájem vybírá podnájemníky a stará se o byt"
+  ],
+  [
+   "klientsky-portal-a-podpora",
+   "Klientský portál a podpora"
+  ],
+  [
+   "kdo-za-sluzbou-stoji",
+   "Kdo za službou stojí"
+  ],
+  [
+   "jak-si-staly-najem-stoji-proti-alternativam",
+   "Jak si Stálý nájem stojí proti alternativám"
+  ],
+  [
+   "na-co-si-dat-u-staleho-najmu-pozor",
+   "Na co si dát u Stálého nájmu pozor"
+  ],
+  [
+   "pro-koho-je-staly-najem-a-pro-koho-ne",
+   "Pro koho je Stálý nájem a pro koho ne"
+  ],
+  [
+   "shrnuti-na-zaver",
+   "Shrnutí na závěr"
+  ]
+ ],
+ "body": "<p>Stálý nájem je služba garantovaného nájmu: majitel bytu s ní uzavře nájemní smlouvu, firma byt podnajme dál a majiteli platí dohodnuté nájemné každý měsíc. Provozuje ji společnost Greenway s.r.o. a působí v Praze a Středočeském kraji. Podle webu má ve správě přes 1 100 bytů.</p>\n<p>Ceník firma zveřejňuje jen zčásti. Platba při prázdném bytě se liší podle balíčku a srážku z nájmu, tedy cenu služby, na webu nenajdete vůbec. Dá se dopočítat jen z kalkulačky. Údaje níže jsme ověřili přímo na stalynajem.cz 10. 10. 2026. Službu jsme na vlastním bytě netestovali.</p>\n<h2 id=\"jak-staly-najem-funguje\">Jak Stálý nájem funguje</h2>\n<p>Princip se liší od realitní kanceláře. Realitka hledá nájemníka a pronajímatelem zůstáváte vy. Tady se nájemcem stane sama firma: podepíšete s ní standardní nájemní smlouvu a ona byt podnajímá dalším lidem. Nájemné vám platí Stálý nájem, ne podnájemník, a proto vám chodí i v měsíci, kdy podnájemník nezaplatí.</p>\n<p>Spolupráce má podle webu čtyři kroky:</p>\n<ol>\n<li>Firma si byt prohlédne, předloží několik variant nájemného a případně navrhne zvýšení.</li>\n<li>Podepíšete nájemní smlouvu, firma převezme byt a přepíše energie.</li>\n<li>Firma najde a prověří podnájemníky. Zařídí inzerci, prohlídky, smlouvy, pojištění i vyúčtování. Vy dostáváte garantované nájemné v dohodnutý den.</li>\n<li>Po skončení spolupráce vám byt vrátí ve stavu, v jakém ho převzala.</li>\n</ol>\n<h2 id=\"kolik-staly-najem-stoji\">Kolik Stálý nájem stojí</h2>\n<p>Firma tvrdí, že za službu nic neplatíte. Nájemné si navýší tak, aby se byt dobře pronajal, a rozdíl je její příjem. Konkrétní procento na webu není. Nejblíž k němu je kalkulačka: při předpokládaném nájmu 20 000 Kč ukazuje „zisk za rok se Stálým nájmem“ 211 200 Kč, tedy 17 600 Kč měsíčně. Srážka vychází na 12 %. Který balíček kalkulačka počítá, web neříká. Vyšší sazby web nepotvrzuje, takže je nemůžeme znovu ověřit.</p>\n<figure><img alt=\"Kalkulačka nájemného na stalynajem.cz: při nájmu 20 000 Kč vychází se Stálým nájmem 211 200 Kč ročně. Snímek k 10. 10. 2026\" height=\"760\" src=\"/wp-content/uploads/2026/10/stalynajem-kalkulacka-2026-10.webp\" width=\"1100\"/><figcaption>Kalkulačka na stalynajem.cz, stav k 10. 10. 2026. Při nájmu 20 000 Kč vychází 211 200 Kč ročně, tedy 17 600 Kč měsíčně.</figcaption></figure>\n<p>Balíčky jsou tři a liší se jedinou věcí: kolik vám firma zaplatí, když je byt prázdný.</p>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Balíček</th>\n<th>Platba při prázdném bytě</th>\n<th>Jak ho firma popisuje</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Garant</td>\n<td>1 Kč měsíčně plus úhrada poplatků</td>\n<td>nejnižší cena, maximální zisk, „oblíbená varianta“</td>\n</tr>\n<tr>\n<td>Garant Plus</td>\n<td>50 % garantovaného nájemného plus poplatky</td>\n<td>„zlatá střední cesta“</td>\n</tr>\n<tr>\n<td>Premium</td>\n<td>celé garantované nájemné plus poplatky</td>\n<td>„absolutní jistota“</td>\n</tr>\n</tbody>\n</table></div>\n<figure><img alt=\"Tři balíčky Stálého nájmu: Garant, Garant Plus a Premium. Snímek ceníku stalynajem.cz k 10. 10. 2026\" height=\"584\" src=\"/wp-content/uploads/2026/10/stalynajem-baliky-2026-10.webp\" width=\"1100\"/><figcaption>Balíčky na stalynajem.cz, stav k 10. 10. 2026.</figcaption></figure>\n<h2 id=\"plati-garance-i-pri-prazdnem-byte\">Platí garance i při prázdném bytě?</h2>\n<p>Záleží na balíčku a web si v tom odporuje. V častých dotazech stojí, že garantované nájemné dostanete každý měsíc, i když je byt prázdný. Stránka s balíčky ale říká, že u Garantu je to při neobsazenosti 1 Kč a u Garantu Plus polovina. Plnou platbu slibuje při prázdném bytě jen Premium. Co přesně garance zahrnuje, určuje smlouva. Tu jsme neviděli.</p>\n<h2 id=\"jak-staly-najem-vybira-podnajemniky-a-stara-se-o-byt\">Jak Stálý nájem vybírá podnájemníky a stará se o byt</h2>\n<p>Podle firmy se s každým zájemcem osobně sejde a prověří ho „ve všech dostupných registrech“, aby zjistila, jestli nemá exekuce nebo dluhy. Kdyby podnájemník přesto přestal platit, řeší to právní tým firmy. Podnájemníkovi zařídí pojištění domácnosti i odpovědnosti.</p>\n<p>Technik chodí do bytu minimálně jednou za půl roku, na přání pořídí fotodokumentaci a z kontrol chodí reporty. Menší opravy firma udělá sama, větší probere s majitelem. Po skončení spolupráce slibuje byt uklidit, vymalovat a vrátit ve stavu, v jakém ho převzala.</p>\n<h2 id=\"klientsky-portal-a-podpora\">Klientský portál a podpora</h2>\n<p>Majitel má klientskou zónu s přehledem nemovitostí, výší garantovaného nájemného i podnájemného, fotografiemi z kontrol a historií oprav. Vyúčtování a hlášení požadavků má web označené jako „připravujeme“. Telefon a e-mail firma obsluhuje ve všední dny od 9 do 17 hodin. Na webu je i chat.</p>\n<p>Po vyplnění formuláře o výpočet nájemného v neděli se firma ozvala do druhého dne. Chat fungoval hlavně jako chatbot a živý operátor odpověď na podrobné otázky nedal. Na telefonu je předali obchodnímu oddělení s tím, že se ozve.</p>\n<h2 id=\"kdo-za-sluzbou-stoji\">Kdo za službou stojí</h2>\n<p>Provozovatelem je Greenway s.r.o., IČ 29152127, sídlo Plzeňská 3217/16, Praha 5. V obchodním rejstříku je od 8. 1. 2013 a je aktivní (ARES, 10. 10. 2026). Web uvádí přes 1 100 bytů ve správě, přes 4 000 uzavřených smluv, 25 členů týmu a působení od roku 2018. Čísla jsou údaje firmy, nezávisle jsme je neověřovali.</p>\n<p>Služba funguje jen v Praze a Středočeském kraji a jen pro dlouhodobý pronájem. Krátkodobý přes Booking nebo Airbnb firma nedělá. Samostatnou nabídku má pro firmy a developery.</p>\n<h2 id=\"jak-si-staly-najem-stoji-proti-alternativam\">Jak si Stálý nájem stojí proti alternativám</h2>\n<p>Proti pronajímání na vlastní pěst dostanete jistotu příjmu a ušetříte práci, ale z každého měsíce vám zůstane méně. Firemní kalkulačka tvrdí, že při nájmu 20 000 Kč vyděláte se Stálým nájmem za rok 211 200 Kč a na vlastní pěst jen 170 140 Kč. Počítá ale váš čas jako 200 Kč za hodinu a se všemi náklady, které při pronájmu mohou nastat. Kdo svůj čas za peníze nepočítá a byt se mu daří obsazovat, vydělá na vlastní pěst víc než 17 600 Kč měsíčně.</p>\n<p>Proti realitní kanceláři je rozdíl v tom, kdo nese riziko. Realitka hledá nájemníka a neplatič i prázdný byt zůstávají vám. U Stálého nájmu je přebírá firma, jenže jen v rozsahu zvoleného balíčku.</p>\n<p>Podobnou službu nabízí i <a href=\"/recenze-sluzby-idealni-najemce/\">Ideální nájemce</a>. O něm jsme měli k dispozici méně podkladů: v naší recenzi chybí cena i rozdělení rizika. U Stálého nájmu je to aspoň popsané v balíčcích a v kalkulačce.</p>\n<h2 id=\"na-co-si-dat-u-staleho-najmu-pozor\">Na co si dát u Stálého nájmu pozor</h2>\n<p>Srážku z nájmu web neuvádí. Jediným vodítkem je kalkulačka, ze které vychází asi 12 %. Cenu služby proto před podpisem požadujte písemně a po balíčcích.</p>\n<p>Garance při prázdném bytě záleží na balíčku. U oblíbeného Garantu je to 1 Kč měsíčně. Časté dotazy přitom slibují garantované nájemné i při prázdném bytě bez rozlišení balíčků.</p>\n<p>Délku smlouvy a výpovědní lhůtu web nezveřejňuje. Ověřte to ve smlouvě, jinak můžete zjistit, že se ze spolupráce nedá rychle vystoupit.</p>\n<p>Firma tvrdí, že při pronájmu za vyšší cenu, než jste se domluvili, se garantované nájemné automaticky zvýší bez nové smlouvy. Kolik podnájemník ve skutečnosti platí, ale nevidíte. Rozdíl proti vaší částce je příjem firmy.</p>\n<p>Garance je jen tak spolehlivá jako firma, která ji dává. Platí ji společnost s ručením omezeným. Před podpisem nahlédněte do sbírky listin v obchodním rejstříku na její účetní závěrky.</p>\n<h2 id=\"pro-koho-je-staly-najem-a-pro-koho-ne\">Pro koho je Stálý nájem a pro koho ne</h2>\n<p>Sedí majiteli bytu v Praze nebo Středočeském kraji, který chce předvídatelný měsíční příjem a nechce řešit hledání podnájemníků, smlouvy, opravy ani neplatiče. Dává smysl i těm, kdo mají bytů víc, protože firma má samostatnou nabídku pro majitele více nemovitostí a developery.</p>\n<p>Nesedí tomu, kdo chce z bytu dostat co nejvíc: srážka je cena jistoty, a když se vám byt obsazuje snadno, přijdete o její část. Nesedí ani majitelům mimo Prahu a střed Čech, těm, kdo chtějí krátkodobý pronájem, a těm, kdo se nechtějí vázat smlouvou o neznámé délce.</p>\n<h2 id=\"shrnuti-na-zaver\">Shrnutí na závěr</h2>\n<p>Stálý nájem nabízí srozumitelný slib a vysvětluje ho lépe, než bývá u podobných služeb zvykem: tři balíčky s popsanou platbou při prázdném bytě, kontroly bytu aspoň jednou za půl roku, pojištění podnájemníka a klientský portál.</p>\n<p>Zbývá to nejdůležitější, tedy peníze a smlouva. Srážku z nájmu, délku závazku ani výpovědní lhůtu na webu nenajdete a garance při prázdném bytě se liší podle balíčku. Kdo hledá pasivní příjem v Praze a okolí, měl by si před podpisem vyžádat smlouvu a ceny po balíčcích a teprve podle nich se rozhodnout.</p>"
+}

@@ -1,0 +1,102 @@
+{
+ "id": 5098,
+ "path": "/recenze-sellpy-cz/",
+ "title": "Sellpy recenze: second hand, vrácení do 30 dnů a štítek za 120 Kč",
+ "date": "2026-10-13T20:35:25Z",
+ "modified": "2026-10-17T20:06:51Z",
+ "cover": {
+  "src": "/wp-content/uploads/2026/10/sellpy-homepage-2026-10.webp",
+  "alt": "Sellpy: úvodní stránka webu, stav k 13. 10. 2026",
+  "w": 1100,
+  "h": 619
+ },
+ "nazev": "Sellpy",
+ "cats": [
+  126
+ ],
+ "tags": [],
+ "skore": 6.5,
+ "shrnuti": "Sellpy je obchod s věcmi z druhé ruky. Vrátit jde do 30 dnů, ale štítek od Sellpy stojí 120–180 Kč a odečte se z peněz. Doprava se ukáže až v košíku, telefon web neuvádí.",
+ "klady": [
+  "Vrácení do 30 dnů od doručení",
+  "Postup vrácení a reklamace je popsaný v nápovědě krok za krokem",
+  "Doručení přes PPL a Zásilkovnu, termín je vidět v koši před platbou",
+  "Platba kartou, Apple Pay, Klarna i kredity",
+  "Reklamaci posuzují obvykle do 2 pracovních dnů",
+  "Při vrácení celé objednávky se vrací i doprava (do výše standardní)"
+ ],
+ "zapory": [
+  "Štítek pro vrácení stojí 120–180 Kč a odečte se z vrácených peněz",
+  "Výše nákladů na vrácení se liší: nápověda 120–180 Kč, podmínky 150 Kč",
+  "Ceník dopravy web neuvádí, ukáže se až v košíku",
+  "Telefon ani provozní dobu podpory jsme nenašli, chat obsluhuje nejdřív AI asistentka",
+  "Zboží je použité a každý kus je jedinečný",
+  "Vrácené zboží se posílá do Polska",
+  "Část vrácené platby zaplacená kredity se vrací zase jen v kreditech"
+ ],
+ "kriteria": [
+  {
+   "nazev": "Užitek za peníze",
+   "hodnota": 7,
+   "zduvodneni": "Ceny kusů se liší, nesrovnávali jsme je. Doprava se platí zvlášť, vrácení stojí od 120 Kč, při vracení levných kusů se to nemusí vyplatit.",
+   "zdroj": "sellpy.cz, nákupní podmínky a nápověda Sellpy, 13. 10. 2026"
+  },
+  {
+   "nazev": "Jak to funguje v praxi",
+   "hodnota": 8,
+   "zduvodneni": "Postup nákupu, vrácení i reklamace je v profilu popsaný krok za krokem. Nákup jsme sami neobjednávali.",
+   "zdroj": "sellpy.cz, nákupní podmínky a nápověda Sellpy, 13. 10. 2026"
+  },
+  {
+   "nazev": "Skryté podmínky",
+   "hodnota": 6,
+   "zduvodneni": "Štítek se odečítá z peněz a částka se v nápovědě (120–180 Kč) a v podmínkách (150 Kč) liší. Ceník dopravy je až v košíku. Dobrovolná lhůta 30 dnů je přehledná.",
+   "zdroj": "sellpy.cz, nákupní podmínky a nápověda Sellpy, 13. 10. 2026"
+  },
+  {
+   "nazev": "Podpora a spolehlivost",
+   "hodnota": 6,
+   "zduvodneni": "E-mail hello@sellpy.cz a chat, ale telefon ani provozní dobu web neuvádí. Provozovatel je německá firma, vratky jdou do Polska.",
+   "zdroj": "sellpy.cz, nákupní podmínky a nápověda Sellpy, 13. 10. 2026"
+  },
+  {
+   "nazev": "Pro koho to je",
+   "hodnota": 7,
+   "zduvodneni": "Pro hledání značkového second handu bez kontaktu s prodejcem. Pro kupující, kteří chtějí telefon nebo dobírku, je to méně vhodné.",
+   "zdroj": "sellpy.cz, nákupní podmínky a nápověda Sellpy, 13. 10. 2026"
+  }
+ ],
+ "zdroj": "reserse",
+ "odkaz": "https://www.sellpy.cz/",
+ "toc": [
+  [
+   "jak-nakup-funguje",
+   "Jak nákup funguje"
+  ],
+  [
+   "doprava-a-platby",
+   "Doprava a platby"
+  ],
+  [
+   "vraceni-zbozi",
+   "Vrácení zboží"
+  ],
+  [
+   "reklamace",
+   "Reklamace"
+  ],
+  [
+   "podpora",
+   "Podpora"
+  ],
+  [
+   "pro-koho-je-sellpy-vhodny",
+   "Pro koho je Sellpy vhodný"
+  ],
+  [
+   "verdikt",
+   "Verdikt"
+  ]
+ ],
+ "body": "<p>Sellpy je internetový obchod s oblečením a dalšími věcmi z druhé ruky; kromě toho vykupuje věci od lidí přes své tašky. Obchod provozuje německá společnost Sellhelp GmbH se sídlem v Berlíně (podle podmínek HRB 221654 B). Údaje níže jsme 13. 10. 2026 ověřili na sellpy.cz, v nákupních podmínkách a v nápovědě Sellpy. Nákup jsme sami neobjednávali.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Téma</th>\n<th>Co web uvádí</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Provozovatel</td>\n<td>Sellhelp GmbH, Berlín (podle podmínek HRB 221654 B)</td>\n</tr>\n<tr>\n<td>Doprava</td>\n<td>PPL a Zásilkovna; cenu uvidíte v košíku, ceník na jednom místě web neuvádí; dodání 2–3 dny od předání dopravci</td>\n</tr>\n<tr>\n<td>Platby</td>\n<td>karta (Visa, American Express, Mastercard), Apple Pay, Klarna, Sellpy kredity; dobírku jsme nenašli</td>\n</tr>\n<tr>\n<td>Vrácení</td>\n<td>do 30 dnů od doručení (14 zákonných + 16 dobrovolných dnů); zpáteční štítek je zpoplatněn</td>\n</tr>\n<tr>\n<td>Reklamace</td>\n<td>v profilu s fotkou; odpověď obvykle do 2 pracovních dnů</td>\n</tr>\n<tr>\n<td>Kontakt a podpora</td>\n<td>chat (nejdřív AI asistentka), e-mail hello@sellpy.cz; telefon web neuvádí</td>\n</tr>\n</tbody>\n</table><figcaption>Přehled na jednu stránku, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"jak-nakup-funguje\">Jak nákup funguje</h2>\n<p>Každý kus je jedinečný, takže jde o zboží, které nejde doobjednat. Podmínky uvádějí, že hlavní nabídku tvoří použité zboží; vedle něj Sellpy prodává i tašky a vybrané nové nebo nepoužité zboží od firemních partnerů, které je u produktu zvlášť označeno. Objednávka je podle podmínek nabídkou ke koupi. Smlouva vzniká, až Sellpy objednávku schválí a pošle e-mail o odeslání. Může ji tedy neschválit například kvůli vadnému nebo ztracenému zboží, a to ještě před odesláním. Kupovat smí osoba starší 18 let s doručovací adresou v ČR.</p>\n<p>Ceny nezahrnují dopravu. DPH je u zboží od soukromých osob 0 %, u zboží od firemních partnerů 21 %. Na úvodní straně jsme viděli nabídku doručení zdarma při prvním nákupu nad 500 Kč s kódem VITEJTE.</p>\n<h2 id=\"doprava-a-platby\">Doprava a platby</h2>\n<p>Doručuje PPL a Zásilkovna a cenu s předpokládaným termínem uvidíte v košíku před zaplacením. Konkrétní ceník dopravy web na jednom místě neuvádí. Obvyklá doba dodání v ČR je podle nápovědy 2–3 dny od předání dopravci. Balík čeká na výdejním místě PPL 7 dní, ve Z-BOXu 3 dny a na výdejním místě Zásilkovny 7 dní s možným prodloužením. Jedna objednávka rozdělená do více zásilek se zpoplatní jen jednou dopravou.</p>\n<p>Platit jde kartou (Visa, American Express, Mastercard), Apple Pay, přes Klarnu a Sellpy kredity. Klarna může mít podle vlastních podmínek poplatky nebo úrok. Dobírku jsme mezi platbami nenašli.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Výdejní místo</th>\n<th>Doba uložení</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Výdejní místo PPL</td>\n<td>7 dní</td>\n</tr>\n<tr>\n<td>Z-BOX</td>\n<td>3 dny</td>\n</tr>\n<tr>\n<td>Výdejní místo Zásilkovny</td>\n<td>7 dní s možným prodloužením</td>\n</tr>\n</tbody>\n</table><figcaption>Lhůty pro vyzvednutí balíku, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"vraceni-zbozi\">Vrácení zboží</h2>\n<p>Vrátit lze do 30 dnů od doručení, tedy 14 zákonných dnů plus dobrovolných 16. Věc musí být v původním stavu s připevněnými štítky. Vrácení se zakládá v profilu u objednávky. Na zpáteční štítek od Sellpy se platí a částka se odečte z vrácených peněz: 120 Kč za 1–2 kusy, 140 Kč za 3–4, 160 Kč za 5–6 a 180 Kč za 7 a více. Každý další balík stojí 120 Kč. Podmínky přitom na jiném místě uvádějí náklady na vrácení 150 Kč, takže si částku ověřte při zakládání vrácení. Jde to i vlastní dopravou. Peníze se vracejí do 14 dnů od doručení balíku do skladu a pak obvykle 1–5 dní na účet, stejným způsobem platby. Část zaplacenou kredity vrátí Sellpy opět v kreditech. Při vrácení celé objednávky se vrací i doprava, a to jen do výše standardního doručení.</p>\n<figure><img alt=\"Vrácení zboží a cena zpátečního štítku, stav k 17. 10. 2026\" height=\"378\" src=\"/wp-content/uploads/2026/10/sp-vraceni-2026-10.webp\" width=\"960\"/><figcaption>Sellpy – nápověda: vrácení zboží, cena štítku podle počtu kusů, stav k 17. 10. 2026</figcaption></figure>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Počet kusů v balíku</th>\n<th>Cena</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1–2 kusy</td>\n<td>120 Kč</td>\n</tr>\n<tr>\n<td>3–4 kusy</td>\n<td>140 Kč</td>\n</tr>\n<tr>\n<td>5–6 kusů</td>\n<td>160 Kč</td>\n</tr>\n<tr>\n<td>7 a více kusů</td>\n<td>180 Kč</td>\n</tr>\n<tr>\n<td>Každý další balík</td>\n<td>120 Kč</td>\n</tr>\n</tbody>\n</table><figcaption>Cena zpátečního štítku od Sellpy (odečte se z vrácených peněz), stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"reklamace\">Reklamace</h2>\n<p>Zboží je použité, proto může nést stopy předchozího používání. Vadu nebo rozpor s popisem hlásíte v profilu s fotkou. Odpověď přijde podle nápovědy obvykle do 2 pracovních dnů a zboží neposílejte zpět, dokud ji Sellpy neposoudí. Podmínky uvádějí u použitého zboží vytknutí vady do jednoho roku od převzetí.</p>\n<h2 id=\"podpora\">Podpora</h2>\n<p>Web nabízí chat, kde se nejdřív ozve AI asistentka, a e-mail hello@sellpy.cz. Telefon ani provozní dobu jsme nenašli. Vrácené zboží se posílá na adresu v Polsku (Robakowo), ne do Německa.</p>\n<h2 id=\"pro-koho-je-sellpy-vhodny\">Pro koho je Sellpy vhodný</h2>\n<p>Pro ty, kdo hledají značkové oblečení z druhé ruky a nevadí jim, že kus nejde vyměnit za stejný. Počítejte s dopravou a zpáteční poštovné se odečítá, takže levné kusy se při vracení nevyplatí. Kdo chce telefon nebo dobírku, to na webu nenajde.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Sellpy má srozumitelné vrácení do 30 dnů a jasně popsaný postup reklamace. Slabší stránky jsou zpoplatněný štítek, nejasná výše nákladů na vrácení (120–180 Kč v nápovědě, 150 Kč v podmínkách), chybějící telefon a ceník dopravy rozptýlený až do košíku. Nákup z druhé ruky navíc znamená, že stav posoudíte jen podle popisu.</p>"
+}
