@@ -4,5 +4,6 @@
   "pages_build_output_dir": "./dist",
   "compatibility_date": "2026-11-01",
   "d1_databases": [{ "binding": "DB", "database_name": "slozpc-community", "database_id": "d3b2945c-dea3-497a-ab6f-fb6e8f14a123", "migrations_dir": "migrations" }],
-  "vars": { "MAIL_FROM": "Krátké recenze <redakce@kratkerecenze.cz>" }
+  // Internal notice to the admin only; pranicky.cz is the domain verified at Emailit.
+  "vars": { "MAIL_FROM": "Krátké recenze <napis@pranicky.cz>" }
 }
