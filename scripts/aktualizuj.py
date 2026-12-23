@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Applies a re-check of reviews: python3 scripts/aktualizuj.py spec.json
 spec = {slug: {uvod: html (replaces everything before the first table or h2), nahrad: [[old, new], ...] (all text fields, must match), vloz: {h2 id: html put before it, or "konec"}, smaz: [h2 id, ...], nadpisy: {h2 id: new text}, regex: [[pattern, replacement]] (body only), html: whole new body, kriteria: {name: [value, reason, source]}, skore, odkaz,
- shrnuti, klady, zapory, title, faq: [[q, a]], zdroje: [[label, url]], porovnani: [slug], overeno: date, zdroj, seo: {title, desc, h1}}}
+ shrnuti, klady, zapory, title, faq: [[q, a]], zdroje: [[label, url]], porovnani: [slug], overeno: date, zdroj, cover: {src, alt}, seo: {title, desc, h1}}}
 With kriteria the score is computed again; new pictures in the body are registered in obrazky.json."""
 import json, re, sys
 from datetime import datetime, timezone
@@ -41,8 +41,10 @@ for slug, s in json.load(open(sys.argv[1])).items():
     r['body'] = b; r['toc'] = [[i, re.sub(r'<[^>]+>', '', t).strip()] for i, t in re.findall(r'<h2 id="([^"]+)"[^>]*>(.*?)</h2>', b, re.S)]
     for k in ('shrnuti', 'klady', 'zapory', 'title', 'faq', 'zdroje', 'porovnani', 'overeno', 'zdroj', 'odkaz', 'skore'):
         if k in s: r[k] = s[k]
-    for u in re.findall(r'<img[^>]+src="(/wp-content/[^"]+)', b):
+    kryt = [s['cover']['src']] if s.get('cover') else []
+    for u in kryt + re.findall(r'<img[^>]+src="(/wp-content/[^"]+)', b):
         if u not in obr: _, obr[u] = fi['var'](u); assert 'err' not in obr[u], u
+    if kryt: r['cover'] = {**s['cover'], 'w': obr[kryt[0]]['w'], 'h': obr[kryt[0]]['h']}
     if s.get('kriteria') and 'skore' not in s and r['skore'] is not None:
         NK = {n: k for k, n in KRITERIA}; old = r['skore']; r['skore'], d = celkove({NK[k['nazev']]: k['hodnota'] for k in r['kriteria']}, len(r['zapory']), fakta_text=re.sub('<[^>]+>', ' ', b)); print('  score', old, '→', r['skore'], d)
     r.update({k: pevne(r[k]) for k in ('body', 'shrnuti', 'klady', 'zapory', 'faq', 'title') if k in r}); r['modified'] = r['modified'] if s.get('bez_data') else now; over.setdefault(r['path'], {}).update(s.get('seo', {})); hotovo[f] = r

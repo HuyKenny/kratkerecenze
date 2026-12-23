@@ -1,9 +1,9 @@
 {
  "id": 3126,
  "path": "/recenze-gamsgo/",
- "title": "GamsGo recenze: Netflix od 3 €, záruka 15–30 dní a co když přístup skončí",
+ "title": "GamsGo recenze: Netflix od 1,87 €, ale přístup může kdykoli skončit",
  "date": "2024-11-30T12:52:03Z",
- "modified": "2026-12-16T13:57:56Z",
+ "modified": "2026-12-23T19:15:25Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/gamsgo-homepage-2026-10.webp",
   "alt": "GamsGo: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,31 +15,30 @@
   116
  ],
  "tags": [],
- "skore": 5.5,
- "shrnuti": "Netflix Premium od 3,02 € měsíčně u prodejců na marketplace GamsGo, záruka 15 až 30 dní a doručení většinou okamžitě. Vrácení peněz je omezené poplatky, ztrácí se při porušení pravidel služby a rozhoduje o něm GamsGo.",
+ "skore": 4.5,
+ "shrnuti": "Levné profily na cizích účtech: Netflix od 1,87 € měsíčně u prodejců, 5,49 € přímo od GamsGo. Přístup může skončit, vrácení je za poplatek a rozhoduje o něm GamsGo.",
  "klady": [
-  "Netflix Premium od 3,02 € měsíčně, celý účet 5,00 €",
+  "Profil na Netflixu od 1,87 € měsíčně",
+  "U nabídek je vidět záruka a hodnocení prodejce",
   "Většina nabídek se doručuje okamžitě",
-  "U nabídek je vidět záruka 15, 20 nebo 30 dní a hodnocení prodejce",
-  "Vrácení do 24 hodin od nákupu (za poplatek)",
-  "Skutečná britská společnost v rejstříku (č. 13934217)",
-  "Vrácení do peněženky GamsGo bez poplatků"
+  "Společnost je v britském rejstříku",
+  "Vrácení do peněženky GamsGo bez poplatku"
  ],
  "zapory": [
-  "Přístup může skončit, GamsGo sám doporučuje Full Access s delší zárukou",
-  "Vrácení je za poplatek, po 30 dnech se strhává servisní poplatek kolem 15 %",
-  "Vrácení se neposkytne při porušení pravidel, třeba při sdílení s neoprávněnými uživateli",
-  "Všechna vrácení jsou na výhradním uvážení GamsGo",
-  "Web je anglicky a ceny jsou v eurech, českou verzi jsme nenašli",
-  "Tvrzení „7 let na trhu“ nesedí s datem založení společnosti (2022)",
-  "Po vrácení u některých služeb 12 měsíců zákaz vstupu do rodinného plánu"
+  "Přístup může skončit dřív, než ho vyčerpáte",
+  "Účet patří někomu jinému a heslo zná víc lidí",
+  "I vrácení do 24 hodin je za poplatek",
+  "Po 30 dnech se z vrácené částky strhává kolem 15 %",
+  "O vrácení rozhoduje GamsGo podle svého uvážení",
+  "Tvrzení o 7 letech nesedí s datem založení firmy (2022)",
+  "Web je v angličtině a ceny v eurech"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 7,
-   "zduvodneni": "Netflix Premium od 3,02 € je výrazně pod oficiální cenou, ale platíte rizikem ukončení přístupu. Oficiální ceny jsme dnes neověřovali.",
-   "zdroj": "gamsgo.com/netflix, 13. 10. 2026"
+   "hodnota": 6,
+   "zduvodneni": "Cena je zlomkem oficiální, nekupujete ale vlastní předplatné.",
+   "zdroj": "gamsgo.com (Netflix, marketplace), 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
@@ -50,8 +49,8 @@
   {
    "nazev": "Skryté podmínky",
    "hodnota": 3,
-   "zduvodneni": "Poplatky při vrácení, servisní poplatek kolem 15 %, zákaz vrácení při porušení pravidel a rozhodnutí na uvážení GamsGo.",
-   "zdroj": "gamsgo.com/refund-policy, 13. 10. 2026"
+   "zduvodneni": "Poplatky při vrácení, srážka kolem 15 % a rozhodnutí na uvážení GamsGo.",
+   "zdroj": "gamsgo.com (zásady vrácení), 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
@@ -74,8 +73,8 @@
    "Jak GamsGo dnes funguje: marketplace prodejců"
   ],
   [
-   "kolik-to-stoji",
-   "Kolik to stojí"
+   "kolik-stoji-netflix-pres-gamsgo",
+   "Kolik stojí Netflix přes GamsGo"
   ],
   [
    "vraceni-penez-co-zasady-opravdu-rikaji",
@@ -90,6 +89,10 @@
    "Rizika, o kterých se v reklamě nemluví"
   ],
   [
+   "je-gamsgo-bezpecne",
+   "Je GamsGo bezpečné?"
+  ],
+  [
    "pro-koho-je-gamsgo",
    "Pro koho je GamsGo"
   ],
@@ -98,5 +101,49 @@
    "Verdikt"
   ]
  ],
- "body": "<p>Netflix za zhruba tři eura měsíčně zní jako chyba v ceníku. GamsGo je platforma, která takové ceny nabízí: prodává předplatné streamovacích služeb, AI nástrojů a herních dobití za zlomek oficiální ceny. Web slibuje úsporu až 85 %, uvádí přes 10 milionů uživatelů ve 150 zemích a sídlo v Londýně. Britský rejstřík potvrzuje společnost GAMESGO LIMITED (č. 13934217, založená 23. 2. 2022, 167–169 Great Portland Street, Londýn). Web přitom píše o „7 letech“ na trhu, což se s datem založení společnosti neshoduje. Může jít o dřívější provoz, to jsme neověřili.</p>\n<p>Obsah a podmínky níže jsme ověřili na gamsgo.com (úvodní strana, nabídka Netflixu, zásady vrácení) k 13. 10. 2026. Nic jsme si nekoupili ani nezkoušeli, takže nehodnotíme, jak přístup funguje v praxi. Hodnotíme, co GamsGo slibuje a co si ponechává v podmínkách. Stránky jsou anglicky a ceny v eurech (web nabízí měnu EUR). Českou verzi jsme nenašli. Kolik stojí oficiální česká služba bez prostředníka, ukazuje naše <a href=\"/oneplay-cena-a-recenze/\">Oneplay recenze s cenami plánů</a>.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Co web uvádí</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Cena</td>\n<td>Netflix Premium na 1 měsíc od 3,02 €, ceny v eurech, česká verze: web neuvádí</td>\n</tr>\n<tr>\n<td>Doručení</td>\n<td>u většiny nabídek okamžité, u některých do hodiny, 12 hodin nebo dne</td>\n</tr>\n<tr>\n<td>Platby</td>\n<td>web nabízí měnu EUR, platební metody jsme neověřovali</td>\n</tr>\n<tr>\n<td>Vrácení</td>\n<td>do 24 hodin za poplatek za zpracování; po 30 dnech používání servisní poplatek kolem 15 %; o vrácení rozhoduje GamsGo</td>\n</tr>\n<tr>\n<td>Záruka</td>\n<td>15, 20 nebo 30 dní podle nabídky, u variant No Warranty jen při předání</td>\n</tr>\n<tr>\n<td>Podpora</td>\n<td>24/7, odpověď do 12 hodin (zásady vrácení: do 24 hodin), Contact Us a Help Center</td>\n</tr>\n<tr>\n<td>Provozovatel</td>\n<td>GAMESGO LIMITED, č. 13934217, 167–169 Great Portland Street, Londýn, založena 23. 2. 2022</td>\n</tr>\n</tbody>\n</table><figcaption>Přehled na jednu stránku: GamsGo, stav k 17. 10. 2026</figcaption></figure>\n<figure><img alt=\"GamsGo: nabídka prodejců Netflix Premium s cenami a zárukou, stav k 13. 10. 2026\" height=\"1594\" src=\"/wp-content/uploads/2026/10/gamsgo-netflix-2026-10.webp\" width=\"966\"/><figcaption>Nabídka Netflix Premium na gamsgo.com, stav k 13. 10. 2026.</figcaption></figure>\n<h2 id=\"jak-gamsgo-dnes-funguje-marketplace-prodejcu\">Jak GamsGo dnes funguje: marketplace prodejců</h2>\n<p>Dnešní GamsGo už není jen „sdílení rodinných plánů“. Vedle vlastních produktů má <strong>Marketplace</strong>, kde nabízejí přístup nezávislí prodejci s hodnocením a počtem prodejů. U Netflixu web uvádí 335 nabídek. Typické jsou tři varianty: <em>Full access</em> (celý účet), <em>private profile</em> (váš vlastní profil) a <em>shared profile</em> (sdílený profil se společnou historií). Samotný GamsGo k tomu radí, že kvůli pravidlům Netflixu, která mohou přístup ovlivnit, je lepší Full Access s delší zárukou.</p>\n<h2 id=\"kolik-to-stoji\">Kolik to stojí</h2>\n<p>Na první stránce výpisu Netflix Premium na 1 měsíc stál u profilů <strong>od 3,02 do 4,45 €</strong>, celý účet 5,00 €, rodinný balík 8,88 €. Doručení je u většiny nabídek okamžité, u některých do hodiny, 12 hodin nebo dne. Každá nabídka má odznak záruky 15, 20 nebo 30 dní. Úvodní strana ukazuje i další služby: ChatGPT Plus od 4,16 €, YouTube Premium od 4,17 €, SkyShowtime od 2,83 € měsíčně. Do konce roku web slibuje i uvítací slevu 15 % na marketplace a týdenní kupóny (5 % na všechna předplatná do 18. 10.).</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Nabídka</th>\n<th>Cena</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Netflix Premium, 1 měsíc, profil</td>\n<td>3,02 až 4,45 €</td>\n</tr>\n<tr>\n<td>Netflix Premium, 1 měsíc, celý účet</td>\n<td>5,00 €</td>\n</tr>\n<tr>\n<td>Netflix Premium, rodinný balík</td>\n<td>8,88 €</td>\n</tr>\n<tr>\n<td>ChatGPT Plus</td>\n<td>od 4,16 €</td>\n</tr>\n<tr>\n<td>YouTube Premium</td>\n<td>od 4,17 €</td>\n</tr>\n<tr>\n<td>SkyShowtime</td>\n<td>od 2,83 € měsíčně</td>\n</tr>\n</tbody>\n</table><figcaption>Ceny na gamsgo.com podle prvních stran výpisu, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"vraceni-penez-co-zasady-opravdu-rikaji\">Vrácení peněz: co zásady opravdu říkají</h2>\n<p>Hlavní lákadlo je „worry-free refund“. Zásady vrácení jsou ale podstatně přísnější než reklama:</p>\n<ul>\n<li>Do 24 hodin od nákupu GamsGo vrátí peníze, ale za <strong>poplatek za zpracování</strong>.</li>\n<li>Vrací se při duplicitní platbě, nedoručení nebo technické závadě, kterou doložíte.</li>\n<li>U předplatného používaného déle než 30 dní se strhává servisní poplatek <strong>kolem 15 %</strong> (hodnota se může lišit).</li>\n<li>U variant „No Warranty“ platí záruka jen v okamžiku předání.</li>\n<li>Nevrací se, když jste porušili pravidla používání. Zásady výslovně uvádějí sdílení účtu s neoprávněnými uživateli, používání na zařízení mimo povolená (jedno zařízení, bez televize, pokud není uvedeno jinak) nebo komerční využití.</li>\n<li>Po vrácení můžete u některých služeb vypadnout z Premium Family Group a 12 měsíců se nesmíte připojit k jinému rodinnému plánu.</li>\n<li>Vrácení do peněženky GamsGo je bez poplatků, na původní platební metodu může být pomalejší a dražší.</li>\n</ul>\n<figure><img alt=\"GamsGo: zásady vrácení, výpočet vrácené částky a poplatků, stav k 17. 10. 2026\" height=\"620\" src=\"/wp-content/uploads/2026/10/gamsgo-vraceni-castky-2026-10.webp\" width=\"1100\"/><figcaption>Zásady vrácení na gamsgo.com, stav k 17. 10. 2026</figcaption></figure>\n<p>Na závěr zásad stojí věta, že <strong>všechna vrácení jsou na výhradním uvážení GamsGo</strong>. Placená ochrana GamsCare+ je volitelná a její poplatek se nevrací.</p>\n<h2 id=\"podpora\">Podpora</h2>\n<p>Web slibuje podporu 24/7 s odpovědí do 12 hodin (zásady vrácení uvádějí snahu odpovědět do 24 hodin). Jazyky podpory a konkrétní kontaktní kanály jsme neověřovali, web odkazuje na stránky Contact Us a Help Center.</p>\n<h2 id=\"rizika-o-kterych-se-v-reklame-nemluvi\">Rizika, o kterých se v reklamě nemluví</h2>\n<p>GamsGo obchoduje s přístupem k účtům a profilům třetích služeb. Provozovatelé streamovacích služeb sdílení účtu mimo domácnost často omezují. Podmínky jednotlivých služeb jsme neověřovali, ověřte si je u konkrétní služby, než zaplatíte. Z toho plyne praktické riziko, že přístup skončí a vrácení peněz bude jen částečné. Heslo ke sdílenému nebo cizímu účtu navíc zná někdo další. Proto si k takovému účtu nikdy nevolte heslo, které používáte jinde.</p>\n<h2 id=\"pro-koho-je-gamsgo\">Pro koho je GamsGo</h2>\n<p>Dává smysl tomu, kdo chce ušetřit na jedné službě na pár měsíců a unese, že přístup může skončit dřív. Nehodí se k jedinému předplatnému, na kterém závisí práce nebo kde máte uloženou historii. Pokud ho zkusíte, vybírejte prodejce s vysokým hodnocením a dlouhou zárukou, kupujte po měsících a ne na rok dopředu.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>GamsGo je skutečná britská společnost s nabídkou, která je opravdu levná, ale cenu platíte nejistotou: přístup může skončit, záruka trvá 15 až 30 dní a o vrácení rozhoduje GamsGo. Doporučit ho jako náhradu oficiálního předplatného nemůžeme. Jako levný zkušební nákup na krátko je použitelný, pokud znáte pravidla vrácení a nespoléháte se na něj. Ověřeno k 13. 10. 2026.</p>"
+ "body": "<p>GamsGo není podvodná stránka, za svou nízkou cenu ale neprodává běžné předplatné. Za 1,87 až 3,03 € měsíčně dostanete profil na účtu, který patří někomu jinému. Když ho majitel nebo Netflix zruší, zbývá záruka prodejce a rozhodnutí GamsGo, zda peníze vrátí.</p>\n<p>Nabídku Netflixu a zásady vrácení jsme prošli 23. 12. 2026. Nic jsme nekoupili. Britský rejstřík vede společnost GAMESGO LIMITED (č. 13934217) od 23. 2. 2022, web přitom mluví o sedmi letech provozu.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Co web uvádí</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Cena</td>\n<td>profil na Netflixu na měsíc od 1,87 € u prodejců, 5,49 € přímo od GamsGo</td>\n</tr>\n<tr>\n<td>Doručení</td>\n<td>u většiny nabídek okamžité, u některých do hodiny, 12 hodin nebo dne</td>\n</tr>\n<tr>\n<td>Platby</td>\n<td>web nabízí měnu EUR, platební metody jsme neověřovali</td>\n</tr>\n<tr>\n<td>Vrácení</td>\n<td>do 24 hodin za poplatek za zpracování; po 30 dnech používání servisní poplatek kolem 15 %; o vrácení rozhoduje GamsGo</td>\n</tr>\n<tr>\n<td>Záruka</td>\n<td>15, 20 nebo 30 dní podle nabídky, u variant No Warranty jen při předání</td>\n</tr>\n<tr>\n<td>Podpora</td>\n<td>24/7, odpověď do 12 hodin (zásady vrácení: do 24 hodin), Contact Us a Help Center</td>\n</tr>\n<tr>\n<td>Provozovatel</td>\n<td>GAMESGO LIMITED, č. 13934217, 167–169 Great Portland Street, Londýn, založena 23. 2. 2022</td>\n</tr>\n</tbody>\n</table><figcaption>Přehled na jednu stránku: GamsGo, stav k 23. 12. 2026</figcaption></figure>\n<figure><img alt=\"GamsGo: nabídka prodejců Netflix Premium s cenami a zárukou, stav k 13. 10. 2026\" height=\"1594\" src=\"/wp-content/uploads/2026/10/gamsgo-netflix-2026-10.webp\" width=\"966\"/><figcaption>Nabídka Netflix Premium na gamsgo.com, stav k 13. 10. 2026.</figcaption></figure>\n<h2 id=\"jak-gamsgo-dnes-funguje-marketplace-prodejcu\">Jak GamsGo dnes funguje: marketplace prodejců</h2>\n<p>Dnešní GamsGo už není jen „sdílení rodinných plánů“. Vedle vlastních produktů má <strong>Marketplace</strong>, kde nabízejí přístup nezávislí prodejci s hodnocením a počtem prodejů. U Netflixu web uvádí přes 200 nabídek. Typické jsou tři varianty: <em>Full access</em> (celý účet), <em>private profile</em> (váš vlastní profil) a <em>shared profile</em> (sdílený profil se společnou historií). Samotný GamsGo k tomu radí, že kvůli pravidlům Netflixu, která mohou přístup ovlivnit, je lepší Full Access s delší zárukou.</p>\n<h2 id=\"kolik-stoji-netflix-pres-gamsgo\">Kolik stojí Netflix přes GamsGo</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Nabídka</th><th>Cena za měsíc</th><th>Záruka</th></tr></thead><tbody><tr><td>Profil od prodejce, nejlevnější</td><td>1,87 €</td><td>15 dnů</td></tr><tr><td>Profil od prodejce s celou zárukou</td><td>2,06 až 2,79 €</td><td>celé období</td></tr><tr><td>Přímo od GamsGo, jeden měsíc</td><td>5,49 €</td><td>v ceně</td></tr><tr><td>Oficiální cena, jak ji uvádí GamsGo</td><td>19,99 €</td><td>–</td></tr></tbody></table><figcaption>Netflix Premium na gamsgo.com, stav k 23. 12. 2026</figcaption></figure>\n<p>Rozdíl mezi 1,87 € a 2,06 € je pár korun. Přesto za něj dostanete záruku na celý měsíc místo na polovinu, takže nejlevnější nabídku přeskočte. Cena 4,60 € v reklamě se nevztahuje na jeden měsíc, u něj systém ukázal 5,49 €.</p>\n<p>Další služby na úvodní stránce: ChatGPT Plus od 4,16 €, YouTube Premium od 4,17 € a SkyShowtime od 2,83 € měsíčně.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/gamsgo-uvod-2026-12.webp\" alt=\"Úvodní stránka GamsGo s cenami předplatného v eurech\" loading=\"lazy\"><figcaption>Úvodní stránka GamsGo, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"vraceni-penez-co-zasady-opravdu-rikaji\">Vrácení peněz: co zásady opravdu říkají</h2>\n<p>Hlavní lákadlo je „worry-free refund“. Zásady vrácení jsou ale podstatně přísnější než reklama:</p>\n<ul>\n<li>Do 24 hodin od nákupu GamsGo vrátí peníze, ale za <strong>poplatek za zpracování</strong>.</li>\n<li>Vrací se při duplicitní platbě, nedoručení nebo technické závadě, kterou doložíte.</li>\n<li>U předplatného používaného déle než 30 dní se strhává servisní poplatek <strong>kolem 15 %</strong> (hodnota se může lišit).</li>\n<li>U variant „No Warranty“ platí záruka jen v okamžiku předání.</li>\n<li>Nevrací se, když jste porušili pravidla používání. Zásady výslovně uvádějí sdílení účtu s neoprávněnými uživateli, používání na zařízení mimo povolená (jedno zařízení, bez televize, pokud není uvedeno jinak) nebo komerční využití.</li>\n<li>Po vrácení můžete u některých služeb vypadnout z Premium Family Group a 12 měsíců se nesmíte připojit k jinému rodinnému plánu.</li>\n<li>Vrácení do peněženky GamsGo je bez poplatků, na původní platební metodu může být pomalejší a dražší.</li>\n</ul>\n<figure><img alt=\"GamsGo: zásady vrácení, výpočet vrácené částky a poplatků, stav k 17. 10. 2026\" height=\"620\" src=\"/wp-content/uploads/2026/10/gamsgo-vraceni-castky-2026-10.webp\" width=\"1100\"/><figcaption>Zásady vrácení na gamsgo.com, stav k 17. 10. 2026</figcaption></figure>\n<p>Na závěr zásad stojí věta, že <strong>všechna vrácení jsou na výhradním uvážení GamsGo</strong>. Placená ochrana GamsCare+ je volitelná a její poplatek se nevrací.</p>\n<h2 id=\"podpora\">Podpora</h2>\n<p>Web slibuje podporu 24/7 s odpovědí do 12 hodin (zásady vrácení uvádějí snahu odpovědět do 24 hodin). Jazyky podpory a konkrétní kontaktní kanály jsme neověřovali, web odkazuje na stránky Contact Us a Help Center.</p>\n<h2 id=\"rizika-o-kterych-se-v-reklame-nemluvi\">Rizika, o kterých se v reklamě nemluví</h2>\n<p>GamsGo obchoduje s přístupem k účtům a profilům třetích služeb. Provozovatelé streamovacích služeb sdílení účtu mimo domácnost často omezují. Podmínky jednotlivých služeb jsme neověřovali, ověřte si je u konkrétní služby, než zaplatíte. Z toho plyne praktické riziko, že přístup skončí a vrácení peněz bude jen částečné. Heslo ke sdílenému nebo cizímu účtu navíc zná někdo další. Proto si k takovému účtu nikdy nevolte heslo, které používáte jinde.</p>\n<h2 id=\"je-gamsgo-bezpecne\">Je GamsGo bezpečné?</h2>\n<p>Pro platbu spíš ano, web uvádí šifrování a standard PCI DSS. Slabé místo je účet samotný:</p>\n<ul><li>Heslo k němu zná i někdo další, neukládejte do něj nic osobního.</li><li>GamsGo u Netflixu počítá s přihlášením na jednom zařízení.</li><li>Do vlastního účtu, třeba Googlu, cizí osobu nepouštějte. Slevu kvůli tomu oželte.</li><li>Kupujte na měsíc. U ročního nákupu riskujete dvanáctkrát víc.</li></ul>\n<h2 id=\"pro-koho-je-gamsgo\">Pro koho je GamsGo</h2>\n<p>Dává smysl tomu, kdo chce ušetřit na jedné službě na pár měsíců a unese, že přístup může skončit dřív. Nehodí se k jedinému předplatnému, na kterém závisí práce nebo kde máte uloženou historii. Pokud ho zkusíte, vybírejte prodejce s vysokým hodnocením a dlouhou zárukou, kupujte po měsících a ne na rok dopředu.</p>\n<p>Vlastní účet za běžnou cenu popisuje naše recenze <a href=\"/oneplay-cena-a-recenze/\">Oneplay</a>. Stojí víc, zato víte, komu platíte a kdo za službu ručí.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>GamsGo je skutečná britská společnost s nabídkou, která je opravdu levná, ale cenu platíte nejistotou: přístup může skončit, záruka trvá 15 až 30 dní a o vrácení rozhoduje GamsGo. Doporučit ho jako náhradu oficiálního předplatného nemůžeme. Jako levný zkušební nákup na krátko je použitelný, pokud znáte pravidla vrácení a nespoléháte se na něj.</p>",
+ "faq": [
+  [
+   "Je GamsGo podvod?",
+   "Firma v britském rejstříku existuje a podmínky zveřejňuje. Prodává ale přístup k cizím účtům, který může skončit."
+  ],
+  [
+   "Kolik stojí Netflix přes GamsGo?",
+   "K 23. 12. 2026 od 1,87 € měsíčně u prodejců a 5,49 € za jeden měsíc přímo od GamsGo."
+  ],
+  [
+   "Vrátí GamsGo peníze?",
+   "Žádost do 24 hodin posoudí a účtuje poplatek. Po 30 dnech strhává kolem 15 % a konečné slovo si nechává."
+  ],
+  [
+   "Dostanu vlastní účet Netflix?",
+   "U nejlevnějších nabídek ne, jen profil na sdíleném účtu. Celý účet se prodává jako Full Access."
+  ],
+  [
+   "Máte s GamsGo vlastní zkušenost?",
+   "Ne. Prošli jsme nabídku a zásady vrácení, nic jsme nekoupili."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Netflix od GamsGo (23. 12. 2026)",
+   "https://www.gamsgo.com/details/netflix"
+  ],
+  [
+   "Netflix na marketplace (23. 12. 2026)",
+   "https://www.gamsgo.com/marketplace/netflix-premium-1-month"
+  ],
+  [
+   "Zásady vrácení peněz (23. 12. 2026)",
+   "https://www.gamsgo.com/refund-policy"
+  ],
+  [
+   "Britský rejstřík: GAMESGO LIMITED (13. 10. 2026)",
+   "https://find-and-update.company-information.service.gov.uk/company/13934217"
+  ]
+ ],
+ "porovnani": [
+  "oneplay-cena-a-recenze"
+ ],
+ "overeno": "2026-12-23"
 }

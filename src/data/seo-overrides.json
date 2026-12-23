@@ -285,7 +285,9 @@
   "desc": "Honor 90 Lite za 5 999 Kč: velký displej, 8 GB paměti a 5G, ale mono zvuk a žádná odolnost proti vodě. Komu bude stačit."
  },
  "/investown-crowdfunding-platforma-recenze-zkusenosti-poplatky/": {
-  "desc": "Investown: nízký vstup a výnosy kolem 10 %, za brzké ukončení ale zaplatíte 0,9 % z investice. Poplatky, rizika a zkušenosti."
+  "desc": "Investown uvádí průměrný výnos 8,7 % ročně. Kolik úvěrů selhalo, kolik stojí předčasný prodej, jak se výnos daní a kolik zbyde z 10 000 Kč.",
+  "title": "Investown recenze: výnos, poplatky, zdanění a rizika",
+  "h1": "Investown recenze: výnos 8,7 % ročně, ale v roce 2025 selhalo 6,76 % úvěrů"
  },
  "/irobot-roomba-combo-j7-recenze-spickoveho-robotickeho-vysavace-s-funkci-mopovani/": {
   "desc": "Kartáček zvládne vlasy a srst do délky 15 centimetrů, mopování přidává praktickou funkci a základna se vyprazdňuje sama."
@@ -437,7 +439,9 @@
   "desc": "mBank: vedení účtu i eurové platby zdarma, výběr pod 1 500 Kč ale stojí 29 Kč. Poplatky, spoření a komu se běžný účet vyplatí."
  },
  "/recenze-modivo-cz/": {
-  "desc": "Modivo.cz: doprava zdarma od 1 500 Kč, vrácení do 14 dní, s MODIVOclub do 30. Na co si dát pozor u partnerského zboží."
+  "desc": "Modivo vrací peníze do 14 dnů, členům klubu nabízí 30 dnů. Doprava je zdarma od 1 500 Kč, jinak 89 nebo 99 Kč. Kdy se vyplatí MODIVOclub GOLD.",
+  "title": "Modivo recenze: vrácení zboží, doprava a klub GOLD",
+  "h1": "Modivo recenze: vrácení do 14 dnů, s klubem do 30, doprava od 89 Kč"
  },
  "/recenze-mpujcka-od-mbank-flexibilni-bankovni-pujcka-bez-poplatku/": {
   "desc": "mPůjčka od mBank: úrok od 4,49 %, RPSN 4,59 %, až 1 200 000 Kč. Na nejnižší sazbu dosáhne jen část klientů. Podmínky a příklad."
@@ -630,7 +634,9 @@
   "desc": "Upgates: e-shop od 290 Kč měsíčně a 30 dní zdarma. Co jednotlivé tarify umí, kde narazíte a pro jak velký obchod se hodí."
  },
  "/recenze-usetreno-cz-propocitejte-a-srovnejte-pojisteni/": {
-  "desc": "Ušetřeno.cz srovná pojištění i energie, do dvou hodin volá specialista. Jak přesné srovnání je a co si pohlídat."
+  "desc": "Ušetřeno.cz není podvod, patří do skupiny ČSOB a srovnání je zdarma. Na čem vydělává, co umí srovnat a na co se před podpisem zeptat.",
+  "title": "Ušetřeno.cz recenze: kdo za ním stojí a kolik stojí",
+  "h1": "Ušetřeno.cz recenze: srovnávač ze skupiny ČSOB, podvod to není"
  },
  "/recenze-veepn-stoji-tato-vpn-za-vyzkouseni/": {
   "desc": "VeePN Pro: 2,49 $ měsíčně, zaplatíte ale 69,72 $ najednou za 28 měsíců. Servery, rychlost a co neříká o ceně obnovení."
@@ -973,5 +979,40 @@
   "title": "Lobey recenze: zkušenosti s vrácením, doprava, cena",
   "desc": "Kosmetiku Lobey nejde vrátit do 14 dnů bez důvodu. Garance platí 40 dní jen při nežádoucí reakci. Doprava 79 až 109 Kč, od 1 600 Kč zdarma.",
   "h1": "Lobey recenze: vrácení kosmetiky, garance 40 dní a doprava zdarma od 1 600 Kč"
+ },
+ "/recenze-hardwarove-penezenky-trezor/": {
+  "title": "Trezor recenze: Model T, Safe 3, Safe 5 a ceny",
+  "desc": "Trezor Model T se už neprodává, aktualizace má mít do roku 2031. Kolik stojí Safe 3, Safe 5 a Safe 7, čím se liší a kdy se peněženka vyplatí.",
+  "h1": "Trezor recenze: Model T skončil, Safe 3 stojí 964 Kč a Safe 5 1 952 Kč"
+ },
+ "/recenze-sluzby-idealni-najemce/": {
+  "title": "Ideální nájemce (Livendo) recenze: provize a podmínky",
+  "desc": "Ideální nájemce se jmenuje Livendo. Majiteli vyplácí 84 až 88 % tržního nájmu. Kdy se vyplatí Garant Plus a co dostanete, když je byt prázdný.",
+  "h1": "Ideální nájemce je nově Livendo: kolik z nájmu dostanete a co při prázdném bytě"
+ },
+ "/recenze-rohlik-cz-online-supermarket/": {
+  "title": "Rohlík.cz recenze: cena dopravy, minimum a Xtra",
+  "desc": "Kolik stojí doprava z Rohlíku, od kolika je zdarma a proč ji uvidíte až po zadání adresy. Minimum je 749 Kč, Xtra za 199 Kč měsíčně.",
+  "h1": "Rohlík.cz recenze: cena dopravy, minimum 749 Kč a kdy se vyplatí Xtra"
+ },
+ "/recenze-about-you-cz/": {
+  "title": "About You recenze: vrácení, výměna, zrušení a doprava",
+  "desc": "Vrácení About You je zdarma do 30 dnů, výměna velikosti ale nejde. Kdy přijdou peníze, jestli jde objednávka zrušit a co se nevrací u dobírky.",
+  "h1": "About You recenze: vrácení zboží do 30 dnů zdarma, výměna nejde"
+ },
+ "/recenze-carvago/": {
+  "title": "Carvago recenze: poplatky, CarAudit, záruka a kupón",
+  "desc": "K ceně auta u Carvaga přičtěte CarAudit za 2 990 Kč a dopravu od 7 890 Kč. Co když auto neprojde kontrolou, jak funguje vrácení a záruka.",
+  "h1": "Carvago recenze: kolik doopravdy stojí ojeté auto s dovozem"
+ },
+ "/recenze-gamsgo/": {
+  "title": "GamsGo recenze: je bezpečné? Netflix, záruka, vrácení",
+  "desc": "GamsGo prodává profil na Netflixu od 1,87 € měsíčně. Proč to není totéž jako vlastní předplatné, kdy vrátí peníze a kolik si z nich strhne.",
+  "h1": "GamsGo recenze: Netflix od 1,87 €, ale přístup může kdykoli skončit"
+ },
+ "/recenze-investicni-platformy-fondee-zkusenosti-a-nazory/": {
+  "title": "Fondee recenze: poplatky, výnos a bezpečnost",
+  "desc": "Fondee si účtuje 1,09 % ročně a láká na výnos až 10,5 %. Spočítali jsme, kolik zbyde z 2 000 Kč měsíčně za 10 let a co se stane při krachu.",
+  "h1": "Fondee recenze: kolik zbyde po poplatku 1,09 % a co znamená „až 10,5 %“"
  }
 }

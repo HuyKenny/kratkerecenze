@@ -1,9 +1,9 @@
 {
  "id": 2646,
  "path": "/recenze-sluzby-idealni-najemce/",
- "title": "Ideální nájemce recenze: 80 až 88 % z nájmu, výplata při prázdném bytě a smlouva",
+ "title": "Ideální nájemce je nově Livendo: kolik z nájmu dostanete a co při prázdném bytě",
  "date": "2023-10-16T09:31:50Z",
- "modified": "2026-10-17T20:18:51Z",
+ "modified": "2026-12-23T19:15:14Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/ideln-njemce-homepage-2026-10.webp",
   "alt": "Ideální nájemce: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,87 +15,130 @@
   117
  ],
  "tags": [],
- "skore": 5.5,
- "shrnuti": "Garantovaný nájem: majiteli zůstane podle varianty 80 až 88 % tržního nájmu. U varianty Garant při prázdném bytě jen 1 Kč, u Garant Plus až 50 %. Smlouva je na 2 až 5 let s tříměsíční výpovědí.",
+ "skore": 6.0,
+ "shrnuti": "Ideální nájemce se přejmenoval na Livendo. Majitel dostává 84 nebo 88 % tržního nájmu, případně pevnou částku. U varianty Garant je při prázdném bytě výplata jen 1 Kč, od dvou prázdných měsíců v roce vychází lépe Garant Plus.",
  "klady": [
-  "Zveřejněné podíly z nájmu (88 %, 84 %, fixní částka)",
-  "Firma přebírá hledání nájemníků, opravy, předání bytu i vyúčtování",
-  "Prověření nájemníků v 7 českých a 10 slovenských registrech podle webu",
-  "Tříměsíční výpověď ve smlouvě na 2 až 5 let",
-  "Zveřejněný provozovatel s IČO a pevnou linkou",
-  "Nevázaná první schůzka zdarma"
+  "Zveřejněný podíl z nájmu: 88 %, 84 % nebo pevná částka",
+  "Neplatiče podle webu řeší firma",
+  "Elektřinu a plyn nově převádí na sebe",
+  "Prověření v 7 českých a 10 slovenských registrech",
+  "Výpověď ve třech měsících",
+  "Působí ve 14 městech, úvodní konzultace zdarma"
  ],
  "zapory": [
-  "Majitel se vzdává 12 až 20 % tržního nájmu",
-  "Při prázdném bytě platí varianta Garant jen 1 Kč",
-  "Nedoplatek za energie majitel nejdřív zaplatí ze svého",
-  "Smlouva a definice opotřebení nejsou na webu",
-  "Čísla firmy (5 700 bytů, jednička v pronájmech) jsou jen tvrzení",
-  "Seznam měst na webu si protiřečí"
+  "Majitel se vzdá 12 až 16 % tržního nájmu",
+  "Garant při prázdném bytě vyplatí jen 1 Kč",
+  "Smlouvu ani definici opotřebení web nezveřejňuje",
+  "Agenda SVJ stojí další 1 % z nájmu",
+  "U starších smluv mohou platit jiná pravidla pro energie"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 6,
-   "zduvodneni": "Podíl z nájmu je 80 až 88 %. Za to firma přebírá práci i riziko neplatiče, majitel se ale vzdává 12 až 20 % nájmu.",
-   "zdroj": "idealninajemce.cz (jak služba funguje), 13. 10. 2026"
+   "zduvodneni": "Za klid platíte 12 až 16 % nájmu, u bytu za 20 000 Kč asi 29 až 38 tisíc ročně.",
+   "zdroj": "livendo.cz (varianty), 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 7,
-   "zduvodneni": "Proces od schůzky po výplatu je popsaný po krocích. Službu jsme sami nevyužili a hodnocení klientů jsou vybraná firmou.",
-   "zdroj": "idealninajemce.cz, 13. 10. 2026"
+   "zduvodneni": "Firma přebírá inzerci, smlouvy, opravy i energie. Sami jsme nevyužili.",
+   "zdroj": "livendo.cz (jak to funguje), 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
    "hodnota": 6,
-   "zduvodneni": "Při prázdném bytě platí varianta Garant 1 Kč, smlouva trvá 2 až 5 let a nedoplatek za energie majitel nejdřív platí sám. Smlouvu web nezveřejňuje.",
-   "zdroj": "idealninajemce.cz (varianty, FAQ), 13. 10. 2026"
+   "zduvodneni": "Výplata 1 Kč při prázdném bytě je uvedená, smlouva veřejná není.",
+   "zdroj": "livendo.cz, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 7,
-   "zduvodneni": "Provozovatel s IČO od roku 2011, telefon, klientská zóna a havarijní linka 24 hodin podle webu.",
-   "zdroj": "idealninajemce.cz (kontakt), ARES, 13. 10. 2026"
+   "zduvodneni": "Firma v ARES od roku 2011, linka 222 70 30 30, pobočky v Praze a Brně.",
+   "zdroj": "livendo.cz, ARES, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
    "hodnota": 7,
-   "zduvodneni": "Pro majitele, který chce pasivní příjem a nevadí mu nižší výnos a vázanost na 2 až 5 let.",
-   "zdroj": "idealninajemce.cz, 13. 10. 2026"
+   "zduvodneni": "Pro majitele, kteří nechtějí pronájem řešit sami.",
+   "zdroj": "livendo.cz, 23. 12. 2026"
   }
  ],
  "zdroj": "reserse",
  "odkaz": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=148dee30",
  "toc": [
   [
-   "kolik-z-najmu-dostanete",
-   "Kolik z nájmu dostanete"
+   "co-se-zmenilo-s-nazvem-livendo",
+   "Co se změnilo s názvem Livendo"
   ],
   [
-   "co-firma-za-majitele-dela",
-   "Co firma za majitele dělá"
+   "provize-kolik-z-najmu-vam-zbyde",
+   "Provize: kolik z nájmu vám zbyde"
   ],
   [
-   "smlouva-a-energie",
-   "Smlouva a energie"
+   "co-za-to-firma-dela",
+   "Co za to firma dělá"
   ],
   [
-   "kdo-nese-riziko-neplatice",
-   "Kdo nese riziko neplatiče"
+   "kde-sluzbu-vyuzijete-praha-brno-a-dalsi",
+   "Kde službu využijete: Praha, Brno a další"
   ],
   [
-   "cisla-ktera-firma-uvadi",
-   "Čísla, která firma uvádí"
+   "co-si-nechat-napsat-do-smlouvy",
+   "Co si nechat napsat do smlouvy"
   ],
   [
-   "kdo-sluzbu-provozuje-a-jak-se-ozvat",
-   "Kdo službu provozuje a jak se ozvat"
+   "pro-koho-se-sluzba-hodi",
+   "Pro koho se služba hodí"
   ],
   [
-   "pro-koho-je-a-verdikt",
-   "Pro koho je a verdikt"
+   "verdikt",
+   "Verdikt"
   ]
  ],
- "body": "<p>Ideální nájemce není realitka, která vám byt pronajme za provizi. Je to <strong>garantovaný nájem</strong>: firma od majitele byt převezme, sama ho podnajímá a majiteli posílá pevně dohodnutou část tržního nájmu. Proto dává smysl řešit jednu otázku: kolik z nájmu vám zbyde a co se stane, když je byt prázdný. Odpovědi jsme ověřili na webu idealninajemce.cz (stránka Jak naše služba funguje, kontakt) a v ARES k 13. 10. 2026. Službu jsme sami nevyužili, popisujeme podmínky, které firma zveřejňuje.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Co web uvádí</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Výnos majitele</td>\n<td>88 % z tržního nájmu (Garant), 84 % (Garant Plus), fixní nájemné (Garant Fix)</td>\n</tr>\n<tr>\n<td>Smlouva</td>\n<td>2 až 5 let, výpověď tři měsíce, lze prodloužit</td>\n</tr>\n<tr>\n<td>Energie</td>\n<td>zpravidla zůstávají na majiteli; nedoplatek zaplatíte dodavateli a firma ho po zpracování vrátí</td>\n</tr>\n<tr>\n<td>Úvodní schůzka</td>\n<td>zdarma</td>\n</tr>\n<tr>\n<td>Kontakt</td>\n<td>+420 222 70 30 30, info@idealninajemce.cz, po až pá 8:30 až 18:00, při havárii 24 hodin denně</td>\n</tr>\n<tr>\n<td>Provozovatel</td>\n<td>UlovDomov.cz s.r.o., Lazaretní 925/9, Brno, IČO 29300631, v rejstříku od 17. 12. 2011</td>\n</tr>\n</tbody>\n</table><figcaption>Přehled na jednu stránku: Ideální nájemce, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"kolik-z-najmu-dostanete\">Kolik z nájmu dostanete</h2>\n<p>Web uvádí tři varianty spolupráce a výnos majitele uvádí jako podíl z tržního nájmu, zbytek si nechává firma:</p>\n<ul>\n<li><strong>Garant:</strong> 88 % z tržní ceny nájmu, při neobsazenosti nájem 1 Kč</li>\n<li><strong>Garant Plus:</strong> 84 % z tržní ceny, při neobsazenosti až 50 % nájmu (označená jako nejoblíbenější)</li>\n<li><strong>Garant Fix:</strong> fixní nájemné podle smlouvy a fixní částka měsíčně i při neobsazenosti</li>\n</ul>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Varianta</th>\n<th>Podíl z tržního nájmu</th>\n<th>Při neobsazenosti bytu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Garant</td>\n<td>88 %</td>\n<td>nájem 1 Kč</td>\n</tr>\n<tr>\n<td>Garant Plus</td>\n<td>84 %</td>\n<td>až 50 % nájmu</td>\n</tr>\n<tr>\n<td>Garant Fix</td>\n<td>fixní nájemné podle smlouvy</td>\n<td>fixní částka měsíčně</td>\n</tr>\n</tbody>\n</table><figcaption>Varianty spolupráce Ideální nájemce, stav k 17. 10. 2026</figcaption></figure>\n<figure><img alt=\"Ideální nájemce: varianty spolupráce Garant, Garant Plus a Garant Fix, stav k 13. 10. 2026\" height=\"860\" src=\"/wp-content/uploads/2026/10/idealni-najemce-varianty-2026-10-2026-10.webp\" width=\"1100\"/><figcaption>Varianty spolupráce na webu Ideální nájemce, stav k 13. 10. 2026.</figcaption></figure>\n<p>V nejčastějších dotazech firma uvádí, že majitel dostává 80 až 88 % tržního nájmu podle varianty. Rozdíl mezi 88 a 80 % je u nájmu 20 000 Kč přibližně 1 600 Kč měsíčně, V praxi tedy platí: čím vyšší podíl, tím slabší jistota při prázdném bytě. U varianty Garant vám firma při neobsazenosti platí 1 Kč.</p>\n<h2 id=\"co-firma-za-majitele-dela\">Co firma za majitele dělá</h2>\n<p>Web slibuje: nafotit a inzerovat byt (mimo jiné na portálu UlovDomov.cz), vybrat podnájemníka, sepsat smlouvy, zařídit předání bytu, vyřešit opravy, havárie a vyúčtování služeb a po skončení byt uklidit a vrátit v původním stavu, s přihlédnutím k běžnému opotřebení. Podnájemníky prověřuje podle firmy v 7 českých a 10 slovenských registrech. Byt se podle webu obsazuje v průměru do jednoho měsíce. Vy s podnájemníkem nekomunikujete. Nově lze za 1 % z tržního nájmu navíc přidat správu agendy se SVJ nebo družstvem.</p>\n<h2 id=\"smlouva-a-energie\">Smlouva a energie</h2>\n<p>Smlouva se uzavírá na dva až pět let s tříměsíční výpovědí a lze ji prodloužit. Energie podle FAQ zůstávají zpravidla na majiteli. Firma při předání i ukončení opíše stavy měřidel a po vašem zaslání podkladů zpracuje vyúčtování. Případný nedoplatek zaplatíte dodavateli a firma vám ho po zpracování vrátí. To je zásadní detail: peníze vám nejdřív odejdou z vlastního účtu.</p>\n<h2 id=\"kdo-nese-riziko-neplatice\">Kdo nese riziko neplatiče</h2>\n<p>Podle webu je „váš nájemník my“ a riziko neplatících podnájemníků přebírá firma, nájemné vám přichází „na den přesně“. Za poškození bytu nad rámec běžného opotřebení firma slibuje opravu na vlastní náklady. Detaily plnění jsou ale ve smlouvě, kterou web nezveřejňuje. Proto si před podpisem vyžádejte: přesnou definici neobsazenosti, kdy začíná výplata při prázdném bytě, vymezení běžného opotřebení, podmínky a lhůty předávacího protokolu a to, co se děje při předčasném ukončení. Web uvádí, že firma funguje od roku 2016, takže tohle není nová služba, ale to o smlouvě nic neříká.</p>\n<h2 id=\"cisla-ktera-firma-uvadi\">Čísla, která firma uvádí</h2>\n<p>Firma se prezentuje jako jednička v pronájmech v Česku s více než 5 700 nemovitostmi ve správě, portfoliem 34 mld. Kč a 15 700 spokojenými klienty. Jde o tvrzení firmy, nezávisle jsme je neověřovali. Ukázky hodnocení na webu jsou vybraná hodnocení z Googlu a Seznamu. Působí podle webu ve čtrnácti městech a okolí, od Prahy a Brna po Slaný nebo Jablonec nad Nisou. Text FAQ ale říká „8 krajských měst“, takže seznam měst se na webu liší. Pokud nejste v seznamu, firma deklaruje, že zájem posoudí.</p>\n<h2 id=\"kdo-sluzbu-provozuje-a-jak-se-ozvat\">Kdo službu provozuje a jak se ozvat</h2>\n<p>Provozovatelem je UlovDomov.cz s.r.o., Lazaretní 925/9, Brno, IČO 29300631, v rejstříku od 17. 12. 2011. Telefon +420 222 70 30 30, e-mail info@idealninajemce.cz, pondělí až pátek 8:30 až 18:00, při havárii podle webu 24 hodin denně. Klienti řeší požadavky přes online klientskou zónu. Úvodní schůzka je zdarma, firma se zájemci obvykle ozve do dvou hodin, o víkendu a svátcích nejpozději do dvou dnů.</p>\n<h2 id=\"pro-koho-je-a-verdikt\">Pro koho je a verdikt</h2>\n<p>Vyplatí se majiteli, který chce stálý příjem bez starostí a je ochotný vzdát se 12 až 16 % tržního nájmu. Nehodí se tomu, kdo chce maximum z bytu, nechce se vázat na 2 až 5 let nebo potřebuje jistotu příjmu i při prázdném bytě, protože ta je jen u Garant Plus a Garant Fix.</p>\n<p><strong>Verdikt:</strong> nabídka je srozumitelná a ceny jsou zveřejněné, ale „garance“ má podmínky. Nejdůležitější číslo je podíl z tržního nájmu a výplata při neobsazenosti. Před podpisem si nechte spočítat tři varianty a smlouvu projděte s právníkem.</p>"
+ "body": "<p>Ideální nájemce si nebere klasickou provizi, ale nechá si 12 až 16 % tržního nájmu. Zbytek vám posílá každý měsíc. Služba se nově jmenuje Livendo Comfort, starý web na ni přesměrovává a zároveň se změnila i pravidla pro energie.</p>\n<p>Podmínky jsme četli na livendo.cz 23. 12. 2026 a firmu ověřili v ARES. Byt jsme jí nesvěřili, vzorovou smlouvu web nezveřejňuje.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Provozovatel</td><td>Livendo s.r.o., Lazaretní 925/9, Brno, IČO 29300631 (dříve UlovDomov.cz s.r.o.)</td></tr><tr><td>Podíl majitele</td><td>88 % (Garant), 84 % (Garant Plus), pevná částka (Garant Fix)</td></tr><tr><td>Délka smlouvy</td><td>2 až 5 let, tříměsíční výpověď</td></tr><tr><td>Energie</td><td>elektřinu a plyn firma standardně převádí na sebe</td></tr><tr><td>Správa agendy SVJ</td><td>za 1 % z tržního nájmu navíc</td></tr><tr><td>Kde působí</td><td>14 měst včetně Prahy a Brna</td></tr><tr><td>Kontakt</td><td>222 70 30 30, info@livendo.cz</td></tr></tbody></table><figcaption>Ideální nájemce / Livendo Comfort, stav k 23. 12. 2026</figcaption></figure>\n<h2 id=\"co-se-zmenilo-s-nazvem-livendo\">Co se změnilo s názvem Livendo</h2>\n<p>Pod jednu značku se spojily Ideální nájemce, UlovDomov, Houmy a Sian. Provozovatelem zůstává stejná brněnská firma se stejným IČO, jen se přejmenovala.</p>\n<p>Pro majitele je podstatnější druhá změna. Ještě v říjnu web uváděl, že energie zpravidla zůstávají na majiteli a nedoplatek nejdřív platí on. Dnes píše, že elektřinu a plyn převádí na sebe a přeplatky i nedoplatky řeší s dodavatelem sama. Máte-li starší smlouvu, platí pro vás to, co je v ní.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/livendo-uvod-2026-12.webp\" alt=\"Úvodní stránka Livendo s oznámením o spojení značek Ideální nájemce, UlovDomov, Houmy a Sian\" loading=\"lazy\"><figcaption>Livendo po přejmenování, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"provize-kolik-z-najmu-vam-zbyde\">Provize: kolik z nájmu vám zbyde</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Varianta</th><th>Obsazený byt</th><th>Prázdný byt</th></tr></thead><tbody><tr><td>Garant</td><td>88 % tržního nájmu</td><td>1 Kč</td></tr><tr><td>Garant Plus</td><td>84 % tržního nájmu</td><td>až 50 % nájmu</td></tr><tr><td>Garant Fix</td><td>pevná částka podle smlouvy</td><td>pevná částka podle smlouvy</td></tr></tbody></table><figcaption>Varianty spolupráce, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/livendo-varianty-2026-12.webp\" alt=\"Varianty Garant, Garant Plus a Garant Fix na webu Livendo\" loading=\"lazy\"><figcaption>Tři varianty správy pronájmu, stav k 23. 12. 2026.</figcaption></figure>\n<p>Garant vypadá výhodněji, jenže při prázdném bytě vám pošle korunu. Kolik to dělá za rok u bytu s tržním nájmem 20 000 Kč:</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Prázdné měsíce</th><th>Garant</th><th>Garant Plus</th><th>Pronájem vlastními silami</th></tr></thead><tbody><tr><td>0</td><td>211 200 Kč</td><td>201 600 Kč</td><td>240 000 Kč</td></tr><tr><td>1</td><td>193 601 Kč</td><td>až 193 200 Kč</td><td>220 000 Kč</td></tr><tr><td>2</td><td>176 002 Kč</td><td>až 184 800 Kč</td><td>200 000 Kč</td></tr></tbody></table><figcaption>Náš modelový výpočet. U Garant Plus počítáme s polovinou z 84% nájmu.</figcaption></figure>\n<p>S jedním prázdným měsícem jsou obě varianty nastejno. Od druhého se vyplatí Garant Plus. U celoročně obsazeného bytu vás služba proti pronájmu vlastními silami stojí 28 800 nebo 38 400 Kč ročně. Za to se o nic nestaráte a neplatiče řeší někdo jiný.</p>\n<h2 id=\"co-za-to-firma-dela\">Co za to firma dělá</h2>\n<ul><li>Byt nafotí, inzeruje a obsadí, v průměru do jednoho měsíce.</li><li>Zájemce prověří v 7 českých a 10 slovenských registrech.</li><li>Zařídí smlouvy, předání, opravy i havárie, linka pro nájemníky běží nonstop.</li><li>Na konci byt vyklidí a vrátí v původním stavu s přihlédnutím k běžnému opotřebení.</li></ul>\n<p>Právně je vaším nájemníkem Livendo a lidé v bytě jsou podnájemníci. Když nezaplatí, je to podle webu starost firmy, ne vaše.</p>\n<h2 id=\"kde-sluzbu-vyuzijete-praha-brno-a-dalsi\">Kde službu využijete: Praha, Brno a další</h2>\n<p>V častých dotazech je seznam 14 měst: Praha, Brno, Olomouc, Ostrava, Plzeň, Pardubice, Hradec Králové, České Budějovice, Liberec, Jablonec nad Nisou, Kladno, Beroun, Slaný a Zlín. Pobočky má firma v Praze ve Vinohradské ulici, v Brně v Lazaretní a v Bratislavě.</p>\n<h2 id=\"co-si-nechat-napsat-do-smlouvy\">Co si nechat napsat do smlouvy</h2>\n<ol><li>Odkdy se byt považuje za neobsazený a jak dlouho dostáváte sníženou částku.</li><li>Z čeho se počítá „až 50 %“ u varianty Garant Plus.</li><li>Kdo a kdy určuje tržní nájem, když ceny ve městě porostou.</li><li>Co je běžné opotřebení a kdo platí nový spotřebič.</li><li>Jak probíhá odchod před koncem smlouvy.</li></ol>\n<h2 id=\"pro-koho-se-sluzba-hodi\">Pro koho se služba hodí</h2>\n<p>Pro majitele, který bydlí daleko, má bytů víc nebo nechce řešit telefonáty nájemníků. Kdo má čas a jeden byt v dobré lokalitě, vydělá víc sám. S inzercí bez realitky pomůže <a href=\"/recenze-bezrealitky-cz-prodej-a-pronajem-nemovitosti-bez-zprostredkovatele/\">Bezrealitky.cz</a>, kde platíte jen za inzerát.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Podíly z nájmu firma zveřejňuje a převod energií na ni je krok k lepšímu. „Garantovaný nájem“ však u nejvýnosnější varianty znamená při prázdném bytě jednu korunu. Než podepíšete, spočítejte si variantu Garant Plus nebo Fix a smlouvu si nechte předem poslat.</p>",
+ "faq": [
+  [
+   "Jakou provizi si bere Ideální nájemce?",
+   "Nechá si 12 % tržního nájmu u varianty Garant nebo 16 % u Garant Plus. U Garant Fix se domluví pevná částka."
+  ],
+  [
+   "Proč se Ideální nájemce jmenuje Livendo?",
+   "Firma spojila značky Ideální nájemce, UlovDomov, Houmy a Sian. IČO zůstalo stejné."
+  ],
+  [
+   "Co dostanu, když je byt prázdný?",
+   "U varianty Garant 1 Kč, u Garant Plus až 50 % nájmu a u Garant Fix pevnou částku podle smlouvy."
+  ],
+  [
+   "Funguje Ideální nájemce v Brně a v Praze?",
+   "Ano, v obou městech má i pobočku. Celkem uvádí 14 měst."
+  ],
+  [
+   "Na jak dlouho se smlouva uzavírá?",
+   "Na dva až pět let s tříměsíční výpovědí."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Livendo Comfort: jak to funguje a varianty (23. 12. 2026)",
+   "https://livendo.cz/livendo-comfort/jak-to-funguje"
+  ],
+  [
+   "Časté dotazy a seznam měst (23. 12. 2026)",
+   "https://livendo.cz/caste-dotazy"
+  ],
+  [
+   "Kontakty a pobočky (23. 12. 2026)",
+   "https://livendo.cz/kontakt"
+  ],
+  [
+   "ARES: Livendo s.r.o. (23. 12. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=29300631"
+  ]
+ ],
+ "porovnani": [
+  "recenze-bezrealitky-cz-prodej-a-pronajem-nemovitosti-bez-zprostredkovatele"
+ ],
+ "overeno": "2026-12-23"
 }

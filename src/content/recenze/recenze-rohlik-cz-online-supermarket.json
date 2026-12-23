@@ -1,9 +1,9 @@
 {
  "id": 4790,
  "path": "/recenze-rohlik-cz-online-supermarket/",
- "title": "Rohlík.cz recenze: minimální objednávka, doprava a Xtra",
+ "title": "Rohlík.cz recenze: cena dopravy, minimum 749 Kč a kdy se vyplatí Xtra",
  "date": "2026-10-10T19:11:16Z",
- "modified": "2026-10-28T17:55:06Z",
+ "modified": "2026-12-23T19:15:25Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/rohlik-homepage-2026-10.webp",
   "alt": "Rohlik.cz: úvodní stránka online supermarketu, stav k 10. 10. 2026",
@@ -15,31 +15,30 @@
   121
  ],
  "tags": [],
- "skore": 7,
- "shrnuti": "Široký online supermarket s rozvozem do hodinových oken, podporou 7–23 a reklamacemi v účtu. Bez Xtra je ale minimum 749 Kč, expres do 90 minut je jen pro členy a lákavých 166 Kč měsíčně za Xtra je cena ročního tarifu, měsíčně je to 199 Kč.",
+ "skore": 7.0,
+ "shrnuti": "Online supermarket s doručením do hodinového okna a podporou denně 7–23. Domů je minimum 749 Kč, cena dopravy závisí na adrese, čase a velikosti nákupu. Klub Xtra stojí 199 Kč měsíčně a průměrnému členovi po odečtení ceny ušetří 170 Kč za čtvrt roku.",
  "klady": [
-  "Rozvoz do hodinových oken a možnost vyzvednout nákup v Rohlik Pointu od 500 Kč",
+  "Rozvoz do hodinových oken a možnost vyzvednout nákup v Rohlik Pointu od 500 Kč",
   "Reklamace online v účtu, za kterou jsou kredity (nebo jen nahlášení bez nich)",
-  "Podpora každý den od 7 do 23 hodin: telefon, chat, e-mail, WhatsApp",
-  "Xtra jde vyzkoušet 30 dní zdarma a zrušit kdykoli v účtu",
+  "Podpora každý den od 7 do 23 hodin: telefon, chat, e-mail, WhatsApp",
+  "Xtra jde vyzkoušet 30 dní zdarma a zrušit kdykoli v účtu",
   "Vratné tašky z PET lahví, záloha se vrací",
   "Provozovatel dohledatelný v ARES od roku 2014"
  ],
  "zapory": [
-  "Minimální objednávka k domu je 749 Kč bez dopravy",
-  "Expres do 90 minut je jen pro členy Xtra a jen v Praze, Brně a Ostravě",
-  "Lákavých „166 Kč měsíčně“ za Xtra je cena ročního tarifu, měsíčně je to 199 Kč a po 30 dnech se samo prodlouží",
-  "Zkušební členství Xtra nezahrnuje vratné tašky a neruší minimální objednávku",
-  "Kredity za reklamaci propadají (6 měsíců), peníze zpět jen přes podporu",
-  "Rozvoz nejede všude, jen do velkých měst a okolí",
-  "Doprava zdarma bez Xtra: limit web neuvádí, zjistíte ho až v pokladně"
+  "Minimální objednávka domů je 749 Kč bez dopravy",
+  "Cenu dopravy uvidíte až po zadání adresy a času",
+  "Xtra se po zkušebním měsíci samo prodlouží za 199 Kč",
+  "Expres je jen v Praze, Brně a Ostravě",
+  "Kredity za reklamaci platí 6 měsíců, peníze zpět řeší podpora",
+  "Rozvoz nejede všude"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 7,
-   "zduvodneni": "Bez Xtra platíte dopravu a minimum 749 Kč, s Xtra je rozdíl v ceně za 199 Kč měsíčně. Ceny zboží jsme nesrovnávali.",
-   "zdroj": "rohlik.cz (úvod, Xtra), 10. 10. 2026"
+   "zduvodneni": "Minimum 749 Kč a doprava podle adresy, Xtra ušetří průměrně 170 Kč za čtvrtletí. Ceny zboží jsme nesrovnávali.",
+   "zdroj": "rohlik.cz (dotazy, Xtra), 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
@@ -50,8 +49,8 @@
   {
    "nazev": "Skryté podmínky",
    "hodnota": 6,
-   "zduvodneni": "Xtra se po zkušební době samo prodlouží a cena „166 Kč“ je roční tarif. Minimum, limit dopravy a omezení expresu se liší podle adresy a členství.",
-   "zdroj": "rohlik.cz (Xtra, podmínky Xtra), 10. 10. 2026"
+   "zduvodneni": "Cena dopravy až po zadání adresy a automatické prodloužení Xtra.",
+   "zdroj": "rohlik.cz (podmínky Xtra), 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
@@ -70,16 +69,20 @@
  "odkaz": "https://www.anrdoezrs.net/click-100738307-15736407",
  "toc": [
   [
+   "jak-rohlik-funguje",
+   "Jak Rohlík funguje"
+  ],
+  [
    "minimalni-objednavka-a-doprava",
-   "Minimální objednávka a doprava"
+   "Kolik stojí doprava z Rohlíku"
   ],
   [
    "expresni-doruceni",
    "Expresní doručení"
   ],
   [
-   "klub-xtra-kolik-stoji-po-zkusebni-dobe",
-   "Klub Xtra: kolik stojí po zkušební době"
+   "vyplati-se-rohlik-xtra",
+   "Vyplatí se Rohlík Xtra?"
   ],
   [
    "tasky",
@@ -102,5 +105,50 @@
    "Verdikt"
   ]
  ],
- "body": "<p>Rohlik.cz je online supermarket s rozvozem potravin, drogerie, kosmetiky i zboží pro domácnost a zvířata. Nakupovat jde na webu i v aplikaci a doručení si vybíráte do hodinového okna. Provozuje ho VELKÁ PECKA s.r.o. z Prahy 8 (IČO 03024130), v rejstříku od roku 2014. Rozváží ve většině velkých měst a jejich okolí.</p>\n<p>Údaje níže jsme ověřili přímo na rohlik.cz (úvodní strana, často kladené dotazy, stránka Xtra, podmínky Xtra, kontakt) a v ARES 10. 10. 2026. Nákup jsme sami neobjednávali. </p>\n<figure><img alt=\"Rohlik.cz: úvodní stránka online supermarketu, stav k 10. 10. 2026\" height=\"550\" src=\"/wp-content/uploads/2026/10/rohlik-homepage-2026-10.webp\" width=\"1100\"/><figcaption>Úvodní strana rohlik.cz, stav k 10. 10. 2026.</figcaption></figure>\n<h2 id=\"minimalni-objednavka-a-doprava\">Minimální objednávka a doprava</h2>\n<p>Nákup až ke dveřím vám přivezou při minimální hodnotě objednávky <strong>749 Kč</strong> bez ceny dopravy. Při doručení do úložné schránky Rohlik Point stačí 500 Kč. </p>\n<p>Cena dopravy se liší podle velikosti nákupu, lokality a času doručení. Limit pro dopravu zdarma web neuvádí jedním číslem, ukáže se v pokladně pro vaši adresu. Členové klubu Xtra mají dopravu zdarma vždy.</p>\n<h2 id=\"expresni-doruceni\">Expresní doručení</h2>\n<p>Úvodní strana slibuje nákup „už za 90 minut“, ne za 60. Podle odpovědí na dotazy je expres <strong>jen pro členy Xtra</strong> v Praze, Brně a Ostravě a může být delší, když chybí kurýři nebo bydlíte dál od skladu. Sloty se otevírají po 15 minutách. Členové Xtra mají expres čtyřikrát měsíčně zdarma, další stojí 99 Kč.</p>\n<h2 id=\"klub-xtra-kolik-stoji-po-zkusebni-dobe\">Klub Xtra: kolik stojí po zkušební době</h2>\n<p>Xtra nabízí 30 dní zdarma, na stránce stojí „pak jen 166 Kč měsíčně“. Podmínky jsou jiné: členství se po 30 dnech automaticky obnoví za <strong>199 Kč měsíčně</strong> nebo 1 999 Kč ročně, tedy 166 Kč je jen roční cena rozpočítaná na měsíc. Zrušit jde kdykoli v účtu, ale po zaplacení se poplatek nevrací. Xtra dává dopravu zdarma, 10 % slevu na privátní značky a BIO a objednávky bez minimální hodnoty čtyřikrát měsíčně. Zkušební členství ale nezahrnuje bezplatné vratné tašky a platí se u něj běžné minimum.</p>\n<figure><img alt=\"Rohlik.cz: klub Xtra, 30 dní zdarma, pak 166 Kč měsíčně, stav k 10. 10. 2026\" height=\"430\" src=\"/wp-content/uploads/2026/10/rohlik-xtra-2026-10.webp\" width=\"1100\"/><figcaption>Stránka klubu Xtra, stav k 10. 10. 2026.</figcaption></figure>\n<h2 id=\"tasky\">Tašky</h2>\n<p>Vratné tašky z recyklovaných PET lahví jsou za vratnou zálohu 250 Kč, kterou po vrácení všech kusů dostanete zpět. Máte k dispozici 20 tašek (s Xtra až 25). Papírové tašky stojí 15 Kč za celou objednávku. S placeným Xtra jsou vratné tašky zdarma.</p>\n<h2 id=\"reklamace-a-kredity\">Reklamace a kredity</h2>\n<p>Zboží jde reklamovat online v účtu do 72 hodin od doručení. Za reklamaci dostanete jako kompenzaci kredity (1 kredit = 1 Kč), můžete ale zvolit jen nahlášení bez kreditů nebo je věnovat nadaci. Kredity z reklamace platí 6 měsíců, ostatní zpravidla jen měsíc. Pokud chcete vrátit peníze nebo nové dodání, musíte to řešit přes zákaznickou podporu. Při zpoždění nad hodinu se omlouvají měsícem Xtra zdarma, případně i vrácením ceny dopravy. Lhůty pro čerstvé a ostatní zboží jsme na stránce s dotazy nenašli. Podrobnosti jsou v reklamačním řádu.</p>\n<h2 id=\"podpora\">Podpora</h2>\n<p>Telefon 800 730 740 je dostupný každý den od 7 do 23 hodin, dále e-mail, chat a WhatsApp (771 231 771). Web pro rychlé vyřešení doporučuje telefon nebo chat. Většinu věcí, jako reklamace nebo změnu času, si vyřešíte v účtu sami.</p>\n<h2 id=\"pro-koho-je-rohlik-vhodny\">Pro koho je Rohlík vhodný</h2>\n<p>Hodí se na pravidelný velký nákup domů, když chcete vybrat čas doručení a neřešíte, že kupujete za 749 Kč a víc. Kdo objednává často a po menších částkách, měl by počítat s Xtra, jinak se mu minimum a doprava prodraží. Ověřte si předem, jestli rozvoz jede na vaši adresu.</p>\n<p>Rohlík vozí i pivo, vody a limonády. Ceny <a href=\"https://alkoholicky.cz/nealko/\" rel=\"noopener\" target=\"_blank\">nealkoholických nápojů z Rohlíku porovnáte</a> s dalšími e-shopy na Alkoholicky.cz.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Rohlík je široký a dobře organizovaný supermarket s jasnou podporou. Hlavní past je Xtra: lákavých 166 Kč měsíčně je cena ročního tarifu, měsíčně je to 199 Kč a po zkušební době se samo prodlouží. Bez Xtra počítejte s minimem 749 Kč a se zpoplatněním dopravy.</p>"
+ "body": "<p>Cena dopravy z Rohlíku není pevná. Mění se podle velikosti nákupu, adresy a času, který si vyberete, a přesnou částku uvidíte před odesláním objednávky. Domů vám nakoupí nejméně za 749 Kč, do schránky Rohlik Point od 500 Kč. První nákup vozí zdarma.</p>\n<p>Časté dotazy, podmínky Xtra a firmu v ARES jsme prošli 23. 12. 2026. Nákup jsme neobjednali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Provozovatel</td><td>VELKÁ PECKA s.r.o., Praha 8, IČO 03024130</td></tr><tr><td>Minimum domů</td><td>749 Kč bez dopravy</td></tr><tr><td>Minimum do Rohlik Pointu</td><td>500 Kč</td></tr><tr><td>Cena dopravy</td><td>podle nákupu, adresy a času</td></tr><tr><td>Doprava zdarma</td><td>od částky zobrazené v pokladně, s Xtra vždy</td></tr><tr><td>Klub Xtra</td><td>199 Kč měsíčně nebo 1 999 Kč ročně, první měsíc na zkoušku</td></tr><tr><td>Reklamace online</td><td>do 72 hodin od doručení</td></tr><tr><td>Podpora</td><td>800 730 740 denně 7–23, chat, WhatsApp</td></tr></tbody></table><figcaption>Rohlík na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<figure><img alt=\"Rohlik.cz: úvodní stránka online supermarketu, stav k 10. 10. 2026\" height=\"550\" src=\"/wp-content/uploads/2026/10/rohlik-homepage-2026-10.webp\" width=\"1100\"/><figcaption>Úvodní strana rohlik.cz, stav k 10. 10. 2026.</figcaption></figure>\n<h2 id=\"jak-rohlik-funguje\">Jak Rohlík funguje</h2>\n<ol><li>Zadáte adresu. Teprve pak web ukáže volné časy a ceny dopravy.</li><li>Naplníte košík aspoň za 749 Kč a vyberete hodinové okno.</li><li>V den doručení sledujete na webu nebo v aplikaci čas příjezdu kurýra.</li><li>Když něco chybí nebo je zkažené, nahlásíte to v účtu do 72 hodin.</li></ol>\n<h2 id=\"minimalni-objednavka-a-doprava\">Kolik stojí doprava z Rohlíku</h2>\n<p>Nákup až ke dveřím vám přivezou při minimální hodnotě objednávky <strong>749 Kč</strong> bez ceny dopravy. Při doručení do úložné schránky Rohlik Point stačí 500 Kč. </p>\n<p>Cena dopravy se liší podle velikosti nákupu, lokality a času doručení. Limit pro dopravu zdarma web neuvádí jedním číslem, ukáže se v pokladně pro vaši adresu. Členové klubu Xtra mají dopravu zdarma vždy.</p>\n<h2 id=\"expresni-doruceni\">Expresní doručení</h2>\n<p>Úvodní strana slibuje nákup „už za 90 minut“, ne za 60. Podle odpovědí na dotazy je expres <strong>jen pro členy Xtra</strong> v Praze, Brně a Ostravě a může být delší, když chybí kurýři nebo bydlíte dál od skladu. Sloty se otevírají po 15 minutách. Členové Xtra mají expres čtyřikrát měsíčně zdarma, další stojí 99 Kč.</p>\n<h2 id=\"vyplati-se-rohlik-xtra\">Vyplatí se Rohlík Xtra?</h2>\n<p>Xtra stojí 199 Kč měsíčně nebo 1 999 Kč ročně, tedy 167 Kč na měsíc. Dostanete za to dopravu vždy zdarma, 10 % z privátních značek a BIO, čtyři expresní doručení měsíčně a čtyři nákupy bez minimální hodnoty.</p>\n<p>Rohlík sám uvádí, že člen ušetří průměrně 767 Kč za tři měsíce, z toho 429 Kč na dopravě. Když odečteme členství, vypadá to střízlivěji:</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Za tři měsíce</th><th>Měsíční platba</th><th>Roční platba</th></tr></thead><tbody><tr><td>Průměrná úspora podle Rohlíku</td><td>767 Kč</td><td>767 Kč</td></tr><tr><td>Cena členství</td><td>597 Kč</td><td>500 Kč</td></tr><tr><td><strong>Zbyde vám</strong></td><td><strong>170 Kč</strong></td><td><strong>267 Kč</strong></td></tr></tbody></table><figcaption>Náš výpočet z údajů na stránce Xtra, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/rohlik-xtra-2026-12.webp\" alt=\"Stránka Rohlík Xtra s průměrnou úsporou členů 767 Kč za tři měsíce\" loading=\"lazy\"><figcaption>Průměrná úspora členů podle Rohlíku, stav k 23. 12. 2026.</figcaption></figure>\n<p>Průměrnému členovi tedy zůstane pár desítek korun měsíčně. Vyplatí se to hlavně tomu, kdo objednává každý týden nebo po menších částkách.</p>\n<p>Zkušební měsíc nic nestojí, potom se ale členství samo prodlouží a strhne se platba. Zrušit ho jde v účtu kdykoli. Po prvním zaplacení máte 14 dnů na odstoupení od smlouvy a vrácení poměrné části, později už se poplatek nevrací.</p>\n<h2 id=\"tasky\">Tašky</h2>\n<p>Vratné tašky z recyklovaných PET lahví jsou za vratnou zálohu 250 Kč, kterou po vrácení všech kusů dostanete zpět. Máte k dispozici 20 tašek (s Xtra až 25). Papírové tašky stojí 15 Kč za celou objednávku. S placeným Xtra jsou vratné tašky zdarma.</p>\n<h2 id=\"reklamace-a-kredity\">Reklamace a kredity</h2>\n<p>Zboží jde reklamovat online v účtu do 72 hodin od doručení. Za reklamaci dostanete jako kompenzaci kredity (1 kredit = 1 Kč), můžete ale zvolit jen nahlášení bez kreditů nebo je věnovat nadaci. Kredity z reklamace platí 6 měsíců, ostatní zpravidla jen měsíc. Pokud chcete vrátit peníze nebo nové dodání, musíte to řešit přes zákaznickou podporu. Při zpoždění nad hodinu se omlouvají měsícem Xtra zdarma, případně i vrácením ceny dopravy. Lhůty pro čerstvé a ostatní zboží jsme na stránce s dotazy nenašli. Podrobnosti jsou v reklamačním řádu.</p>\n<h2 id=\"podpora\">Podpora</h2>\n<p>Telefon 800 730 740 je dostupný každý den od 7 do 23 hodin, dále e-mail, chat a WhatsApp (771 231 771). Web pro rychlé vyřešení doporučuje telefon nebo chat. Většinu věcí, jako reklamace nebo změnu času, si vyřešíte v účtu sami.</p>\n<h2 id=\"pro-koho-je-rohlik-vhodny\">Pro koho je Rohlík vhodný</h2>\n<p>Hodí se na pravidelný velký nákup domů, když chcete vybrat čas doručení a neřešíte, že kupujete za 749 Kč a víc. Kdo objednává často a po menších částkách, měl by počítat s Xtra, jinak se mu minimum a doprava prodraží. Ověřte si předem, jestli rozvoz jede na vaši adresu.</p>\n<p>Rohlík vozí i pivo, vody a limonády. Ceny <a href=\"https://alkoholicky.cz/nealko/\" rel=\"noopener\" target=\"_blank\">nealkoholických nápojů z Rohlíku porovnáte</a> s dalšími e-shopy na Alkoholicky.cz.</p>\n<p>Jednotlivou věc bez velkého nákupu nebo jídlo z restaurace vám Rohlík nenahradí. Zboží mimo potraviny porovnejte třeba na <a href=\"/recenze-allegro-cz-zkusenosti-slevy-a-kupony/\">Allegru</a>, u stálých nákupů potravin zase zkontrolujte ceny ve vaší nejbližší prodejně.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Rohlík je široký a dobře organizovaný supermarket s jasnou podporou. Cenu dopravy ale dopředu nezjistíte bez zadání adresy a Xtra se po zkušebním měsíci samo prodlouží za 199 Kč. Bez něj počítejte s minimem 749 Kč.</p>",
+ "faq": [
+  [
+   "Kolik stojí doprava z Rohlíku?",
+   "Cena se liší podle velikosti nákupu, adresy a času doručení. Uvidíte ji po zadání adresy ještě před objednáním."
+  ],
+  [
+   "Od kolika je na Rohlíku doprava zdarma?",
+   "Limit ukáže pokladna podle vaší adresy. První nákup a všechny nákupy členů Xtra jsou bez dopravného."
+  ],
+  [
+   "Jaká je minimální objednávka na Rohlíku?",
+   "749 Kč při doručení domů a 500 Kč do schránky Rohlik Point."
+  ],
+  [
+   "Kolik stojí Rohlík Xtra?",
+   "199 Kč měsíčně nebo 1 999 Kč ročně. První měsíc si můžete vyzkoušet zdarma, potom se členství samo prodlouží."
+  ],
+  [
+   "Do kdy reklamovat zboží z Rohlíku?",
+   "Online do 72 hodin od doručení. Vrácení peněz místo kreditů vyřídí zákaznická podpora."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Časté dotazy Rohlíku (23. 12. 2026)",
+   "https://www.rohlik.cz/stranka/caste-dotazy"
+  ],
+  [
+   "Rohlík Xtra (23. 12. 2026)",
+   "https://www.rohlik.cz/xtra"
+  ],
+  [
+   "Podmínky užití služby Xtra (23. 12. 2026)",
+   "https://www.rohlik.cz/stranka/podminky-uziti-xtra"
+  ],
+  [
+   "ARES: VELKÁ PECKA s.r.o. (23. 12. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=03024130"
+  ]
+ ],
+ "porovnani": [
+  "recenze-allegro-cz-zkusenosti-slevy-a-kupony",
+  "recenze-kosmas-cz"
+ ],
+ "overeno": "2026-12-23"
 }

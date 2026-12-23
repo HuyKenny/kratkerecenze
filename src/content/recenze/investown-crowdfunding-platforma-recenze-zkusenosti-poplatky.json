@@ -1,9 +1,9 @@
 {
  "id": 2412,
  "path": "/investown-crowdfunding-platforma-recenze-zkusenosti-poplatky/",
- "title": "Investown crowdfunding platforma – Recenze, zkušenosti, poplatky",
+ "title": "Investown recenze: výnos 8,7 % ročně, ale v roce 2025 selhalo 6,76 % úvěrů",
  "date": "2023-09-29T14:27:44Z",
- "modified": "2026-10-11T16:43:24Z",
+ "modified": "2026-12-23T19:15:14Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/investown-homepage-2026-10.webp",
   "alt": "Investown: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,86 +15,136 @@
   139
  ],
  "tags": [],
- "skore": 5,
- "shrnuti": "Průměrný výnos investorů dosáhl v prvním čtvrtletí roku 2023 desetiny procenta nad deset procent a vstupní částky jsou nízké. Za ukončení do dvou měsíců ale platíte 0,9 procenta z celé investice, výnosy si daníte sami a recenze neuvádí, co se stane při nesplácení developera.",
+ "skore": 7.0,
+ "shrnuti": "Půjčky na nemovitosti od 500 Kč s průměrným výnosem 8,7 % ročně před zdaněním. V roce 2025 selhalo 6,76 % úvěrů, peníze jsou vázané v průměru 33 měsíců a prodej předem stojí 0,9 %.",
  "klady": [
-  "Průměrný výnos investorů 10,1 % v prvním čtvrtletí 2023",
-  "Nabídka realitních projektů z různých částí republiky",
-  "Investovat jde i menší částkou"
+  "Investice od 500 Kč bez vstupního poplatku",
+  "Zveřejněná míra selhání podle let i ratingu",
+  "Zajištění nemovitostí, průměrné LTV 68,8 %",
+  "Licence České národní banky",
+  "Možnost prodat investici na Tržišti",
+  "Podklady k dani ke stažení v účtu"
  ],
  "zapory": [
-  "Poplatek 0,9 % z celé investice při ukončení do dvou měsíců",
-  "Recenze neuvádí, co se stane při nesplácení ze strany developera",
-  "Výnosy z pronájmu si investor daní sám a sazba není uvedená",
-  "Omezená možnost profitovat z růstu cen nemovitostí"
+  "V roce 2025 selhalo 6,76 % úvěrů",
+  "Peníze jsou vázané v průměru 33 měsíců",
+  "Předčasný prodej stojí 0,9 % a potřebuje kupce",
+  "Investice nejsou pojištěné jako vklad v bance",
+  "Daň si musíte přiznat sami a časové osvobození neplatí",
+  "Velká část úvěrů ještě běží, konečný výsledek neznáme"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 6,
-   "zduvodneni": "Výnos přes deset procent je nadprůměrný, ale poplatek 0,9 % při brzkém ukončení a vlastní zdanění výnosů ho snižují.",
-   "zdroj": "text recenze"
+   "hodnota": 7,
+   "zduvodneni": "Průměrně 8,7 % ročně, po dani asi 7,4 %, bez započtení možných ztrát.",
+   "zdroj": "investown.cz (výsledky), 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 7,
-   "zduvodneni": "Investování je popsané krok za krokem a výnosy chodí pravidelně na investiční účet.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Investice od 500 Kč, aplikace, Tržiště. Sami jsme neinvestovali.",
+   "zdroj": "investown.cz (jak to funguje), 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 5,
-   "zduvodneni": "Postup při nesplácení má platforma v podmínkách, recenze ho nezmiňuje.",
-   "zdroj": "odhad redakce"
+   "hodnota": 6,
+   "zduvodneni": "Míra selhání je zveřejněná, na úvodní stránce ale chybí.",
+   "zdroj": "investown.cz (míra selhání), 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 5,
-   "zduvodneni": "Platforma funguje a výnosy vyplácí, co se stane při nesplácení developera, se ale z textu nedozvíte.",
-   "zdroj": "odhad redakce"
+   "hodnota": 6,
+   "zduvodneni": "Licence ČNB, selhání 6,76 % úvěrů za rok 2025.",
+   "zdroj": "investown.cz, ARES, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
    "hodnota": 6,
-   "zduvodneni": "Pro menší částku na delší dobu a pro toho, kdo unese riziko. Ne pro peníze, které budete brzy potřebovat.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Pro peníze, které několik let nebudete potřebovat.",
+   "zdroj": "investown.cz, 23. 12. 2026"
   }
  ],
  "zdroj": "reserse",
  "odkaz": "https://my.investown.cz/referral/UVHDJ63L?amount=500&expiration=1696863219837&inviterName=Huy%2520Ha%2520Duy&minimalInvestment=2500",
  "toc": [
   [
-   "investown-nadstandardni-sluzby",
-   "Investown – nadstandardní služby"
+   "kolik-vam-z-vynosu-zbyde",
+   "Kolik vám z výnosu zbyde"
   ],
   [
-   "nabidka-investic-spolecnosti",
-   "Nabídka investic společnosti"
+   "co-se-stane-kdyz-projekt-prestane-splacet",
+   "Co se stane, když projekt přestane splácet"
   ],
   [
-   "je-bezpecne-investovat-s-investown",
-   "Je bezpečné investovat s Investown?"
+   "poplatky-investownu",
+   "Poplatky Investownu"
   ],
   [
-   "kdo-je-majitelem-investown",
-   "Kdo je majitelem Investown?"
+   "kdy-se-dostanete-k-penezum",
+   "Kdy se dostanete k penězům"
   ],
   [
-   "jak-investovat-s-investown",
-   "Jak investovat s Investown?"
+   "zdaneni-vynosu-z-investownu",
+   "Zdanění výnosů z Investownu"
   ],
   [
-   "na-co-si-dat-u-investownu-pozor",
-   "Na co si dát u Investownu pozor"
+   "pro-koho-se-investown-hodi",
+   "Pro koho se Investown hodí"
   ],
   [
-   "pro-koho-je-investown-a-pro-koho-ne",
-   "Pro koho je Investown a pro koho ne"
-  ],
-  [
-   "co-si-z-toho-odnest",
-   "Co si z toho odnést"
+   "verdikt",
+   "Verdikt"
   ]
  ],
- "body": "<p>Crowdfunding je rychle se rozvíjejícím trendem v oblasti investování, což platí i pro český trh, kde stále více společností nabízí tuto službu prostřednictvím svých webových stránek. Jedním z těchto crowdfundingových platforem je Investown. Tato firma poskytuje malým investorům jednoduché tržiště, kde mohou investovat i nízké částky, třeba pravidelně, do developerských realitních projektů.</p>\n<p>Tyto menší investory samozřejmě zajímá, jaké zhodnocení mohou očekávat. V prvním čtvrtletí roku 2023 dosáhl průměrný výnos investorů 10,1 %, až 10,5 % je možné získat. Investown poskytuje financování pro pečlivě prověřené developerské projekty, které poté nabízí na své platformě a drobní investoři mohou snadno investovat i menší částky. Výnos z investic je potom vyplácen investorům z nájmů těchto nemovitostí.</p>\n<p>Investoři mohou čelit riziku, pokud společnost nedostane splátku od partnera, který si od Investownu vzal úvěr, ale platforma má tři vrstvy zabezpečení:</p>\n<ol>\n<li>Zástavní právo na nemovitosti.</li>\n<li>Zástavní právo na podílu společnosti.</li>\n<li>Osobní ručení jednatele.</li>\n</ol>\n<p>Investown je tedy zprostředkovatelem úvěrů, který nepřímo financuje nákup nemovitostí třetí straně prostřednictvím úvěrů. Avšak společnost pečlivě vybírá vhodné realitní projekty s dlouhodobým potenciálem.</p>\n<p><img alt=\"Investown\" height=\"649\" src=\"/wp-content/uploads/2023/10/Screen-Shot-2023-10-04-at-16.45.11-PM-e1696430763629.png\" width=\"1443\"/></p>\n<p>Říjen 2023 přinesl více než 2 miliardy Kč investovaných prostřednictvím Investown do více než 200 nemovitostí, což investorům vyneslo více než 18 milionů Kč.</p>\n<h2 id=\"investown-nadstandardni-sluzby\">Investown – nadstandardní služby</h2>\n<p>Investown může nabídnout něco navíc než tradiční investice. Nabízí „bonus za věrnost“ – Investown Premium. Každý, kdo investuje do alespoň 10 různých projektů, má automaticky přístup k exkluzivním investicím, které nejsou běžně dostupné a obvykle mají vyšší výnos. Tito uživatelé mají také přednostní podporu a pravidelnou analýzu nemovitostního trhu od Investown.</p>\n<p>Zajímavým prvkem je i „Vlastní bydlení s Investown,“ které umožňuje lidem získat vlastní nemovitost, i když nemají dostatečnou bonitu. Princip služby je jednoduchý: požádáte o vlastní bydlení prostřednictvím Investown a pokud projdete schvalovacím procesem, můžete si vybrat nemovitost, kterou Investown koupí a pronajme vám ji. Cena této nemovitosti se každoročně zvyšuje o pouhých 2 % – což je dlouhodobá inflační míra. Tím získáte prostor na spoření dostatečných finančních prostředků na hypoteční úvěr.</p>\n<h2 id=\"nabidka-investic-spolecnosti\">Nabídka investic společnosti</h2>\n<p>Investown Investown nabízí řadu investičních realitních projektů z různých částí České republiky. Ke konci září 2023 společnost pronajímala více než 200 nemovitostí a stále je možné investovat do několika desítek otevřených investičních příležitostí.</p>\n<h3>Každý projekt má informace o:</h3>\n<ul>\n<li>Počet investujících</li>\n<li>Délka investice</li>\n<li>Celkový zisk</li>\n<li>Roční zisk</li>\n</ul>\n<p>Detailnější informace o investici zahrnují podrobnosti o nemovitosti, včetně jejího umístění a velikosti, což vám umožní rozhodovat informovaně.</p>\n<p><img alt=\"Investown: Každý projekt má informace o\" height=\"864\" src=\"/wp-content/uploads/2023/10/Screen-Shot-2023-10-04-at-16.48.30-PM-e1696430956551.png\" width=\"1196\"/></p>\n<p>Pokud budete chtít předčasně ukončit investici nebo potřebujete vybrat svoje „uzamčené“ investice, můžete je nabídnout na sekundárním trhu dalším investorům. Avšak buďte si vědomi poplatku 0,9 % z celkové hodnoty investice, pokud ji ukončíte do 2 měsíců od počátku.</p>\n<h2 id=\"je-bezpecne-investovat-s-investown\">Je bezpečné investovat s Investown?</h2>\n<p>I když úvěry, které financují investoři, jsou zajištěny nemovitostmi, investice samotné nejsou pojištěny. To znamená, že můžete čelit zpožděnému nebo částečnému vrácení investovaných peněz, a v extrémních případech, i ztrátě.</p>\n<h2 id=\"kdo-je-majitelem-investown\">Kdo je majitelem Investown?</h2>\n<p>Crowdfundingovou platformu Investown provozuje společnost Investown Technologies s.r.o., která byla založena v roce 2019. Platforma byla spuštěna až v dubnu 2021. Investown založili Filip Suk a Alan Vyšín, kteří se inspirovali zahraničními platfornami crowdfundingového financování. Projektem Investown také podpořily společnosti Seed Starter České spořitelny a Lighthouse Ventures.</p>\n<h2 id=\"jak-investovat-s-investown\">Jak investovat s Investown?</h2>\n<p>Proces investování s Investown je relativně jednoduchý. Stačí se zaregistrovat prostřednictvím online formuláře, poslat peníze na investiční účet bankovním převodem a pak můžete začít investovat do otevřených investičních příležitostí. Výnosy z pronájmů jsou pravidelně převedeny na váš investiční účet, ale mějte na paměti, že musíte zahrnout tento příjem do svého daňového přiznání a podléhá 15% zdanění.</p>\n<h2 id=\"na-co-si-dat-u-investownu-pozor\">Na co si dát u Investownu pozor</h2>\n<p>Výnos 10,1 procenta za první čtvrtletí roku 2023 vypadá skvěle vedle spořicího účtu, jenže vyšší výnos vždycky znamená vyšší riziko. Recenze neuvádí, co se stane, když developer projekt nedokončí nebo přestane splácet — a právě to je u realitního crowdfundingu hlavní otázka.</p>\n<p>Poplatek 0,9 procenta z celé hodnoty investice při ukončení do dvou měsíců není maličkost. Znamená to, že peníze tu nejsou na krátkou dobu.</p>\n<p>Výnosy z pronájmů si musíte zdanit sami. Recenze na to upozorňuje a je dobře, že to říká — ale neuvádí, jak a v jaké sazbě.</p>\n<p>Investice do nemovitostí přes platformu není pojištěná jako vklad v bance. Vkládejte jen částku, o kterou můžete přijít.</p>\n<h2 id=\"pro-koho-je-investown-a-pro-koho-ne\">Pro koho je Investown a pro koho ne</h2>\n<p>Sedí tomu, kdo chce menší částkou ochutnat realitní trh a nechá peníze ležet aspoň rok. Nabídka projektů z různých částí republiky umožňuje rozložit riziko mezi víc developerů.</p>\n<p>Nesedí tomu, kdo bude peníze potřebovat dřív. Poplatek 0,9 procenta při ukončení do dvou měsíců sežere podstatnou část výnosu. A nesedí ani tomu, kdo hledá zajištěný výnos — ten tu není.</p>\n<h2 id=\"co-si-z-toho-odnest\">Co si z toho odnést</h2>\n<p>Investown si získal značnou popularitu a již ho využívá více než 70 000 investorů. Nabízí relativně nízké riziko investic, rychlý proces zřízení investičního účtu a širokou nabídku investičních příležitostí pro diverzifikaci portfolia. Platforma může být atraktivní alternativou k tradičním investičním nástrojům.</p>\n<p>Nicméně, investoři mají omezenou možnost profitovat z růstu cen nemovitostí, což mohou považovat za nevýhodu. Také výnosy z investic jsou relativně nízké, protože jsou generovány pouze z nájmů nemovitostí. I přes tyto nevýhody je Investown zajímavým projektem, ale na českém trhu existují i jiné platformy, které nabízejí podobné investice s vyšším výnosem.</p>"
+ "body": "<p>Investown vybírá peníze od lidí a půjčuje je na nemovitostní projekty. Za poslední čtvrtletí uvádí průměrný výnos 8,7 % ročně a začít se dá od 500 Kč. Důležitější je číslo, které na úvodní stránce nenajdete: v roce 2025 se do selhání dostalo 10 ze 148 sledovaných úvěrů, tedy 6,76 %.</p>\n<p>Výsledky, poplatky i míru selhání jsme prošli na investown.cz 23. 12. 2026. Přes platformu jsme neinvestovali a text není investiční doporučení.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Provozovatel</td><td>Investown Technologies s.r.o., IČO 08667144, licence ČNB</td></tr><tr><td>Průměrný výnos</td><td>8,7 % ročně za předchozí čtvrtletí</td></tr><tr><td>Nejnižší investice</td><td>500 Kč</td></tr><tr><td>Průměrná splatnost úvěru</td><td>33 měsíců</td></tr><tr><td>Průměrné LTV</td><td>68,8 % (úvěr proti hodnotě zástavy)</td></tr><tr><td>Úvěry v selhání za rok 2025</td><td>6,76 % (10 ze 148)</td></tr><tr><td>Poplatek za investování</td><td>0 Kč</td></tr><tr><td>Předčasný prodej na Tržišti</td><td>0,9 % z prodávané částky</td></tr></tbody></table><figcaption>Investown na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/investown-vysledky-2026-12.webp\" alt=\"Výsledky Investownu: 522 projektů, 11,5 miliardy korun a průměrný výnos 8,7 % ročně\" loading=\"lazy\"><figcaption>Souhrnné výsledky na investown.cz, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"kolik-vam-z-vynosu-zbyde\">Kolik vám z výnosu zbyde</h2>\n<p>Reklamní procento je před zdaněním. Při investici 10 000 Kč na celý rok to vychází takto:</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Položka</th><th>Částka</th></tr></thead><tbody><tr><td>Hrubý výnos 8,7 %</td><td>870 Kč</td></tr><tr><td>Daň 15 %</td><td>131 Kč</td></tr><tr><td><strong>Čistý výnos</strong></td><td><strong>739 Kč, tedy 7,4 %</strong></td></tr><tr><td>Když po roce prodáte na Tržišti</td><td>o dalších 90 Kč méně</td></tr></tbody></table><figcaption>Modelový výpočet bez selhání úvěru, z údajů k 23. 12. 2026</figcaption></figure>\n<p>Jde o hladký průběh. Pokud by třeba z dvaceti stejně velkých půjček jedna přestala platit, chybí vám výnos z ní i část peněz do doby, než se prodá zástava. Rozdělit částku mezi více projektů je proto důležitější než honit nejvyšší procento.</p>\n<h2 id=\"co-se-stane-kdyz-projekt-prestane-splacet\">Co se stane, když projekt přestane splácet</h2>\n<p>Za selhání se počítá i úvěr, který je přes 90 dnů po splatnosti s podstatnou částí dluhu. Neznamená to, že jsou peníze ztracené. Znamená to, že na ně čekáte déle, než jste plánovali, a výsledek závisí na zajištění.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Rok</th><th>Úvěry celkem</th><th>V selhání</th><th>Míra selhání</th></tr></thead><tbody><tr><td>2025</td><td>148</td><td>10</td><td>6,76 %</td></tr><tr><td>2024</td><td>93</td><td>3</td><td>3,23 %</td></tr><tr><td>2023</td><td>18</td><td>1</td><td>5,56 %</td></tr><tr><td>Odhad na 2026</td><td>–</td><td>–</td><td>5,05 %</td></tr></tbody></table><figcaption>Míra selhání podle Investownu, stav k 23. 12. 2026</figcaption></figure>\n<p>Podle ratingu to bylo v roce 2025 nula u kategorie A a shodně 9,09 % u B i C. Kdo hledá klidnější variantu, má z čeho vybírat, za nižší riziko ale dostane nižší úrok.</p>\n<p>Celkově web uvádí odepsané investice ve výši 0,00 % z 11,5 miliardy korun a splaceno má 44,30 %. Většina peněz je tedy pořád v běžících projektech a konečný výsledek u nich ještě neznáme.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/investown-selhani-2026-12.webp\" alt=\"Vysvětlení míry selhání úvěru na webu Investownu\" loading=\"lazy\"><figcaption>Metodika a čísla o selhání má Investown na samostatné stránce, stav k 23. 12. 2026.</figcaption></figure>\n<h3>Čím jsou půjčky zajištěné</h3>\n<p>Úvěr má být nejvýš do 80 % hodnoty nemovitosti. K zástavě se podle projektu přidává osobní ručení, zástava podílu ve firmě nebo notářský zápis. Pojištění vkladů se podle webu týká peněz v peněžence, ne peněz, které už jste investovali.</p>\n<h2 id=\"poplatky-investownu\">Poplatky Investownu</h2>\n<p>Registrace, vklad ani samotná investice nic nestojí. Platí se ve dvou případech: 0,9 % při prodeji na Tržišti a 9 Kč za druhý výběr během 24 hodin. Od 5. ledna 2027 platí nový ceník, před první investicí si ho otevřete v dokumentech.</p>\n<h2 id=\"kdy-se-dostanete-k-penezum\">Kdy se dostanete k penězům</h2>\n<p>Počítejte s celou dobou splatnosti, průměr je 33 měsíců. Dřívější odchod umožňuje Tržiště, kde investici prodáte jinému investorovi. Musí se ale najít kupec, což u projektu se zpožděním nemusí vyjít.</p>\n<h2 id=\"zdaneni-vynosu-z-investownu\">Zdanění výnosů z Investownu</h2>\n<p>Výnosy se daní jako příjem z kapitálového majetku podle § 8, obvykle sazbou 15 %. Nad 1 762 812 Kč celkového základu daně za rok 2026 je to 23 %. Bonusy a odměny za doporučení spadají pod ostatní příjmy v § 10.</p>\n<p>Zaměstnanec podává přiznání, když jeho další příjmy přesáhnou 20 000 Kč za rok. Osvobození po třech letech jako u akcií tady neplatí. Podklady stáhnete ve svém účtu. Investown sám výnosy nedaní, je to na vás.</p>\n<h2 id=\"pro-koho-se-investown-hodi\">Pro koho se Investown hodí</h2>\n<p>Pro toho, kdo má rezervu stranou, rozloží částku do více projektů a nebude ji několik let potřebovat. Jako náhrada spořicího účtu nefunguje, výnos zaručený není.</p>\n<p>Portfolio fondů místo jednotlivých půjček nabízí <a href=\"/recenze-investicni-platformy-fondee-zkusenosti-a-nazory/\">Fondee</a> nebo <a href=\"/recenze-portu-investicni-portal-s-sirokou-nabidkou/\">Portu</a>. Tam zase kolísá hodnota podle trhu, peníze ale vyberete rychleji.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Investown zveřejňuje výsledky i selhání, takže se dá rozhodovat podle čísel. Výnos kolem 8,7 % je odměna za skutečné riziko: v roce 2025 mělo vážný problém se splácením zhruba každý patnáctý úvěr. Vkládejte jen peníze, bez kterých se obejdete.</p>",
+ "faq": [
+  [
+   "Je Investown bezpečný?",
+   "Má licenci ČNB a úvěry zajišťuje nemovitostmi. Investice ale pojištěná není a v roce 2025 selhalo 6,76 % úvěrů."
+  ],
+  [
+   "Jaký je výnos Investownu?",
+   "K 23. 12. 2026 web uvádí průměr 8,7 % ročně za předchozí čtvrtletí. Po 15% dani zbývá asi 7,4 %."
+  ],
+  [
+   "Jaké má Investown poplatky?",
+   "Investování je zdarma. Prodej na Tržišti stojí 0,9 % a druhý výběr do 24 hodin 9 Kč."
+  ],
+  [
+   "Jak se daní výnosy z Investownu?",
+   "Obvykle 15 % jako příjem z kapitálového majetku podle § 8. Přiznání podáváte sami."
+  ],
+  [
+   "Můžu peníze vybrat dřív?",
+   "Jen když investici prodáte na Tržišti jinému investorovi. Kupec není zaručený."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Výsledky Investownu (23. 12. 2026)",
+   "https://www.investown.cz/vysledky"
+  ],
+  [
+   "Míra selhání úvěrů (23. 12. 2026)",
+   "https://www.investown.cz/bezpecnost/mira-selhani-uveru"
+  ],
+  [
+   "Poplatky a daně (23. 12. 2026)",
+   "https://www.investown.cz/poplatky-dane"
+  ],
+  [
+   "Zdanění výnosů za rok 2026 (23. 12. 2026)",
+   "https://www.investown.cz/post/zdaneni-vynosu-za-rok-2026"
+  ],
+  [
+   "ARES: Investown Technologies s.r.o. (23. 12. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=08667144"
+  ]
+ ],
+ "porovnani": [
+  "recenze-investicni-platformy-fondee-zkusenosti-a-nazory",
+  "recenze-portu-investicni-portal-s-sirokou-nabidkou"
+ ],
+ "overeno": "2026-12-23"
 }
