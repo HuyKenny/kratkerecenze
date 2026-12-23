@@ -1,9 +1,9 @@
 {
  "id": 5087,
  "path": "/recenze-krytoland-cz/",
- "title": "Krytoland recenze: kryty s vlastním motivem, doprava zdarma od 799 Kč a vrácení",
+ "title": "Krytoland recenze: vrácení zboží, doprava od 69 Kč a nový prodávající",
  "date": "2026-10-13T20:35:19Z",
- "modified": "2026-10-17T20:11:57Z",
+ "modified": "2026-12-23T18:32:44Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/krytoland-homepage-2026-10.webp",
   "alt": "Krytoland: úvodní stránka webu, stav k 13. 10. 2026",
@@ -15,87 +15,133 @@
   125
  ],
  "tags": [],
- "skore": 6,
- "shrnuti": "E-shop s kryty a příslušenstvím k mobilům a vlastními motivy, dopravou zdarma od 799 Kč a prodejnou v Praze 3. Lhůta vrácení se mezi stránkou (30 dnů) a podmínkami (14 dnů) liší a ceny dopravy se ukážou až v objednávce.",
+ "skore": 6.0,
+ "shrnuti": "E-shop s kryty na mobil a vlastním potiskem. Zboží jde vrátit do 30 dnů na vlastní náklady, doprava stojí od 69 Kč a od 799 Kč je zdarma. Od prosince 2026 je prodávajícím nová firma bez historie.",
  "klady": [
-  "Doprava zdarma od 799 Kč",
-  "Osobní odběr a prodejna v Praze 3",
-  "Možnost vlastního motivu na krytu, flipu a popsocketu",
-  "Platba kartou, převodem i dobírkou",
-  "Telefon, e-mail i online chat",
-  "Reklamační a odstupovací formulář na webu"
+  "Doprava zdarma od 799 Kč",
+  "Osobní odběr v Praze za 0 Kč",
+  "Vrácení do 30 dnů, u některých produktů do 14",
+  "Široká nabídka modelů včetně méně běžných značek",
+  "Vlastní motiv na krytu, pouzdru i držáku",
+  "Dobírka, karta i převod"
  ],
  "zapory": [
-  "Lhůta vrácení se liší: stránka 30 dnů, obchodní podmínky 14 dnů",
-  "Cenu dopravy pod 799 Kč web mimo objednávku neuvádí",
-  "Při odstoupení platí dopravu zákazník",
-  "Doručení 1 až 2 dny je podle podmínek jen orientační",
-  "Provozovatel je v ARES od září 2025, historii obchodu web neuvádí",
-  "V kontaktech jsou dva různé telefony a podmínky uvádějí jen jeden"
+  "Prodávající se v prosinci změnil na firmu založenou v listopadu 2026",
+  "Lhůta vrácení se liší: 30 dnů na webu, 14 dnů v podmínkách",
+  "Zpáteční poštovné platí zákazník",
+  "Přesnou cenu dopravy ukáže až zadání adresy",
+  "Přeškrtnuté ceny s 50% slevou jsou běžný stav",
+  "Kryt s vlastním motivem nejde vrátit"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 6,
-   "zduvodneni": "Vlastní designy za 149 až 299 Kč při slevě 50 %, jiné ceny jsme nesrovnávali. Dopravu zdarma mají objednávky od 799 Kč.",
-   "zdroj": "krytoland.cz (úvod), 13. 10. 2026"
+   "zduvodneni": "Pouzdro za 299 Kč, doprava od 69 Kč a zdarma od 799 Kč. Sleva 50 % platila v říjnu i v prosinci.",
+   "zdroj": "krytoland.cz (produkt, košík), 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 7,
-   "zduvodneni": "Výběr podle modelu telefonu, osobní odběr a Zásilkovna. Nákup jsme sami neobjednávali.",
-   "zdroj": "krytoland.cz (vop, o nás), 13. 10. 2026"
+   "zduvodneni": "Košík funguje bez registrace a ukazuje, kolik chybí do dopravy zdarma. Nic jsme neobjednali.",
+   "zdroj": "krytoland.cz (košík), 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
    "hodnota": 5,
-   "zduvodneni": "Rozdílné lhůty vrácení a ceny dopravy až v objednávce.",
-   "zdroj": "krytoland.cz (vrácení, vop), 13. 10. 2026"
+   "zduvodneni": "Dvě různé lhůty vrácení a cena dopravy až po zadání adresy.",
+   "zdroj": "krytoland.cz (vrácení, VOP), 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 6,
-   "zduvodneni": "Více kontaktů a chat, ale podpora jen po–pá a provozovatel v ARES od září 2025.",
-   "zdroj": "krytoland.cz (kontakt), ARES, 13. 10. 2026"
+   "hodnota": 5,
+   "zduvodneni": "Telefon a e-mail fungují jako kontakt, prodávající je ale firma zapsaná teprve 14. 11. 2026.",
+   "zdroj": "krytoland.cz (VOP), ARES, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
    "hodnota": 7,
-   "zduvodneni": "Pro majitele mobilů hledající kryt s vlastním motivem a příslušenství.",
-   "zdroj": "krytoland.cz, 13. 10. 2026"
+   "zduvodneni": "Kryt s vlastním motivem nebo pouzdro na méně běžný telefon.",
+   "zdroj": "krytoland.cz, 23. 12. 2026"
   }
  ],
  "zdroj": "reserse",
  "odkaz": "https://www.krytoland.cz/",
  "toc": [
   [
-   "jak-nakup-funguje",
-   "Jak nákup funguje"
+   "jak-vratit-zbozi-na-krytoland",
+   "Jak vrátit zboží na Krytoland"
   ],
   [
-   "doprava-a-platby",
-   "Doprava a platby"
+   "kdo-za-obchodem-stoji-a-co-se-zmenilo",
+   "Kdo za obchodem stojí a co se změnilo"
   ],
   [
-   "vraceni-zbozi",
-   "Vrácení zboží"
+   "kolik-zaplatite-s-dopravou",
+   "Kolik zaplatíte s dopravou"
+  ],
+  [
+   "sleva-50-je-tu-bezny-stav",
+   "Sleva 50 % je tu běžný stav"
   ],
   [
    "reklamace",
    "Reklamace"
   ],
   [
-   "podpora",
-   "Podpora"
-  ],
-  [
-   "pro-koho-je-krytoland-vhodny",
-   "Pro koho je Krytoland vhodný"
+   "pro-koho-se-krytoland-hodi",
+   "Pro koho se Krytoland hodí"
   ],
   [
    "verdikt",
    "Verdikt"
   ]
  ],
- "body": "<p>Krytoland.cz je e-shop s kryty, pouzdry a příslušenstvím k mobilům, který nabízí i vlastní motivy na krytech, popsocketech a flipových pouzdrech. Sortiment se podle menu rozšiřuje i na nabíjení, tvrzená skla, příslušenství pro tablety a PC, chytrou domácnost, cyklistiku, hračky nebo dům a zahradu. Prodávajícím je podle podmínek Caseland Supply s.r.o. (IČO 23770562) se sídlem v Praze 4.</p>\n<p>Údaje níže jsme 13. 10. 2026 ověřili na krytoland.cz (úvod, obchodní podmínky, vrácení zboží, kontakt, o nás) a v ARES. Nákup jsme sami neobjednávali. Ceny dopravy web mimo objednávku neuvádí, proto je nepíšeme.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Co web uvádí</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Provozovatel</td>\n<td>Caseland Supply s.r.o., Praha 4, IČO 23770562</td>\n</tr>\n<tr>\n<td>Doprava</td>\n<td>Zdarma od 799 Kč; osobně v provozovně, Zásilkovna, Česká pošta; jen v ČR; ceny pod 799 Kč web neuvádí</td>\n</tr>\n<tr>\n<td>Platby</td>\n<td>Převod, karta online přes Comgate, dobírka</td>\n</tr>\n<tr>\n<td>Vrácení</td>\n<td>Stránka Vrácení zboží: 30 dnů, u některých produktů 14 dnů; obchodní podmínky: 14 dnů; dopravu při odstoupení platí zákazník</td>\n</tr>\n<tr>\n<td>Reklamace</td>\n<td>Potvrzení do 3 dnů, vyřízení nejpozději do 30 dnů, reklamační formulář na webu</td>\n</tr>\n<tr>\n<td>Kontakt a podpora</td>\n<td>info@krytoland.cz, +420 608 141 056, +420 777 872 069 (po–pá 9:00–17:00), online chat</td>\n</tr>\n</tbody>\n</table><figcaption>Krytoland.cz: přehled na jednu stránku, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"jak-nakup-funguje\">Jak nákup funguje</h2>\n<p>Vyberete model telefonu v menu, najdete kryt nebo příslušenství a objednáte. Podle podmínek se cena zboží i dopravy vypočítá automaticky v návrhu objednávky a smlouva vzniká jejím potvrzením. Při našem pohledu byly vlastní designy (kryt, flip, popsocket) označené slevou 50 %, například Premium kryt s vlastním motivem za 299 Kč místo 598 Kč. Kolik takové slevy platí běžně, nevíme.</p>\n<h2 id=\"doprava-a-platby\">Doprava a platby</h2>\n<p>Lišta na webu hlásí <strong>dopravu zdarma od 799 Kč</strong>. Zboží lze podle podmínek vyzvednout osobně v provozovně, na výdejních místech Zásilkovny nebo nechat doručit Českou poštou či Zásilkovnou, jen v České republice. Web uvádí doručení 1 až 2 pracovní dny od odeslání, v podmínkách ale stojí, že doba doručení závisí na dostupnosti a je jen orientační. Zaplatit jde převodem, kartou online přes Comgate nebo dobírkou. Ceny dopravy pod 799 Kč jsme na stránkách nenašli.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Doprava a platba</th>\n<th>Co web uvádí</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Doprava zdarma</td>\n<td>od 799 Kč</td>\n</tr>\n<tr>\n<td>Způsoby doručení</td>\n<td>osobně v provozovně, výdejní místa Zásilkovny, Česká pošta, Zásilkovna</td>\n</tr>\n<tr>\n<td>Země doručení</td>\n<td>jen Česká republika</td>\n</tr>\n<tr>\n<td>Doba doručení</td>\n<td>1 až 2 pracovní dny od odeslání (podle podmínek jen orientačně)</td>\n</tr>\n<tr>\n<td>Cena dopravy pod 799 Kč</td>\n<td>web neuvádí</td>\n</tr>\n<tr>\n<td>Platba</td>\n<td>převod, karta online přes Comgate, dobírka</td>\n</tr>\n</tbody>\n</table><figcaption>Doprava a platby na krytoland.cz, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"vraceni-zbozi\">Vrácení zboží</h2>\n<p>Stránka Vrácení zboží slibuje vrácení do <strong>30 dnů</strong> od doručení bez udání důvodu, u některých produktů do 14 dnů (podle údaje u produktu). Obchodní podmínky ale uvádějí zákonných <strong>14 dnů</strong>, takže se obě lhůty liší. Zboží má být nepoužité, kompletní a pokud možno v původním obalu, bez zboží upraveného na přání. Zásilku s formulářem posíláte na provozovnu Hartigova 16/130, Praha 3, ne na sídlo firmy. Při odstoupení platí dopravu zákazník. Peníze se vrací do 14 dnů od doručení zásilky.</p>\n<figure><img alt=\"Krytoland.cz: stránka Vrácení zboží s podmínkami vrácení, stav k 17. 10. 2026\" height=\"802\" src=\"/wp-content/uploads/2026/10/krytoland-vraceni-2026-10.webp\" width=\"1100\"/><figcaption>Stránka Vrácení zboží na krytoland.cz, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"reklamace\">Reklamace</h2>\n<p>Reklamaci obchod potvrdí do tří dnů a vyřídí nejpozději do 30 dnů. Web uvádí, že obvykle trvá méně než týden. U vadného nebo chybně dodaného zboží platí dopravu podle stránky vrácení obchod. Použijete reklamační formulář z webu.</p>\n<h2 id=\"podpora\">Podpora</h2>\n<p>E-mail info@krytoland.cz, telefony <strong>+420 608 141 056</strong> a <strong>+420 777 872 069</strong> (po–pá 9:00–17:00), online chat a prodejna v Praze 3, kde je osobní odběr po–pá 9:00–17:30 podle stránky O nás. Web uvádí 95 % doporučení na Heuréce za posledních 90 dní, ověřili jsme jen to, že je takto napsáno.</p>\n<h2 id=\"pro-koho-je-krytoland-vhodny\">Pro koho je Krytoland vhodný</h2>\n<p>Pro ty, kdo chtějí kryt s vlastním motivem nebo běžné příslušenství k mobilu a oceňují možnost osobního odběru v Praze. Při menším nákupu pod 799 Kč počítejte s poplatkem za dopravu, jehož výši uvidíte až v objednávce.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Krytoland má jasnou hranici dopravy zdarma, kontakty a prodejnu. Zdržet vás může odlišná lhůta vrácení (30 versus 14 dnů) a to, že ceny dopravy se dozvíte až v objednávce. Firma Caseland Supply je v ARES od září 2025, údaj o začátku provozu obchodu jsme na webu nenašli.</p>"
+ "body": "<p>Krytoland přijme nepoužité zboží zpět do 30 dnů od doručení, poštovné za zpáteční balík ale platíte vy. Doprava k vám stojí od 69 Kč a od 799 Kč je zdarma. Kryt s vlastním motivem vrátit nejde.</p>\n<p>Od naší říjnové kontroly se změnila jedna podstatná věc: v podmínkách účinných od 17. 12. 2026 je jako prodávající uvedená jiná firma, která vznikla teprve v listopadu. Web, podmínky, košík a ARES jsme prošli 23. 12. 2026. Zboží jsme neobjednávali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Prodávající</td><td>Caseland RKZY s.r.o., Praha 4, IČO 30268079, v ARES od 14. 11. 2026</td></tr><tr><td>Doprava</td><td>od 69 Kč, zdarma od 799 Kč; osobní odběr 0 Kč</td></tr><tr><td>Dodání</td><td>„do týdne“ u zkoušeného pouzdra, u jiného zboží „zítra u vás“</td></tr><tr><td>Platby</td><td>karta nebo převod přes Comgate, dobírka</td></tr><tr><td>Vrácení</td><td>30 dnů podle stránky Vrácení zboží, 14 dnů podle obchodních podmínek</td></tr><tr><td>Zpáteční poštovné</td><td>platí zákazník, u vadného nebo chybně dodaného zboží obchod</td></tr><tr><td>Kontakt</td><td>+420 608 141 056, info@krytoland.cz</td></tr></tbody></table><figcaption>Krytoland na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<h2 id=\"jak-vratit-zbozi-na-krytoland\">Jak vrátit zboží na Krytoland</h2>\n<ol><li>Zkontrolujte lhůtu u konkrétního produktu. Obvykle je to 30 dnů, u některých kusů jen 14.</li><li>Vyplňte formulář pro odstoupení od smlouvy, odkaz je v patičce webu.</li><li>Zboží zabalte s formulářem a dokladem o koupi. Má být nepoužité a kompletní.</li><li>Balík pošlete na adresu Hartigova 16/130, 130 00 Praha 3. Není to sídlo firmy, to je v Praze 4.</li><li>Peníze mají přijít do 14 dnů od doručení balíku.</li></ol>\n<p>Vyhněte se poslednímu dni lhůty. Stránka o vrácení slibuje 30 dnů, ale obchodní podmínky mluví o 14. Prodejce by měl držet to, co na webu slibuje, jenže spor o výklad vám za kryt na telefon nestojí. Kdo pošle zásilku do dvou týdnů, má jistotu podle obou textů.</p>\n<p><strong>Co vrátit nejde:</strong> kryty, pouzdra a držáky s vlastním potiskem. Než motiv odešlete do výroby, ověřte přesný model telefonu, protože chybu ve výběru už reklamací nespravíte.</p>\n<h2 id=\"kdo-za-obchodem-stoji-a-co-se-zmenilo\">Kdo za obchodem stojí a co se změnilo</h2>\n<p>V říjnu byla prodávajícím společnost Caseland Supply s.r.o. (IČO 23770562, založená v září 2025). Podmínky účinné od 17. 12. 2026 uvádějí Caseland RKZY s.r.o. (IČO 30268079), kterou obchodní rejstřík zapsal 14. 11. 2026. Obě sídlí na stejné adrese Na dolinách 1272/41 v Praze 4, stejně jako firmy, které pro obchod zajišťují dopravu a marketing.</p>\n<p>Proč ke změně došlo, web nevysvětluje. Pro vás z toho plyne jedno praktické pravidlo: <strong>uschovejte si fakturu</strong>. Reklamaci uplatňujete u firmy, která je na ní uvedená, ne u té, kterou právě ukazuje web. U nové společnosti také zatím není možné dohledat účetní závěrku, takže o jejím hospodaření nejde nic říct.</p>\n<h2 id=\"kolik-zaplatite-s-dopravou\">Kolik zaplatíte s dopravou</h2>\n<p>Do košíku jsme vložili knížkové pouzdro na iPhone 16 Pro Max za 299 Kč. Košík rovnou ukázal, kolik chybí do dopravy zdarma, přesnou cenu dopravce ale odhalí až po zadání adresy. Částka „od 69 Kč“ pochází ze stránky produktu.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Nákup</th><th>Zboží</th><th>Doprava</th><th>Celkem</th></tr></thead><tbody><tr><td>1 pouzdro</td><td>299 Kč</td><td>od 69 Kč</td><td>od 368 Kč</td></tr><tr><td>2 pouzdra</td><td>598 Kč</td><td>od 69 Kč</td><td>od 667 Kč</td></tr><tr><td>3 pouzdra</td><td>897 Kč</td><td>zdarma</td><td>897 Kč</td></tr><tr><td>1 pouzdro, osobní odběr</td><td>299 Kč</td><td>0 Kč</td><td>299 Kč</td></tr></tbody></table><figcaption>Modelový nákup podle cen na krytoland.cz, stav k 23. 12. 2026</figcaption></figure>\n<p>U jednoho levného krytu tvoří doprava skoro pětinu ceny. V Praze se vyplatí osobní odběr, web u něj počítá se třemi až pěti dny.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/krytoland-produkt-2026-12.webp\" alt=\"Stránka pouzdra na Krytolandu s cenou 299 Kč, slevou 50 % a dopravou od 69 Kč\" loading=\"lazy\"><figcaption>Pouzdro za 299 Kč s přeškrtnutou cenou 598 Kč, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"sleva-50-je-tu-bezny-stav\">Sleva 50 % je tu běžný stav</h2>\n<p>V říjnu stál Premium kryt 299 Kč místo 598 Kč. V prosinci stojí stejně zlevněné i pouzdro, které jsme zkoušeli, a sousední nabídky mají také poloviční ceny. Dívejte se proto na konečnou částku a přeškrtnutou cenu ignorujte. Srovnání se stejným typem pouzdra jinde vám řekne víc než procenta.</p>\n<p>Pozor i na dobu dodání. Záhlaví webu slibuje jeden až dva dny, u našeho pouzdra ale stálo „do týdne“, přestože bylo skladem. Platí údaj u produktu.</p>\n<h2 id=\"reklamace\">Reklamace</h2>\n<p>Na vady máte 24 měsíců. Obchod slibuje vyřízení nejpozději do 30 dnů, obvykle prý do týdne. Poštovné u oprávněné reklamace hradí on, takže si schovejte účtenku za odeslání.</p>\n<figure><img alt=\"Krytoland.cz: stránka Vrácení zboží s podmínkami vrácení, stav k 17. 10. 2026\" height=\"802\" src=\"/wp-content/uploads/2026/10/krytoland-vraceni-2026-10.webp\" width=\"1100\"/><figcaption>Stránka Vrácení zboží na krytoland.cz, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"pro-koho-se-krytoland-hodi\">Pro koho se Krytoland hodí</h2>\n<p>Pro toho, kdo chce kryt s vlastním obrázkem nebo pouzdro na méně běžný telefon, protože nabídka modelů je široká. Rozumné je nakoupit nad 799 Kč, nebo si zboží vyzvednout.</p>\n<p>Kdo hledá obyčejný silikonový kryt co nejlevněji a nespěchá, najde nižší ceny na tržištích. Rizika popisují naše recenze <a href=\"/recenze-aliexpress/\">AliExpressu</a> a <a href=\"/recenze-temu/\">Temu</a>. Dárky s potiskem mimo mobily srovnáváme v recenzi <a href=\"/recenze-sablio-cz-darky-s-vlastnim-potiskem/\">Sablia</a>.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Krytoland má širokou nabídku, dopravu zdarma od rozumné částky a delší lhůtu na vrácení, než žádá zákon. Hodnocení sráží dvojí lhůta v textech, trvalá „poloviční sleva“ a čerstvě vyměněná firma, o které se zatím nedá nic zjistit. U objednávky za pár stovek je riziko malé, větší nákup doporučujeme platit kartou, aby šlo peníze případně reklamovat u banky.</p>",
+ "faq": [
+  [
+   "Do kdy jde na Krytolandu vrátit zboží?",
+   "Stránka o vrácení uvádí 30 dnů od doručení, u některých produktů 14. Obchodní podmínky mluví jen o 14 dnech, takže s balíkem raději nečekejte."
+  ],
+  [
+   "Kdo platí poštovné při vrácení?",
+   "Zákazník, pokud zboží jen nevyhovuje. U vadného nebo chybně dodaného zboží platí dopravu obchod."
+  ],
+  [
+   "Kam se zboží posílá zpět?",
+   "Na adresu Hartigova 16/130, 130 00 Praha 3, s vyplněným formulářem a dokladem o koupi."
+  ],
+  [
+   "Kolik stojí doprava z Krytolandu?",
+   "Od 69 Kč, při nákupu od 799 Kč je zdarma. Osobní odběr v Praze stojí 0 Kč."
+  ],
+  [
+   "Kdo Krytoland provozuje?",
+   "Podle podmínek účinných od 17. 12. 2026 firma Caseland RKZY s.r.o. (IČO 30268079). U starší objednávky se řiďte firmou na faktuře."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Vrácení zboží (23. 12. 2026)",
+   "https://www.krytoland.cz/vraceni-zbozi"
+  ],
+  [
+   "Obchodní podmínky účinné od 17. 12. 2026 (23. 12. 2026)",
+   "https://www.krytoland.cz/vop"
+  ],
+  [
+   "O nás, osobní odběr (23. 12. 2026)",
+   "https://www.krytoland.cz/o-nas-krytoland-cz"
+  ],
+  [
+   "ARES: Caseland RKZY s.r.o. (23. 12. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=30268079"
+  ]
+ ],
+ "porovnani": [
+  "recenze-aliexpress",
+  "recenze-temu",
+  "recenze-sablio-cz-darky-s-vlastnim-potiskem"
+ ],
+ "overeno": "2026-12-23"
 }

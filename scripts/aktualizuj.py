@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Applies a re-check of reviews: python3 scripts/aktualizuj.py spec.json
 spec = {slug: {uvod: html (replaces everything before the first table or h2), nahrad: [[old, new], ...] (all text fields, must match), vloz: {h2 id: html put before it, or "konec"}, smaz: [h2 id, ...], nadpisy: {h2 id: new text}, regex: [[pattern, replacement]] (body only), html: whole new body, kriteria: {name: [value, reason, source]}, skore, odkaz,
- shrnuti, klady, zapory, title, faq: [[q, a]], zdroje: [[label, url]], porovnani: [slug], overeno: date, zdroj, seo: {title, desc, h1}}}"""
+ shrnuti, klady, zapory, title, faq: [[q, a]], zdroje: [[label, url]], porovnani: [slug], overeno: date, zdroj, seo: {title, desc, h1}}}
+With kriteria the score is computed again; new pictures in the body are registered in obrazky.json."""
 import json, re, sys
 from datetime import datetime, timezone
 from pathlib import Path
 src = Path('scripts/novy-clanek.py').read_text().split("if __name__ == '__main__':")[0]; N = {'__name__': 'nc'}; exec(compile(src, 'nc', 'exec'), N)
 OV = 'src/data/seo-overrides.json'; over = json.load(open(OV)); now = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
 nb = lambda t: t.replace(r'\ ', ' ').replace(' ', '[ \xa0]'); hotovo = {}
+sys.path.insert(0, str(Path.home() / 'ai/scripts/kratkerecenze')); from skore import celkove, KRITERIA; OB = 'src/data/obrazky.json'; obr = json.load(open(OB)); fi = N['fi'] if 'fi' in N else None
 def pevne(x):  # no line breaks inside numbers, prices and dates
     if isinstance(x, list): return [pevne(y) for y in x]
     return re.sub(r'(?<=\d) (?=\d{3}(?!\d)|Kč|€|%|eur|dn|let|hodin|měsíc)|(?<=\d\.) (?=\d)', '\xa0', x)
@@ -39,7 +41,12 @@ for slug, s in json.load(open(sys.argv[1])).items():
     r['body'] = b; r['toc'] = [[i, re.sub(r'<[^>]+>', '', t).strip()] for i, t in re.findall(r'<h2 id="([^"]+)"[^>]*>(.*?)</h2>', b, re.S)]
     for k in ('shrnuti', 'klady', 'zapory', 'title', 'faq', 'zdroje', 'porovnani', 'overeno', 'zdroj', 'odkaz', 'skore'):
         if k in s: r[k] = s[k]
+    for u in re.findall(r'<img[^>]+src="(/wp-content/[^"]+)', b):
+        if u not in obr: _, obr[u] = fi['var'](u); assert 'err' not in obr[u], u
+    if s.get('kriteria') and 'skore' not in s and r['skore'] is not None:
+        NK = {n: k for k, n in KRITERIA}; old = r['skore']; r['skore'], d = celkove({NK[k['nazev']]: k['hodnota'] for k in r['kriteria']}, len(r['zapory']), fakta_text=re.sub('<[^>]+>', ' ', b)); print('  score', old, '→', r['skore'], d)
     r.update({k: pevne(r[k]) for k in ('body', 'shrnuti', 'klady', 'zapory', 'faq', 'title') if k in r}); r['modified'] = now; over.setdefault(r['path'], {}).update(s.get('seo', {})); hotovo[f] = r
     print(slug, len(re.sub(r'<[^>]+>', ' ', b).split()), 'words')
 for f, r in hotovo.items(): json.dump(r, open(f, 'w'), ensure_ascii=False, indent=1)  # all or nothing
 json.dump(over, open(OV, 'w'), ensure_ascii=False, indent=1)
+raw = open(OB).read(300); m = re.match(r'[\[{]\n( *)\S', raw); json.dump(obr, open(OB, 'w'), ensure_ascii=False, **({'indent': len(m[1])} if m else {}))

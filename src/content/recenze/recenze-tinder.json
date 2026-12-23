@@ -1,9 +1,9 @@
 {
  "id": 5168,
  "path": "/recenze-tinder/",
- "title": "Tinder recenze: zdarma, Plus, Gold, Platinum a zrušení předplatného",
+ "title": "Tinder cena a recenze: kolik stojí Gold a Platinum v Česku",
  "date": "2026-10-14T05:35:28Z",
- "modified": "2026-10-17T20:20:35Z",
+ "modified": "2026-12-23T18:34:11Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/tinder-homepage-2026-10.webp",
   "alt": "Tinder: úvodní stránka webu, stav k 14. 10. 2026",
@@ -16,21 +16,21 @@
  ],
  "tags": [],
  "skore": 5.5,
- "shrnuti": "Tinder je zdarma, Plus, Gold a Platinum jsou placené s automatickým obnovením. České ceny veřejný web neuvádí, uvidíte je až v aplikaci. Zrušit lze v Apple, Google nebo v účtu, EU má 14 dní na vrácení.",
+ "shrnuti": "Tinder je zdarma, Gold stojí v českém App Storu 340 až 709 Kč a Platinum 859 Kč. Předplatné se samo obnovuje, uživatelé z EU mají 14 dnů na vrácení peněz.",
  "klady": [
   "Základní použití je zdarma bez nutnosti předplatného",
-  "Podmínky popisují zrušení i vrácení peněz do 14 dnů pro EU",
+  "Podmínky popisují zrušení i vrácení peněz do 14 dnů pro EU",
   "Nástroje bezpečnosti: ověření fotky, blokování, nahlášení, Share My Date",
   "Tři úrovně předplatného s popsanými funkcemi",
   "Profil jde smazat samostatně od zrušení předplatného",
   "Služba je dostupná v češtině včetně podmínek"
  ],
  "zapory": [
-  "České ceny Plus, Gold a Platinum veřejný web neuvádí",
+  "Ceník na webu chybí, částky ukáže až aplikace nebo App Store",
   "Předplatné se automaticky obnovuje za plnou cenu",
-  "Ceny se podle podmínek liší podle regionu a uživatele",
-  "Zrušení přes Apple nebo Google se řeší mimo Tinder",
-  "Podmínky nezaručují bezpečnost a řízení sporů se řídí texaským právem",
+  "Dva lidé mohou za stejný tarif platit různě",
+  "Nákup přes Apple nebo Google se ruší mimo Tinder",
+  "Ověřování profilů podle podmínek bezpečnost nezaručuje",
   "Telefonní podporu jsme na webu nenašli"
  ],
  "kriteria": [
@@ -49,8 +49,8 @@
   {
    "nazev": "Skryté podmínky",
    "hodnota": 5,
-   "zduvodneni": "Automatické obnovení za plnou cenu a ceny viditelné až v aplikaci.",
-   "zdroj": "tinder.com, policies.tinder.com, 14. 10. 2026"
+   "zduvodneni": "Ceník na webu chybí, ceny se liší podle uživatele a předplatné se samo obnovuje.",
+   "zdroj": "tinder.com, App Store, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
@@ -81,6 +81,14 @@
    "Cena a placené funkce"
   ],
   [
+   "ceny-z-ceskeho-app-storu",
+   "Ceny z českého App Storu"
+  ],
+  [
+   "vyplati-se-gold-nebo-staci-verze-zdarma",
+   "Vyplatí se Gold, nebo stačí verze zdarma?"
+  ],
+  [
    "bezpecnost-a-soukromi",
    "Bezpečnost a soukromí"
   ],
@@ -97,5 +105,47 @@
    "Verdikt"
   ]
  ],
- "body": "<p>Tinder je mobilní seznamovací aplikace, ve které si vytvoříte profil, procházíte profily ostatních a při vzájemném „líbíš se mi“ vznikne shoda, po které si můžete psát. Služba je určená pouze dospělým, tedy 18+. Nejčastější otázky před zaplacením jsou dvě: co je zdarma a kolik stojí Tinder Gold nebo Platinum v Česku. Veřejné stránky provozovatele jsme prošli 14. 10. 2026. Aplikaci jsme sami neregistrovali ani nic neplatili, takže popisujeme jen to, co Tinder uvádí na webu a v podmínkách.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Podle webu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Provozovatel</td>\n<td>EHP: MTCH Technology Services Limited, Dublin; mimo EHP: Tinder LLC, Dallas</td>\n</tr>\n<tr>\n<td>Minimální věk</td>\n<td>18 let</td>\n</tr>\n<tr>\n<td>Cena</td>\n<td>používání bez předplatného; české ceny Plus, Gold a Platinum web neuvádí, ukážou se v aplikaci</td>\n</tr>\n<tr>\n<td>Automatická obnova</td>\n<td>ano, účtuje se plná cena uvedená při nákupu, dokud předplatné nezrušíte</td>\n</tr>\n<tr>\n<td>Vrácení peněz</td>\n<td>předplatitelé z EU: v plné výši do 14 dnů od začátku předplatného; u Apple vyřizuje žádost Apple</td>\n</tr>\n<tr>\n<td>Zrušení předplatného</td>\n<td>nákup přes Apple nebo Google Play se ruší tam; platba přímo Tinderu v sekci Účet</td>\n</tr>\n<tr>\n<td>Smazání účtu</td>\n<td>zvlášť v Nastavení, volba Odstranit účet</td>\n</tr>\n<tr>\n<td>Podpora</td>\n<td>FAQ a centrum nápovědy; telefonní linku jsme nenašli</td>\n</tr>\n</tbody>\n</table><figcaption>Přehled Tinderu na jednu stránku, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"co-tinder-nabizi\">Co Tinder nabízí</h2>\n<p>Podle úvodní stránky je Tinder dostupný ve 190 zemích a má „přes 55 miliard shod“. Je to tvrzení provozovatele, nezávisle jsme ho neověřovali. Mezi funkcemi web zmiňuje Double Date (první schůzka ve čtveřici), Astrology Mode (znamení zvěrokruhu v profilu), Music Mode (hudba v profilu), Passport a nastavení cíle, který ve vztahu hledáte. Aplikaci si stáhnete zdarma na iOS a Android a web uvádí, že jde používat i na počítači.</p>\n<h2 id=\"jak-funguje-registrace-a-profil\">Jak funguje registrace a profil</h2>\n<p>Registraci spustíte tlačítkem Create account na tinder.com nebo v aplikaci. Podmínky vyžadují, abyste byli fyzická osoba starší 18 let a nezavádějící ohledně své totožnosti a věku. Profil bude viditelný ostatním lidem po celém světě, proto si před zveřejněním fotek a popisu rozmyslete, co sdílíte. Formulář registrace jsme nevyplňovali, takže nevíme, jaké všechny údaje při ní aplikace vyžádá.</p>\n<h2 id=\"cena-a-placene-funkce\">Cena a placené funkce</h2>\n<p>Tinder lze podle podmínek používat i bez předplatného. Placené varianty jsou tři:</p>\n<ul>\n<li><strong>Plus:</strong> neomezené lajky, neomezené vracení tahů (Rewinds, v některých zemích jen zkušebně), bez reklam, Passport a režim inkognito.</li>\n<li><strong>Gold:</strong> vše z Plus a navíc zobrazení, kdo vás už lajkl, týdenní Super Likes a jeden Boost měsíčně.</li>\n<li><strong>Platinum:</strong> vše z Gold a navíc prioritní lajky.</li>\n</ul>\n<p><strong>Konkrétní české ceny veřejný web neuvádí.</strong> Podle podmínek se ceny liší podle regionu, délky předplatného a dalších okolností a Tinder často nabízí akční ceny, které se mohou lišit i mezi uživateli. Výslednou částku proto uvidíte až v aplikaci těsně před nákupem. Čísla z jiných webů tu záměrně neuvádíme, protože je u oficiálního zdroje nelze ověřit. Předplatné se automaticky obnovuje a stahuje se plná cena uvedená při nákupu, dokud ho nezrušíte.</p>\n<figure><img alt=\"Tinder: podmínky používání, část 8d Vrácení peněz (14 dnů pro předplatitele z EU), stav k 17. 10. 2026\" height=\"575\" src=\"/wp-content/uploads/2026/10/tinder-vraceni-penez-2026-10.webp\" width=\"1100\"/><figcaption>Podmínky Tinderu, část 8d Vrácení peněz, stav k 17. 10. 2026</figcaption></figure>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Varianta</th>\n<th>Funkce podle webu</th>\n<th>Česká cena</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Zdarma</td>\n<td>profil, shody, zprávy</td>\n<td>zdarma</td>\n</tr>\n<tr>\n<td>Plus</td>\n<td>neomezené lajky, neomezené vracení tahů, bez reklam, Passport, režim inkognito</td>\n<td>web neuvádí</td>\n</tr>\n<tr>\n<td>Gold</td>\n<td>vše z Plus, zobrazení lajků, týdenní Super Likes, jeden Boost měsíčně</td>\n<td>web neuvádí</td>\n</tr>\n<tr>\n<td>Platinum</td>\n<td>vše z Gold, prioritní lajky</td>\n<td>web neuvádí</td>\n</tr>\n</tbody>\n</table><figcaption>Varianty Tinderu, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"bezpecnost-a-soukromi\">Bezpečnost a soukromí</h2>\n<p>Tinder na webu uvádí nástroje Photo Verification, Face Check (jen ve vybraných zemích, podmínky se mohou lišit), Share My Date, blokování, zrušení shody a nahlášení. Podmínky zároveň říkají, že za interakce s ostatními odpovídáte sami a že ověřování uživatelů ani žádný jiný nástroj bezpečnost nezaručuje. Obecně platí běžná opatrnost u seznamek: falešné profily a pokusy o vylákání peněz se objevují všude, proto si neznámému člověku neposílejte peníze ani údaje o platební kartě a první schůzku domlouvejte na veřejném místě. Pro uživatele z EHP je provozovatelem MTCH Technology Services Limited z Dublinu, mimo EHP Tinder LLC z Dallasu. Na spory se podle podmínek vztahuje texaské právo, uživatelé z EU ale mohou nároky uplatnit i v zemi bydliště, kde to zákon vyžaduje.</p>\n<h2 id=\"podpora-a-zruseni-uctu\">Podpora a zrušení účtu</h2>\n<p>Zrušení předplatného záleží na tom, kde jste platili. Při nákupu přes Apple nebo Google Play ho rušíte u nich, ne u Tinderu. Při platbě přímo Tinderu přejdete na webu nebo v aplikaci do sekce Účet. Po zrušení můžete využívat výhody do konce zaplaceného období. Samotné zrušení předplatného profil neodstraní, ten smažete zvlášť v Nastavení volbou Odstranit účet. Předplatitelé z EU mají podle podmínek nárok na vrácení celé částky do 14 dnů od začátku předplatného. U nákupu přes Apple vyřizuje žádost Apple. Na stránce FAQ jsou odpovědi na otázky o předplatném a smazání účtu, telefonní linku jsme nenašli.</p>\n<h2 id=\"pro-koho-je-vhodna\">Pro koho je vhodná</h2>\n<p>Tinder se hodí pro dospělé, kterým nevadí rychlé procházení profilů, a pro ty, kdo chtějí nejdřív vyzkoušet zdarma. Placené varianty dávají smysl, jen když vám konkrétní funkce chybí, například zobrazení lajků u Gold. Kdo chce českou seznamku s ručním ověřováním nebo cenou předem na webu, najde jiné služby.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Základ je zdarma a podmínky popisují zrušení i nárok na vrácení peněz do 14 dnů. Hlavní nevýhodou je nejasná cena: česká částka za Gold ani Platinum na webu není a automatické obnovení se stahuje za plnou cenu. Před platbou si ověřte cenu v aplikaci a zrušení si nastavte hned po nákupu, pokud nechcete pokračovat.</p>"
+ "body": "<p>Tinder můžete používat zdarma: vytvoříte profil, dáváte lajky a po shodě si píšete. Placený Gold stojí v českém App Storu podle délky a nabídky <strong>340 až 709 Kč</strong> a Platinum <strong>859 Kč</strong>. Předplatné se samo obnovuje, první platbu ale jde do 14 dnů získat zpět.</p><p>Ceny, tarify a podmínky jsme prošli 23. 12. 2026. Aplikaci jsme neregistrovali a nic neplatili, zkušenost se seznamováním tedy nepopisujeme. Služba je jen pro dospělé od 18 let.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Podle webu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Provozovatel</td>\n<td>EHP: MTCH Technology Services Limited, Dublin; mimo EHP: Tinder LLC, Dallas</td>\n</tr>\n<tr>\n<td>Minimální věk</td>\n<td>18 let</td>\n</tr>\n<tr>\n<td>Cena</td>\n<td>používání bez předplatného; Gold 340 až 709 Kč a Platinum 859 Kč podle českého App Storu</td>\n</tr>\n<tr>\n<td>Automatická obnova</td>\n<td>ano, účtuje se plná cena uvedená při nákupu, dokud předplatné nezrušíte</td>\n</tr>\n<tr>\n<td>Vrácení peněz</td>\n<td>předplatitelé z EU: v plné výši do 14 dnů od začátku předplatného; u Apple vyřizuje žádost Apple</td>\n</tr>\n<tr>\n<td>Zrušení předplatného</td>\n<td>nákup přes Apple nebo Google Play se ruší tam; platba přímo Tinderu v sekci Účet</td>\n</tr>\n<tr>\n<td>Smazání účtu</td>\n<td>zvlášť v Nastavení, volba Odstranit účet</td>\n</tr>\n<tr>\n<td>Podpora</td>\n<td>FAQ a centrum nápovědy; telefonní linku jsme nenašli</td>\n</tr>\n</tbody>\n</table><figcaption>Přehled Tinderu na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<h2 id=\"co-tinder-nabizi\">Co Tinder nabízí</h2>\n<p>Podle úvodní stránky je Tinder dostupný ve 190 zemích a má „přes 55 miliard shod“. Je to tvrzení provozovatele, nezávisle jsme ho neověřovali. Mezi funkcemi web zmiňuje Double Date (první schůzka ve čtveřici), Astrology Mode (znamení zvěrokruhu v profilu), Music Mode (hudba v profilu), Passport a nastavení cíle, který ve vztahu hledáte. Aplikaci si stáhnete zdarma na iOS a Android a web uvádí, že jde používat i na počítači.</p>\n<h2 id=\"jak-funguje-registrace-a-profil\">Jak funguje registrace a profil</h2>\n<p>Registraci spustíte tlačítkem Create account na tinder.com nebo v aplikaci. Podmínky vyžadují, abyste byli fyzická osoba starší 18 let a nezavádějící ohledně své totožnosti a věku. Profil bude viditelný ostatním lidem po celém světě, proto si před zveřejněním fotek a popisu rozmyslete, co sdílíte. Formulář registrace jsme nevyplňovali, takže nevíme, jaké všechny údaje při ní aplikace vyžádá.</p>\n<h2 id=\"cena-a-placene-funkce\">Cena a placené funkce</h2>\n<p>Tinder lze podle podmínek používat i bez předplatného. Placené varianty jsou tři:</p>\n<ul>\n<li><strong>Plus:</strong> neomezené lajky, neomezené vracení tahů (Rewinds, v některých zemích jen zkušebně), bez reklam, Passport a režim inkognito.</li>\n<li><strong>Gold:</strong> vše z Plus a navíc zobrazení, kdo vás už lajkl, týdenní Super Likes a jeden Boost měsíčně.</li>\n<li><strong>Platinum:</strong> vše z Gold a navíc prioritní lajky.</li>\n</ul>\n<p>Tinder svůj ceník na webu nemá. Částky ale zveřejňuje český App Store v přehledu nákupů v aplikaci, najdete je v tabulce níže. Podle podmínek se ceny liší podle regionu, délky předplatného i akčních nabídek, takže dva lidé mohou vidět různé částky. Závazná je až cena v aplikaci těsně před potvrzením. Předplatné se automaticky obnovuje a stahuje se plná cena uvedená při nákupu, dokud ho nezrušíte.</p>\n<figure><img alt=\"Tinder: podmínky používání, část 8d Vrácení peněz (14 dnů pro předplatitele z EU), stav k 17. 10. 2026\" height=\"575\" src=\"/wp-content/uploads/2026/10/tinder-vraceni-penez-2026-10.webp\" width=\"1100\"/><figcaption>Podmínky Tinderu, část 8d Vrácení peněz, stav k 17. 10. 2026</figcaption></figure>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Varianta</th>\n<th>Funkce podle webu</th>\n<th>Česká cena</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Zdarma</td>\n<td>profil, shody, zprávy</td>\n<td>zdarma</td>\n</tr>\n<tr>\n<td>Plus</td>\n<td>neomezené lajky, neomezené vracení tahů, bez reklam, Passport, režim inkognito</td>\n<td>App Store neuvádí</td>\n</tr>\n<tr>\n<td>Gold</td>\n<td>vše z Plus, zobrazení lajků, týdenní Super Likes, jeden Boost měsíčně</td>\n<td>340 až 709 Kč</td>\n</tr>\n<tr>\n<td>Platinum</td>\n<td>vše z Gold, prioritní lajky</td>\n<td>859 Kč</td>\n</tr>\n</tbody>\n</table><figcaption>Varianty Tinderu, stav k 23. 12. 2026</figcaption></figure>\n<h2 id=\"ceny-z-ceskeho-app-storu\">Ceny z českého App Storu</h2><figure class=\"tabulka\"><table><thead><tr><th>Nákup v aplikaci</th><th>Uvedené ceny</th></tr></thead><tbody><tr><td>Tinder Gold</td><td>340, 349, 389, 649,99 a 709 Kč</td></tr><tr><td>Tinder Platinum</td><td>859 Kč</td></tr><tr><td>1 Boost</td><td>149 a 169 Kč</td></tr><tr><td>5 Super Likes</td><td>199 a 259 Kč</td></tr></tbody></table><figcaption>Nákupy v aplikaci podle apps.apple.com/cz, stav k 23. 12. 2026</figcaption></figure><p>App Store neříká, která částka patří k týdnu, měsíci nebo delšímu období. Rozdíl mezi 340 a 709 Kč tak může znamenat jinou délku i jinou nabídku. Než potvrdíte platbu, přečtěte si dvě věci: na jak dlouho platíte a kolik se strhne při obnovení.</p><p>Boost a Super Likes se kupují jednorázově. Pokud vás láká jen lepší viditelnost na jeden večer, vyjde jeden Boost levněji než měsíc Goldu.</p><figure><img src=\"/wp-content/uploads/2026/12/tinder-predplatne-2026-12.webp\" alt=\"Srovnání předplatného Tinder Plus a Gold na českém webu Tinderu\" loading=\"lazy\"><figcaption>Co obsahuje Plus a Gold podle tinder.com, stav k 23. 12. 2026.</figcaption></figure><h2 id=\"vyplati-se-gold-nebo-staci-verze-zdarma\">Vyplatí se Gold, nebo stačí verze zdarma?</h2><p>Začněte zdarma. Verze bez placení umí to hlavní, tedy shodu a zprávy. Plus dává smysl, když narážíte na limit lajků nebo vám vadí reklamy. Gold navíc ukáže, kdo vám dal lajk, takže ušetří čas hlavně lidem, kteří jich dostávají hodně. Platinum přidává jen přednostní zobrazení vašich lajků.</p><p>České ceny předem uvádějí spíš domácí služby. Srovnání najdete v přehledu <a href=\"/seznamky-recenze-2026/\">recenze seznamek</a>, podobně fungující aplikaci popisuje recenze <a href=\"/recenze-badoo/\">Badoo</a>.</p>\n<h2 id=\"bezpecnost-a-soukromi\">Bezpečnost a soukromí</h2>\n<p>Tinder na webu uvádí nástroje Photo Verification, Face Check (jen ve vybraných zemích, podmínky se mohou lišit), Share My Date, blokování, zrušení shody a nahlášení. Podmínky zároveň říkají, že za interakce s ostatními odpovídáte sami a že ověřování uživatelů ani žádný jiný nástroj bezpečnost nezaručuje. Obecně platí běžná opatrnost u seznamek: falešné profily a pokusy o vylákání peněz se objevují všude, proto si neznámému člověku neposílejte peníze ani údaje o platební kartě a první schůzku domlouvejte na veřejném místě. Pro uživatele z EHP je provozovatelem MTCH Technology Services Limited z Dublinu, mimo EHP Tinder LLC z Dallasu. Na spory se podle podmínek vztahuje texaské právo, uživatelé z EU ale mohou nároky uplatnit i v zemi bydliště, kde to zákon vyžaduje.</p>\n<h2 id=\"podpora-a-zruseni-uctu\">Podpora a zrušení účtu</h2>\n<p>Zrušení předplatného záleží na tom, kde jste platili. Při nákupu přes Apple nebo Google Play ho rušíte u nich, ne u Tinderu. Při platbě přímo Tinderu přejdete na webu nebo v aplikaci do sekce Účet. Po zrušení můžete využívat výhody do konce zaplaceného období. Samotné zrušení předplatného profil neodstraní, ten smažete zvlášť v Nastavení volbou Odstranit účet. Předplatitelé z EU mají podle podmínek nárok na vrácení celé částky do 14 dnů od začátku předplatného. U nákupu přes Apple vyřizuje žádost Apple. Na stránce FAQ jsou odpovědi na otázky o předplatném a smazání účtu, telefonní linku jsme nenašli.</p>\n<h2 id=\"pro-koho-je-vhodna\">Pro koho je vhodná</h2>\n<p>Tinder se hodí pro dospělé, kterým nevadí rychlé procházení profilů, a pro ty, kdo chtějí nejdřív vyzkoušet zdarma. Placené varianty dávají smysl, jen když vám konkrétní funkce chybí, například zobrazení lajků u Gold. Kdo chce českou seznamku s ručním ověřováním nebo cenou předem na webu, najde jiné služby.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Základ je zdarma a podmínky popisují zrušení i nárok na vrácení peněz do 14 dnů. Hlavní nevýhodou je nepřehledná cena: Tinder ceník nezveřejňuje, App Store ukazuje u Goldu rozpětí 340 až 709 Kč a předplatné se obnovuje za plnou částku. Před platbou si ověřte cenu v aplikaci a zrušení si nastavte hned po nákupu, pokud nechcete pokračovat.</p>",
+ "faq": [
+  [
+   "Kolik stojí Tinder Gold?",
+   "V českém App Storu jsou u Goldu ceny od 340 do 709 Kč (stav k 23. 12. 2026). Přesnou částku a délku období uvidíte v aplikaci před zaplacením."
+  ],
+  [
+   "Je Tinder zdarma?",
+   "Ano. Profil, lajky, shody i zprávy fungují bez placení. Platí se za neomezené lajky, zobrazení lidí, kteří vám dali lajk, a za lepší viditelnost."
+  ],
+  [
+   "Jak se na Tinderu platí?",
+   "Přes Apple, přes Google Play nebo přímo Tinderu. Podle toho, kde jste zaplatili, předplatné i rušíte."
+  ],
+  [
+   "Jak zrušit předplatné Tinderu?",
+   "U nákupu přes Apple nebo Google v nastavení jejich účtu, u platby přímo Tinderu v sekci Účet. Smazání aplikace ani profilu předplatné u Applu nebo Googlu neukončí."
+  ],
+  [
+   "Vrátí Tinder peníze?",
+   "Předplatitelé z EU mají podle podmínek nárok na celou částku do 14 dnů od začátku předplatného. Nákup přes Apple vyřizuje Apple."
+  ]
+ ],
+ "zdroje": [
+  [
+   "App Store: Tinder, nákupy v aplikaci (23. 12. 2026)",
+   "https://apps.apple.com/cz/app/tinder-dating-app-meet-date/id547702041"
+  ],
+  [
+   "Varianty předplatného (23. 12. 2026)",
+   "https://tinder.com/feature/subscription-tiers"
+  ],
+  [
+   "Podmínky používání (23. 12. 2026)",
+   "https://policies.tinder.com/terms/intl/cs/"
+  ]
+ ],
+ "porovnani": [
+  "recenze-badoo",
+  "recenze-rande",
+  "recenze-elite-date"
+ ],
+ "overeno": "2026-12-23"
 }
