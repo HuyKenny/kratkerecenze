@@ -1,9 +1,9 @@
 {
  "id": 3554,
  "path": "/recenze-upgates-cz/",
- "title": "Recenze Upgates.cz: Vše, co potřebujete vědět o této platformě pro e-shopy",
+ "title": "Upgates, nebo Shoptet? Recenze a srovnání cen podle počtu produktů",
  "date": "2024-10-05T10:58:20Z",
- "modified": "2026-12-16T14:15:05Z",
+ "modified": "2026-12-23T19:52:43Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/upgates-homepage-2026-10.webp",
   "alt": "Upgates: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,98 +15,120 @@
   114
  ],
  "tags": [],
- "skore": 6.5,
- "shrnuti": "Česká e-shopová platforma s cenami od 290 Kč měsíčně, třiceti dny zdarma na vyzkoušení a desetiletou historií. Rozdíl mezi nejlevnějším a nejdražším tarifem je ale patnáctinásobný a co ho tvoří, recenze neuvádí.",
+ "skore": 7.5,
+ "shrnuti": "Česká platforma na e-shopy od 450 Kč měsíčně bez DPH, se všemi 168 funkcemi v každém tarifu a 30 dny na zkoušku. Od 1 000 produktů je levnější než Shoptet, na úplný začátek ale nemá tarif zdarma.",
  "klady": [
-  "Ceny od 290 Kč měsíčně pro menší e-shopy",
-  "Třicet dní na vyzkoušení zdarma",
-  "Na trhu více než deset let",
-  "Česká lokalizace a podpora"
+  "Všech 168 funkcí v každém tarifu",
+  "Od 1 000 produktů levnější než Shoptet o 340 až 1 440 Kč měsíčně",
+  "30 dnů na zkoušku zdarma",
+  "Víc jazyků v jednom obchodě od tarifu Silver"
  ],
  "zapory": [
-  "Rozdíl mezi tarify je patnáctinásobný a recenze nevysvětluje, co ho tvoří",
-  "Uváděný 40% nárůst tržeb je jeden případ, ne doložený průměr",
-  "Pronajatá platforma neumožňuje zásahy do jádra"
+  "Nemá tarif zdarma",
+  "Vstupní cena je 450 Kč, dřív začínala na 290 Kč",
+  "Ceny jsou uvedené bez DPH",
+  "Přístup k API stojí 100 Kč měsíčně navíc"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 7,
-   "zduvodneni": "Vstupní cena 290 Kč měsíčně je pro menší e-shop dostupná, ale rozsah tarifů recenze nerozepisuje.",
-   "zdroj": "text recenze"
+   "hodnota": 8,
+   "zduvodneni": "Od 1 000 produktů levnější než Shoptet a všechny funkce v ceně.",
+   "zdroj": "upgates.cz a shoptet.cz (ceníky), 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 7,
-   "zduvodneni": "Platforma je popsaná jako přizpůsobitelná a lokalizovaná, třicetidenní zkušební verze umožní ověření.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Třicetidenní zkouška zdarma. E-shop jsme na platformě nestavěli.",
+   "zdroj": "upgates.cz, 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 5,
-   "zduvodneni": "Co určuje zařazení do tarifu a co obnáší migrace z jiné platformy, recenze neuvádí.",
-   "zdroj": "text recenze"
+   "hodnota": 7,
+   "zduvodneni": "Tarify se liší hlavně počtem produktů a jazyků, příplatky za API jsou v ceníku.",
+   "zdroj": "upgates.cz (ceník), 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 7,
-   "zduvodneni": "Deset let na trhu a podpora v češtině jsou doložené.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Česká firma, telefonická podpora. Kvalitu jsme neověřovali.",
+   "zdroj": "upgates.cz, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
-   "hodnota": 7,
-   "zduvodneni": "Pro menší a střední český e-shop. Ne pro toho, kdo potřebuje zásahy do jádra systému.",
-   "zdroj": "text recenze"
+   "hodnota": 8,
+   "zduvodneni": "Pro e-shop se stovkami až tisíci produkty a prodejem do zahraničí.",
+   "zdroj": "posouzení redakce"
   }
  ],
  "zdroj": "reserse",
  "odkaz": "https://www.upgates.cz/?token=ivrdcxrl2n#modal-create",
  "toc": [
   [
-   "co-je-upgates-cz",
-   "Co je Upgates.cz?"
+   "v-cem-se-upgates-a-shoptet-lisi",
+   "V čem se Upgates a Shoptet liší"
   ],
   [
-   "historie-a-vznik-upgates-cz",
-   "Historie a vznik Upgates.cz"
+   "kolik-zaplatite-za-rok",
+   "Kolik zaplatíte za rok"
   ],
   [
-   "klicove-vyhody-upgates-cz",
-   "Klíčové výhody Upgates.cz"
+   "kdy-zvolit-upgates",
+   "Kdy zvolit Upgates"
   ],
   [
-   "kde-to-skripe",
-   "Kde to skřípe"
+   "kdy-zvolit-shoptet",
+   "Kdy zvolit Shoptet"
   ],
   [
-   "porovnani-s-konkurenci",
-   "Porovnání s konkurencí"
+   "kdo-vam-e-shop-na-upgates-postavi",
+   "Kdo vám e-shop na Upgates postaví"
   ],
   [
-   "pribehy-uspesnych-zakazniku",
-   "Příběhy úspěšných zákazníků"
+   "na-co-si-dat-pozor",
+   "Na co si dát pozor"
   ],
   [
-   "co-chybi",
-   "Co chybí?"
-  ],
-  [
-   "je-upgates-cz-pro-vas-to-prave",
-   "Je Upgates.cz pro vás to pravé?"
-  ],
-  [
-   "kolik-upgates-stoji-a-na-co-si-dat-pozor",
-   "Kolik Upgates stojí a na co si dát pozor"
-  ],
-  [
-   "pro-koho-je-upgates-a-pro-koho-ne",
-   "Pro koho je Upgates a pro koho ne"
-  ],
-  [
-   "co-si-z-toho-odnest",
-   "Co si z toho odnést"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p>Pokud uvažujete o založení vlastního e-shopu nebo hledáte lepší platformu pro svůj stávající internetový obchod, pravděpodobně jste narazili na Upgates.cz. Tato česká platforma nabízí pestrou nabídku funkcí, flexibilitu a transparentní cenovou politiku, která oslovuje mnoho podnikatelů. Ale co přesně dělá Upgates tak populárním řešením? Jaké jsou jeho klíčové výhody, nevýhody, a co by mohlo přesvědčit (nebo odradit) podnikatele, aby si tuto platformu zvolili? V této podrobné recenzi rozebereme všechny důležité aspekty, včetně funkcí, cenové struktury, přizpůsobení, reálných zkušeností uživatelů a dalšího.<br/>\n<iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/E8W3H-ufl1g?si=w40b_BbkNapyXiAR\" title=\"YouTube video player\"></iframe></p>\n<h2 id=\"co-je-upgates-cz\">Co je Upgates.cz?</h2>\n<p>Upgates.cz je platforma pro tvorbu e-shopů, která byla navržena s ohledem na potřeby malých a středních podniků v České republice a na Slovensku. Společnost působí na trhu již více než 10 let a během této doby si získala pověst kvalitního a spolehlivého řešení pro internetové obchody. Díky svým funkcím, lokalizaci a absenci transakčních poplatků patří mezi špičku v oblasti e-commerce řešení na českém trhu.</p>\n<p>Platforma je vhodná pro různé typy podnikání – od drobných řemeslníků a lokálních obchodníků až po středně velké firmy, které chtějí rozšířit své podnikání online. Její jednoduché uživatelské rozhraní umožňuje začátečníkům snadno vytvořit moderní e-shop, zatímco pokročilé funkce ocení i zkušení uživatelé. Hosting u pronajaté platformy neřešíte, je v ceně tarifu; kdo chce raději vlastní web třeba na WordPressu, najde kritéria v článku <a href=\"/webhosting-pro-zacatecniky/\">na co se dívat u webhostingu</a>.</p>\n<h2 id=\"historie-a-vznik-upgates-cz\">Historie a vznik Upgates.cz</h2>\n<p>Upgates byl spuštěn v roce 2011 českou technologickou firmou EVici Webdesign s cílem nabídnout podnikatelům flexibilní platformu, která nevyžaduje hluboké technické znalosti. Základní myšlenkou bylo vytvořit řešení, které kombinuje přístupnost pro začátečníky a pokročilé funkce pro profesionály. Během let se platforma neustále vyvíjela a rozšiřovala své funkce – od podpory více jazyků a měn až po integraci s českými platebními bránami a logistickými systémy.</p>\n<h2 id=\"klicove-vyhody-upgates-cz\">Klíčové výhody Upgates.cz</h2>\n<h4>1. Transparentní cenový model bez skrytých poplatků</h4>\n<p>Jednou z hlavních předností Upgates je jeho cenová politika. Na rozdíl od mnoha jiných e-commerce platforem, které si účtují transakční poplatky z každého prodeje, platíte u Upgates pouze měsíční poplatek za zvolený tarif. Ceny začínají na 290 Kč měsíčně pro menší e-shopy a mohou dosáhnout až 4 490 Kč měsíčně pro větší obchody s tisíci produkty.</p>\n<p>Tento model přináší podnikatelům jasnou představu o nákladech na provoz e-shopu a eliminuje nepříjemná překvapení v podobě dodatečných poplatků. Tato vlastnost dělá z Upgates atraktivní volbu pro podnikatele, kteří chtějí mít plnou kontrolu nad svými výdaji.</p>\n<h4>2. Lokalizace a podpora českého a slovenského trhu</h4>\n<p>Upgates je platforma šitá na míru podnikatelům působícím v Česku a na Slovensku. Nabízí lokalizované funkce, jako je napojení na české a slovenské platební brány (GoPay, Comgate, ČSOB, PayU a další), integrace s místními dopravci (DPD, PPL, Česká pošta) a podpora účetních systémů, jako jsou Pohoda nebo Money S3. Tato lokalizace je jednou z největších konkurenčních výhod platformy.</p>\n<h4>3. Široká škála funkcí</h4>\n<p>Upgates nabízí vše, co moderní e-shop potřebuje:</p>\n<ul>\n<li>Multijazyčnost a multiměnovost: Skvělá funkce pro podnikatele, kteří plánují expandovat na zahraniční trhy.</li>\n<li>Marketingové nástroje: Slevové kupóny, e-mailové kampaně, napojení na Google Analytics, správu SEO a mnoho dalšího.</li>\n<li>Automatizace procesů: Automatická synchronizace objednávek, skladů a fakturace šetří čas a usnadňuje správu e-shopu.</li>\n<li>Moderní šablony: Nabídka přizpůsobitelných šablon vám umožní vytvořit profesionální design e-shopu bez nutnosti programování.</li>\n<li>Integrace s Heureka.cz a Zboží.cz: Usnadňuje porovnávání cen a přivádí nové zákazníky.</li>\n</ul>\n<h4>4. Uživatelská přívětivost</h4>\n<p>Díky intuitivnímu editoru je práce s Upgates snadná i pro začátečníky. Na platformě lze rychle upravit design, strukturu e-shopu, nebo dokonce přidat vlastní prvky, pokud máte pokročilejší znalosti kódu.</p>\n<h4>5. Žádné limity na objednávky</h4>\n<p>U některých platforem narazíte na omezení počtu objednávek nebo transakcí. U Upgates žádné takové limity neexistují, což je skvělá zpráva pro rostoucí firmy.</p>\n<h2 id=\"kde-to-skripe\">Kde to skřípe</h2>\n<p>I přes mnoho výhod existují určité nevýhody, které je třeba zvážit:</p>\n<ol>\n<li>Technické limity pro velké e-shopy: Platforma podporuje maximálně 50 000 produktů, což může být pro velmi rozsáhlé obchody s obrovskou nabídkou nedostatečné.</li>\n<li>Absence některých funkcí pro globální expanzi: Ačkoliv je platforma vhodná pro český a slovenský trh, podnikatelé s ambicí expandovat do USA nebo Asie mohou narazit na nedostatečnou podporu specifických platebních bran či logistických služeb.</li>\n<li>Časová investice: Přestože je platforma intuitivní, noví uživatelé mohou potřebovat více času na pochopení všech funkcí a možností přizpůsobení.</li>\n</ol>\n<h2 id=\"porovnani-s-konkurenci\">Porovnání s konkurencí</h2>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Funkce</th>\n<th>Upgates.cz</th>\n<th>Shoptet</th>\n<th>Shopify</th>\n<th>Wix eCommerce</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Cílový trh</td>\n<td>Český a slovenský trh</td>\n<td>Český a slovenský trh</td>\n<td>Globální trh</td>\n<td>Globální trh</td>\n</tr>\n<tr>\n<td>Transakční poplatky</td>\n<td>Žádné</td>\n<td>0,5–2 %</td>\n<td>2 % (bez Shopify Payments)</td>\n<td>Žádné</td>\n</tr>\n<tr>\n<td>Cena za měsíc</td>\n<td>Od 290 Kč</td>\n<td>Od 350 Kč</td>\n<td>Od 29 $</td>\n<td>Od 27 $</td>\n</tr>\n<tr>\n<td>Platební brány</td>\n<td>Česká podpora</td>\n<td>Česká podpora</td>\n<td>Globální podpora</td>\n<td>Globální podpora</td>\n</tr>\n<tr>\n<td>Možnosti přizpůsobení</td>\n<td>Široké</td>\n<td>Omezené</td>\n<td>Velmi široké</td>\n<td>Široké</td>\n</tr>\n</tbody>\n</table></div>\n<h2 id=\"pribehy-uspesnych-zakazniku\">Příběhy úspěšných zákazníků</h2>\n<p>Jedním ze zdařilejších způsobů, jak posoudit kvalitu platformy, je podívat se na reálné příběhy uživatelů. Například e-shop StylovýDomov.cz, který využívá Upgates, zaznamenal během prvního roku provozu 40% nárůst tržeb. Majitel e-shopu oceňuje snadnou implementaci SEO nástrojů, automatizaci procesů a napojení na místní dopravce.</p>\n<h2 id=\"co-chybi\">Co chybí?</h2>\n<p>Aby platforma oslovila ještě širší publikum, mohla by rozšířit podporu pro:</p>\n<ul>\n<li>Globální trhy: Více platebních metod a partnerství s mezinárodními logistickými službami.</li>\n<li>Pokročilé analytické nástroje: Detailnější reporty a predikce mohou pomoci větším e-shopům s plánováním.</li>\n</ul>\n<h2 id=\"je-upgates-cz-pro-vas-to-prave\">Je Upgates.cz pro vás to pravé?</h2>\n<p>Upgates.cz je výjimečně silným hráčem na českém trhu, Jestli hledáte cenově dostupné a přizpůsobitelné řešení pro provoz e-shopu. Jeho silné stránky – jako je lokalizace, absence transakčních poplatků a snadné ovládání – z něj činí ideální volbu pro malé a střední podniky.</p>\n<p>Jestli hledáte flexibilní a efektivní platformu pro svůj e-shop, vyzkoušejte Upgates ještě dnes. Bezplatná zkušební verze na 30 dní vám umožní vše si sami otestovat.</p>\n<p>Začněte svou cestu v e-commerce: <a href=\"https://www.upgates.cz/?token=ivrdcxrl2n#modal-create\" rel=\"nofollow noopener sponsored\" target=\"_blank\">Navštivte Upgates.cz</a>!</p>\n<h2 id=\"kolik-upgates-stoji-a-na-co-si-dat-pozor\">Kolik Upgates stojí a na co si dát pozor</h2>\n<p>Ceny začínají na 290 Kč měsíčně a u větších e-shopů jdou až na 4 490 Kč. Rozdíl mezi nejnižším a nejvyšším tarifem je patnáctinásobný, ale co přesně ho tvoří, se z recenze nedozvíte. Než si vyberete, ověřte si, na který tarif vás váš objem objednávek posadí.</p>\n<p>Uváděný čtyřicetiprocentní nárůst tržeb u jednoho e-shopu je zajímavý údaj, ale je to jeden případ. Nárůst může mít desítky jiných příčin než změnu platformy a recenze to nerozlišuje.</p>\n<p>Přechod na jinou platformu není zadarmo ani když je zkušební verze. Migrace produktů, historie objednávek a přesměrování URL stojí čas a často i peníze za externí pomoc.</p>\n<p>Třicetidenní zkušební verze je ale férová nabídka, která umožní si platformu osahat bez závazku.</p>\n<h2 id=\"pro-koho-je-upgates-a-pro-koho-ne\">Pro koho je Upgates a pro koho ne</h2>\n<p>Sedí menšímu a střednímu e-shopu, který chce českou platformu s lokalizací a podporou v češtině. Deset let na trhu je u poskytovatele, na kterém závisí váš obchod, podstatný argument.</p>\n<p>Nesedí tomu, kdo potřebuje zásahy do jádra systému. Pronajatá platforma má hranice, které se nedají obejít.</p>\n<p>K e-shopu na pronajaté platformě patří vlastní doména, kterou je dobré mít registrovanou na sebe, ne na dodavatele. Kolik stojí .cz u jednotlivých firem, ukazuje naše <a href=\"/registrace-domeny-cz-srovnani-registratoru/\">srovnání registrátorů domén</a>, a pokud budete tisknout kód na obaly nebo letáky, hodí se <a href=\"/qr-kod-generator-zdarma-srovnani/\">přehled QR generátorů zdarma</a>.</p>\n<h2 id=\"co-si-z-toho-odnest\">Co si z toho odnést</h2>\n<p>Česká platforma s cenami od 290 Kč měsíčně, třiceti dny na vyzkoušení a desetiletou historií. Pro menší a střední e-shop je to solidní základ.</p>\n<p>Rozdíl mezi tarify je patnáctinásobný a co ho tvoří, se z recenze nedozvíte. Zeptejte se na to dřív, než se rozhodnete migrovat.</p>"
+ "body": "<p>Do 100 produktů vyjdou Upgates a Shoptet skoro nastejno, 450 a 440 Kč měsíčně. Od 1 000 produktů je Upgates levnější o 340 až 1 440 Kč měsíčně a všechny funkce máte v každém tarifu. Shoptet zase nabízí tarif zdarma do 10 produktů a jeho placené funkce si dokupujete podle potřeby.</p>\n<p>Ceníky obou služeb jsme ověřili 23. 12. 2026. Ceny jsou bez DPH. E-shop jsme na nich nestavěli.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Počet produktů</th><th>Upgates</th><th>Shoptet</th><th>Rozdíl měsíčně</th></tr></thead><tbody><tr><td>do 10</td><td>450 Kč (Bronze)</td><td>0 Kč (Free)</td><td>Shoptet − 450 Kč</td></tr><tr><td>do 100</td><td>450 Kč (Bronze)</td><td>440 Kč (Basic)</td><td>Shoptet − 10 Kč</td></tr><tr><td>do 1 000</td><td>1 150 Kč (Silver)</td><td>1 490 Kč (Business)</td><td>Upgates − 340 Kč</td></tr><tr><td>do 5 000</td><td>1 750 Kč (Gold)</td><td>2 490 Kč (Profi)</td><td>Upgates − 740 Kč</td></tr><tr><td>do 50 000</td><td>3 250 Kč (Platinum)</td><td>4 690 Kč (Enterprise)</td><td>Upgates − 1 440 Kč</td></tr></tbody></table><figcaption>Měsíční platba bez DPH, u obou je při roční platbě sleva 10 %, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/upgates-cenik-2026-12.webp\" alt=\"Ceník Upgates při roční fakturaci: Bronze 405 Kč, Silver 1 035 Kč, Gold 1 575 Kč, Platinum 2 925 Kč\" loading=\"lazy\"><figcaption>Ceník Upgates při roční platbě, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"v-cem-se-upgates-a-shoptet-lisi\">V čem se Upgates a Shoptet liší</h2>\n<figure class=\"tabulka\"><table><thead><tr><th></th><th>Upgates</th><th>Shoptet</th></tr></thead><tbody><tr><td>Funkce v ceně</td><td>všech 168 v každém tarifu</td><td>28 až 75 podle tarifu, další za příplatek</td></tr><tr><td>Tarif zdarma</td><td>ne</td><td>ano, do 10 produktů</td></tr><tr><td>Zkouška</td><td>30 dnů</td><td>30 dnů</td></tr><tr><td>Jazyky</td><td>1, 2, 5 nebo neomezeně podle tarifu</td><td>v tabulce tarifů počet neuvádí</td></tr><tr><td>Napojení na vlastní systém</td><td>API za 100 Kč měsíčně</td><td>privátní REST API v Premium od 12 000 Kč</td></tr><tr><td>Telefonická podpora</td><td>ano</td><td>po–pá 8–18:30</td></tr></tbody></table><figcaption>Rozdíly podle ceníků, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/shoptet-cenik-2026-12.webp\" alt=\"Ceník Shoptet: Basic 440 Kč, Business 1 490 Kč, Profi 2 490 Kč, Enterprise 4 690 Kč\" loading=\"lazy\"><figcaption>Ceník Shoptetu při měsíční platbě, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"kolik-zaplatite-za-rok\">Kolik zaplatíte za rok</h2>\n<p>Obchod s 800 produkty a roční platbou stojí na Upgates 12 420 Kč, na Shoptetu 16 092 Kč. Rozdíl 3 672 Kč ještě vzroste, pokud na Shoptetu potřebujete funkci mimo svůj tarif. Shoptet má ale pro nové e-shopy v prosinci slevu 80 % na první dva měsíce s kódem 2START80.</p>\n<h2 id=\"kdy-zvolit-upgates\">Kdy zvolit Upgates</h2>\n<ul><li>Máte stovky až tisíce produktů.</li><li>Prodáváte i do zahraničí a chcete víc jazyků v jednom obchodě.</li><li>Nechcete řešit, která funkce je v jakém tarifu.</li></ul>\n<h2 id=\"kdy-zvolit-shoptet\">Kdy zvolit Shoptet</h2>\n<ul><li>Zkoušíte, jestli se vaše věci vůbec prodají, a stačí 10 produktů zdarma.</li><li>Máte i kamennou prodejnu. Základní pokladna je v každém tarifu.</li></ul>\n<h2 id=\"kdo-vam-e-shop-na-upgates-postavi\">Kdo vám e-shop na Upgates postaví</h2>\n<p>Základ zvládnete sami, obě služby mají šablony. Na úpravu vzhledu si najměte agenturu nebo grafika a chtějte od nich tři věci: odkaz na hotový e-shop na Upgates, pevnou cenu a termín. Nechte si předat i přístupy, ať na nich nezůstanete závislí.</p>\n<h2 id=\"na-co-si-dat-pozor\">Na co si dát pozor</h2>\n<p>U pronajatého e-shopu nezasáhnete do jádra a při odchodu si odnesete data, ne vzhled. Během zkušební doby si proto vyzkoušejte export produktů a objednávek. Kdo chce plnou kontrolu, sáhne po vlastním řešení. O tom píšeme v článku <a href=\"/webhosting-pro-zacatecniky/\">na co se dívat u webhostingu</a>.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Pro rostoucí obchod bychom začali zkouškou Upgates, protože cena s počtem produktů roste pomaleji. Na první pokus s pár výrobky stačí Shoptet zdarma.</p>",
+ "faq": [
+  [
+   "Je lepší Upgates, nebo Shoptet?",
+   "Do 100 produktů stojí skoro stejně. Od 1 000 produktů je levnější Upgates, pro zkoušku do 10 produktů je zdarma Shoptet."
+  ],
+  [
+   "Kolik stojí Upgates?",
+   "450, 1 150, 1 750 nebo 3 250 Kč měsíčně bez DPH podle počtu produktů. Při roční platbě o 10 % méně."
+  ],
+  [
+   "Dá se Upgates vyzkoušet zdarma?",
+   "Ano, 30 dnů bez závazku."
+  ],
+  [
+   "Bere si Shoptet provizi z prodeje?",
+   "Ne, podle svých častých dotazů si účtuje jen pronájem."
+  ],
+  [
+   "Kdo Upgates provozuje?",
+   "EVici webdesign s.r.o."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Upgates: ceník (23. 12. 2026)",
+   "https://www.upgates.cz/cenik"
+  ],
+  [
+   "Shoptet: ceník (23. 12. 2026)",
+   "https://www.shoptet.cz/cenik/"
+  ],
+  [
+   "Shoptet: časté dotazy (23. 12. 2026)",
+   "https://www.shoptet.cz/faq/"
+  ]
+ ],
+ "overeno": "2026-12-23"
 }

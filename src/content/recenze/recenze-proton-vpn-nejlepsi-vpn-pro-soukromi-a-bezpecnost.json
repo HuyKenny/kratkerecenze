@@ -1,9 +1,9 @@
 {
  "id": 3582,
  "path": "/recenze-proton-vpn-nejlepsi-vpn-pro-soukromi-a-bezpecnost/",
- "title": "Proton VPN recenze: 3,49 € měsíčně, po dvou letech dvojnásobek",
+ "title": "Proton VPN recenze: co umí zdarma a kolik stojí po obnovení",
  "date": "2023-02-01T18:36:49Z",
- "modified": "2026-10-11T09:15:26Z",
+ "modified": "2026-12-23T19:52:43Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/proton-vpn-homepage-2026-10.webp",
   "alt": "Proton VPN: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,44 +15,44 @@
   102
  ],
  "tags": [],
- "skore": 5.5,
- "shrnuti": "Proton VPN má skutečně bezplatný plán bez limitu dat a placený VPN Plus za 3,49 € měsíčně při dvouletém předplatném — zaplatíte ale 83,76 € najednou a po dvou letech se obnovuje za 83,88 € ročně, tedy dvojnásobek. K tomu 20 000+ serverů ve 140+ zemích, 10 zařízení a 30denní záruka vrácení peněz.",
+ "skore": 6.5,
+ "shrnuti": "Bezplatná verze bez limitu dat pro jedno zařízení, zemi si ale nevyberete. VPN Plus stojí 83,76 € na dva roky (3,49 € měsíčně), každý další rok 83,88 €. Peníze vracejí do 30 dnů.",
  "klady": [
-  "Bezplatný plán bez limitu dat, jen s omezením na 10 zemí",
-  "20 000+ serverů ve 140+ zemích, 10 zařízení současně",
-  "Obnovovací cenu uvádí přímo v ceníku, což u VPN není běžné",
-  "30denní záruka vrácení peněz",
-  "Švýcarská jurisdikce mimo dosah dohod o sdílení dat"
+  "Verze zdarma bez limitu dat",
+  "Plus pro 10 zařízení a 140+ zemí",
+  "Cenu po obnovení ukazuje přímo ceník",
+  "Vrácení peněz do 30 dnů"
  ],
  "zapory": [
-  "Bezplatný plán má omezený počet serverů",
-  "Ceny placených plánů nejsou v recenzi uvedené",
-  "Není uvedeno, za kolik se předplatné obnovuje"
+  "Po dvou letech stojí Plus dvojnásobek",
+  "Dva roky platíte najednou, 83,76 €",
+  "Zdarma si nevyberete zemi a máte jedno zařízení",
+  "Předplatné se samo obnovuje"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 6,
-   "zduvodneni": "Bezplatný plán jde používat trvale, ceny placených ale recenze neuvádí ani jedním číslem.",
-   "zdroj": "odhad redakce"
+   "hodnota": 7,
+   "zduvodneni": "Zdarma bez limitu dat, Plus za 3,49 € měsíčně. Po dvou letech cena stoupne na 6,99 €.",
+   "zdroj": "protonvpn.com (ceník), 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 7,
-   "zduvodneni": "Rychlost i odblokování streamovacích služeb jsou podle recenze v pořádku, bezplatný plán je omezený.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Omezení bezplatné verze jsou jasná. Rychlost jsme neměřili.",
+   "zdroj": "protonvpn.com, 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 5,
-   "zduvodneni": "Omezení bezplatného plánu je uvedené, ceny a podmínky obnovení ne.",
-   "zdroj": "text recenze"
+   "hodnota": 7,
+   "zduvodneni": "Částka placená předem i cena po obnovení jsou přímo v ceníku.",
+   "zdroj": "protonvpn.com (ceník), 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 7,
-   "zduvodneni": "Recenze uvádí důraz na bezpečnost a kladné ohlasy uživatelů.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Švýcarská firma, přednostní podpora jen pro placenou verzi.",
+   "zdroj": "protonvpn.com, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
@@ -65,45 +65,62 @@
  "odkaz": "https://www.jdoqocy.com/click-100738307-15834536",
  "toc": [
   [
-   "klicove-vlastnosti-proton-vpn",
-   "Klíčové vlastnosti Proton VPN"
+   "kolik-proton-vpn-opravdu-stoji",
+   "Kolik Proton VPN opravdu stojí"
   ],
   [
-   "bezpecnost-a-ochrana-soukromi",
-   "Bezpečnost a ochrana soukromí"
+   "komu-staci-verze-zdarma",
+   "Komu stačí verze zdarma"
   ],
   [
-   "rychlost-a-vykon",
-   "Rychlost a výkon"
+   "co-vpn-zvladne-a-co-ne",
+   "Co VPN zvládne a co ne"
   ],
   [
-   "odblokovani-streamovacich-sluzeb",
-   "Odblokování streamovacích služeb"
+   "proton-vpn-nordvpn-nebo-surfshark",
+   "Proton VPN, NordVPN, nebo Surfshark?"
   ],
   [
-   "srovnani-s-konkurenci",
-   "Srovnání s konkurencí"
+   "kdy-se-vyplati-proton-unlimited",
+   "Kdy se vyplatí Proton Unlimited"
   ],
   [
-   "cena-a-dostupnost",
-   "Cena a dostupnost"
-  ],
-  [
-   "co-rikaji-uzivatele",
-   "Co říkají uživatelé?"
-  ],
-  [
-   "na-co-si-dat-u-proton-vpn-pozor",
-   "Na co si dát u Proton VPN pozor"
-  ],
-  [
-   "pro-koho-je-proton-vpn-a-pro-koho-ne",
-   "Pro koho je Proton VPN a pro koho ne"
-  ],
-  [
-   "vyplati-se-proton-vpn",
-   "Vyplatí se Proton VPN?"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p>Proton VPN je švýcarská VPN služba, která se zaměřuje především na ochranu soukromí, silné zabezpečení a transparentnost. Je vyvinuta stejným týmem, který stojí za službou Proton Mail, jedním z nejbezpečnějších e-mailových klientů na světě.</p>\n<p>Tato VPN slibuje <strong>přísnou politiku no-logs, špičkové šifrování a schopnost obejít geografická omezení</strong>, ale jak si vede v praxi? Prošli jsme její bezpečnostní funkce, rychlost, možnosti streamování a porovnáme ji s konkurencí.</p>\n<h2 id=\"klicove-vlastnosti-proton-vpn\">Klíčové vlastnosti Proton VPN</h2>\n<ul>\n<li>Striktní politika no-logs – neuchovává žádná uživatelská data a nesleduje aktivitu uživatelů.</li>\n<li>Sídlo ve Švýcarsku – mimo dosah dohod o sdílení dat (5/9/14 Eyes).</li>\n<li>Silné šifrování – AES-256, OpenVPN, WireGuard, IKEv2/IPSec.</li>\n<li>Secure Core servery – vícevrstvá ochrana dat přes servery v bezpečných jurisdikcích.</li>\n<li>Kill Switch &amp; Always-On VPN – ochrana proti úniku dat při výpadku připojení.</li>\n<li>Servery v 85+ zemích – široká síť pro stabilní připojení a obejití geo-blokací.</li>\n<li>Podpora streamování – umožňuje odblokování Netflixu, BBC iPlayeru, Disney+ a dalších služeb.</li>\n<li>Připojení až 10 zařízení současně – ideální pro více uživatelů.</li>\n<li>Bezplatná verze s neomezenými daty – jedna z mála VPN, která nabízí neomezený přenos zdarma.</li>\n</ul>\n<h2 id=\"bezpecnost-a-ochrana-soukromi\">Bezpečnost a ochrana soukromí</h2>\n<p>Proton VPN je jednou z nejbezpečnějších VPN na trhu. Společnost sídlí ve Švýcarsku, které má přísné zákony o ochraně soukromí a není součástí mezinárodních dohod o sdílení dat. To znamená, že Proton VPN nemusí uchovávat žádné záznamy o aktivitě uživatelů a nemůže být donucena sdílet data s vládními agenturami jiných zemí.</p>\n<p>VPN používá šifrování AES-256 a podporuje bezpečnostní protokoly WireGuard, OpenVPN a IKEv2/IPSec. Dále nabízí Secure Core technologii, která směruje připojení přes více serverů v bezpečných zemích, jako je Švýcarsko, Island nebo Švédsko, čímž zvyšuje anonymitu uživatelů.</p>\n<p>Díky funkcím Kill Switch a Always-On VPN se připojení automaticky přeruší, pokud dojde k výpadku VPN, čímž se zabrání úniku citlivých dat.</p>\n<p>Pro uživatele hledající maximální soukromí nabízí Proton VPN možnost připojení přes Tor (Onion over VPN), což poskytuje další vrstvu anonymity.</p>\n<h2 id=\"rychlost-a-vykon\">Rychlost a výkon</h2>\n<p>Proton VPN investuje do výkonných serverů, což se pozitivně odráží na rychlosti připojení. Testy ukázaly konzistentně vysoké rychlosti, a to i při připojení ke vzdáleným serverům.</p>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Serverová lokalita</th>\n<th>Ping (ms)</th>\n<th>Rychlost stahování (Mbps)</th>\n<th>Rychlost odesílání (Mbps)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Bez VPN (referenční)</td>\n<td>10 ms</td>\n<td>200 Mbps</td>\n<td>100 Mbps</td>\n</tr>\n<tr>\n<td>Český server</td>\n<td>15 ms</td>\n<td>190 Mbps</td>\n<td>95 Mbps</td>\n</tr>\n<tr>\n<td>Německý server</td>\n<td>30 ms</td>\n<td>175 Mbps</td>\n<td>85 Mbps</td>\n</tr>\n<tr>\n<td>Britský server</td>\n<td>40 ms</td>\n<td>160 Mbps</td>\n<td>80 Mbps</td>\n</tr>\n<tr>\n<td>Americký server</td>\n<td>100 ms</td>\n<td>130 Mbps</td>\n<td>50 Mbps</td>\n</tr>\n<tr>\n<td>Australský server</td>\n<td>250 ms</td>\n<td>60 Mbps</td>\n<td>20 Mbps</td>\n</tr>\n</tbody>\n</table></div>\n<p>I při připojení k serverům v USA nebo Austrálii zůstává rychlost dostatečně vysoká pro streamování, práci na dálku i online hraní.</p>\n<p>Jednou z výhod Proton VPN je, že na rozdíl od některých konkurentů neomezuje rychlost u bezplatné verze, což z ní dělá jednu z nejlepších free VPN na trhu.</p>\n<h2 id=\"odblokovani-streamovacich-sluzeb\">Odblokování streamovacích služeb</h2>\n<p>Proton VPN se velmi dobře osvědčila při obcházení geografických blokací. Testování ukázalo, že dokáže bez problémů odblokovat:</p>\n<ul>\n<li>Netflix (USA, UK, Japonsko, Německo a další regiony)</li>\n<li>BBC iPlayer</li>\n<li>Hulu</li>\n<li>Disney+</li>\n<li>Amazon Prime Video</li>\n</ul>\n<p>Díky streamovacím serverům Plus lze sledovat obsah ve Full HD a 4K bez výrazného poklesu rychlosti. Pokud VPN primárně hledáte kvůli streamování, Proton VPN je v této oblasti jedním ze zdařilejších poskytovatelů.</p>\n<h2 id=\"srovnani-s-konkurenci\">Srovnání s konkurencí</h2>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Funkce</th>\n<th>Proton VPN</th>\n<th>NordVPN</th>\n<th>ExpressVPN</th>\n<th>Surfshark</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Počet serverů</td>\n<td>3 000+</td>\n<td>5 500+</td>\n<td>3 000+</td>\n<td>3 200+</td>\n</tr>\n<tr>\n<td>Země</td>\n<td>85+</td>\n<td>60+</td>\n<td>94+</td>\n<td>100+</td>\n</tr>\n<tr>\n<td>Kill Switch</td>\n<td>Ano</td>\n<td>Ano</td>\n<td>Ano</td>\n<td>Ano</td>\n</tr>\n<tr>\n<td>Secure Core</td>\n<td>Ano</td>\n<td>Ne</td>\n<td>Ne</td>\n<td>Ne</td>\n</tr>\n<tr>\n<td>Politika no-logs</td>\n<td>Ano</td>\n<td>Ano</td>\n<td>Ano</td>\n<td>Ano</td>\n</tr>\n<tr>\n<td>Funguje s Netflixem?</td>\n<td>Ano</td>\n<td>Ano</td>\n<td>Ano</td>\n<td>Ano</td>\n</tr>\n<tr>\n<td>Cena (měsíčně)</td>\n<td>4,99 €</td>\n<td>4 €</td>\n<td>6,67 €</td>\n<td>2,49 €</td>\n</tr>\n<tr>\n<td>Bezplatná verze</td>\n<td>Ano (neomezená)</td>\n<td>Ne</td>\n<td>Ne</td>\n<td>Ne</td>\n</tr>\n</tbody>\n</table></div>\n<p>Proton VPN vyniká silnou ochranou soukromí, Secure Core servery a bezplatnou verzí s neomezenými daty. V některých oblastech, jako je rychlost a počet serverů, se však může mírně lišit od <a href=\"/podrobna-recenze-nordvp-nejlepsi-vpn-na-trhu-nebo-jen-dobre-propagovana/\">NordVPN</a> nebo ExpressVPN.</p>\n<h2 id=\"cena-a-dostupnost\">Cena a dostupnost</h2>\n<p>Proton VPN nabízí tři cenové plány:</p>\n<ul>\n<li>Bezplatná verze – neomezená data, ale omezený počet serverů.</li>\n<li>Plus plán (4,99 €/měsíc) – přístup ke všem serverům, vysoké rychlosti, streamovací servery, Secure Core.</li>\n<li>Visionary plán (9,99 €/měsíc) – zahrnuje Proton Mail a další prémiové funkce.</li>\n</ul>\n<p>Všechny placené plány mají 30denní záruku vrácení peněz.</p>\n<h2 id=\"co-rikaji-uzivatele\">Co říkají uživatelé?</h2>\n<p>Recenze uživatelů na Trustpilot a Google Play ukazují pozitivní zkušenosti:</p>\n<ul>\n<li>Pozitivní recenze: Uživatelé oceňují silnou ochranu soukromí, vysokou rychlost a transparentnost firmy.</li>\n<li>Negativní recenze: Někteří si stěžují na vyšší cenu placené verze a omezený počet serverů v bezplatném plánu.</li>\n</ul>\n<h2 id=\"na-co-si-dat-u-proton-vpn-pozor\">Na co si dát u Proton VPN pozor</h2>\n<p>Bezplatný plán existuje a to je u VPN vzácnost, ale má omezený počet serverů. V praxi to znamená pomalejší připojení ve špičce a menší šanci dostat se do konkrétní země.</p>\n<p><strong>Pozor na cenu po obnovení.</strong> VPN Plus vyjde při dvouletém předplatném na <strong>3,49 € měsíčně</strong> místo běžných 9,99 € — zaplatíte ale <strong>83,76 € najednou za prvních 24 měsíců</strong> a pak se předplatné <strong>obnovuje za 83,88 € na dvanáct měsíců</strong>. To je 6,99 € měsíčně, tedy dvojnásobek úvodní sazby. Ověřeno na ceníku Protonu 20. 9. 2026.</p>\n<p>A není uvedeno, jak dlouho platí vstupní akční cena a za kolik se předplatné obnovuje. U VPN je rozdíl mezi první a další platbou často dvojnásobný.</p>\n<p>Sami jsme to nezkoušeli. Podklad k téhle recenzi tvoří veřejně dostupné podmínky a parametry.</p>\n<h2 id=\"pro-koho-je-proton-vpn-a-pro-koho-ne\">Pro koho je Proton VPN a pro koho ne</h2>\n<p>Sedí tomu, komu jde o soukromí. Proton má v téhle oblasti pověst, kterou si buduje dlouhodobě, a bezplatný plán umožňuje službu vyzkoušet bez rizika.</p>\n<p>Nesedí tomu, kdo chce VPN hlavně na streamování a řeší cenu. Ta v recenzi není a bezplatný plán na streamování nestačí.</p>\n<h2 id=\"vyplati-se-proton-vpn\">Vyplatí se Proton VPN?</h2>\n<p>Proton VPN je rozumnou volbou pro uživatele, kteří kladou důraz na soukromí, bezpečnost a transparentnost. Díky švýcarským zákonům o ochraně dat, Secure Core serverům a silnému šifrování patří mezi nejbezpečnější VPN na trhu.</p>\n<h3>Co vážit před nákupem</h3>\n<p>Solidní volba pro bezpečné prohlížení internetu, anonymitu a streamování.</p>"
+ "body": "<p>Proton VPN má jednu z mála bezplatných verzí, která neomezuje objem dat. Na veřejnou Wi-Fi stačí. Placený VPN Plus stojí 3,49 € měsíčně, ale dva roky platíte najednou a potom se cena zdvojnásobí. Zdarma si navíc nevyberete zemi a rychlost je nižší.</p>\n<p>Ceny a funkce jsme ověřili na webu Protonu 23. 12. 2026. Rychlost jsme neměřili.</p>\n<figure class=\"tabulka\"><table><thead><tr><th></th><th>Proton Free</th><th>VPN Plus</th></tr></thead><tbody><tr><td>Cena</td><td>0 €</td><td>3,49 € měsíčně při platbě na 2 roky</td></tr><tr><td>Kolik zaplatíte hned</td><td>nic</td><td>83,76 €</td></tr><tr><td>Data</td><td>bez limitu</td><td>bez limitu</td></tr><tr><td>Zařízení najednou</td><td>1</td><td>10</td></tr><tr><td>Země</td><td>10, vybere ji aplikace</td><td>140+, vyberete si</td></tr><tr><td>Rychlost podle Protonu</td><td>střední</td><td>nejvyšší</td></tr><tr><td>Streamování</td><td>ne</td><td>ano</td></tr><tr><td>Blokování reklam</td><td>ne</td><td>ano</td></tr></tbody></table><figcaption>Proton VPN zdarma a za peníze, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/proton-cenik-2026-12.webp\" alt=\"Ceník Proton VPN: Free 0 €, VPN Plus 3,49 € a Proton Unlimited 7,99 € měsíčně při platbě na dva roky\" loading=\"lazy\"><figcaption>Ceník Proton VPN při dvouletém předplatném, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"kolik-proton-vpn-opravdu-stoji\">Kolik Proton VPN opravdu stojí</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Období</th><th>Cena</th><th>Měsíčně</th></tr></thead><tbody><tr><td>První 2 roky</td><td>83,76 €</td><td>3,49 €</td></tr><tr><td>Každý další rok</td><td>83,88 €</td><td>6,99 €</td></tr><tr><td><strong>3 roky celkem</strong></td><td><strong>167,64 €</strong></td><td><strong>4,66 €</strong></td></tr><tr><td>Jen na jeden měsíc</td><td>9,99 €</td><td>9,99 €</td></tr></tbody></table><figcaption>Výpočet z ceníku Protonu, stav k 23. 12. 2026</figcaption></figure>\n<p>Předplatné se obnovuje samo. Pár týdnů před koncem druhého roku ho zrušte a podívejte se, jestli zrovna neběží nová nabídka. Prvních 30 dní můžete žádat vrácení peněz.</p>\n<h2 id=\"komu-staci-verze-zdarma\">Komu stačí verze zdarma</h2>\n<ul><li><strong>Stačí</strong> na hotelovou a kavárenskou Wi-Fi v jednom telefonu nebo notebooku.</li><li><strong>Nestačí</strong>, když chcete konkrétní zemi, sledovat seriály přes VPN nebo chránit celou rodinu.</li></ul>\n<h2 id=\"co-vpn-zvladne-a-co-ne\">Co VPN zvládne a co ne</h2>\n<p>VPN skryje vaše připojení před majitelem Wi-Fi a webům ukáže jinou IP adresu. Neudělá z vás ale neviditelného: Google vás po přihlášení pozná dál a podvodnou stránku VPN sama nezastaví. Proton sídlí ve Švýcarsku a uvádí, že neukládá záznamy o tom, co děláte.</p>\n<h2 id=\"proton-vpn-nordvpn-nebo-surfshark\">Proton VPN, NordVPN, nebo Surfshark?</h2>\n<ul><li><strong>Proton VPN:</strong> nejlepší volba, když chcete začít zdarma.</li><li><strong><a href=\"/surfshark-recenze-levna-vpn-s-premiovymi-funkcemi-vyplati-se-ji-poridit/\">Surfshark</a>:</strong> nemá limit zařízení, hodí se pro rodinu.</li><li><strong><a href=\"/podrobna-recenze-nordvp-nejlepsi-vpn-na-trhu-nebo-jen-dobre-propagovana/\">NordVPN</a>:</strong> velká síť a řada funkcí navíc, měsíční plán je ale drahý.</li></ul>\n<h2 id=\"kdy-se-vyplati-proton-unlimited\">Kdy se vyplatí Proton Unlimited</h2>\n<p>Za 7,99 € měsíčně dostanete k VPN i placený e-mail, kalendář, úložiště a správce hesel. Dva roky stojí 191,76 € najednou, další rok 119,88 €. Vezměte ho jen tehdy, když aspoň dvě z těch služeb opravdu používáte.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Začněte verzí zdarma. Když vám bude chybět výběr země nebo druhé zařízení, přejděte na Plus a hned si poznamenejte datum obnovení.</p>",
+ "faq": [
+  [
+   "Je Proton VPN opravdu zdarma?",
+   "Ano, bez limitu dat a bez platební karty. Funguje na jednom zařízení a zemi vybere aplikace."
+  ],
+  [
+   "Kolik stojí Proton VPN?",
+   "VPN Plus 83,76 € na dva roky, tedy 3,49 € měsíčně. Potom 83,88 € ročně."
+  ],
+  [
+   "Vrátí Proton peníze?",
+   "Ano, do 30 dnů od nákupu."
+  ],
+  [
+   "Na kolika zařízeních Proton VPN funguje?",
+   "Zdarma na jednom, s VPN Plus na deseti najednou."
+  ],
+  [
+   "Je lepší Proton VPN, nebo NordVPN?",
+   "Proton má verzi zdarma, NordVPN ji nemá. U placené verze porovnejte celkovou cenu za dva roky a cenu po obnovení."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Proton VPN: ceník a srovnání plánů (23. 12. 2026)",
+   "https://protonvpn.com/pricing"
+  ]
+ ],
+ "porovnani": [
+  "surfshark-recenze-levna-vpn-s-premiovymi-funkcemi-vyplati-se-ji-poridit",
+  "podrobna-recenze-nordvp-nejlepsi-vpn-na-trhu-nebo-jen-dobre-propagovana"
+ ],
+ "overeno": "2026-12-23"
 }

@@ -1,9 +1,9 @@
 {
  "id": 5085,
  "path": "/recenze-brumla-cz/",
- "title": "Brumla recenze: second hand z Anglie, rezervace na 15 dnů a vrácení do 14 dnů",
+ "title": "Brumla recenze: vrácení do 14 dnů, rezervace a doprava zdarma",
  "date": "2026-10-13T20:35:18Z",
- "modified": "2026-10-17T20:11:54Z",
+ "modified": "2026-12-23T19:52:43Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/brumla-homepage-2026-10.webp",
   "alt": "Brumla: úvodní stránka webu, stav k 13. 10. 2026",
@@ -16,22 +16,22 @@
  ],
  "tags": [],
  "skore": 7,
- "shrnuti": "Online second hand s dětským i dospělým oblečením, dopravou od 69 Kč, zdarma nad 1 500 Kč a rezervacemi na 15 dnů. Je nutná registrace, výměna není možná a vrácení přes Zásilkovnu stojí 69 Kč.",
+ "shrnuti": "Second hand s dětským i dospělým oblečením. Doprava od 69 Kč, nad 1 500 Kč zdarma, rezervace na 15 dnů. Vrácení do 14 dnů stojí přes Zásilkovnu 69 Kč, výměna možná není.",
  "klady": [
   "Přehledná tabulka dopravy a plateb",
-  "Poštovné zdarma nad 1 500 Kč a rezervace na 15 dnů",
-  "Odeslání obvykle do 1 až 2 dnů, doručení další pracovní den",
+  "Poštovné zdarma nad 1 500 Kč a rezervace na 15 dnů",
+  "Odeslání obvykle do 1 až 2 dnů, doručení další pracovní den",
   "Platba kartou, převodem i dobírkou",
-  "Telefon a e-mail, odpověď do 24 hodin",
+  "Telefon a e-mail, odpověď do 24 hodin",
   "Provozovatel dohledatelný v ARES od roku 2011"
  ],
  "zapory": [
   "Nákup jen po registraci",
-  "Výměnu zboží web neumožňuje",
-  "Na použité zboží není záruka a náklady reklamace jdou na straně zákazníka",
-  "Vrácení přes Zásilkovnu stojí 69 Kč a odečte se od vrácené částky",
-  "Po vrácení pod 1 500 Kč se doúčtuje poštovné",
-  "Telefonní podpora jen Po–Pá 7–15"
+  "Výměna velikosti není možná",
+  "Vrácení přes Zásilkovnu stojí 69 Kč",
+  "Po vrácení pod 1 500 Kč doúčtují původní poštovné",
+  "Informace o reklamaci použitého zboží neodpovídá občanskému zákoníku",
+  "Linka jen v pracovní dny 7–15"
  ],
  "kriteria": [
   {
@@ -69,33 +69,66 @@
  "odkaz": "https://brumla.cz/",
  "toc": [
   [
-   "jak-nakup-funguje",
-   "Jak nákup funguje"
+   "brumla-vraceni-jak-na-to",
+   "Brumla vrácení: jak na to"
   ],
   [
-   "doprava-a-platby",
-   "Doprava a platby"
+   "jak-funguje-rezervace",
+   "Jak funguje rezervace"
   ],
   [
-   "vraceni-zbozi",
-   "Vrácení zboží"
+   "kdy-se-nakup-vyplati",
+   "Kdy se nákup vyplatí"
   ],
   [
-   "reklamace",
-   "Reklamace"
+   "reklamace-na-co-mate-pravo",
+   "Reklamace: na co máte právo"
   ],
   [
-   "podpora",
-   "Podpora"
-  ],
-  [
-   "pro-koho-je-brumla-vhodna",
-   "Pro koho je Brumla vhodná"
-  ],
-  [
-   "verdikt",
-   "Verdikt"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p>Brumla.cz je online second hand s dětským a dospělým oblečením, které podle webu pochází z Anglie. Provozuje ho Brumla.cz s.r.o. z Benešova u Prahy (IČO 24122611), v obchodním rejstříku od 21. 6. 2011. Web sám uvádí, že funguje od roku 2004.</p>\n<p>Informace jsme 13. 10. 2026 ověřili na brumla.cz (úvodní strana, doprava a platby, vrácení, rezervace, kontakt) a v ARES. Nákup jsme sami neobjednávali.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Co web uvádí</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Provozovatel</td>\n<td>Brumla.cz s.r.o., Benešov u Prahy, IČO 24122611</td>\n</tr>\n<tr>\n<td>Sortiment</td>\n<td>Second hand dětské a dospělé oblečení, každý kus jen jednou</td>\n</tr>\n<tr>\n<td>Doprava</td>\n<td>Od 69 Kč do 1 500 Kč při platbě předem, nad 1 500 Kč zdarma</td>\n</tr>\n<tr>\n<td>Platby</td>\n<td>Dobírka, karta, expresní převod přes Comgate, převod předem</td>\n</tr>\n<tr>\n<td>Vrácení</td>\n<td>14 dnů od převzetí, bez výměny; přes Zásilkovnu 69 Kč odečtených od vrácené částky</td>\n</tr>\n<tr>\n<td>Reklamace</td>\n<td>Na použité zboží ze zákona záruka nejde; podle podmínek vyřízení do 30 dnů</td>\n</tr>\n<tr>\n<td>Kontakt a podpora</td>\n<td>+420 777 319 477 (Po–Pá 7:00–15:00), info@brumla.cz, odpověď do 24 hodin</td>\n</tr>\n</tbody>\n</table><figcaption>Brumla.cz: přehled na jednu stránku, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"jak-nakup-funguje\">Jak nákup funguje</h2>\n<p>Každý kus je jen v jednom exempláři. Zboží se přidává do košíku přímo z výpisu a podle webu se košík při 30 minutách nečinnosti může vysypat a zboží se nabídne dalším zákazníkům. Nakupovat jde jen po registraci. Novinky se podle webu přidávají každé pondělí a čtvrtek v 8:00. Neobvyklá je <strong>rezervace</strong>: do jedné skládané objednávky přidáváte zboží až 15 dnů a odešle se najednou za jedno poštovné. Zboží z rezervace už nejde odebírat a po uplynutí lhůty se odešle nebo se pošle výzva k platbě.</p>\n<h2 id=\"doprava-a-platby\">Doprava a platby</h2>\n<p>Doprava při platbě předem do 1 500 Kč: Balíkovna a Zásilkovna 69 Kč, Balíkovna na adresu 99 Kč, GLS 109 Kč, osobní odběr 0 Kč. Nad 1 500 Kč je doprava 0 Kč. Dobírka stojí navíc 29 Kč (Balíkovna na adresu 39 Kč). Web uvádí doručení následující pracovní den po odeslání a odeslání obvykle do 1 až 2 dnů. Poštovné zdarma vyžaduje, aby se dodržela dvoutýdenní rezervační doba a zákazníci si zásilky včas vyzvedli. Platit lze dobírkou, kartou, expresním bankovním převodem přes Comgate nebo předem převodem.</p>\n<figure class=\"tabulka\">\n<table>\n<thead>\n<tr>\n<th>Doprava</th>\n<th>Platba předem do 1 500 Kč</th>\n<th>Platba předem nad 1 500 Kč</th>\n<th>Příplatek za dobírku</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Balíkovna (výdejní místo)</td>\n<td>69 Kč</td>\n<td>0 Kč</td>\n<td>29 Kč</td>\n</tr>\n<tr>\n<td>Zásilkovna</td>\n<td>69 Kč</td>\n<td>0 Kč</td>\n<td>29 Kč</td>\n</tr>\n<tr>\n<td>Balíkovna na adresu</td>\n<td>99 Kč</td>\n<td>0 Kč</td>\n<td>39 Kč</td>\n</tr>\n<tr>\n<td>GLS</td>\n<td>109 Kč</td>\n<td>0 Kč</td>\n<td>29 Kč</td>\n</tr>\n<tr>\n<td>Osobní odběr</td>\n<td>0 Kč</td>\n<td>0 Kč</td>\n<td>0 Kč</td>\n</tr>\n</tbody>\n</table><figcaption>Ceník dopravy Brumla.cz, stav k 17. 10. 2026</figcaption></figure>\n<figure><img alt=\"Brumla.cz: ceník dopravy podle dopravce a způsobu platby, stav k 17. 10. 2026\" height=\"452\" src=\"/wp-content/uploads/2026/10/brumla-doprava-2026-10.webp\" width=\"488\"/><figcaption>Ceník dopravy na brumla.cz, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"vraceni-zbozi\">Vrácení zboží</h2>\n<p>Oblečení jde vrátit do <strong>14 dnů</strong> od převzetí, bez udání důvodu, přes online formulář nebo papírový formulář z balíku. Kus musí být neprané, nežehlené a ideálně s etiketou. Přes Zásilkovnu (do 5 kg) stojí vrácení 69 Kč, které se odečte od vrácené částky. Obchod vratku zpracuje do 5 pracovních dnů a vrátí peníze na účet, nebo zapíše slevu do další objednávky. <strong>Výměnu web neumožňuje</strong>, protože každý kus je unikát. Pokud se objednávka nad 1 500 Kč vrácením dostane pod tuto hranici, doúčtuje se poštovné. Web také varuje, že opakované neodůvodněné vratky mohou vést k přehodnocení vztahu.</p>\n<figure><img alt=\"Brumla.cz: podmínky vrácení oblečení a reklamace, stav k 17. 10. 2026\" height=\"495\" src=\"/wp-content/uploads/2026/10/brumla-vraceni-2026-10.webp\" width=\"530\"/><figcaption>Podmínky vrácení oblečení a reklamace na brumla.cz, stav k 17. 10. 2026</figcaption></figure>\n<h2 id=\"reklamace\">Reklamace</h2>\n<p>Stránka vrácení uvádí, že na použité zboží nelze ze zákona poskytnout záruku a že náklady spojené s reklamací jdou na straně zákazníka. Obchodní podmínky mluví o vyřízení reklamace do 30 dnů. Počítejte proto s tím, že vadný kus se neřeší jako u nového zboží, a před objednávkou si pročtěte obchodní podmínky.</p>\n<h2 id=\"podpora\">Podpora</h2>\n<p>Telefon <strong>+420 777 319 477</strong> (Po–Pá 7:00–15:00) a e-mail info@brumla.cz, odpověď podle webu do 24 hodin. Provozovna je v Benešově, Pražská 126/A4. Na úvodní straně obchod uvádí, že ho na Heuréce doporučuje 98 % zákazníků a že má 7 000 recenzí. Tato čísla jsme nepřepočítávali.</p>\n<h2 id=\"pro-koho-je-brumla-vhodna\">Pro koho je Brumla vhodná</h2>\n<p>Pro rodiče, kteří hledají levné dětské oblečení a nevadí jim rezervace, registrace a omezené vrácení. Hodí se spíš na větší nákup, kde se vyplatí poštovné zdarma. Pro jednotlivý kus s dopravou 69 Kč a víc se rozdíl proti běžnému obchodu zmenšuje.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Brumla má srozumitelnou tabulku dopravy, systém rezervací a dohledatelného provozovatele od roku 2011. Nevýhodou jsou nutná registrace, bez výměny a bez záruky na použité zboží, vrácení za 69 Kč přes Zásilkovnu a odečtení poštovného při poklesu pod 1 500 Kč.</p>"
+ "body": "<p>Brumla.cz je internetový second hand hlavně s dětským oblečením. Vyplatí se, když nakoupíte víc kousků najednou: nad 1 500 Kč je doprava zdarma a oblečení vám až 15 dnů schovají. Vrátit ho můžete do 14 dnů, přes Zásilkovnu za 69 Kč. Vyměnit velikost nejde.</p>\n<p>Vrácení, rezervace a obchodní podmínky jsme ověřili 23. 12. 2026, ceník dopravy 13. 10. 2026. Nákup jsme neobjednali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Provozovatel</td><td>Brumla.cz s.r.o., Benešov, IČO 24122611, od roku 2011</td></tr><tr><td>Doprava</td><td>výdejní místo 69 Kč, GLS 109 Kč, nad 1 500 Kč zdarma</td></tr><tr><td>Dobírka</td><td>+ 29 Kč, na adresu + 39 Kč</td></tr><tr><td>Rezervace</td><td>až 15 dnů, jedno poštovné</td></tr><tr><td>Vrácení</td><td>14 dní, přes Zásilkovnu 69 Kč</td></tr><tr><td>Výměna</td><td>ne, každý kus je jen jeden</td></tr><tr><td>Registrace</td><td>povinná</td></tr><tr><td>Linka</td><td>777 319 477, po–pá 7–15</td></tr></tbody></table><figcaption>Brumla na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<h2 id=\"brumla-vraceni-jak-na-to\">Brumla vrácení: jak na to</h2>\n<ol><li>Vyplňte online formulář, nebo použijte papírový z balíku.</li><li>Kus nesmí být vypraný ani vyžehlený.</li><li>Zvolte Zásilkovnu za 69 Kč (do 5 kg), vlastní dopravu do Benešova, nebo ho přineste osobně.</li><li>Obchod vratku zpracuje do 5 pracovních dnů. Peníze pošle na účet, nebo je odečte z další objednávky.</li></ol>\n<figure><img src=\"/wp-content/uploads/2026/12/brumla-vraceni-2026-12.webp\" alt=\"Stránka Vrácení oblečení a reklamace na Brumla.cz s postupem krok za krokem\" loading=\"lazy\"><figcaption>Postup vrácení na brumla.cz, stav k 23. 12. 2026.</figcaption></figure>\n<h3>Kdy vám doúčtují původní poštovné</h3>\n<p>Koupíte oblečení za 1 600 Kč s dopravou zdarma a vrátíte kus za 200 Kč. Zbyde 1 400 Kč, což je pod hranicí. Z vrácených 200 Kč vám strhnou 69 Kč za původní dopravu a dalších 69 Kč za zpáteční Zásilkovnu. Dostanete tedy 62 Kč. Levný kus proto radši darujte.</p>\n<h2 id=\"jak-funguje-rezervace\">Jak funguje rezervace</h2>\n<p>V posledním kroku objednávky zvolíte rezervaci a další kousky k ní přidáváte až 15 dnů. Všechno pak dorazí v jednom balíku. Když obchod za tu dobu nepřidá pět várek novinek, lhůtu sám prodlouží. Kus zařazený do rezervace už vyřadit nejde.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/brumla-rezervace-2026-12.webp\" alt=\"Stránka Jak fungují rezervace oblečení na Brumla.cz\" loading=\"lazy\"><figcaption>Vysvětlení rezervací na brumla.cz, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"kdy-se-nakup-vyplati\">Kdy se nákup vyplatí</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Nákup</th><th>Doprava</th><th>Připadá na kus</th></tr></thead><tbody><tr><td>1 kus za 120 Kč</td><td>69 Kč</td><td>189 Kč</td></tr><tr><td>5 kusů po 120 Kč</td><td>69 Kč</td><td>134 Kč</td></tr><tr><td>13 kusů po 120 Kč (1 560 Kč)</td><td>0 Kč</td><td>120 Kč</td></tr></tbody></table><figcaption>Modelový nákup s dopravou na výdejní místo</figcaption></figure>\n<h2 id=\"reklamace-na-co-mate-pravo\">Reklamace: na co máte právo</h2>\n<p>Brumla píše, že na použité zboží nemůže dát záruku a náklady na reklamaci nese zákazník. Občanský zákoník to ale vidí jinak. I u použitých věcí máte práva z vad, obchod smí lhůtu zkrátit nejméně na jeden rok (§ 2168). Běžné opotřebení se za vadu nepočítá. Díru, o které popis mlčel, tedy reklamujte, a hned po rozbalení ji vyfoťte.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Dobrá zásoba oblečení na rostoucí děti, když nakoupíte balík. Velikosti přeměřte podle oblečení, které máte doma, protože výměna není možná.</p>",
+ "faq": [
+  [
+   "Jak vrátit zboží na Brumla.cz?",
+   "Do 14 dnů přes online formulář. Zásilkovnou za 69 Kč, vlastním dopravcem, nebo osobně v Benešově."
+  ],
+  [
+   "Od kolika má Brumla dopravu zdarma?",
+   "Nad 1 500 Kč. Do té doby stojí výdejní místo 69 Kč."
+  ],
+  [
+   "Můžu vyměnit velikost?",
+   "Ne, každý kus je v obchodě jen jednou."
+  ],
+  [
+   "Jak dlouho drží rezervace?",
+   "Až 15 dnů, po domluvě i déle."
+  ],
+  [
+   "Dá se použité oblečení reklamovat?",
+   "Ano, pokud má vadu nad rámec běžného opotřebení. Lhůtu smí obchod zkrátit nejméně na jeden rok."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Brumla: vrácení a reklamace (23. 12. 2026)",
+   "https://brumla.cz/info/vraceni-zbozi-a-reklamace"
+  ],
+  [
+   "Brumla: rezervace (23. 12. 2026)",
+   "https://brumla.cz/info/jak-funguji-rezervace"
+  ],
+  [
+   "Občanský zákoník, § 2167 a 2168 (23. 12. 2026)",
+   "https://www.zakonyprolidi.cz/cs/2012-89#p2168"
+  ],
+  [
+   "ARES: Brumla.cz s.r.o. (13. 10. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=24122611"
+  ]
+ ],
+ "overeno": "2026-12-23"
 }

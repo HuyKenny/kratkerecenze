@@ -1,9 +1,9 @@
 {
  "id": 2678,
  "path": "/recenze-vodafone/",
- "title": "Recenze Vodafone",
+ "title": "Vodafone recenze: internet za 299 Kč zdraží po roce, tarify od 576 Kč",
  "date": "2023-06-21T14:47:19Z",
- "modified": "2026-10-11T09:15:06Z",
+ "modified": "2026-12-23T19:52:43Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/vodafone-homepage-2026-10.webp",
   "alt": "Vodafone: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,38 +15,39 @@
   93
  ],
  "tags": [],
- "skore": 4.0,
- "shrnuti": "Neomezený tarif Super za 877 Kč měsíčně, ale s rychlostí 10 Mb/s — neomezená jsou data, ne rychlost. MMS v tarifu nejsou a stojí 4,54 Kč za kus.",
+ "skore": 5.5,
+ "shrnuti": "Pevný internet stojí první rok 299 Kč měsíčně, potom 399 až 699 Kč podle rychlosti, bez závazku. Neomezené tarify začínají na 576 Kč, nejlevnější ale jede jen 8 Mb/s.",
  "klady": [
-  "Neomezený objem dat v tarifu Super",
-  "Možnost zrychlit připojení na maximum na 24 hodin",
-  "Sleva 2000 Kč na telefon s 5G",
-  "Na výběr i levnější tarify"
+  "Internet i tarif bez závazku",
+  "První rok 299 Kč za 250 i 2 000 Mb/s",
+  "Instalace internetu zdarma",
+  "Sleva při kombinaci více služeb"
  ],
  "zapory": [
-  "Rychlost jen 10 Mb/s, neomezený se vztahuje na data, ne na rychlost",
-  "MMS nejsou v tarifu a stojí 4,54 Kč za kus",
-  "Sleva na telefon znamená závazek",
-  "Rychlost 10 Mb/s je na dnešní poměry nízká"
+  "Internet po roce zdraží na 399 až 699 Kč",
+  "Nejlevnější neomezený tarif jen 8 Mb/s",
+  "Plná rychlost trvale stojí 1 999 Kč",
+  "Sleva na telefon znamená smlouvu na 24 měsíců",
+  "Technologie a rychlost závisí na adrese"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 5,
-   "zduvodneni": "877 Kč měsíčně za neomezená data s rychlostí 10 Mb/s je v porovnání s trhem drahé.",
-   "zdroj": "text recenze"
+   "hodnota": 6,
+   "zduvodneni": "Internet je první rok levný, potom zdraží. Neomezený tarif za 576 Kč má jen 8 Mb/s.",
+   "zdroj": "vodafone.cz (internet, tarify), 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 6,
-   "zduvodneni": "Data nejsou omezená objemem, rychlost 10 Mb/s je ale na video ve vysoké kvalitě málo.",
-   "zdroj": "veřejné podmínky"
+   "zduvodneni": "Rychlost internetu závisí na technologii na adrese. Neměřili jsme ji.",
+   "zdroj": "vodafone.cz, 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 4,
-   "zduvodneni": "Slovo neomezený se vztahuje na objem, ne na rychlost, MMS nejsou v ceně a sleva na telefon znamená závazek.",
-   "zdroj": "text recenze"
+   "hodnota": 6,
+   "zduvodneni": "Cena po roce i rychlost tarifu jsou na webu uvedené, závazek vzniká u telefonu se slevou.",
+   "zdroj": "vodafone.cz, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
@@ -56,38 +57,67 @@
   },
   {
    "nazev": "Pro koho to je",
-   "hodnota": 5,
-   "zduvodneni": "Pro toho, kdo potřebuje data bez hlídání objemu a nestreamuje. Ne pro rychlé připojení.",
-   "zdroj": "text recenze"
+   "hodnota": 7,
+   "zduvodneni": "Pro domácnost s optikou nebo kabelem, která po roce porovná ceny.",
+   "zdroj": "posouzení redakce"
   }
  ],
  "zdroj": "reserse",
  "odkaz": "https://kratkerecenze.cz/vodafone",
  "toc": [
   [
-   "smlouva-nebo-bez-ni",
-   "Smlouva nebo bez ní"
+   "vodafone-internet-na-doma",
+   "Vodafone internet na doma"
   ],
   [
-   "dalsi-neomezene-tarify-od-vodafone",
-   "Další neomezené tarify od Vodafone"
+   "neomezene-tarify-vodafone",
+   "Neomezené tarify Vodafone"
   ],
   [
-   "tarify-s-neomezenym-volanim-a-sms",
-   "Tarify s neomezeným voláním a SMS"
+   "kdy-se-vaze-smlouva-na-24-mesicu",
+   "Kdy se váže smlouva na 24 měsíců"
   ],
   [
-   "na-co-si-dat-u-vodafonu-pozor",
-   "Na co si dát u Vodafonu pozor"
+   "giga-kombo-kolik-opravdu-usetri",
+   "GIGA Kombo: kolik opravdu ušetří"
   ],
   [
-   "pro-koho-je-tarif-super-a-pro-koho-ne",
-   "Pro koho je tarif Super a pro koho ne"
-  ],
-  [
-   "zaverem",
-   "Závěrem"
+   "vyplati-se-vodafone",
+   "Vyplatí se Vodafone?"
   ]
  ],
- "body": "<p><a href=\"/vodafone\" rel=\"nofollow noopener sponsored\">Vodafone</a> představuje širokou paletu neomezených mobilních tarifů s třemi variantami, které se vyznačují rozdílnou rychlostí internetového připojení. Klíčový rozdíl mezi těmito třemi tarify spočívá v rychlosti stahování dat. Tarif Super se ukazuje jako dobrá volba pro každodenní používání internetu na mobilu, a to včetně online her, sledování filmů v HD kvalitě a videohovorů. Rychlost internetu v rámci tohoto tarifu dosahuje 10 Mb/s. Nicméně, pokud máte chuť vyzkoušet rychlejší 5G připojení, máte tuto možnost také. Tarif Super vám totiž dovoluje na dobu 24 hodin „5x zrychlit internet na maximum“, což je jinak standardní součástí tarifu Premium 5G.</p>\n<p>MMS zprávy nejsou zahrnuty v základním tarifu Super a za jejich odeslání budete platit 4,54 Kč za každou. Výhodou tohoto tarifu je možnost volání a odesílání SMS zdarma v rámci Evropské unie, stejně jako v rámci celé České republiky.</p>\n<h2 id=\"smlouva-nebo-bez-ni\">Smlouva nebo bez ní</h2>\n<p>Měsíční poplatek za neomezený tarif Super činí 877 Kč. Oproti minulosti, kdy byly mobilní tarify obvykle spojeny s delším smluvním závazkem, máte nyní na výběr. Tarif Super můžete mít bez jakýchkoliv smluvních závazků, což znamená, že si ho můžete aktivovat, vyzkoušet a kdykoliv zrušit. Druhou možností je získat slevu 2000 Kč na nový telefon s 5G technologií, avšak v takovém případě budete vázáni na smlouvu po dobu 24 měsíců.</p>\n<p><img alt=\"Vodafone: Smlouva nebo bez ní\" height=\"764\" src=\"/wp-content/uploads/2023/06/vodafone1.png\" width=\"826\"/></p>\n<h2 id=\"dalsi-neomezene-tarify-od-vodafone\">Další neomezené tarify od Vodafone</h2>\n\n<p>Tarif Premium 5G je pak rozumnou volbou pro ty, kteří nechtějí být omezeni na internetu a chtějí co nejrychlejší připojení. Tento tarif nabízí neomezený objem dat s využitím 5G technologie a slevu 7000 Kč na nový 5G telefon. Stejně jako tarif Basic, i tento tarif má smluvní závazek na 24 měsíců. Pokud nepotřebujete slevu na telefon, můžete všechny tyto tarify mít bez jakýchkoliv smluvních závazků.</p>\n<p>Měsíční poplatek za tarif Basic činí 697 Kč a za tarif Premium 5G 1307 Kč. Nakonec závisí na vašich preferencích, zda zvolit tarif Super nebo upřednostnit rychlejší a plně neomezený internet u vyššího tarifu.</p>\n<p><img alt=\"Další neomezené tarify od Vodafone\" height=\"760\" src=\"/wp-content/uploads/2023/06/vodafonetarif.png\" width=\"1147\"/></p>\n<h2 id=\"tarify-s-neomezenym-volanim-a-sms\">Tarify s neomezeným voláním a SMS</h2>\n<p>Kromě neomezených tarifů nabízí Vodafone také varianty Tarify s neomezeným voláním a SMS, které lze využít tam, kde není dostupné pevné internetové připojení. Tato řada tarifů nabízí tři možnosti s datovými objemy 3 GB, 6 GB nebo 10 GB, které můžete využívat například během dovolené, na internátu, na chatě, nebo kdekoli, kde není dostupné Wi-Fi připojení nebo jiná možnost připojení k internetu.</p>\n<p><img alt=\"Vodafone: Tarify s neomezeným voláním a SMS\" height=\"649\" src=\"/wp-content/uploads/2023/06/vodafone2.png\" width=\"1129\"/></p>\n<h2 id=\"na-co-si-dat-u-vodafonu-pozor\">Na co si dát u Vodafonu pozor</h2>\n<p>Neomezený tarif Super má rychlost 10 Mb/s. Slovo neomezený se tu vztahuje na objem dat, ne na rychlost, a to je rozdíl, který lidé zjišťují až při streamování videa.</p>\n<p>Zrychlení na plnou rychlost je možné, ale jen na 24 hodin a v rámci funkce, kterou si musíte aktivovat. Trvale to neplatí.</p>\n<p>MMS v tarifu nejsou. Za každou zaplatíte 4,54 Kč, což je u tarifu za 877 Kč měsíčně nepříjemné překvapení.</p>\n<p>Sleva 2000 Kč na telefon znamená závazek. Než na ni kývnete, spočítejte si, kolik zaplatíte navíc za celou dobu smlouvy — u tarifu za 877 Kč měsíčně je dvouletý závazek částka v desítkách tisíc.</p>\n\n<h2 id=\"pro-koho-je-tarif-super-a-pro-koho-ne\">Pro koho je tarif Super a pro koho ne</h2>\n<p>Sedí tomu, kdo hodně telefonuje a potřebuje data bez hlídání objemu, ale nestreamuje ve vysoké kvalitě.</p>\n<p>Nesedí tomu, kdo chce rychlé připojení pořád. Deset megabitů je dnes na mobilní data málo a levnější tarif Basic s dvěma megabity ještě míň.</p>\n<h2 id=\"zaverem\">Závěrem</h2>\n<p>Tarif Super za 877 Kč měsíčně dá neomezená data, ale při rychlosti 10 Mb/s. Kdo to ví dopředu, spokojený bude.</p>\n"
+ "body": "<p>Pevný internet od Vodafonu má dobrou cenu první rok: 299 Kč měsíčně za jakoukoli rychlost. Potom zdraží na 399 až 699 Kč. Neomezený mobilní tarif začíná na 576 Kč, ale jede jen 8 Mb/s. Neomezená jsou data, ne rychlost.</p>\n<p>Ceny jsme ověřili na webu Vodafonu 23. 12. 2026. Službu jsme neměřili ani si ji neobjednali.</p>\n<h2 id=\"vodafone-internet-na-doma\">Vodafone internet na doma</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Rychlost</th><th>1. rok měsíčně</th><th>Potom měsíčně</th><th>Za 2 roky celkem</th></tr></thead><tbody><tr><td>250 Mb/s</td><td>299 Kč</td><td>399 Kč</td><td><strong>8 376 Kč</strong></td></tr><tr><td>1 000 Mb/s</td><td>299 Kč</td><td>599 Kč</td><td><strong>10 776 Kč</strong></td></tr><tr><td>2 000 Mb/s</td><td>299 Kč</td><td>699 Kč</td><td><strong>11 976 Kč</strong></td></tr></tbody></table><figcaption>Pevný internet Vodafone bez závazku, instalace zdarma, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/vodafone-internet-2026-12.webp\" alt=\"Pevný internet Vodafone 250 a 1 000 Mb/s za 299 Kč první rok, potom 399 a 599 Kč\" loading=\"lazy\"><figcaption>Nabídka pevného internetu, stav k 23. 12. 2026.</figcaption></figure>\n<p>První rok je cena stejná, rozhodujte se proto podle druhého. Pro pár a jednu televizi stačí 250 Mb/s. Za dva roky ušetříte proti gigabitu 2 400 Kč. Zapište si do kalendáře konec dvanáctého měsíce, bez závazku můžete přejít jinam.</p>\n<h3>Zjistěte, co vám na adresu vedou</h3>\n<p>Vodafone používá optiku (do 2 000 Mb/s), kabelovku (do 1 000 Mb/s), telefonní linku DSL (do 100 Mb/s) a 5G vzduchem (do 500 Mb/s). Podle toho se liší spolehlivost i rychlost nahrávání. Zadejte svou adresu na webu a chtějte vědět technologii, ne jen číslo z reklamy.</p>\n<h3>Internet na chatu</h3>\n<p>Kam kabel nevede, může fungovat bezdrátový internet přes 5G. Nejdřív na místě změřte signál telefonem se SIM Vodafonu. Další poskytovatele v dané obci najdete přes <a href=\"/recenze-nejpripojeni-cz-spolehlivy-pomocnik-pri-vyberu-internetoveho-pripojeni/\">srovnávač NejPřipojení</a>.</p>\n<h2 id=\"neomezene-tarify-vodafone\">Neomezené tarify Vodafone</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Tarif</th><th>Rychlost</th><th>Cena</th><th>V GIGA Kombu od</th><th>Na co stačí</th></tr></thead><tbody><tr><td>BezLimitu M</td><td>8 Mb/s</td><td>576 Kč</td><td>432 Kč</td><td>zprávy, mapy, e-maily</td></tr><tr><td>BezLimitu L</td><td>15 Mb/s</td><td>693 Kč</td><td>520 Kč</td><td>video v HD</td></tr><tr><td>BezLimitu XL</td><td>30 Mb/s</td><td>990 Kč</td><td>742 Kč</td><td>hotspot, video ve vyšší kvalitě</td></tr><tr><td>BezLimitu Black</td><td>bez omezení</td><td>1 999 Kč</td><td>1 500 Kč</td><td>plná rychlost sítě</td></tr></tbody></table><figcaption>Tarify Vodafone, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/vodafone-tarify-2026-12.webp\" alt=\"Výběr rychlosti tarifu Vodafone BezLimitu 8, 15, 30 Mb/s a bez omezení\" loading=\"lazy\"><figcaption>U tarifu nejdřív vybíráte rychlost, stav k 23. 12. 2026.</figcaption></figure>\n<p>Starší tarify Super, Basic a Premium 5G v dnešní nabídce nejsou. Pokud některý ještě platíte, porovnejte ho s touto tabulkou. Tarify M, L a XL umí pětkrát zapnout plnou rychlost 5G na 24 hodin.</p>\n<h2 id=\"kdy-se-vaze-smlouva-na-24-mesicu\">Kdy se váže smlouva na 24 měsíců</h2>\n<p>Samotný tarif i internet jsou bez závazku. Na dva roky se upíšete, když si k tarifu vezmete telefon se slevou. Sečtěte tarif za 24 měsíců a doplatek za telefon a výsledek porovnejte s telefonem koupeným zvlášť.</p>\n<h2 id=\"giga-kombo-kolik-opravdu-usetri\">GIGA Kombo: kolik opravdu ušetří</h2>\n<p>Vodafone sám uvádí příklad dvou tarifů BezLimitu M: místo 1 151 Kč zaplatíte 1 036 Kč. To je 115 Kč měsíčně, tedy 10 %. Nejnižší ceny „od“ v tabulce dostanete až při kombinaci více služeb.</p>\n<h2 id=\"vyplati-se-vodafone\">Vyplatí se Vodafone?</h2>\n<p>Pevný internet ano, pokud máte na adrese optiku nebo kabel a po roce zkontrolujete cenu. Tarif M berte jen na základní používání. Než podepíšete, zeptejte se i svého současného operátora na lepší cenu.</p>",
+ "faq": [
+  [
+   "Kolik stojí internet od Vodafonu?",
+   "Prvních 12 měsíců 299 Kč měsíčně, potom 399 Kč za 250 Mb/s, 599 Kč za 1 000 Mb/s a 699 Kč za 2 000 Mb/s."
+  ],
+  [
+   "Je internet od Vodafonu bez závazku?",
+   "Ano, podle webu je bez závazku a s instalací zdarma."
+  ],
+  [
+   "Je neomezený tarif opravdu neomezený?",
+   "Objemem dat ano, rychlostí ne. BezLimitu M má 8 Mb/s, plnou rychlost má jen Black."
+  ],
+  [
+   "Co se stalo s tarifem Super?",
+   "V nabídce ho nahradily tarify BezLimitu M, L, XL a Black."
+  ],
+  [
+   "Hodí se Vodafone na chatu?",
+   "Tam, kde není kabel, nabízí bezdrátový internet přes 5G. Nejdřív na místě ověřte signál."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Vodafone: pevný internet (23. 12. 2026)",
+   "https://www.vodafone.cz/internet/"
+  ],
+  [
+   "Vodafone: mobilní tarify (23. 12. 2026)",
+   "https://www.vodafone.cz/tarify/"
+  ]
+ ],
+ "overeno": "2026-12-23"
 }

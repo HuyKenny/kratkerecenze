@@ -272,7 +272,9 @@
   "h1": "CreditGO recenze: měsíční půjčka stojí 45 % půjčené částky"
  },
  "/decathlon-rockrider-e-st100-recenze-elektrickeho-horskeho-kola/": {
-  "desc": "Elektrokolo Rockrider E-ST100 za 23 999 Kč: 27,5\" kola, nabití za 6 hodin. Kde Decathlon šetřil a komu bude stačit."
+  "desc": "Rockrider E-ST100 ujel v testu 30 km a 600 metrů stoupání a zbyly mu dva dílky z pěti. Na lesní cesty ano, do prudkých sjezdů ne.",
+  "title": "Rockrider recenze: elektrokolo E-ST100 a jeho dojezd",
+  "h1": "Rockrider recenze: elektrokolo E-ST100, dojezd a pro koho je"
  },
  "/degiro-kompletni-recenze/": {
   "desc": "Degiro v recenzi: poplatky za akcie a ETF, nabídka burz a co si ověřit před otevřením účtu. Klady, zápory a komu se broker hodí."
@@ -322,7 +324,9 @@
   "desc": "Realme GT 7 Pro za 22 989 Kč: Snapdragon 8 Elite, jasný AMOLED a velká baterie. Česká verze má jen 12 GB paměti a kratší podporu."
  },
  "/recenze-allegro-cz-zkusenosti-slevy-a-kupony/": {
-  "desc": "Allegro.cz: předplatné Smart za 59 Kč měsíčně, doprava zdarma od 299 Kč. Kdo řeší reklamaci a jak vrátit zboží do 14 dnů."
+  "desc": "Na Allegru kupujete od prodejců, ne od Allegra. Jak vrátit zboží do 14 dnů, co dělat, když prodejce mlčí, a kdy se vyplatí Smart za 299 Kč.",
+  "title": "Allegro.cz recenze: vrácení zboží, Smart a prodejci",
+  "h1": "Allegro recenze: jak vrátit zboží a kdy se vyplatí Smart"
  },
  "/recenze-amazfit-balance-solidni-chytre-hodinky-s-potencialem-pro-vice/": {
   "desc": "Amazfit Balance za zhruba 5 500 Kč: hezký displej a dobrá výdrž, za pokročilé funkce se ale připlácí. Měření, aplikace a slabiny."
@@ -463,7 +467,9 @@
   "desc": "Nanoleaf Shapes: světelné panely, ze kterých složíte vlastní tvar na zeď. Montáž, ovládání, cena sady a na co myslet předem."
  },
  "/recenze-notino-cz-vyplati-se-zde-nakupovat-parfemy-a-kosmetiku/": {
-  "desc": "Notino.cz bývá o 18 až 28 % levnější než kamenná parfumerie a většinou odesílá do 24 hodin. Srovnání cen a slabá místa."
+  "desc": "Notino: na vrácení je podle přehledů 90 dnů, doprava od 49 Kč. Otevřený parfém ale nevrátíte. Jak poznat skutečnou slevu a s čím porovnat cenu.",
+  "title": "Notino.cz recenze: doprava, vrácení a skutečné slevy",
+  "h1": "Notino recenze: kolik stojí doprava a jak nenaletět na slevu"
  },
  "/recenze-oculus-quest-2-nejlepsi-prilezitost-zacit-dobrodruzstvi-ve-vr-doopravdy/": {
   "desc": "Oculus Quest 2: vstup do VR bez výkonného počítače. Výdrž přes dvě hodiny, pohodlí, hry a jestli má dnes ještě smysl."
@@ -504,7 +510,9 @@
   "desc": "PrivateVPN: 9,90 € měsíčně, nejnižší sazba jen při tříletém závazku. Streaming, soukromí a co služba o ceně obnovení neříká."
  },
  "/recenze-proton-vpn-nejlepsi-vpn-pro-soukromi-a-bezpecnost/": {
-  "desc": "Proton VPN má bezplatný plán bez limitu dat. Placený stojí 3,49 € měsíčně, po dvou letech ale dvojnásobek. Ceny a soukromí."
+  "desc": "Proton VPN je zdarma bez limitu dat, ale zemi si nevyberete. Placená verze stojí 3,49 € měsíčně, po dvou letech dvojnásobek. Komu stačí zdarma.",
+  "title": "Proton VPN recenze: verze zdarma a skutečná cena",
+  "h1": "Proton VPN recenze: co umí zdarma a kolik stojí po obnovení"
  },
  "/recenze-pujcka-coolcredit-cz-rychle-nebankovni-reseni-pro-mensi-financni-potreby/": {
   "desc": "CoolCredit: úrok 0 %, jenže za 15 000 Kč na 22 dní vrátíte 20 625 Kč, RPSN 19 605 %. Z čeho se skládá cena a proč zpozornět."
@@ -645,7 +653,9 @@
   "desc": "Unlocator: Smart DNS za 4,99 €, s VPN 9,99 € měsíčně. K čemu se hodí, co služba neuvádí a jestli vystačí místo běžné VPN."
  },
  "/recenze-upgates-cz/": {
-  "desc": "Upgates: e-shop od 290 Kč měsíčně a 30 dní zdarma. Co jednotlivé tarify umí, kde narazíte a pro jak velký obchod se hodí."
+  "desc": "Do 100 produktů stojí Upgates i Shoptet skoro stejně. Od 1 000 produktů je Upgates levnější o stovky měsíčně. Srovnání tarifů a kdo se k čemu hodí.",
+  "title": "Upgates vs Shoptet: recenze a srovnání cen 2026",
+  "h1": "Upgates, nebo Shoptet? Recenze a srovnání cen"
  },
  "/recenze-usetreno-cz-propocitejte-a-srovnejte-pojisteni/": {
   "desc": "Ušetřeno.cz není podvod, patří do skupiny ČSOB a srovnání je zdarma. Na čem vydělává, co umí srovnat a na co se před podpisem zeptat.",
@@ -656,7 +666,9 @@
   "desc": "VeePN Pro: 2,49 $ měsíčně, zaplatíte ale 69,72 $ najednou za 28 měsíců. Servery, rychlost a co neříká o ceně obnovení."
  },
  "/recenze-vodafone/": {
-  "desc": "Neomezený tarif Super za 877 Kč měsíčně, ale s rychlostí 10 Mb/s — neomezená jsou data, ne rychlost. MMS v tarifu nejsou a stojí 4,54 Kč za kus."
+  "desc": "Pevný internet Vodafone stojí rok 299 Kč, pak 399 až 699 Kč. Neomezený tarif od 576 Kč jede jen 8 Mb/s. Co vybrat a kolik zaplatíte za dva roky.",
+  "title": "Vodafone recenze: internet na doma a neomezené tarify",
+  "h1": "Vodafone recenze: internet na doma a neomezené tarify"
  },
  "/recenze-war-thunder-nejkomplexnejsi-valecny-simulator-soucasnosti/": {
   "desc": "War Thunder: letadla, tanky a lodě zdarma. Jak náročný simulátor je, kolik času chce a kde hra začne nabízet placení."
@@ -693,9 +705,9 @@
   "desc": "Sea of Conquest: pirátská strategie zdarma na mobil. Jak se staví loď, sbírají hrdinové a kdy hra začne chtít peníze."
  },
  "/slevomat-recenze-a-zkusenosti-komplexni-prehled-o-sluzbach-a-nabidkach/": {
-  "desc": "Slevomat: jak funguje voucher, jak poznat skutečnou slevu, co když propadne a kde vzít příspěvek FKSP. Srovnání s dalšími portály.",
-  "title": "Slevomat recenze a zkušenosti: vyplatí se slevový portál?",
-  "h1": "Slevomat recenze a zkušenosti: vyplatí se slevový portál?"
+  "desc": "Slevomat je slevový portál, kde koupíte voucher na pobyt nebo zážitek. Jak poznat skutečnou slevu, kdy voucher propadne a kdo řeší reklamaci.",
+  "title": "Slevomat recenze: co je a jak funguje slevový portál",
+  "h1": "Slevomat recenze: co je a jak funguje slevový portál"
  },
  "/sony-xperia-5-v-recenze-smartphone-ne-pro-kazdeho/": {
   "desc": "Sony Xperia 5 V: úzký telefon s jackem, microSD a baterií 5 000 mAh. Vzácná kombinace za vyšší cenu. Komu dává smysl."
@@ -1094,5 +1106,20 @@
   "title": "Megaknihy recenze: doba doručení, vrácení a balné",
   "desc": "Megaknihy si k dopravě účtují balné 59 Kč. Jedna kniha se tak prodraží až o 178 Kč. Jak ušetřit, jak dlouho trvá doručení a jak vrátit.",
   "h1": "Megaknihy recenze: doručení, vrácení a balné, které prodraží nákup"
+ },
+ "/recenze-avenberg-cz/": {
+  "title": "Avenberg.cz recenze: doprava, dodání a vrácení",
+  "desc": "Avenberg.cz posílá balíky od 159 Kč a palety od 399 Kč. Registrace sníží dopravu o 20 %. Jak dlouho čekat a kdo platí vrácení gauče.",
+  "h1": "Avenberg recenze: doprava od 159 Kč, dodání i přes týden"
+ },
+ "/recenze-brumla-cz/": {
+  "title": "Brumla.cz recenze: vrácení, rezervace a doprava",
+  "desc": "Second hand Brumla.cz: vrácení do 14 dnů, přes Zásilkovnu za 69 Kč, doprava zdarma nad 1 500 Kč. Pozor na doúčtování poštovného a reklamace.",
+  "h1": "Brumla recenze: vrácení do 14 dnů, rezervace a doprava zdarma"
+ },
+ "/recenze-sablio-cz-darky-s-vlastnim-potiskem/": {
+  "title": "Sablio recenze: dárky s fotkou, ceny a dodání",
+  "desc": "Sablio vyrobí polštář s fotkou za 449 Kč a doručí do 3 až 6 dnů. Vlastní motiv ale nevrátíte. Kolik zaplatíte i s dopravou a návrhem.",
+  "h1": "Sablio recenze: kolik stojí dárek s fotkou a kdy ho dostanete"
  }
 }

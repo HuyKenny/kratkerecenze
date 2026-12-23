@@ -3,7 +3,7 @@
  "path": "/slevomat-recenze-a-zkusenosti-komplexni-prehled-o-sluzbach-a-nabidkach/",
  "title": "Slevomat recenze: jak funguje voucher a na co si dát pozor",
  "date": "2024-10-24T09:30:19Z",
- "modified": "2026-12-23T13:54:32Z",
+ "modified": "2026-12-23T19:52:43Z",
  "cover": {
   "src": "/wp-content/uploads/2024/10/Snimek-obrazovky-2024-10-24-v-11.26.13.png",
   "alt": "Slevomat",
@@ -92,15 +92,19 @@
  "faq": [
   [
    "Co je Slevomat?",
-   "Český slevový portál, který prodává vouchery na pobyty, zážitky, restaurace a zboží. Samotnou službu poskytuje dodavatel."
+   "Slevový portál, kde koupíte voucher na pobyt, zážitek, restauraci nebo zboží. Službu pak poskytne konkrétní hotel nebo podnik."
   ],
   [
-   "Vyplatí se Slevomat?",
-   "Když máte volný termín a cenu jste si porovnali přímo u dodavatele, ano. Slevu v procentech neberte jako důkaz, vychází z ceny, kterou uvádí dodavatel."
+   "Je sleva na Slevomatu skutečná?",
+   "Původní cenu uvádí dodavatel. Ověřte ji na webu hotelu pro stejný termín a stejnou stravu."
   ],
   [
-   "Co když voucher propadne?",
-   "Záleží na podmínkách nabídky. Napište Slevomatu ještě před koncem platnosti, potom máte horší pozici."
+   "Kdy rezervovat termín?",
+   "Hned po nákupu. Víkendy a prázdniny bývají obsazené jako první."
+  ],
+  [
+   "Co když dodavatel voucher neuzná?",
+   "Napište Slevomatu a přiložte odpověď dodavatele."
   ]
  ],
  "porovnani": [

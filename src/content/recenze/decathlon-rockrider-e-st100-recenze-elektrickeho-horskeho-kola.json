@@ -1,9 +1,9 @@
 {
  "id": 2284,
  "path": "/decathlon-rockrider-e-st100-recenze-elektrickeho-horskeho-kola/",
- "title": "Decathlon Rockrider E-ST100 – recenze elektrického horského kola",
+ "title": "Rockrider recenze: elektrokolo E-ST100, dojezd a pro koho je",
  "date": "2020-10-02T10:47:31Z",
- "modified": "2026-12-09T11:14:29Z",
+ "modified": "2026-12-23T19:52:43Z",
  "cover": {
   "src": "/wp-content/uploads/2023/10/rockrider_e_st_100_00.webp",
   "alt": "Decathlon Rockrider E-ST100",
@@ -15,43 +15,45 @@
   41
  ],
  "tags": [],
- "skore": 8,
- "shrnuti": "Za 23 999 Kč elektrokolo, které ve své cenové kategorii obstojí — 27,5palcová kola, ráfky pro bezdušové pneumatiky až 2,5 palce a nabití za 6 hodin. Kompromisy jsou v mechanických brzdách, základní vidlici a hmotnosti téměř 23 kg. Dojezd recenze neuvádí.",
+ "skore": 7.0,
+ "shrnuti": "Elektrokolo Decathlonu na lesní cesty a dojíždění. V testu BikeRadar ujelo 30 km s 600 m stoupání a zbývaly dva dílky baterie z pěti. Slabé jsou mechanické brzdy a chování v prudkém terénu.",
  "klady": [
-  "Cena 23 999 Kč za elektrokolo s touhle výbavou",
-  "Ráfky o šířce 23 mm zvládnou bezdušové pneumatiky až do 2,5 palce",
-  "Plné nabití trvá přibližně 6 hodin"
+  "V testu 30 km a 600 m stoupání bez vybití",
+  "Pohodlné na lesních a zpevněných cestách",
+  "Úchyty na nosič",
+  "Prodejny a servis Decathlonu"
  ],
  "zapory": [
-  "Hmotnost téměř 23 kg",
-  "Mechanické kotoučové brzdy Tektro místo hydraulických",
-  "Vidlice Suntour XCT se zdvihem 100 mm je základní",
-  "Dojezd na jedno nabití není v recenzi uvedený"
+  "Mechanické brzdy nestačí na prudké sjezdy",
+  "Hmotnost 22,2 kg",
+  "Základní vidlice se zdvihem 100 mm",
+  "Těžší převod do strmých kopců",
+  "Aktuální cenu jsme neověřili"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 8,
-   "zduvodneni": "Za 23 999 Kč dostanete elektrokolo, o kterém recenze uzavírá, že v téhle ceně nemá lepší konkurenci.",
-   "zdroj": "text recenze"
+   "hodnota": 7,
+   "zduvodneni": "Dobrá výbava na klidné trasy, aktuální českou cenu jsme ale nemohli ověřit.",
+   "zdroj": "test BikeRadar, 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 6,
-   "zduvodneni": "Jede a nabije se za 6 hodin, ale 23 kg a mechanické brzdy jsou v provozu znát.",
-   "zdroj": "text recenze"
+   "zduvodneni": "V testu 30 km a 600 m stoupání, slabé brzdy v prudkých sjezdech.",
+   "zdroj": "test BikeRadar, 23. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 5,
-   "zduvodneni": "Dojezd na nabití recenze neuvádí, a to je u elektrokola ten nejdůležitější údaj.",
-   "zdroj": "odhad redakce"
+   "hodnota": 7,
+   "zduvodneni": "Dojezd i slabá místa popisuje nezávislý test.",
+   "zdroj": "test BikeRadar, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 8,
-   "zduvodneni": "Decathlon má vlastní servisní síť a náhradní díly k vlastním značkám drží dlouho.",
-   "zdroj": "odhad redakce"
+   "zduvodneni": "Prodejny, servis a veřejný návod k řešení potíží.",
+   "zdroj": "support.decathlon.fr, 23. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
@@ -64,17 +66,66 @@
  "odkaz": "https://elektrokola.heureka.cz/?haff=175236&utm_medium=affiliate",
  "toc": [
   [
-   "na-co-si-dat-u-rockrideru-e-st100-pozor",
-   "Na co si dát u Rockrideru E-ST100 pozor"
+   "jaky-dojezd-cekat",
+   "Jaký dojezd čekat"
   ],
   [
-   "pro-koho-je-rockrider-e-st100-a-pro-koho-ne",
-   "Pro koho je Rockrider E-ST100 a pro koho ne"
+   "co-se-na-rockrideru-e-st100-povedlo",
+   "Co se na Rockrideru E-ST100 povedlo"
   ],
   [
-   "zaverem",
-   "Závěrem"
+   "kde-setrili",
+   "Kde šetřili"
+  ],
+  [
+   "vyplati-se-koupit-v-roce-2027",
+   "Vyplatí se koupit v roce 2027?"
+  ],
+  [
+   "jaka-jsou-ostatni-kola-rockrider",
+   "Jaká jsou ostatní kola Rockrider"
+  ],
+  [
+   "servis",
+   "Servis"
+  ],
+  [
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "\n\n<p>Rockrider E-ST100 je „horské kolo“ na 27,5palcových kolech. Kola mají moderní šířku 23 mm a jsou vhodná pro bezdušové pneumatiky, na které lze bez problémů namontovat až 2,5 palcové pneumatiky. V základu je osazený pneumatikami Rockrider All Terrain Light o šířce 2,2 palce s agresivním vzorkem pro terénní jízdu. Tyto pneumatiky mají vysoký valivý odpor, ale díky elektrické asistenci to není příliš znát na tvrdém povrchu. V terénu jsou však neporazitelné. Bez ohledu na to, zda narazíme na kořeny, kameny, bláto nebo hluboký písek, kolo s těmito pneumatikami se s překážkami vypořádá jako tank.</p>\n<p><img alt=\"Decathlon Rockrider E-ST100, foto 2\" height=\"676\" src=\"/wp-content/uploads/2023/10/rockrider_e_st_100_01.png\" width=\"1200\"/></p>\n<p>Rám je vyroben z hliníku 6061 s hydroformovanými trubkami, a svařeny jsou esteticky. Barva laku, ocelová s modrým nádechem a módními fluo akcenty, dělá z kola příjemný pohled. Kvůli umístění baterie v dolní trubce bylo upevnění držáku na láhev přesunuto na horní trubku, poblíž sedla. Rám má otvory pro montáž klasického nosiče.</p>\n<p>Kolo je vybaveno 1×8 převody, s jedním převodníkem o 32 zuby vpředu a 8rychlostní kazetou s rozsahem 11-34 zubů. Je však třeba poctivě přiznat, že na nerovnostech je znát slabá pružina přesmykače a řetěz často tluče o rám.</p>\n\n<p><img alt=\"Decathlon Rockrider E-ST100, foto 3\" height=\"676\" src=\"/wp-content/uploads/2023/10/rockrider_e_st_100_02.png\" width=\"1200\"/></p>\n<p>Elektrický motor umístěný v zadním kole ovládáme přes pohodlný panel s čitelným LCD displejem umístěným na řídítkách na levé straně. Můžeme si vybrat jeden ze tří režimů asistence a zobrazit informace, jako je aktuální rychlost, průměrná a maximální rychlost, ujetá vzdálenost, stav nabití baterie, dostupný dojezd a doba jízdy.</p>\n\n<p>Nejsilnější třetí režim, který poskytuje cyklistovi výkon od 150 do 250 W, by měl být zapnut jen výjimečně, například při velmi strmých stoupáních nebo v hlubokém písku, protože rychle vybíjí baterii. Jízda v nejslabším režimu je vhodná, pokud víme, že baterie má málo proudu a máme ještě daleko domů. Nedoporučujeme vypínat asistenci. Na režimu „0“ je možné jezdit, ale pohánět téměř 23kg těžké kolo není zrovna příjemné. Nicméně je třeba přiznat, že většina konkurentů ve stejné cenové kategorii váží podobně. Během jízdy v terénu nebo při prudkých zatáčkách je výrazně znát velká hmotnost kola, zejména pokud je většina hmotnosti uložena na zadním kole. Nicméně během rekreačních výletů a klidné jízdy po lesních nebo asfaltových cestách nehraje váha kola takovou roli.</p>\n<p><img alt=\"Decathlon Rockrider E-ST100, foto 4\" height=\"676\" src=\"/wp-content/uploads/2023/10/rockrider_e_st_100_03.png\" width=\"1200\"/></p>\n\n<p><img alt=\"Decathlon Rockrider E-ST100, foto 5\" height=\"676\" src=\"/wp-content/uploads/2023/10/rockrider_e_st_100_04.png\" width=\"1200\"/></p>\n\n<p>Jednoduchý tlumič Suntour XCT s zdvihem 100 mm odpovídá za odpružení kola. Není to výjimečný tlumič, ale plní to, co má – zápěstí jsou vděčné.</p>\n<p><img alt=\"Decathlon Rockrider E-ST100, foto 6\" height=\"1200\" src=\"/wp-content/uploads/2023/10/rockrider_e_st_100_05.png\" width=\"1300\"/></p>\n\n<p><img alt=\"Decathlon Rockrider E-ST100, foto 7\" height=\"676\" src=\"/wp-content/uploads/2023/10/rockrider_e_st_100_06.png\" width=\"1200\"/></p>\n\n<h2 id=\"na-co-si-dat-u-rockrideru-e-st100-pozor\">Na co si dát u Rockrideru E-ST100 pozor</h2>\n<p>Dojezd. Recenze uvádí, že plné nabití trvá přibližně 6 hodin, ale kolik kilometrů na něj ujedete, se nedozvíte. U elektrokola je to první údaj, podle kterého se rozhoduje.</p>\n\n<p>Brzdy a odpružení jsou tam, kde cena napovídá. Mechanické kotoučové Tektro o průměru 180 mm brzdí, ale hydraulika by brzdila líp. Vidlice Suntour XCT se zdvihem 100 mm je základní kus.</p>\n<h2 id=\"pro-koho-je-rockrider-e-st100-a-pro-koho-ne\">Pro koho je Rockrider E-ST100 a pro koho ne</h2>\n<p>Sedí tomu, kdo chce první elektrokolo na lesní cesty a nechce dát víc než dvacet tisíc. Ráfky o šířce 23 mm zvládnou bezdušové pneumatiky až do 2,5 palce, takže je kde růst.</p>\n<p>Nesedí tomu, kdo jezdí náročný terén nebo kolo často nosí. Na to je vidlice příliš jednoduchá a 23 kg příliš.</p>\n<h2 id=\"zaverem\">Závěrem</h2>\n<p>Za 23 999 Kč dostanete elektrokolo, které v téhle ceně obstojí. Kompromisy jsou vidět v brzdách, vidlici a hmotnosti, ale žádný z nich není přehmat.</p>\n<p>Chybí jediný údaj, který by rozhodl definitivně: dojezd na nabití.</p>"
+ "body": "<p>Rockrider je vlastní značka horských kol Decathlonu. Elektrokolo E-ST100 se hodí na lesní a polní cesty i dojíždění do práce, do prudkých sjezdů ne. V testu magazínu BikeRadar ujelo 30 km s 600 metry stoupání a na baterii mu zbývaly dva dílky z pěti.</p>\n<p>Kolo jsme sami nejezdili. Parametry a výsledky testu jsme ověřili 23. 12. 2026. Web Decathlonu nás k aktuální ceně nepustil, před nákupem si ji ověřte. Dřív jsme uváděli 23 999 Kč.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Parametr</th><th>Rockrider E-ST100</th></tr></thead><tbody><tr><td>Motor</td><td>v zadním kole, 42 Nm</td></tr><tr><td>Baterie</td><td>380 Wh, zvenku na rámu</td></tr><tr><td>Dojezd v testu</td><td>30 km a 600 m stoupání, zbývaly 2 dílky z 5</td></tr><tr><td>Hmotnost</td><td>22,2 kg</td></tr><tr><td>Kola</td><td>27,5 palce</td></tr><tr><td>Vidlice</td><td>Suntour XCT30, zdvih 100 mm</td></tr><tr><td>Převody</td><td>1 × 8, kazeta 11–34</td></tr><tr><td>Brzdy</td><td>mechanické kotoučové Tektro, 180 mm</td></tr><tr><td>Nosič</td><td>rám má úchyty</td></tr></tbody></table><figcaption>Parametry podle testu BikeRadar, stav k 23. 12. 2026</figcaption></figure>\n<p><img alt=\"Decathlon Rockrider E-ST100, foto 2\" height=\"676\" src=\"/wp-content/uploads/2023/10/rockrider_e_st_100_01.png\" width=\"1200\"/></p>\n<h2 id=\"jaky-dojezd-cekat\">Jaký dojezd čekat</h2>\n<p>Z testu vychází při prostředním stupni pomoci a kopcích něco kolem 50 km (náš odhad ze zbývajících dílků). V zimě, s těžším jezdcem nebo na nejvyšší pomoc počítejte s méně. Po rovině na nejnižší stupeň ujedete víc.</p>\n<h2 id=\"co-se-na-rockrideru-e-st100-povedlo\">Co se na Rockrideru E-ST100 povedlo</h2>\n<ul><li>Motor vytáhne kolo do většiny kopců.</li><li>Na zpevněných a rovnějších cestách se na něm jede pohodlně.</li><li>Ovládání na řídítkách je jednoduché.</li><li>Díky úchytům na nosič poslouží i na cestu do práce.</li></ul>\n<p><img alt=\"Decathlon Rockrider E-ST100, foto 3\" height=\"676\" src=\"/wp-content/uploads/2023/10/rockrider_e_st_100_02.png\" width=\"1200\"/></p>\n<h2 id=\"kde-setrili\">Kde šetřili</h2>\n<ul><li><strong>Brzdy.</strong> Mechanické kotouče podle testu nestačí na prudké sjezdy s kolem, které váží přes 22 kg.</li><li><strong>Převody.</strong> Na velmi strmé výjezdy chybí lehčí převod.</li><li><strong>Pláště.</strong> Tvrdší směs hůř drží v terénu.</li><li><strong>Geometrie.</strong> V technickém terénu kolo ztrácí jistotu.</li></ul>\n<p>Pokud vás kolo zaujme, nechte si v prodejně změřit velikost a projeďte se. Test upozorňuje, že i velikost L je hodně krátká.</p>\n<h2 id=\"vyplati-se-koupit-v-roce-2027\">Vyplatí se koupit v roce 2027?</h2>\n<p>Ano, když najdete výprodejový nebo bazarový kus výrazně pod původní cenou a jezdíte klidné trasy. U použitého kola se zeptejte na stáří baterie, nechte si ukázat plné nabití a zkuste krátký kopec na nejvyšší pomoc. Za plnou cenu hledejte kolo s hydraulickými brzdami.</p>\n<p><img alt=\"Decathlon Rockrider E-ST100, foto 5\" height=\"676\" src=\"/wp-content/uploads/2023/10/rockrider_e_st_100_04.png\" width=\"1200\"/></p>\n<h2 id=\"jaka-jsou-ostatni-kola-rockrider\">Jaká jsou ostatní kola Rockrider</h2>\n<p>Bez motoru má dnes Decathlon hlavně řadu EXPL. Nižší čísla patří jednoduchým kolům na výlety, vyšší kolům na delší vyjížďky v terénu. Starší řada ST se objevuje hlavně v bazarech. U každého modelu se dívejte na tři věci: hydraulické brzdy, zdvih vidlice kolem 100 mm a jeden převodník vpředu.</p>\n<h2 id=\"servis\">Servis</h2>\n<p>Výhodou proti neznámým značkám z internetu jsou prodejny a servis Decathlonu. Návod k E-ST100 řeší i nejčastější potíže s baterií a chybové kódy.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Dobré první elektrokolo na výlety. Kdo chce jezdit traily, ať připlatí za lepší brzdy a vidlici.</p>",
+ "faq": [
+  [
+   "Jaký má Rockrider E-ST100 dojezd?",
+   "V testu BikeRadar 30 km s 600 m stoupání na střední pomoc a zbývaly dva dílky z pěti. Odhadujeme kolem 50 km."
+  ],
+  [
+   "Kolik váží Rockrider E-ST100?",
+   "V testu 22,2 kg."
+  ],
+  [
+   "Je Rockrider dobrá značka?",
+   "Je to vlastní značka Decathlonu. Hodí se na rekreační ježdění a její výhodou je servis v prodejnách."
+  ],
+  [
+   "Hodí se E-ST100 do terénu?",
+   "Na lesní a polní cesty ano. Na prudké a technické sjezdy má slabé brzdy."
+  ],
+  [
+   "Co zkontrolovat u ojetého kusu?",
+   "Stáří a nabíjení baterie, brzdy a krátkou jízdu do kopce na nejvyšší pomoc."
+  ]
+ ],
+ "zdroje": [
+  [
+   "BikeRadar: test Rockrider E-ST100 (23. 12. 2026)",
+   "https://www.bikeradar.com/reviews/bikes/electric-bikes/rockrider-e-st100-review"
+  ],
+  [
+   "Decathlon: návod a řešení potíží E-ST100 (23. 12. 2026)",
+   "https://support.decathlon.fr/vtt-electrique-rockrider-e-st-100-bleu"
+  ]
+ ],
+ "overeno": "2026-12-23"
 }

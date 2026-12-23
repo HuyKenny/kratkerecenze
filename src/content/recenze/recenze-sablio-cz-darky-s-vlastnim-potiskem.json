@@ -1,9 +1,9 @@
 {
  "id": 4793,
  "path": "/recenze-sablio-cz-darky-s-vlastnim-potiskem/",
- "title": "Sablio.cz recenze: dárky s vlastním potiskem, doprava a vrácení",
+ "title": "Sablio recenze: kolik stojí dárek s fotkou a kdy ho dostanete",
  "date": "2026-10-11T08:03:42Z",
- "modified": "2026-10-11T16:44:16Z",
+ "modified": "2026-12-23T19:52:43Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/sablio-homepage-2026-10.webp",
   "alt": "Sablio.cz: úvodní stránka e-shopu s dárky s vlastním potiskem, stav k 11. 10. 2026",
@@ -16,22 +16,20 @@
  ],
  "tags": [],
  "skore": 7,
- "shrnuti": "Český e-shop s dárky s vlastním potiskem vyráběnými v Praze na zakázku, s designérem a rozumnými cenami menších dárků. Personalizované zboží se nevrací, doprava stojí 79 až 119 Kč a web neuvádí dobu výroby ani limit pro dopravu zdarma.",
+ "shrnuti": "Dárky s vlastní fotkou nebo textem z pražské výroby. Polštářek 449 Kč, deka 1 399 Kč, výroba a doručení většinou do 3 až 6 dnů. Zboží s vlastním motivem nejde vrátit.",
  "klady": [
-  "Výroba v Praze až po objednávce, od hrnku po deku a povlečení",
-  "Designér s šablonami a možnost objednat návrh od Sablia za 299 Kč",
-  "Menší dárky od 349 Kč, deka 190×140 cm za 1 499 Kč",
-  "Doprava uvedená u produktu: sedm způsobů za 79 až 119 Kč",
-  "Telefon v pracovní dny a odpověď e-mailem do 24 hodin",
-  "Provozovatel dohledatelný v ARES, tvoří od roku 2010 podle webu"
+  "Výroba a doručení většinou do 3 až 6 dnů",
+  "Polštářek s fotkou za 449 Kč",
+  "Návrh zvládnete sami v editoru se šablonami",
+  "Výroba v Praze",
+  "Telefon a odpověď na e-mail do 24 hodin"
  ],
  "zapory": [
-  "Zakázkové zboží s vlastním potiskem se nevrací, vrácení řídí obchodní podmínky",
-  "Doprava stojí 79 až 119 Kč a limit pro dopravu zdarma jsme nenašli",
-  "Doba výroby a dodání není na webu uvedená jedním číslem",
-  "Příplatky u personalizace: kontrola návrhu 49 Kč, návrh od Sablia 299 Kč, oboustranný potisk deky 849 Kč",
-  "Podpora jen v pracovní dny 8–16, živý chat jsme nenašli",
-  "Osobní odběr web neuvádí"
+  "Zboží s vlastním motivem nevrátíte",
+  "Doprava 79 až 119 Kč, hranici dopravy zdarma jsme nenašli",
+  "Návrh od grafika stojí 299 Kč, kontrola 49 Kč",
+  "Vánoční objednávky končí dřív, než čekáte",
+  "Linka jen v pracovní dny 8–16"
  ],
  "kriteria": [
   {
@@ -69,37 +67,73 @@
  "odkaz": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=c5486b84",
  "toc": [
   [
-   "jak-sablio-funguje",
-   "Jak Sablio funguje"
+   "kolik-zaplatite-celkem",
+   "Kolik zaplatíte celkem"
   ],
   [
-   "ceny-a-priplatky",
-   "Ceny a příplatky"
+   "jak-pripravit-fotku-aby-darek-nezklamal",
+   "Jak připravit fotku, aby dárek nezklamal"
   ],
   [
-   "doprava",
-   "Doprava"
+   "da-se-darek-od-sablia-vratit",
+   "Dá se dárek od Sablia vrátit?"
   ],
   [
-   "vraceni-a-reklamace",
-   "Vrácení a reklamace"
+   "kdy-objednat",
+   "Kdy objednat"
   ],
   [
-   "podpora",
-   "Podpora"
+   "sablio-nebo-puzzleyou",
+   "Sablio, nebo PuzzleYou?"
   ],
   [
-   "reputace",
-   "Reputace"
-  ],
-  [
-   "pro-koho-je-sablio-vhodne",
-   "Pro koho je Sablio vhodné"
-  ],
-  [
-   "verdikt",
-   "Verdikt"
+   "zaver",
+   "Závěr"
   ]
  ],
- "body": "<p>Sablio.cz je český e-shop s dárky a bytovými doplňky s vlastním potiskem: deky, polštářky, osušky, hrnky, půllitry, puzzle, povlečení, záclony, sedací vaky nebo trička. Podle webu se nic nevyrábí na sklad, každý kus vzniká až po objednávce v Praze. Provozuje ho Czech Print s.r.o. (IČ 19376995, v ARES od května 2023), web uvádí, že tvoří už od roku 2010.</p>\n<p>Údaje níže jsme ověřili přímo na sablio.cz (úvodní strana, kontakty, o nás, reklamace, tipy, detail produktu) a v ARES 11. 10. 2026. Nákup jsme sami neobjednávali. </p>\n<figure><img alt=\"Sablio.cz: úvodní stránka e-shopu s dárky s vlastním potiskem, stav k 11. 10. 2026\" height=\"602\" src=\"/wp-content/uploads/2026/10/sablio-homepage-2026-10.webp\" width=\"1100\"/><figcaption>Úvodní strana sablio.cz, stav k 11. 10. 2026.</figcaption></figure>\n<h2 id=\"jak-sablio-funguje\">Jak Sablio funguje</h2>\n<p>Vyberete produkt, v designéru nahrajete fotografii, text nebo motiv a objednávku odešlete. U fotodek jsou hotové šablony koláží, barvy pozadí, fonty a kliparty. Web radí používat fotografie přímo z mobilu nebo fotoaparátu, ne z Facebooku či Instagramu, ani focené za šera, a text nedávat do rohu. Návrh můžete nechat zkontrolovat za 49 Kč nebo si objednat návrh od Sablia za 299 Kč.</p>\n<h2 id=\"ceny-a-priplatky\">Ceny a příplatky</h2>\n<p>Ceny jsme viděli u vybraných dárků: stahovací vak na záda 349 Kč, půllitr a sklenice s textem po 449 Kč, polštářek s fotografií 449 Kč (40×40), 549 Kč (50×50) a 649 Kč (60×60), osuška 70×140 cm 849 Kč, deka 145×120 cm 1 199 Kč a deka 190×140 cm 1 499 Kč. U deky jsou příplatky: oboustranný potisk +849 Kč, podšití beránkem +799 Kč, dárkové bonbónky +79 Kč. Deka je podle popisu 100% polyesterový microfleece 360 g/m² a rozměr se může lišit asi o 5 %.</p>\n<p>Úvodní lišta nabízí „další dárky zdarma + dopravu jen za 49 Kč“. Podmínky akce jsou u vybraných zlevněných produktů, takže nečekejte, že 49 Kč platí na všechno.</p>\n<h2 id=\"doprava\">Doprava</h2>\n<p>V detailu produktu jsou tyto ceny dopravy: Balíkovna na výdejní místo 79 Kč, Balíkovna na adresu 99 Kč, Zásilkovna 99 Kč, PPL ParcelShop 99 Kč, PPL kurýr 109 Kč, GLS ParcelShop 99 Kč a GLS kurýr 119 Kč. Limit pro dopravu zdarma jsme nenašli. Na webu jsme žádnou konkrétní lhůtu u dopravy nenašli, jen slib „rychlého dodání“ a to, že se produkt vyrábí až po objednávce. Počítejte tedy s výrobní dobou navíc a u dárku s pevným termínem se zeptejte předem.</p>\n<h2 id=\"vraceni-a-reklamace\">Vrácení a reklamace</h2>\n<p>Reklamaci i vrácení řešíte přes formuláře na webu, další postup přijde e-mailem. U zakázkově upravených produktů (vlastní potisk, gravírování, atypický rozměr) se možnost vrácení do 14 dnů řídí obchodními podmínkami, které jsme nečetli. Zákon přitom výslovně vyjímá zboží vyrobené podle přání spotřebitele, takže u dárku s vlastní fotografií s vrácením nepočítejte. Hotové motivy bez úpravy se vracet dají.</p>\n<h2 id=\"podpora\">Podpora</h2>\n<p>Telefon +420 228 222 126 je v pracovní dny od 8 do 16 hodin, e-mail info@sablio.cz. Web slibuje odpověď do 24 hodin a uvádí, že v 95 % případů do hodiny, což jsme neměřili. Živý chat jsme nenašli. Sablio sídlí a vyrábí v Praze 5 (Na Vysoké II), osobní odběr web neuvádí.</p>\n<h2 id=\"reputace\">Reputace</h2>\n<p>Úvodní strana uvádí „94 % doporučuje“ z 1 240 recenzí a „93 % doporučuje“ z 3 919 recenzí, zdroje u čísel nejsou. U produktů jsou recenze s označením Heureka. Hodnocení přímo na Heurece jsme nemohli ověřit, protože Heureka naše požadavky blokuje.</p>\n<h2 id=\"pro-koho-je-sablio-vhodne\">Pro koho je Sablio vhodné</h2>\n<p>Pro dárek s osobním motivem, když máte čas. Při výběru termínu počítejte s výrobou a s tím, že personalizovaný kus nevrátíte. Kdo chce jen hotové tričko nebo hrnek bez potisku, najde levnější i rychlejší možnosti jinde.</p>\n<p>Pokud vybíráte právě puzzle z fotky, porovnejte nabídku se specializovaným <a href=\"/recenze-puzzleyou-cz/\">PuzzleYou</a>, kde je rozepsané i potřebné rozlišení snímku.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Sablio je přehledný český výrobce s vlastním designérem, rozumnými cenami u menších dárků a jasně uvedenou dopravou. Slabiny jsou nevratnost personalizovaného zboží, doprava 79 až 119 Kč bez ověřeného limitu zdarma a chybějící údaj o době výroby.</p>"
+ "body": "<p>Sablio vyrábí v Praze dárky s vlastní fotkou nebo textem. Polštářek stojí 449 Kč, velká deka 1 399 Kč a u většiny věcí web slibuje výrobu i doručení do 3 až 6 dnů. S vrácením u vlastního motivu nepočítejte. Vánoční objednávky už obchod uzavřel, nové odešle v lednu 2027.</p>\n<p>Ceny, dodání a reklamace jsme ověřili 23. 12. 2026, ceník dopravy a příplatky 11. 10. 2026. Nákup jsme neobjednali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Provozovatel</td><td>Czech Print s.r.o., IČO 19376995, od roku 2023</td></tr><tr><td>Výroba a doručení</td><td>většinou 3 až 6 dnů, údaj je u produktu</td></tr><tr><td>Doprava</td><td>79 až 119 Kč podle dopravce</td></tr><tr><td>Kontrola návrhu</td><td>49 Kč</td></tr><tr><td>Návrh od grafika</td><td>299 Kč</td></tr><tr><td>Vrácení</td><td>14 dní, jen zboží bez úpravy na přání</td></tr><tr><td>Linka</td><td>228 222 126, po–pá 8–16</td></tr></tbody></table><figcaption>Sablio na jednu stránku, stav k 23. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/sablio-uvod-2026-12.webp\" alt=\"Úvodní stránka Sablio.cz s upozorněním, že vánoční objednávky jsou uzavřené\" loading=\"lazy\"><figcaption>Upozornění na uzavřené vánoční objednávky, stav k 23. 12. 2026.</figcaption></figure>\n<h2 id=\"kolik-zaplatite-celkem\">Kolik zaplatíte celkem</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Dárek</th><th>Cena</th><th>Balíkovna</th><th>Celkem</th></tr></thead><tbody><tr><td>Polštářek s fotkou</td><td>449 Kč</td><td>79 Kč</td><td><strong>528 Kč</strong></td></tr><tr><td>Osuška 70 × 140 cm</td><td>849 Kč</td><td>79 Kč</td><td><strong>928 Kč</strong></td></tr><tr><td>Deka 190 × 140 cm</td><td>1 399 Kč</td><td>79 Kč</td><td><strong>1 478 Kč</strong></td></tr><tr><td>Deka s návrhem od grafika</td><td>1 698 Kč</td><td>79 Kč</td><td><strong>1 777 Kč</strong></td></tr></tbody></table><figcaption>Modelový nákup, ceny dárků k 23. 12. 2026, doprava k 11. 10. 2026</figcaption></figure>\n<p>Deka od října zlevnila o 100 Kč. Pozor na příplatky v konfigurátoru: oboustranný potisk deky stál v říjnu 849 Kč navíc.</p>\n<figure><img alt=\"Sablio.cz: úvodní stránka e-shopu s dárky s vlastním potiskem, stav k 11. 10. 2026\" height=\"602\" src=\"/wp-content/uploads/2026/10/sablio-homepage-2026-10.webp\" width=\"1100\"/><figcaption>Úvodní strana sablio.cz, stav k 11. 10. 2026.</figcaption></figure>\n<h2 id=\"jak-pripravit-fotku-aby-darek-nezklamal\">Jak připravit fotku, aby dárek nezklamal</h2>\n<ul><li>Vezměte originál z telefonu. Obrázek stažený z Facebooku nebo WhatsAppu bývá zmenšený.</li><li>Vyberte ostrou fotku za denního světla.</li><li>Obličeje a text nedávejte k okraji, část může zmizet v lemu.</li><li>Jména a data si nechte od někoho přečíst. Překlep v návrhu je vaše chyba, ne důvod k reklamaci.</li></ul>\n<h2 id=\"da-se-darek-od-sablia-vratit\">Dá se dárek od Sablia vrátit?</h2>\n<p>S vlastní fotkou nebo jménem obvykle ne. U věcí vyrobených na přání zákon odstoupení do 14 dnů nedává. Hotový motiv bez úprav vrátit můžete. Špatný tisk nebo poškozený kus reklamujte vždy, formulář je na stránce Reklamace a vrácení zboží.</p>\n<h2 id=\"kdy-objednat\">Kdy objednat</h2>\n<p>K narozeninám aspoň dva týdny předem. K uvedeným 3 až 6 dnům si nechte rezervu na opravu návrhu nebo reklamaci. Před Vánoci sledujte uzávěrku na webu, letos skončila ještě před 23. prosincem.</p>\n<h2 id=\"sablio-nebo-puzzleyou\">Sablio, nebo PuzzleYou?</h2>\n<p>Na polštáře, deky a osušky je Sablio dobrá volba. Na puzzle z fotky se podívejte na <a href=\"/recenze-puzzleyou-cz/\">PuzzleYou</a>, kde 1 000 dílků vyjde na 699 Kč a poštovné.</p>\n<h2 id=\"zaver\">Závěr</h2>\n<p>Osobní dárek za rozumnou cenu, když ho objednáte včas a návrh pečlivě zkontrolujete.</p>",
+ "faq": [
+  [
+   "Jak dlouho trvá výroba u Sablia?",
+   "U většiny produktů web uvádí výrobu a doručení do 3 až 6 dnů. Přesný údaj najdete u konkrétního dárku."
+  ],
+  [
+   "Můžu vrátit dárek s vlastní fotkou?",
+   "Obvykle ne, je vyrobený na přání. Vadný kus ale reklamovat můžete."
+  ],
+  [
+   "Kolik stojí doprava?",
+   "V říjnu 79 až 119 Kč podle dopravce. Aktuální cenu ukáže košík."
+  ],
+  [
+   "Stihne Sablio dárek do Vánoc 2026?",
+   "Ne. Vánoční objednávky jsou uzavřené a nové odešle v lednu 2027."
+  ],
+  [
+   "Kdo Sablio provozuje?",
+   "Czech Print s.r.o., IČO 19376995, s výrobou v Praze."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Sablio: úvodní stránka a ceny (23. 12. 2026)",
+   "https://www.sablio.cz/"
+  ],
+  [
+   "Sablio: reklamace a vrácení (23. 12. 2026)",
+   "https://www.sablio.cz/cms/40405-reklamace-a-vraceni-zbozi"
+  ],
+  [
+   "Sablio: dopravci (23. 12. 2026)",
+   "https://www.sablio.cz/cms/59824-overeni-dopravci"
+  ],
+  [
+   "ARES: Czech Print s.r.o. (11. 10. 2026)",
+   "https://ares.gov.cz/ekonomicke-subjekty?ico=19376995"
+  ]
+ ],
+ "porovnani": [
+  "recenze-puzzleyou-cz"
+ ],
+ "overeno": "2026-12-23"
 }
