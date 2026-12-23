@@ -1,9 +1,9 @@
 {
  "id": 2540,
  "path": "/recenze-zonky-cz-transparentni-a-vyhodne-financni-sluzby/",
- "title": "Zonky recenze: úrok od 3,99 %, ale na ten dosáhne 35 % lidí",
+ "title": "Zonky recenze: půjčka s úrokem od 3,75 % a její nevýhody",
  "date": "2023-01-13T10:11:04Z",
- "modified": "2026-10-11T16:43:25Z",
+ "modified": "2026-12-23T14:03:04Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/zonky-homepage-2026-10.webp",
   "alt": "Zonky: úvodní stránka webu, stav k 11. 10. 2026",
@@ -16,18 +16,18 @@
  ],
  "tags": [],
  "skore": 8.5,
- "shrnuti": "Zonky patří k nejlevnějším nebankovním půjčkám u nás: úrok od 3,99 % ročně, jediný poplatek 2 % z půjčené částky a předčasné splacení i mimořádné splátky zdarma. Samo přitom přiznává, že na sazbu 3,99–4,99 % dosáhne jen 35 % žadatelů — počítejte tedy s vyšším číslem, dokud nemáte nabídku na papíře.",
+ "shrnuti": "Půjčka 5 000 až 2 000 000 Kč s úrokem od 3,75 % ročně. Pod 5 % se dostane 32 % klientů, třetina platí 9 % a víc. K jistině se přičítá poplatek 2 %, předčasné splacení je zdarma.",
  "klady": [
-  "Úrok od 3,99 % ročně, jediný poplatek 2 % z půjčené částky",
-  "Předčasné splacení i mimořádné splátky bez poplatku",
-  "Splátkové volno až na dva měsíce zdarma",
-  "Samo zveřejňuje, jaký podíl klientů na nejnižší sazbu dosáhne",
-  "Půjčí až 2 000 000 Kč, peníze často týž den i o víkendu"
+  "Zveřejňuje, jaké sazby klienti opravdu dostávají",
+  "Předčasné splacení i mimořádné splátky zdarma",
+  "Vyřízení online, i o víkendu",
+  "Půjčí až 2 000 000 Kč bez udání účelu"
  ],
  "zapory": [
-  "Na inzerovaných 3,99–4,99 % dosáhne podle Zonky jen 35 % půjček",
-  "Konkrétní sazbu se dozvíte až po žádosti, kalkulačka ji předem neukáže",
-  "Poplatek 2 % z jistiny se platí jednorázově hned na začátku"
+  "Úrok do 4,99 % dostane jen 32 % klientů",
+  "Poplatek 2 % z půjčené částky zvyšuje dluh hned na začátku",
+  "Konkrétní sazbu poznáte až po žádosti",
+  "Nejhorší sazby sahají k 19,99 %"
  ],
  "kriteria": [
   {
@@ -65,41 +65,54 @@
  "odkaz": "https://espolupracecz.go2cloud.org/aff_c?offer_id=917&aff_id=18313&source=kr-zonky",
  "toc": [
   [
-   "parametry-uveru",
-   "Parametry úvěru"
+   "na-jaky-urok-dosahnete",
+   "Na jaký úrok dosáhnete"
   ],
   [
-   "podminky-uveru",
-   "Podmínky úvěru"
+   "nevyhody-zonky",
+   "Nevýhody Zonky"
   ],
   [
-   "poplatky",
-   "Poplatky"
+   "jak-o-pujcku-pozadat",
+   "Jak o půjčku požádat"
   ],
   [
-   "sluzby-a-vyhody",
-   "Služby a výhody"
+   "investovani-pres-zonky-skoncilo",
+   "Investování přes Zonky skončilo"
   ],
   [
-   "hodnoceni-odborniku-a-uzivatelu",
-   "Hodnocení odborníků a uživatelů"
-  ],
-  [
-   "cemu-se-u-zonky-cz-vyhnout",
-   "Čemu se u Zonky.cz vyhnout"
-  ],
-  [
-   "srovnani-s-alternativami",
-   "Srovnání s alternativami"
-  ],
-  [
-   "pro-koho-je-zonky-a-pro-koho-ne",
-   "Pro koho je Zonky a pro koho ne"
-  ],
-  [
-   "co-si-z-toho-odnest",
-   "Co si z toho odnést"
+   "verdikt",
+   "Verdikt"
   ]
  ],
- "body": "<p><strong>Zonky půjčuje 5 000 až 2 000 000 Kč s úrokem od 3,99 % ročně a jednorázovým poplatkem 2 % z půjčené částky. Jiné poplatky si neúčtuje.</strong> Na to nejnižší číslo ale nedosáhne každý — Zonky samo uvádí, že <strong>úrok 3,99–4,99 % ročně vyjde u 35 % půjček</strong>. Zbylým dvěma třetinám tedy vyjde víc.</p>\n<p>To je na český trh nadprůměrně otevřené: většina poskytovatelů inzeruje sazbu „od“ a kolik lidí na ni reálně dosáhne, neřekne. Ověřeno na webu Zonky 17. 9. 2026; příklad tam uvedený je půjčka 250 000 Kč se splátkou 2 582 Kč měsíčně.</p>\n<p>Za pozornost stojí dvě věci, které jinde bývají placené: <strong>mimořádné splátky i předčasné splacení jsou zdarma</strong> a jednou za čas si jde zapnout <strong>splátkové volno až na dva měsíce</strong>, také bez poplatku. Žádost je online a peníze chodí většinou týž den, i o víkendu.</p>\n<p>Poskytovatelem je Zonky s.r.o. ze skupiny Air Bank a PPF, tedy subjekt pod dohledem <strong>České národní banky</strong>.</p>\n<p>Původním záměrem startupu bylo nabízet investice do P2P půjček, kdybyly úvěry financovány od investujících. Nicméně, v roce 2021 společnost opustila tento koncept a nyní <a href=\"/finance/pujcky/\">půjčky</a> financuje prostřednictvím služby Rentiér. Tato služba umožňuje jednodušeji a bez manuálního investování do konkrétních půjček. Zonky lze nyní využívat i prostřednictvím internetového bankovnictví AirBank. Klientům nabízí možnost sjednat úvěr nebo jeho refinancování a preferuje online nebo telefonickou komunikaci.</p>\n<h2 id=\"parametry-uveru\">Parametry úvěru</h2>\n<p>Zonky nabízí půjčky s poměrně velkou flexibilitou. Klienti mohou půjčit částky od 5 000 do 1 200 000 Kč, a co je důležité, tyto půjčky nejsou vázané na konkrétní účel. Minimální splátka začíná na 106 Kč, což platí pro částky od 5 000 Kč. Délka splatnosti se pohybuje od jednoho roku až po deset let. Celková cena úvěru patří mezi nejnižší na trhu, a to především díky maximální hodnotě RPSN stanovené na 26,91 %. Úroková sazba se pohybuje od 4,99 % do 19,99 %.</p>\n<p><img alt=\"Zonky: parametry úvěru\" height=\"753\" src=\"/wp-content/uploads/2023/01/Snimek-obrazovky-2023-10-13-121659.png\" width=\"1183\"/></p>\n<p>Společnost Zonky neposkytuje pobočky pro osobní návštěvy a všechny půjčky lze sjednat online nebo telefonicky. Po sloučení s AirBank je možné navštívit pobočky této banky. I když doba sjednání úvěru může trvat 2 až 3 dny, má výhodu v možnosti uzavření úvěrové smlouvy i o víkendu. Peníze jsou klientům vyplaceny bezhotovostně na jejich běžný účet.</p>\n<h2 id=\"podminky-uveru\">Podmínky úvěru</h2>\n<p>I když jsou půjčky od Zonky bezúčelové, společnost stále prověřuje žádosti, aby zajistila, že klienti budou schopni úvěr splatit. Zonky se snaží posuzovat žádosti individuálně a bere v úvahu i negativní záznamy v registru dlužníků. Klienti v exekuci nebo insolvenci mohou získat půjčku pouze v případě, že od zahájení řízení uplynulo minimálně pět let. Navíc je třeba předložit potřebné doklady a dokumenty, jako jsou výpisy z běžného účtu a dva doklady totožnosti.</p>\n<p><img alt=\"Zonky: Podmínky úvěru\" height=\"574\" src=\"/wp-content/uploads/2023/01/Snimek-obrazovky-2023-10-13-122054.png\" width=\"784\"/></p>\n<h2 id=\"poplatky\">Poplatky</h2>\n<p>Zonky se pyšní transparentností svého sazebníku poplatků, což umožňuje klientům mít jasno o nákladech. Společnost uplatňuje poplatek ve výši 2 % z vypůjčené částky za poskytnutí úvěru. Toto je jediný poplatek, který klienti platí a nemají se obávat skrytých poplatků. Předčasné splacení úvěru, mimořádné splátky a správa úvěru jsou zdarma. Možnost odložení splátek je k dispozici pouze pro klienty, kteří uzavřou pojištění proti neschopnosti splácet, což umožňuje odložení splátek až na dvanáct měsíců.</p>\n<h2 id=\"sluzby-a-vyhody\">Služby a výhody</h2>\n<p>Zonky si zakládá na jednoduchosti a nabízí minimum služeb a výhod. Mobilní aplikace umožňuje klientům spravovat své úvěry a sjednávat nové půjčky. Jediným zajímavým prvkem je pojištění „Zonky záchranná vesta,“ které je dostupné pro různé skupiny klientů, včetně zaměstnanců, OSVČ a důchodců. Cena pojištění se odvíjí od výše půjčené částky a začíná od 45 Kč/měsíc. To pokrývá klienty před různými riziky, včetně ztráty zaměstnání, pracovní neschopnosti, invalidity a úmrtí. V případě dočasné pracovní neschopnosti společnost hradí až 12 splátek. V případě invalidity nebo úmrtí klienta je možné požádat o úhradu zbývajícího dluhu.</p>\n<p><img alt=\"Zonky: Služby a výhody\" height=\"290\" src=\"/wp-content/uploads/2023/01/Snimek-obrazovky-2023-10-13-122436.png\" width=\"1110\"/></p>\n<p>Zonky neposkytuje rozsáhlý seznam služeb a výhod, ale nabízí solidní možnosti pro klienty, kteří hledají jednoduché a férové úvěrové řešení.</p>\n<h2 id=\"hodnoceni-odborniku-a-uzivatelu\">Hodnocení odborníků a uživatelů</h2>\n<p>Zonky si vydobilo pozici jednoho z nejlépe hodnocených poskytovatelů úvěrů, což potvrzují jak odborníci v oblasti financí, tak samotní klienti. Společnost obdržela několik ocenění, včetně titulu „Nejdůvěryhodnější značky v oblasti dodavatelů mimobankovních půjček“ za roky 2019, 2020 a 2021. Získala také „Zlaté koruny“ v kategorii „Nebankovní úvěry“ za rok 2021. Kromě toho byla oceněna organizací Člověk v tísni za odpovědný přístup ke klientům. Hodnocení zahrnuje mnoho parametrů, jako je cena úvěru, transparentnost a další, což naznačuje celkovou spokojenost klientů s tímto poskytovatelem.</p>\n<p><img alt=\"Zonky: Hodnocení odborníků a uživatelů\" height=\"205\" src=\"/wp-content/uploads/2023/01/Snimek-obrazovky-2023-10-13-122605.png\" width=\"1184\"/></p>\n<h2 id=\"cemu-se-u-zonky-cz-vyhnout\">Čemu se u Zonky.cz vyhnout</h2>\n<p>Zonky od počátku usiluje o jednoduchost a transparentnost, což ocení klienti, kteří hledají přehledné úvěrové řešení. Společnost nabízí pouze jeden typ úvěru, což eliminuje zbytečné komplikace. Stejně tak se vyznačuje jednoduchým sazebníkem poplatků a neukrývá žádné skryté náklady.</p>\n<p>Ve srovnání s konkurencí je Zonky velmi konkurenceschopné, zejména pokud jde o cenu úvěru. RPSN, který dosahuje až 26,91 %, je na nižší straně v porovnání s jinými společnostmi. Tento poskytovatel také nabízí kvalitní pojištění, které pokrývá řadu rizik, což ho činí komplexnějším než řada konkurenčních produktů. Nicméně, doba sjednání úvěru může trvat až 3 dny, což je jedna z nevýhod.</p>\n<h2 id=\"srovnani-s-alternativami\">Srovnání s alternativami</h2>\n<p>Půjčka od Zonky je konkurenceschopnou alternativou k tradičním spotřebitelským úvěrům. Nabízí výhodné podmínky a poplatky, které představují reálnou konkurenci pro jiné produkty na trhu. Pro ty, kteří potřebují krátkodobé řešení finančních potřeb, mohou být rychlé nebankovní půjčky jako Kamali vhodnější. Kamali například nabízí první půjčku zdarma, kterou je však nutné splatit do 14 dní, a s vyšším RPSN. Pokud preferujete flexibilitu a nejste si jistí, kdy budete moci úvěr splatit, může být revolvingový úvěr od <a href=\"/recenze-home-credit/\">Home Credit</a> vhodným řešením. Flexibilní půjčka tohoto typu umožňuje libovolné splácení a čerpání, ale s vyššími náklady v podobě RPSN. Pro ty, kteří potřebují větší částky, nabízí úvěr od Acema až do výše 8 milionů Kč, ale vyžaduje zajištění nemovitostí a je spojen s vyšším rizikem.</p>\n<h2 id=\"pro-koho-je-zonky-a-pro-koho-ne\">Pro koho je Zonky a pro koho ne</h2>\n<p>Sedí tomu, kdo si chce půjčit od pěti tisíc do 1 200 000 Kč, nemusí dokládat účel a ocení, že všechna čísla vidí dopředu. Úrok od 4,99 procenta, RPSN nejvýš 26,91 procenta i poplatek za poskytnutí ve výši dvou procent jsou v recenzi uvedené, a to je mezi finančními recenzemi na tomhle webu spíš výjimka.</p>\n<p>Pozor na rozptyl. Úrok od 4,99 do 19,99 procenta znamená, že mezi nejlepší a nejhorší nabídkou je čtyřnásobek, a záleží na bonitě. Než se rozhodnete, nechte si udělat konkrétní nabídku.</p>\n<p>Dvouprocentní poplatek za poskytnutí se platí z půjčené částky. U milionu je to dvacet tisíc hned na začátku a v RPSN je sice započítaný, ale při porovnávání měsíční splátky ho nevidíte.</p>\n<p>Pojištění od 45 Kč měsíčně je dobrovolné. Spočítejte si, kolik zaplatíte za celou dobu splácení, než ho přiberete.</p>\n<p>Nesedí tomu, kdo potřebuje peníze hned dnes. Zonky funguje jinak než mikropůjčka a schválení trvá déle.</p>\n<h2 id=\"co-si-z-toho-odnest\">Co si z toho odnést</h2>\n<p>Půjčka od Zonky se řadí mezi jedny z nejvýhodnějších úvěrů na trhu, což ocení většina klientů, ať už hledají drobnou půjčku nebo dlouhodobé financování. V porovnání s bankovními i nebankovními konkurenty nabízí nízké poplatky a transparentnost. Zonky má také pevně stanovenou úrokovou sazbu a RPSN, což přináší klientům jistotu a přehlednost. Spolehlivost této platformy je dána podporou banky AirBank a spokojeností tisíců klientů, kteří oceňují její férový přístup a transparentnost.</p>"
+ "body": "<p>Zonky půjčuje 5 000 až 2 000 000 Kč s úrokem od 3,75 % ročně. Hlavní nevýhoda: takhle nízkou sazbu nedostane každý. Do 4,99 % se vejde 32 % klientů, zatímco 33 % platí 9 % a víc. Navíc se k dluhu přičte jednorázový poplatek 2 %.</p><p>Sazby jsme ověřili na zonky.cz 23. 12. 2026, statistika klientů je k 22. září 2026 a týká se půjček nad 100 000 Kč. O půjčku jsme nežádali.</p><div class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co platí</th></tr></thead><tbody><tr><td>Výše půjčky</td><td>5 000 až 2 000 000 Kč</td></tr><tr><td>Úrok</td><td>od 3,75 do 19,99 % ročně</td></tr><tr><td>Poplatek</td><td>2 % z půjčené částky, přičte se k jistině</td></tr><tr><td>Předčasné splacení a mimořádné splátky</td><td>zdarma</td></tr><tr><td>Příklad z webu</td><td>250 000 Kč, splátka 2 551 Kč měsíčně při nejnižší sazbě</td></tr><tr><td>Poskytovatel</td><td>Zonky s.r.o. ze skupiny Air Bank</td></tr></tbody></table></div><h2 id=\"na-jaky-urok-dosahnete\">Na jaký úrok dosáhnete</h2><div class=\"tabulka\"><table><thead><tr><th>Úrok ročně</th><th>Kolik klientů ho dostalo</th></tr></thead><tbody><tr><td>3,75–4,99 %</td><td>32 %</td></tr><tr><td>5–8,99 %</td><td>35 %</td></tr><tr><td>9–13,99 %</td><td>26 %</td></tr><tr><td>14–19,99 %</td><td>7 %</td></tr></tbody></table></div><p>Takhle podrobně to zveřejňuje málokdo. Orientujte se podle prostředních řádků, ne podle čísla v reklamě. Pokud vám nabídnou přes 9 %, zkuste ještě banku, třeba <a href=\"/recenze-pujcka-od-air-bank-moderni-a-flexibilni-reseni-pro-kazdeho/\">půjčku od Air Bank</a>, která poplatek za sjednání nemá.</p><h2 id=\"nevyhody-zonky\">Nevýhody Zonky</h2><ul><li><strong>Poplatek 2 %.</strong> U 250 000 Kč je to 5 000 Kč, které také splácíte s úrokem.</li><li><strong>Neznámá sazba předem.</strong> Kalkulačka ukazuje nejlepší variantu, vaši se dozvíte po vyplnění žádosti.</li><li><strong>Dlouhé splácení.</strong> Nízká splátka láká, ale na deseti letech zaplatíte na úrocích několikrát víc než na třech.</li></ul><h2 id=\"jak-o-pujcku-pozadat\">Jak o půjčku požádat</h2><p>Vyplníte žádost na webu nebo v aplikaci, doložíte totožnost a příjem a dostanete nabídku s konkrétní sazbou. Teprve pak se rozhodujete. Porovnávejte RPSN a celkovou zaplacenou částku, protože v nich už je poplatek započítaný. Splátku si nastavte tak, abyste ji zvládli i při výpadku jednoho příjmu.</p><h2 id=\"investovani-pres-zonky-skoncilo\">Investování přes Zonky skončilo</h2><p>Zonky začínalo jako služba, kde lidé půjčovali lidem. Přímé investování do jednotlivých půjček ukončilo v roce 2021, starší návody a zkušenosti investorů už proto neplatí. Kdo hledá, kam uložit peníze, najde možnosti v přehledu <a href=\"/finance/investice/\">investic a spoření</a>.</p><h2 id=\"verdikt\">Verdikt</h2><p>Slušná volba pro člověka s dobrou platební historií, který chce půjčku vyřídit online. Před podpisem si nechte udělat nabídku i v bance a porovnejte celkovou částku.</p>",
+ "faq": [
+  [
+   "Jaké má Zonky nevýhody?",
+   "Poplatek 2 % z půjčené částky, sazbu známou až po žádosti a velký rozptyl úroků, od 3,75 do 19,99 % ročně."
+  ],
+  [
+   "Je Zonky spolehlivé?",
+   "Jde o společnost ze skupiny Air Bank. Poplatky i skutečně přidělené sazby zveřejňuje na webu."
+  ],
+  [
+   "Dá se do Zonky ještě investovat?",
+   "Přímo do jednotlivých půjček ne, to skončilo v roce 2021."
+  ],
+  [
+   "Kolik stojí předčasné splacení?",
+   "Nic. Zdarma jsou i mimořádné splátky."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Zonky.cz: kalkulačka a přehled sazeb (23. 12. 2026)",
+   "https://www.zonky.cz/"
+  ]
+ ],
+ "porovnani": [
+  "recenze-pujcka-od-air-bank-moderni-a-flexibilni-reseni-pro-kazdeho",
+  "recenze-home-credit"
+ ],
+ "overeno": "2026-12-23"
 }

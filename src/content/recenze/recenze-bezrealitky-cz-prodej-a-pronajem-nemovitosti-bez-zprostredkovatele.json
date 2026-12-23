@@ -1,9 +1,9 @@
 {
  "id": 3406,
  "path": "/recenze-bezrealitky-cz-prodej-a-pronajem-nemovitosti-bez-zprostredkovatele/",
- "title": "Recenze: Bezrealitky.cz – Prodej a pronájem nemovitostí bez zprostředkovatele",
+ "title": "Bezrealitky.cz recenze: ceník inzerce a na co si dát pozor",
  "date": "2024-08-26T11:09:09Z",
- "modified": "2026-10-11T10:01:06Z",
+ "modified": "2026-12-23T14:03:04Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/bezrealitky-cz-homepage-2026-10.webp",
   "alt": "Bezrealitky.cz: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,24 +15,25 @@
   117
  ],
  "tags": [],
- "skore": 5.5,
- "shrnuti": "Prodej a pronájem bez realitní kanceláře a bez její provize, s nástroji, které inzerci usnadní. Recenze ale neuvádí cenu inzerce, takže se úspora nedá spočítat, a neřeší ani prověřování zájemců. Na byt ano, na složitější prodej si přiberte právníka.",
+ "skore": 6.5,
+ "shrnuti": "Prodej tu inzerujete od 599 Kč na dva měsíce, pronájem od 299 Kč na měsíc. Provizi realitce neplatíte, prohlídky a smlouvy si ale zařizujete sami. Na běžný byt dobrá volba, na složitý prodej si přizvěte právníka.",
  "klady": [
-  "Prodej i pronájem bez provize realitní kanceláře",
-  "Nástroje pro tvorbu a správu inzerátu",
-  "Zaměření na český trh"
+  "Žádná provize realitní kanceláře",
+  "Veřejný ceník: pronájem od 299 Kč, prodej od 599 Kč",
+  "Dá se přikoupit ověření zájemce, smlouva i advokát"
  ],
  "zapory": [
-  "Cena inzerce není v recenzi uvedená",
-  "Prohlídky, vyjednávání i papírování si zařizujete sami",
-  "Recenze neřeší prověřování zájemců o pronájem"
+  "Základní inzerce není zdarma",
+  "Prohlídky a jednání zůstávají na vás",
+  "Prodloužení prodejního inzerátu stojí od 549 Kč",
+  "Za bezpečnost obchodu portál neručí"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 6,
-   "zduvodneni": "Provize realitce odpadá, jenže cenu inzerce recenze neuvádí, takže úsporu nespočítáte.",
-   "zdroj": "odhad redakce"
+   "hodnota": 8,
+   "zduvodneni": "Inzerát za stovky korun proti provizi v desítkách až stovkách tisíc.",
+   "zdroj": "ceník bezrealitky.cz, 23. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
@@ -42,9 +43,9 @@
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 5,
-   "zduvodneni": "Chybí cena i informace o tom, co služba zajišťuje a co zůstává na prodávajícím.",
-   "zdroj": "text recenze"
+   "hodnota": 7,
+   "zduvodneni": "Ceník je veřejný. Pozor na cenu prodloužení, která se blíží nové inzerci.",
+   "zdroj": "ceník bezrealitky.cz, 23. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
@@ -59,41 +60,58 @@
    "zdroj": "text recenze"
   }
  ],
- "zdroj": "prehled",
+ "zdroj": "reserse",
  "odkaz": "https://www.bezrealitky.cz/",
  "toc": [
   [
-   "co-bezrealitky-cz-nabizi",
-   "Co Bezrealitky.cz nabízí?"
+   "zaklad-nebo-komplet",
+   "Základ, nebo Komplet?"
   ],
   [
-   "hlavni-vyhody-bezrealitky-cz",
-   "Hlavní výhody Bezrealitky.cz"
+   "kolik-usetrite-proti-realitce",
+   "Kolik ušetříte proti realitce"
   ],
   [
-   "co-je-v-podminkach-napsane-malym-pismem",
-   "Co je v podmínkách napsané malým písmem"
+   "pronajem-jak-si-overit-najemnika",
+   "Pronájem: jak si ověřit nájemníka"
   ],
   [
-   "kdy-sahnout-po-bezrealitky-cz-a-kdy-radeji-ne",
-   "Kdy sáhnout po Bezrealitky.cz a kdy raději ne"
+   "na-co-si-dat-pozor",
+   "Na co si dát pozor"
   ],
   [
-   "zkusenosti-uzivatelu",
-   "Zkušenosti uživatelů"
-  ],
-  [
-   "hlavni-prinosy-a-vlastnosti-bezrealitky-cz",
-   "Hlavní přínosy a vlastnosti Bezrealitky.cz"
-  ],
-  [
-   "na-co-si-dat-u-bezrealitky-cz-pozor",
-   "Na co si dát u Bezrealitky.cz pozor"
-  ],
-  [
-   "co-si-z-toho-odnest",
-   "Co si z toho odnést"
+   "verdikt",
+   "Verdikt"
   ]
  ],
- "body": "<p>Bezrealitky.cz je jednou z nejznámějších českých online platforem, která propojuje majitele nemovitostí přímo se zájemci o koupi nebo pronájem. Díky této službě mohou lidé ušetřit nemalé částky, které by jinak zaplatili za provizi realitním kancelářím. Platforma, která vznikla už v roce 2007, si klade za cíl zjednodušit proces prodeje a pronájmu nemovitostí, přičemž vše probíhá přímo mezi majitelem a zájemcem bez nutnosti zapojení zprostředkovatelů.</p>\n<p>Bezrealitky.cz je oblíbenou volbou pro majitele, kteří chtějí své nemovitosti nabídnout k prodeji nebo pronájmu za co nejnižší náklady, a zároveň pro zájemce, kteří hledají nemovitosti bez dalších poplatků za služby realitních kanceláří. Platforma poskytuje uživatelům nástroje pro správu inzerátů, komunikaci se zájemci a dokonce nabízí i doplňkové služby, jako je příprava smluv, právní poradenství nebo odhad tržní ceny nemovitosti.</p>\n<p><iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/9uFS5nJ6HM4?si=HzjLDsdWk8D0HGU2\" title=\"YouTube video player\"></iframe></p>\n<h2 id=\"co-bezrealitky-cz-nabizi\">Co Bezrealitky.cz nabízí?</h2>\n<p>Bezrealitky.cz umožňuje majitelům nemovitostí zveřejňovat inzeráty k prodeji, pronájmu nebo spolubydlení. Na druhé straně zájemci mohou procházet nabídky a přímo kontaktovat majitele nemovitostí, což eliminuje potřebu realitní kanceláře.</p>\n<h4>Klíčové služby Bezrealitky.cz:</h4>\n<ol>\n<li>Prodej a pronájem nemovitostí:<br/>\nMajitelé mohou snadno vytvořit inzerát a oslovit zájemce. Platforma je ideální pro byty, rodinné domy, pozemky i komerční nemovitosti.</li>\n<li>Vyhledávání nemovitostí:<br/>\nZájemci mohou filtrovat nabídky podle různých kritérií – cena, lokalita, velikost, typ nemovitosti atd. Databáze inzerátů je rozsáhlá a aktuální.</li>\n<li>Doplňkové služby:\n<ul>\n<li>Odhad tržní ceny nemovitosti: Bezrealitky.cz nabízí nástroj pro zjištění aktuální hodnoty nemovitosti na základě dat z trhu.</li>\n<li>Příprava smluv: Uživatelé si mohou nechat vypracovat nájemní nebo kupní smlouvu od profesionálů.</li>\n<li>Právní poradenství: Platforma poskytuje možnost konzultací s právníky, kteří pomohou s přípravou dokumentace nebo řešením právních otázek.</li>\n<li>Správa pronájmu: Bezrealitky.cz nabízí i správu pronájmu, kdy se za majitele stará o komunikaci s nájemníky, fakturaci nájmu, revize smluv apod.</li>\n</ul>\n</li>\n<li>Prémiové služby pro inzerenty:<br/>\nZa poplatek lze inzerát zvýraznit, posunout na vyšší pozici nebo jej propagovat na sociálních sítích, aby oslovil více zájemců.</li>\n<li>Energetické štítky:<br/>\nPlatforma pomáhá s vytvořením energetického štítku nemovitosti, který je povinný při prodeji a pronájmu nemovitostí.</li>\n<li>Mobilní aplikace:<br/>\nBezrealitky.cz nabízí také mobilní aplikaci, která usnadňuje správu inzerátů a komunikaci s potenciálními zájemci.</li>\n</ol>\n<h2 id=\"hlavni-vyhody-bezrealitky-cz\">Hlavní výhody Bezrealitky.cz</h2>\n<p>Úspora na provizích<br/>\nHlavním důvodem, proč lidé volí Bezrealitky.cz, je možnost ušetřit na provizi, kterou by jinak zaplatili realitním kancelářím. Tato částka se může pohybovat v desítkách až stovkách tisíc korun.</p>\n<p>Přímá komunikace mezi majitelem a zájemcem<br/>\nPlatforma eliminuje zprostředkovatele, což znamená, že majitelé a zájemci spolu mohou komunikovat přímo. Tento přístup šetří čas a umožňuje oběma stranám rychleji se dohodnout na podmínkách.</p>\n<p>Jednoduché a intuitivní rozhraní<br/>\nVytvoření inzerátu je velmi snadné a uživatelské rozhraní je přehledné. Inzerenti mohou snadno spravovat své nabídky, přidávat fotografie, měnit popisy nebo sledovat statistiky o počtu zobrazení.</p>\n<p>Široká databáze nabídek<br/>\nBezrealitky.cz je jedním z největších portálů tohoto druhu v Česku, což znamená, že zde najdete širokou nabídku nemovitostí v různých lokalitách a cenových kategoriích.</p>\n<p>Doplňkové služby na jednom místě<br/>\nOd odhadu ceny nemovitosti přes přípravu smluv až po právní poradenství – platforma nabízí všechny klíčové služby, které mohou majitelé a zájemci potřebovat.</p>\n<p>Zvýhodněné balíčky pro inzerenty<br/>\nKromě bezplatných inzerátů nabízí platforma možnost prémiového zviditelnění za rozumné ceny, což zvyšuje šance na rychlé nalezení zájemce.</p>\n<p>Mobilní aplikace pro snadný přístup<br/>\nAplikace umožňuje inzerentům spravovat své nabídky kdykoliv a kdekoliv, což zvyšuje pohodlí.</p>\n<h2 id=\"co-je-v-podminkach-napsane-malym-pismem\">Co je v podmínkách napsané malým písmem</h2>\n<p>Nutnost aktivní komunikace<br/>\nVzhledem k tomu, že platforma nefunguje jako zprostředkovatel, musí se majitelé nemovitostí sami starat o komunikaci s potenciálními zájemci, organizaci prohlídek a další kroky.</p>\n<p>Omezená ochrana před podvodníky<br/>\nBezrealitky.cz negarantuje bezpečnost transakcí mezi majitelem a zájemcem. Je proto na obou stranách, aby se zajistily právní a finanční aspekty obchodu.</p>\n<p>Poplatky za prémiové služby<br/>\nZatímco základní inzerce je zdarma, prémiové funkce, jako je zvýraznění inzerátu nebo jeho posun na přední pozice, jsou zpoplatněny.</p>\n<p>Není vhodné pro nezkušené majitele<br/>\nPokud majitel nemovitosti nemá zkušenosti s přípravou smluv nebo vyjednáváním, může být pro něj tento proces složitější bez pomoci realitní kanceláře.</p>\n<p>Méně zájemců než u realitních kanceláří<br/>\nI když je platforma oblíbená, někteří zájemci stále preferují služby realitních kanceláří, což může znamenat menší okruh potenciálních kupců nebo nájemců.</p>\n<h2 id=\"kdy-sahnout-po-bezrealitky-cz-a-kdy-radeji-ne\">Kdy sáhnout po Bezrealitky.cz a kdy raději ne</h2>\n<ul>\n<li>Pro majitele nemovitostí:<br/>\nTato platforma je ideální pro lidi, kteří chtějí ušetřit na provizi a mají čas a chuť sami se postarat o komunikaci a prohlídky.</li>\n<li>Pro zájemce o pronájem nebo koupi:<br/>\nKdyž hledáte bydlení bez poplatků za zprostředkování, Bezrealitky.cz je skvělým řešením.</li>\n<li>Pro ty, kteří chtějí rychlý a přímý proces:<br/>\nDíky přímé komunikaci mezi majitelem a zájemcem se celý proces výrazně zrychluje.</li>\n</ul>\n<h2 id=\"zkusenosti-uzivatelu\">Zkušenosti uživatelů</h2>\n<h4>Pozitiva:</h4>\n<ul>\n<li>Úspora na provizi: Uživatelé oceňují, že nemusí platit provizi realitním kancelářím, což jim umožňuje výrazně ušetřit.</li>\n<li>Snadné ovládání platformy: Jednoduchost a intuitivnost rozhraní je často zmiňována jako jedna z hlavních výhod.</li>\n<li>Široká nabídka nemovitostí: Platforma nabízí velký výběr nemovitostí po celé ČR, což usnadňuje hledání.</li>\n</ul>\n<h4>Negativa:</h4>\n<ul>\n<li>Vysoká konkurence mezi inzerenty: Pokud je v lokalitě více nabídek, může být nutné platit za prémiové služby pro větší zviditelnění.</li>\n<li>Časová náročnost: Majitelé si musí vše řešit sami – od komunikace přes organizaci prohlídek až po smlouvy.</li>\n<li>Riziko podvodů: Někteří uživatelé upozorňují na možné podvodníky, kteří na platformě působí.</li>\n</ul>\n<h2 id=\"hlavni-prinosy-a-vlastnosti-bezrealitky-cz\">Hlavní přínosy a vlastnosti Bezrealitky.cz</h2>\n<ol>\n<li>Úspora peněz díky absenci provize pro realitní kancelář.</li>\n<li>Široká nabídka nemovitostí k prodeji i pronájmu.</li>\n<li>Doplňkové služby pro inzerenty i zájemce (právní poradenství, odhad ceny apod.).</li>\n<li>Mobilní aplikace pro snadnou správu inzerátů.</li>\n<li>Možnost přímé komunikace mezi majitelem a zájemcem.</li>\n</ol>\n<h2 id=\"na-co-si-dat-u-bezrealitky-cz-pozor\">Na co si dát u Bezrealitky.cz pozor</h2>\n<p>Cena inzerce v recenzi není. U služby, jejíž hlavní argument je úspora proti provizi realitní kanceláře, je to ta nejdůležitější chybějící informace — bez ní se úspora nedá spočítat.</p>\n<p>Prodej bez zprostředkovatele znamená, že si prohlídky, vyjednávání i papírování odbudete sami. To je ta úspora: platíte časem místo penězi. U bytu se to vyplatí, u složitějšího prodeje s věcnými břemeny nebo spoluvlastnictvím je právník stejně nutnost.</p>\n<p>Recenze neuvádí ani to, jestli služba zajišťuje ověření zájemců. U pronájmu je prověření nájemce věc, kvůli které lidé realitku platí.</p>\n<p>Produkt jsme neměli v ruce. Vycházíme z veřejně dostupných údajů výrobce a z popisu prodejců.</p>\n<h2 id=\"co-si-z-toho-odnest\">Co si z toho odnést</h2>\n<p>Bezrealitky.cz je vynikající volbou pro ty, kteří chtějí prodat nebo pronajmout nemovitost bez zapojení realitních kanceláří a jejich provizí. Platforma nabízí spoustu nástrojů, které usnadňují celý proces, a díky své uživatelské přívětivosti je vhodná i pro méně zkušené uživatele.</p>\n<p>Přestože má své nevýhody, jako je nutnost samostatného jednání s potenciálními zájemci nebo riziko podvodů, celkově je Bezrealitky.cz skvělou alternativou pro majitele nemovitostí i zájemce o bydlení.</p>"
+ "body": "<p>Inzerát na prodej stojí na Bezrealitkách od 599 Kč na dva měsíce, na pronájem od 299 Kč na měsíc. Provizi realitní kanceláři neplatíte. Za úsporu platíte časem: fotky, telefonáty, prohlídky i smlouvu máte na starosti sami.</p><p>Ceník jsme ověřili 23. 12. 2026. Inzerát jsme si nezadali. Naše starší verze recenze tvrdila, že základní inzerce je zdarma, to už neplatí.</p><div class=\"tabulka\"><table><thead><tr><th>Služba</th><th>Pronájem</th><th>Prodej</th></tr></thead><tbody><tr><td>Základní balíček</td><td>299 Kč na 1 měsíc</td><td>599 Kč na 2 měsíce</td></tr><tr><td>Balíček Komplet</td><td>599 Kč na 1 měsíc</td><td>1 499 Kč na 2 měsíce</td></tr><tr><td>Prodloužení inzerátu</td><td>od 249 Kč</td><td>od 549 Kč</td></tr><tr><td>Topování</td><td>99 Kč za jedno</td><td>99 Kč za jedno</td></tr></tbody></table></div><h2 id=\"zaklad-nebo-komplet\">Základ, nebo Komplet?</h2><p>Komplet přidává čtrnáct dní zvýraznění, topování a záruku, že inzerát bez jediné reakce prodlouží zdarma. U pronájmu obsahuje i nájemní smlouvu, u prodeje export na další realitní servery. U bytu ve velkém městě zkuste nejdřív základ. U prodeje se Komplet vyplatí hlavně kvůli tomu exportu, protože inzerát uvidí víc lidí.</p><h2 id=\"kolik-usetrite-proti-realitce\">Kolik ušetříte proti realitce</h2><p>Při provizi 4 % stojí prodej bytu za 5 milionů u kanceláře 200 000 Kč. Tady zaplatíte 1 499 Kč a k tomu advokáta za smlouvu a úschovu. Pokud ale makléř dokáže prodat o několik procent dráž, úspora se ztenčí. Zjistěte si proto cenu podobných bytů ještě před zveřejněním.</p><h2 id=\"pronajem-jak-si-overit-najemnika\">Pronájem: jak si ověřit nájemníka</h2><p>Portál nabízí ověření bezdlužnosti a řadí zájemce podle toho, jak mají vyplněný profil. Chtějte i doklad o příjmu a kontakt na předchozího pronajímatele. Předávací protokol s fotkami a stavem měřičů sepište vždy. Kdo nechce ověřovat sám, může použít službu <a href=\"/recenze-sluzby-idealni-najemce/\">Ideální nájemce</a>.</p><h2 id=\"na-co-si-dat-pozor\">Na co si dát pozor</h2><ul><li>Neposílejte zálohu za byt, který jste neviděli. Platí to i na serverech bez realitek.</li><li>Kupní cenu posílejte jen přes advokátní, notářskou nebo bankovní úschovu.</li><li>U družstevního bytu, věcného břemene nebo spoluvlastnictví si zaplaťte právníka.</li><li>Zájemci z realitních kanceláří se ozvou také. Napište do inzerátu, že o ně nestojíte.</li></ul><h2 id=\"verdikt\">Verdikt</h2><p>Na pronájem a prodej běžného bytu se vyplatí. Kdo nemá čas na prohlídky nebo prodává komplikovanou nemovitost, ten s makléřem nejspíš udělá líp.</p>",
+ "faq": [
+  [
+   "Kolik stojí inzerce na Bezrealitky.cz?",
+   "Pronájem od 299 Kč na měsíc, prodej od 599 Kč na dva měsíce. Balíček Komplet stojí 599, respektive 1 499 Kč."
+  ],
+  [
+   "Je inzerce zdarma?",
+   "Ne. Zdarma prodlouží inzerát jen v balíčku Komplet, a to když se na něj nikdo neozve."
+  ],
+  [
+   "Platí zájemce nějakou provizi?",
+   "Provize realitní kanceláři odpadá, jednáte přímo s majitelem."
+  ],
+  [
+   "Je Bezrealitky bezpečné?",
+   "Portál jen spojuje obě strany a za obchod neručí. Peníze posílejte přes úschovu a zálohu nikdy ne bez prohlídky."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Ceník prodeje na bezrealitky.cz (23. 12. 2026)",
+   "https://www.bezrealitky.cz/cenik-inzerce/prodej"
+  ],
+  [
+   "Ceník pronájmu na bezrealitky.cz (23. 12. 2026)",
+   "https://www.bezrealitky.cz/cenik-inzerce/pronajem"
+  ]
+ ],
+ "overeno": "2026-12-23"
 }

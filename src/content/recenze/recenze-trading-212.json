@@ -1,9 +1,9 @@
 {
  "id": 2105,
  "path": "/recenze-trading-212/",
- "title": "Recenze Trading 212",
+ "title": "Trading 212 recenze: poplatky, vklady a rizika",
  "date": "2023-07-17T05:57:24Z",
- "modified": "2026-10-11T16:43:20Z",
+ "modified": "2026-12-23T14:03:04Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/trading-212-homepage-2026-10.webp",
   "alt": "Trading 212: úvodní stránka webu, stav k 11. 10. 2026",
@@ -16,17 +16,18 @@
  ],
  "tags": [],
  "skore": 8,
- "shrnuti": "Nákup akcií a ETF bez poplatku, minimální vklad 25 Kč, bankovní převod zdarma a ochrana prostředků do 20 000 eur. Platí se ale poplatek za převod měny 0,15 % u produktů Invest a víc u CFD, a spread u kryptoměn je vysoký.",
+ "shrnuti": "Akcie a ETF bez poplatku za obchod, ale 0,15 % za převod měny. Vklad kartou je zdarma jen do 2 000 eur celkem, převodem vždy. Začátečník ať zůstane u účtu Invest a CFD s pákou vynechá.",
  "klady": [
   "Obchodování s akciemi a ETF bez poplatků",
-  "Minimální vklad 25 Kč a bankovní převod bez poplatku",
-  "Ochrana prostředků do 20 000 EUR a ochrana záporného zůstatku",
+  "Minimální vklad 25 Kč a bankovní převod bez poplatku",
+  "Ochrana prostředků do 20 000 EUR a ochrana záporného zůstatku",
   "Účet s virtuálními penězi na vyzkoušení"
  ],
  "zapory": [
-  "Poplatek za převod měny 0,15 % u produktů Invest a vyšší u CFD",
-  "Vysoký spread u kryptoměn, u Bitcoinu průměrně 31,82 USD",
-  "Nabídka CFD s pákou vedle akcií je pro začátečníka riziková"
+  "Převod měny stojí 0,15 %, u CFD 0,5 %",
+  "Vklad kartou nad 2 000 eur celkem stojí 0,7 %",
+  "Na pražskou burzu se přes něj nedostanete",
+  "CFD s pákou jsou v jedné aplikaci s akciemi"
  ],
  "kriteria": [
   {
@@ -64,57 +65,62 @@
  "odkaz": "https://www.trading212.com/invite/16b5q8iGVJ",
  "toc": [
   [
-   "nabidka-investic-a-cfd-u-brokera-trading-212",
-   "Nabídka investic a CFD u brokera Trading 212"
+   "kolik-u-trading-212-opravdu-zaplatite",
+   "Kolik u Trading 212 opravdu zaplatíte"
   ],
   [
-   "forex-fx-u-trading-212",
-   "Forex (FX) u Trading 212"
+   "invest-nebo-cfd",
+   "Invest, nebo CFD?"
   ],
   [
-   "akcie-etf-a-indexy-v-sekci-obchodovani-212",
-   "Akcie, ETF a indexy v sekci Obchodování 212"
+   "kolace-a-automaticke-investovani",
+   "Koláče a automatické investování"
   ],
   [
-   "komoditni-nastroje-tj-suroviny-a-komodity",
-   "Komoditní nástroje, tj. suroviny a komodity"
+   "demo-ucet",
+   "Demo účet"
   ],
   [
-   "kryptomeny",
-   "Kryptoměny"
+   "je-trading-212-bezpecny",
+   "Je Trading 212 bezpečný?"
   ],
   [
-   "obchodovani-212-obchodni-platforma",
-   "Obchodování 212 obchodní platforma"
-  ],
-  [
-   "diagramy-a-autoinvest",
-   "Diagramy a AutoInvest"
-  ],
-  [
-   "demo-ucet-v-trading-212",
-   "Demo účet v Trading 212"
-  ],
-  [
-   "poplatky-a-provize",
-   "Poplatky a provize"
-  ],
-  [
-   "trading-212-recenzi",
-   "Trading 212 recenzí"
-  ],
-  [
-   "na-co-si-dat-u-trading-212-pozor",
-   "Na co si dát u Trading 212 pozor"
-  ],
-  [
-   "pro-koho-je-trading-212-a-pro-koho-ne",
-   "Pro koho je Trading 212 a pro koho ne"
-  ],
-  [
-   "jak-to-dopadlo",
-   "Jak to dopadlo"
+   "verdikt",
+   "Verdikt"
   ]
  ],
- "body": "<p>Trading 212 je broker, který je známý svou intuitivní investiční aplikací, vybavenou zajímavými funkcemi pro správu vašich investic. Nabídku Trading 212 můžeme rozdělit do dvou segmentů – Invest, kde můžeme investovat do akcií a ETF, a CFD, kde máme k dispozici pákové CFD produkty pro akcie, indexy, forex a komodity.</p>\n<p>Broker má tři společnosti registrované a regulované ve Velké Británii (Trading 212 UK Ltd, registrační číslo 609146), Bulharsku (Trading 212 Ltd, registrační číslo 201659500) a na Kypru (Trading 212 Markets Ltd, registrační číslo 398/21).</p>\n<p>Za zmínku stojí, že broker nabízí nulové provize při obchodování s akciemi a ETF. Spready u produktů CFD si můžete prohlédnout zde (<a href=\"https://www.trading212.com/cs/trading-instruments/cfd\" rel=\"nofollow noopener sponsored\" target=\"_blank\">odkaz</a>).</p>\n<h2 id=\"nabidka-investic-a-cfd-u-brokera-trading-212\">Nabídka investic a CFD u brokera Trading 212</h2>\n<p>Jak již bylo zmíněno na začátku, <a href=\"https://kuponmat.cz/coupon-store/trading-212/\" rel=\"noopener\" target=\"_blank\">Trading 212</a> dělí svou nabídku do kategorií „Invest“ a „CFD“. Nabídka Invest je určena lidem, kteří chtějí investovat do tradičnějších nástrojů, jako jsou reálné akcie a ETF. Nejedná se o žádnou finanční páku.</p>\n<p>Broker nabízí přístup k více než 7 000 různým akciím a ETF, samozřejmě včetně těch největších, jako jsou Apple, Amazon a Tesla. Patří mezi ně akcie z největších evropských a amerických burz. Bohužel, pokud chce investor nakoupit akcie společností kótovaných na WSE, nemůže tak učinit prostřednictvím Trading 212.</p>\n<p>CFD jsou naopak nabídky na rozdílové smlouvy, kde je k dispozici obchodní páka (leverage). Ta se liší v závislosti na typu nástroje. Nejvyšší pákový efekt lze získat u hlavních měnových párů (30:1) a nejnižší u akcií (5:1).</p>\n<p>Zákazníci z Evropy, včetně Česka, budou u Trading 212 obchodovat na základě smlouvy se subjektem s kyperskou licencí (CySEC). Jako takoví jsou vázáni ochranou finančních prostředků do výše 20 000 EUR a ochranou záporného zůstatku.</p>\n<p>Podrobný popis různých typů nástrojů, které Trading 212 nabízí, naleznete níže.</p>\n<h2 id=\"forex-fx-u-trading-212\">Forex (FX) u Trading 212</h2>\n<p>Trading 212 nabízí více než 180 měnových párů. Kromě nejoblíbenějších hlavních párů s americkým dolarem (tzv. majors) jsou v nabídce i exotičtější páry, jako například euro k jüanu (EUR/CNH).</p>\n<p>Každý měnový pár, stejně jako všechny ostatní CFD instrumenty, má svou vlastní speciální stránku (<a href=\"https://www.trading212.com/invite/16b5q8iGVJ\" rel=\"nofollow noopener sponsored\" target=\"_blank\">zde</a>), kde jsou uvedeny informace o průměrném spreadu, marži a maximální finanční páce. Obchodování probíhá s nulovými poplatky a bez skrytých poplatků.</p>\n<h2 id=\"akcie-etf-a-indexy-v-sekci-obchodovani-212\">Akcie, ETF a indexy v sekci Obchodování 212</h2>\n<p>Akciový trh v Trading 212 je k dispozici ve dvou formách. Můžete investovat buď do skutečných akcií prostřednictvím nabídky „Invest“, nebo do CFD prostřednictvím nabídky „CFD“. V první možnosti si můžete vybrat mezi skutečnými akciemi z celého světa a ETF kontrakty, zatímco v druhé možnosti si můžete navíc vybrat akciové indexy.</p>\n<p>Seznam akcií v obou případech zahrnuje nejoblíbenější společnosti z Wall Street a burz z celého světa. Celkem je k dispozici 7 000 světových akcií a ETF, bohužel bez přístupu ke společnostem z české burzy.</p>\n<p>Pomocí možnosti „Investovat“ je možné nakupovat fragmenty akcií díky nabídce „zlomkových akcií“, a to již od pěti zlotých (nebo jedné libry, eura atd.). Zákazník tak nemusí investovat několik set liber najednou, aby si mohl koupit akcie největších společností, jako je například Tesla nebo Amazon.</p>\n<p><iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/cgpCnvuqAZM\" title=\"YouTube video player\"></iframe></p>\n<p>Nabídka obchodování s reálnými akciemi a ETF je bez poplatků, Trading 212 si však účtuje poplatek za převod měny ve výši 0,15 %.</p>\n<h2 id=\"komoditni-nastroje-tj-suroviny-a-komodity\">Komoditní nástroje, tj. suroviny a komodity</h2>\n<p>Trading 212 nabízí také velmi dlouhý seznam komodit a surovin. Kromě těch nejoblíbenějších, jako jsou CFD na ropu, zlato, stříbro nebo plyn, jsou k dispozici i vzácnější, například založené na ceně bavlny, sýra, skotu a sóji.</p>\n<h2 id=\"kryptomeny\">Kryptoměny</h2>\n<p>Stejně jako mnoho dalších maloobchodních CFD brokerů nabízí i Trading 212 svým klientům kryptoměny. Teď nabízí 15 kryptoměnových aktiv, včetně Bitcoin, Dogecoin, Ethereum, Cardano, Solana, Algorand, Polygon, Polkadot, EOS, Litecoin, Avalanche, Bitcoin Cash, Ethereum Classic, Chainlink a Uniswap.</p>\n<p>Průměrný spread pro Bitcoin za posledních 30 dní podle webových stránek brokera činí 31,82 USD, zatímco pro Ethereum 3,43 USD. Maximální velikost pozice se liší podle instrumentu a u BTC je ekvivalentem 1 BTC, zatímco u ETH je ekvivalentem 10 ETH.</p>\n<h2 id=\"obchodovani-212-obchodni-platforma\">Obchodování 212 obchodní platforma</h2>\n<p>Trading 212 nabízí dvě vlastní obchodní platformy, jednu ve formě aplikace a druhou ve formě webové platformy. Velkou výhodou obou těchto platforem je jistě jejich intuitivnost a snadné používání. Je však třeba zmínit, že jsou vybaveny některými poměrně unikátními nástroji.</p>\n<p>Důležité je, že platformy jsou k dispozici v češtině. Přestože vypadají odlišně pro účty Invest a CFD, můžete mezi nimi volně přepínat a zaručují přístup k nejoblíbenějším indikátorům technické analýzy. Jedinou nevýhodou je omezená možnost přizpůsobit si vzhled a rozvržení platformy svým potřebám.</p>\n<h2 id=\"diagramy-a-autoinvest\">Diagramy a AutoInvest</h2>\n<p>Funkce diagramů je poměrně zajímavým řešením, které vám umožní snadno spravovat vaše investiční portfolio a které automaticky upozorňuje na diverzifikaci vašeho portfolia. Za zmínku stojí, že tento nástroj je k dispozici v účtu „Invest“.</p>\n<p>Funkce diagramu zobrazuje složky vašeho portfolia na koláčovém grafu. Jeho obsah navíc můžete poměrně snadno upravovat odečítáním akcií nebo ETF nebo přidáváním nových.</p>\n<p>Je třeba dodat, že můžete vytvořit několik diagramů, přičemž každý z nich se bude skládat z jiných aktiv.</p>\n<p><img alt=\"Trading 212: Diagramy a AutoInvest\" height=\"1024\" src=\"/wp-content/uploads/2023/07/trading.webp\" width=\"517\"/></p>\n<p>Aplikace má také nástroj AutoInvest, který umožňuje automaticky investovat do určitého diagramu. Trading 212 jednoduše vloží finanční prostředky a rozdělí je mezi všechna aktiva v diagramu podle vašich předpokladů.</p>\n<p>Například pokud máte v diagramu 5 akcií, z nichž každá má v portfoliu 20% podíl, a vložíte do něj 100 USD, Trading 212 přidělí 20 USD každé ze společností v portfoliu.</p>\n<p>Můžete nastavit, jak často se mají takové nákupy provádět a za jakou částku.</p>\n<p><img alt=\"Trading 212: Diagramy a AutoInvest, foto 2\" height=\"1024\" src=\"/wp-content/uploads/2023/07/trading212-autoinvest.webp\" width=\"517\"/></p>\n<h2 id=\"demo-ucet-v-trading-212\">Demo účet v Trading 212</h2>\n<p>Platforma Trading 212 nabízí přístup k demo účtu. Stačí přejít na hlavní stránku brokera (<a href=\"https://www.trading212.com/invite/16b5q8iGVJ\" rel=\"nofollow noopener sponsored\" target=\"_blank\">zde</a>) a kliknout na tlačítko „OTEVŘÍT ÚČET“.</p>\n<p>Po zadání e-mailové adresy a hesla bude účet vytvořen a obchodník si bude moci vybrat, zda si chce otevřít skutečný účet, nebo „cvičit s virtuálními penězi“.</p>\n<p>Pro začátek dostane uživatel 1000000 Kč virtuálních peněz, ale pokud o ně přijde, může svůj účet obnovit. Uvnitř platformy je také možné přepínat mezi trhy CFD a Invest.</p>\n<h2 id=\"poplatky-a-provize\">Poplatky a provize</h2>\n<p>Přestože si broker neúčtuje poplatky za obchodování s akciemi nebo CFD produkty, účtuje si jiné poplatky, kterým stojí za to věnovat pozornost. Patří mezi ně výše zmíněný poplatek za převod měny, který se účtuje při každém obchodu.</p>\n<p>Při otevření obchodního účtu je nutné zvolit základní měnu účtu. Pokud bude obchodník obchodovat převážně s produkty kótovanými v amerických dolarech, pak se vyplatí zvolit jako základní měnu účtu americký dolar. To platí tím spíše, že poplatek za převod měny u produktů „Invest“ činí 0,15 % a u produktů „CFD“ 0,5 %.</p>\n<p>Přesné obchodní podmínky a poplatky jsou popsány na webových stránkách brokera a liší se v závislosti na volbě účtu „Invest“ nebo „CFD“. U prvního jmenovaného je minimální výše vkladu 25 Kč, stejně jako minimální částka při volbě bankovního převodu. V případě bankovního převodu broker neúčtuje poplatek za vklad, v případě ostatních forem je účtován poplatek ve výši 0,7 %, pokud výše vkladu přesáhne 2 000 EUR.</p>\n<p>Pokud jde o účet „CFD“, zde je minimální výše vkladu a výběru 25 Kč, ale za jejich provedení nejsou účtovány žádné další poplatky. Marže pro otevřené pozice CFD závisí na typu instrumentu, ale pro ty hlavní je následující:</p>\n<p>Hlavní měnové páry – 3,33 %<br/>\nOstatní páry – 5 %<br/>\nZlato – 5 %<br/>\nOstatní komodity – 10 %<br/>\nAkcie – 20 %<br/>\nHlavní indexy – 5 %<br/>\nOstatní indexy – 10 %</p>\n<h2 id=\"trading-212-recenzi\">Trading 212 recenzí</h2>\n<p>Na stránkách s recenzemi Trustpilot nasbírala společnost Trading 212 více než 20 000 recenzí a získala „vynikající“ hodnocení 4,6 hvězdiček z 5 možných. Pětihvězdičkové recenze byly uděleny v 75 % případů.</p>\n<p>V obchodě Google Play byla aplikace stažena více než 10 milionkrát se 128 000 recenzemi a konečným hodnocením 3,9. V obchodě Apple Store je hodnocení výrazně vyšší, 4,7 s 4 100 recenzemi.</p>\n<h2 id=\"na-co-si-dat-u-trading-212-pozor\">Na co si dát u Trading 212 pozor</h2>\n<p>Obchodování s akciemi a ETF je bez poplatků, ale peníze se někde vydělat musí. Tady na převodu měny: 0,15 procenta u produktů Invest a víc u CFD. Kdo kupuje americké akcie za koruny, platí tenhle poplatek při každém nákupu i prodeji.</p>\n<p>CFD jsou něco jiného než akcie. Je to sázka na pohyb ceny s pákou, u které se dá prodělat rychleji, než člověk čeká. Recenze obojí popisuje vedle sebe, ale rozdíl v riziku nezdůrazňuje.</p>\n<p>Spread u kryptoměn je vysoký — u Bitcoinu průměrně 31,82 dolaru za posledních třicet dní. To je rozdíl mezi nákupní a prodejní cenou, který zaplatíte hned při vstupu.</p>\n<p>Ochrana prostředků do 20 000 eur je zákonná pojistka a je dobře, že ji recenze uvádí. Vztahuje se na krach brokera, ne na ztrátu z obchodování.</p>\n<p>Účet s virtuálními penězi je dobrý způsob, jak si obchodování vyzkoušet bez rizika. Milion virtuálních korun ale svádí k tomu obchodovat jinak, než by člověk obchodoval s vlastními penězi.</p>\n<h2 id=\"pro-koho-je-trading-212-a-pro-koho-ne\">Pro koho je Trading 212 a pro koho ne</h2>\n<p>Sedí začínajícímu investorovi do akcií a ETF. Nulové poplatky za obchod, minimální vklad 25 Kč a bankovní převod bez poplatku dělají vstup velmi levný.</p>\n<p>Nesedí tomu, kdo míří na CFD nebo kryptoměny. Tam rozhoduje spread a páka, a to je jiný svět než nákup akcie na dlouhou dobu.</p>\n<h2 id=\"jak-to-dopadlo\">Jak to dopadlo</h2>\n<p>Nákup akcií a ETF bez poplatku, vstup od 25 Kč a ochrana prostředků do 20 000 eur. Pro začátek s investováním je to velmi levná a srozumitelná cesta.</p>\n<p>Na poplatku za převod měny ale zaplatíte při každém obchodu v cizí měně, a nabídka CFD vedle akcií je pro začátečníka past, do které recenze nevaruje.</p>"
+ "body": "<p>Trading 212 se hodí na pravidelný nákup akcií a ETF. Za obchod neplatíte nic, za převod měny 0,15 %. Z 10 000 Kč je to 15 Kč. Pozor dejte na druhou část aplikace: CFD s pákou jsou spekulace, ve které většina drobných klientů prodělává.</p><p>Web brokera nám 23. 12. 2026 automatický přístup odmítl. Poplatky jsme proto porovnali s nezávislou recenzí serveru Finzi, před vkladem si je ověřte přímo v aplikaci. Účet jsme si nezaložili.</p><div class=\"tabulka\"><table><thead><tr><th>Položka</th><th>Cena nebo podmínka</th></tr></thead><tbody><tr><td>Nákup a prodej akcií a ETF</td><td>0 Kč</td></tr><tr><td>Převod měny</td><td>0,15 % u účtu Invest, 0,5 % u CFD</td></tr><tr><td>Vklad převodem</td><td>zdarma</td></tr><tr><td>Vklad kartou, Apple Pay a Google Pay</td><td>zdarma do 2 000 eur za celou dobu účtu, pak 0,7 %</td></tr><tr><td>Výběr</td><td>zdarma</td></tr><tr><td>Minimální vklad</td><td>25 Kč, případně 1 euro</td></tr><tr><td>Dohled</td><td>kyperský CySEC (Trading 212 Markets Ltd.)</td></tr><tr><td>Ochrana při krachu brokera</td><td>90 % pohledávky, nejvýš 20 000 eur</td></tr></tbody></table></div><h2 id=\"kolik-u-trading-212-opravdu-zaplatite\">Kolik u Trading 212 opravdu zaplatíte</h2><p>Když máte účet v eurech a kupujete ETF v eurech, neplatíte brokerovi nic. Z korunového účtu zaplatíte při každém nákupu 0,15 %. Kdo pravidelně posílá 3 000 Kč měsíčně, dá za převody zhruba 54 Kč ročně.</p><p>K tomu patří náklady samotného fondu, které strhává jeho správce, a rozdíl mezi nákupní a prodejní cenou. Vklady posílejte převodem. Limit 2 000 eur pro kartu se totiž neobnovuje každý měsíc, platí jednou za celou dobu účtu.</p><h2 id=\"invest-nebo-cfd\">Invest, nebo CFD?</h2><p>Účet Invest znamená skutečné akcie a ETF. Můžete koupit i zlomek akcie, takže na drahé tituly stačí pár set korun. CFD je jen sázka na pohyb ceny s pákou až 30:1. Pohyb o pár procent proti vám smaže celý vklad. Pokud s investováním začínáte, CFD vůbec neaktivujte.</p><h2 id=\"kolace-a-automaticke-investovani\">Koláče a automatické investování</h2><p>V účtu Invest si sestavíte „koláč“ z několika fondů nebo akcií, určíte podíly a nastavíte pravidelný vklad. Aplikace pak peníze rozdělí sama. Na dlouhodobé spoření je to nejpraktičtější funkce celé služby.</p><p><img alt=\"Trading 212: Diagramy a AutoInvest\" height=\"1024\" src=\"/wp-content/uploads/2023/07/trading.webp\" width=\"517\"/></p><h2 id=\"demo-ucet\">Demo účet</h2><p>S virtuálními penězi si aplikaci vyzkoušíte bez vkladu. Je to dobrý způsob, jak se naučit zadat pokyn. O tom, jak budete reagovat na skutečnou ztrátu, vám ale nic neřekne.</p><h2 id=\"je-trading-212-bezpecny\">Je Trading 212 bezpečný?</h2><p>České klienty vede kyperská společnost pod dohledem úřadu CySEC. Cenné papíry má držet odděleně od svého majetku a při krachu brokera kryje garanční fond 90 % pohledávky, nejvýš 20 000 eur. Ztrátu z toho, že akcie klesnou, nekryje nikdo.</p><p>Českou daňovou podporu nečekejte, přiznání si zpracujete sami z výpisu. Odměny za pozvání a akce brokera sleduje <a href=\"https://kuponmat.cz/coupon-store/trading-212/\">přehled Trading 212 na Kuponmatu</a>.</p><h2 id=\"verdikt\">Verdikt</h2><p>Na pravidelné investování do ETF patří k nejlevnějším. Kdo chce české akcie nebo podporu na pobočce, ať hledá jinde.</p>",
+ "faq": [
+  [
+   "Jaké má Trading 212 poplatky?",
+   "Za obchod s akciemi a ETF 0 Kč, za převod měny 0,15 % a za vklad kartou nad 2 000 eur celkem 0,7 %. Převod z banky a výběr jsou zdarma."
+  ],
+  [
+   "Je Trading 212 vhodný pro začátečníky?",
+   "Účet Invest ano. CFD ne, kvůli páce v nich můžete rychle přijít o celý vklad."
+  ],
+  [
+   "Dají se přes Trading 212 koupit české akcie?",
+   "Ne, na pražskou burzu přístup nemá."
+  ],
+  [
+   "Kolik peněz potřebuji na začátek?",
+   "Technicky stačí 25 Kč. Díky zlomkovým akciím má smysl posílat i pár set korun měsíčně."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Finzi.cz: recenze Trading 212 a poplatky",
+   "https://www.finzi.cz/brokeri/recenze/trading-212/"
+  ],
+  [
+   "Web brokera",
+   "https://www.trading212.com/cs"
+  ]
+ ],
+ "porovnani": [
+  "etoro-recenze-profesionalni-pohled-na-popularni-obchodni-platformu",
+  "recenze-portu-investicni-portal-s-sirokou-nabidkou"
+ ],
+ "overeno": "2026-12-23"
 }
