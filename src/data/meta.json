@@ -7112,5 +7112,22 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-tui/": {
+"status": 200,
+"title": "TUI recenze 2027: ceny, storno a delegát jen v aplikaci",
+"desc": "TUI láká na zálohu 5 %, při zrušení ale účtuje nejméně 25 %. Kolik stojí Egypt a Kréta pro dva, kdo zájezd pořádá a co čekat od delegáta.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-tui/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/tui-homepage-2026-12.webp",
+"h1": "TUI recenze: česky mluvící podpora, polský pořadatel a delegát jen na telefonu",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
