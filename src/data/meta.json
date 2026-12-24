@@ -6959,5 +6959,56 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-fielmann-cz/": {
+"status": 200,
+"title": "Fielmann recenze: brýle od 590 Kč a kolik stojí skla",
+"desc": "Dioptrické brýle za 590 Kč koupíte, e-shop ale předvybere skla za 1 590 Kč. Ceny všech čoček, vrácení, záruky a pro koho online nákup není.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-fielmann-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/fielmann-homepage-2026-12.webp",
+"h1": "Fielmann recenze: brýle za 590 Kč existují, web vám ale předvybere dražší skla",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-atis-cz/": {
+"status": 200,
+"title": "CK Atis recenze: zkušenosti, storno a platba předem",
+"desc": "Atis prodává hlavně pobyty v Česku a na Slovensku. Storno stojí 15 % i dva měsíce předem a pobyt se platí celý do 14 dnů. Na co si dát pozor.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-atis-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/atis-homepage-2026-12.webp",
+"h1": "CK Atis recenze: pobyty v Česku od roku 1990 a storno, které se platí vždy",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-sparkys-cz/": {
+"status": 200,
+"title": "Sparkys recenze: doprava, vrácení hraček a slevy",
+"desc": "Vyzvednutí na prodejně je zdarma, rozvoz stojí od 59 Kč i u nákupu za 4 000 Kč. Zkusili jsme košík a porovnali, jestli je sleva 20 % skutečná.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-sparkys-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/sparkys-homepage-2026-12.webp",
+"h1": "Sparkys recenze: vyzvednutí zdarma, za doručení zaplatíte vždy",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
