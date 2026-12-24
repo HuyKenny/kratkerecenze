@@ -1,21 +1,22 @@
 ---
 import Base from '../layouts/Base.astro';
 import Drobecky from './Drobecky.astro';
+import Postava from './Postava.astro';
 import Skore from './Skore.astro';
 import Znak from './Znak.astro';
-import { type Kat, ROK, cislo, datum, deti, head, maly, odstavce, pocet, pocetV, predci, zebricek } from '../lib/data';
+import { type Kat, ROK, cislo, datum, deti, head, maly, oborKat, odstavce, pocet, pocetV, predci, zebricek } from '../lib/data';
 import { ldKategorie } from '../lib/schema';
 const { k } = Astro.props as { k: Kat };
-const m = head(k.path), D = deti(k.id), vse = zebricek(k.id);
+const o = oborKat(k), m = head(k.path), D = deti(k.id), vse = zebricek(k.id);
 const hodn = vse.filter((r) => r.skore || r.klady.length || r.zapory.length), ost = vse.filter((r) => !hodn.includes(r));
 const zmena = vse.map((r) => r.modified).sort().at(-1);
 const faq = k.faq.filter((f: any) => f.otazka && f.odpoved) as { otazka: string; odpoved: string }[];
 const n = maly(k.name);
 ---
-<Base m={m} path={k.path} ld={ldKategorie(k)}>
+<Base m={m} path={k.path} ld={ldKategorie(k)} bezPohybu={!o}>
 	<div class="obal kat">
 		<Drobecky cesta={[['Kategorie', '/kategorie/'], ...predci(k).map((x) => [x.name, x.path] as [string, string])]} />
-		<h1>{m.h1 || k.name}</h1>
+		<div class:list={['kat__hlava', k.path.includes('/pujcky/') && 'kat__hlava--klid']}>{o && <Postava n={o} v={88} hned />}<h1>{m.h1 || k.name}</h1></div>
 		<p class="meta"><span>{pocet(vse.length, 'recenze', 'recenze', 'recenzí')}</span>{zmena && <span>Aktualizováno <time datetime={zmena}>{datum(zmena)}</time></span>}<a href="/jak-hodnotime/">Jak hodnotíme</a></p>
 		{D.length > 0 && <ul class="podkat">{D.map((d) => <li><a href={d.path}>{d.name}<span>{pocetV(d.id)}</span></a></li>)}</ul>}
 		{k.uvod && <div class="text kat__uvod" set:html={odstavce(k.uvod)} />}

@@ -4,6 +4,8 @@ const B = process.argv[2] || 'https://kratkerecenze.pages.dev', b = await chromi
 let bad = 0; const ok = (n, c) => { bad += !c; console.log(c ? 'ok ' : 'BAD', n); };
 const p = await b.newPage({ viewport: { width: 390, height: 844 } }); p.on('pageerror', (e) => ok('JS error ' + e.message, false));
 await p.goto(B + '/'); await p.click('.menu-tl'); ok('mobile menu opens', await p.isVisible('#menu')); await p.click('.rozbal >> nth=0'); ok('submenu opens', await p.isVisible('.ma-deti.je-otevrene .pod'));
+const hybe = () => p.evaluate(() => document.getAnimations().filter((x) => x.effect.getComputedTiming().iterations === Infinity && x.playState === 'running').length);
+ok('hero moves', await hybe() > 0); await p.click('.zastavit'); ok('pause button stops it', await hybe() === 0); await p.reload(); ok('pause is remembered', await hybe() === 0 && /Spustit/.test(await p.textContent('.zastavit'))); await p.click('.zastavit'); ok('and starts again', await hybe() > 0);
 await p.fill('#q', 'zonky'); await p.press('#q', 'Enter'); await p.waitForSelector('#vysledky li', { timeout: 15000 }); ok('search finds Zonky', /zonky/i.test(await p.textContent('#vysledky li')));
 await p.goto(B + '/recenze-sinsay/'); await p.evaluate(() => document.querySelector('#napsat').scrollIntoView()); await p.click('.zk-form textarea'); await p.waitForTimeout(2500); ok('turnstile loaded', await p.evaluate(() => !!window.turnstile));
 await p.click('.zk-form button.tlacitko'); ok('empty form explains', /Vyplňte/.test(await p.textContent('.zk-stav'))); await p.click('label[for=h4]'); ok('stars', await p.isChecked('#h4'));

@@ -1,0 +1,5 @@
+---
+/** Speech-bubble mascot (made in Canva, shape of the logo). Decorative, so alt is empty. n = file in public/img/postavy/. */
+const { n, v = 56, hned = false } = Astro.props as { n: string; v?: number; hned?: boolean };
+---
+<img class:list={['postava', `postava--${n}`]} src={`/img/postavy/${n}.webp`} width={v} height={v} alt="" loading={hned ? 'eager' : 'lazy'} decoding="async" />

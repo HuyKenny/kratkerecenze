@@ -45,6 +45,8 @@ const cesta = (r: Recenze) => r.cats.map((c) => byId.get(c)?.path || '').join(' 
 /** Things people hold in hand show a photo; brands without a logo get a letter, never a shrunken website screenshot. */
 export const jeVyrobek = (r: Recenze) => /\/elektronika\/|\/audioknihy\/|\/zdravi\//.test(cesta(r));
 export const jeHazard = (r: Recenze) => /\/finance\/(online-kasina|sazkova-kancelar)\/|\/bonusove-portaly\//.test(cesta(r));
+/** Slug of the top-level field, used for the mascot. Gambling has none on purpose. */
+export const oborKat = (k?: Kat) => (!k || /\/finance\/(online-kasina|sazkova-kancelar)\/|\/bonusove-portaly\//.test(k.path) ? null : (predci(k)[0] ?? k).slug);
 export const jePujcka = (r: Recenze) => /\/finance\/pujcky\//.test(cesta(r));
 
 const JE_KAT = new Set(kategorie.map((k) => k.path));

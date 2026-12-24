@@ -6,7 +6,7 @@ import Radky from './Radky.astro';
 import Verdikt from './Verdikt.astro';
 import Zkusenosti from './Zkusenosti.astro';
 import Znak from './Znak.astro';
-import { type Recenze, cislo, datum, head, hlavniKat, obr, pocet, predci, souhrn, telo, zebricek } from '../lib/data';
+import { type Recenze, cislo, datum, head, hlavniKat, jeHazard, obr, pocet, predci, souhrn, telo, zebricek } from '../lib/data';
 import { ldRecenze } from '../lib/schema';
 const { r } = Astro.props as { r: Recenze };
 const m = head(r.path), k = hlavniKat(r), s = souhrn(r.id), c = r.cover && obr(r.cover.src);
@@ -17,7 +17,7 @@ const dalsi = [...new Set([...z.slice(0, 2), ...[1, -1, 2, -2, 3, -3, 4, -4].map
 const obsah = [...r.toc, ...(r.porovnani?.length ? [['srovnani', 'Srovnání s konkurencí']] : []), ...(r.faq?.length ? [['caste-otazky', 'Časté otázky']] : []), ...(r.zdroje?.length ? [['zdroje', 'Z čeho jsme vycházeli']] : [])];
 const zmena = datum(r.modified) !== datum(r.date);
 ---
-<Base m={m} path={r.path} ld={ldRecenze(r, m)} typ="article" clanek={r}>
+<Base m={m} path={r.path} ld={ldRecenze(r, m)} typ="article" clanek={r} bezPohybu={jeHazard(r)}>
 	<article class="obal recenze" data-pagefind-body>
 		<Drobecky cesta={cesta} />
 		<header class="recenze__hlava"><Znak r={r} /><div><h1 data-pagefind-meta="title">{m.h1 || r.title}</h1>

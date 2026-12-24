@@ -1,20 +1,24 @@
 ---
+import Postava from './Postava.astro';
 import Skore from './Skore.astro';
 import { type Recenze, cislo, jeHazard, jePujcka, uroven } from '../lib/data';
 import { affiliate, rel } from '../lib/affil.mjs';
 const { r } = Astro.props as { r: Recenze };
 const puvod: Record<string, string> = { test: 'Hodnocení vychází z vlastního testu.', prehled: 'Netestovali jsme. Shrnuli jsme, co je o službě veřejně známo.', reserse: 'Netestovali jsme. Hodnocení vychází z podmínek a parametrů, které jsme prošli.' };
 const cta = /heureka\.cz/.test(r.odkaz) ? 'Porovnat ceny na Heurece' : 'Zobrazit aktuální nabídku';
+// Loans never get the happy one: a loan is not a reason to celebrate. Gambling gets none.
+const u = uroven(r.skore), nalada = jeHazard(r) || !r.skore ? null : u === 'dobre' ? (jePujcka(r) ? 'finance' : 'spokojena') : u === 'stredni' ? 'vahava' : 'zklamana';
 const maData = !!(r.skore || r.klady.length || r.zapory.length);
 const odhad = r.kriteria.some((k) => /^odhad/i.test(k.zdroj || ''));
 const odkaz = affiliate(r.odkaz.replace('https://kratkerecenze.cz', ''));
 ---
 {jeHazard(r) && <aside class="varovani" role="note" aria-label="Varování"><p><strong>Ministerstvo financí varuje: Účastí na hazardní hře může vzniknout závislost!</strong></p><p>Účast na hazardní hře je zakázaná osobám mladším 18 let. Hraní není způsob, jak si vydělat peníze. Pokud cítíte, že hraní přerůstá přes hlavu, zdarma pomůže <a href="https://www.chciodvykat.cz/odvykani-hrani" target="_blank" rel="noopener nofollow">Národní linka pro odvykání</a> (800 350 000), a do <a href="https://mf.gov.cz/cs/kontrola-a-regulace/hazardni-hry/rejstrik-vyloucenych-osob-rvo/pro-verejnost" target="_blank" rel="noopener nofollow">rejstříku vyloučených osob</a> se můžete nechat zapsat sami.</p></aside>}
 {jePujcka(r) && <aside class="pomoc" role="note" aria-label="Pomoc při potížích se splácením"><p><strong>Nezvládáte splácet?</strong> Zdarma a nezávisle poradí <a href="https://www.financnitisen.cz/" target="_blank" rel="noopener nofollow">Poradna při finanční tísni</a> na bezplatné lince 800 722 722. Praktický návod i mapu poraden najdete na webu <a href="https://jakprezitdluhy.cz/" target="_blank" rel="noopener nofollow">Jak přežít dluhy</a> od Člověka v tísni.</p></aside>}
-{maData && <section class="verdikt" data-u={uroven(r.skore)} aria-label="Hodnocení redakce">
+{maData && <section class:list={['verdikt', (jeHazard(r) || jePujcka(r)) && 'verdikt--klid']} data-u={uroven(r.skore)} aria-label="Hodnocení redakce">
 	<div class="verdikt__hlava">
 		<Skore n={r.skore} velke />
 		<div><h2 id="verdikt">Verdikt</h2><p>{r.shrnuti}</p></div>
+		{nalada && <Postava n={nalada} v={104} hned />}
 		{odkaz && <a class="tlacitko" href={odkaz} target="_blank" rel={rel(odkaz)}>{cta}</a>}
 	</div>
 	<div class="proti">

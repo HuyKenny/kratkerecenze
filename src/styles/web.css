@@ -104,3 +104,43 @@ img{max-width:100%;height:auto;display:block}ul,ol{margin:0;padding:0}button,inp
 .sloupce{columns:4 13rem;column-gap:2rem;list-style:none;padding:0;margin:.75rem 0 0}.sloupce li{break-inside:avoid;padding:.3rem 0}.prehled h3{margin:1.75rem 0 0}
 
 .faq+.text,.text+.faq{margin-top:2.25rem}#srovnani+.tabulka table{min-width:36rem}
+
+/* Mascots and motion. Only transform and opacity move. The .klid class (pause button) and prefers-reduced-motion stop everything; gambling pages opt out with body[data-klid]. */
+.postava{flex:none}.uvod__in{position:relative;grid-template-columns:1fr 1.12fr;gap:36px}.uvod__scena{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:end}.hrdina{position:relative;display:block;transform-origin:50% 95%}.hrdina .postava{width:100%;height:auto}.hrdina i{position:absolute;opacity:0;background:#2a8947;border-bottom:3px solid var(--i);border-radius:46%;width:11.4%;height:16.6%;top:36.6%;left:41%}.hrdina i+i{left:62.4%}
+.bubliny a{min-height:5.6rem}.zastavit{position:absolute;right:0;bottom:12px;border:0;background:none;color:#d3eee0;font-size:.82rem;padding:6px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}.zastavit:hover{color:#fff}
+.obory{padding-top:26px}.obory ul{list-style:none;display:grid;grid-template-columns:repeat(8,1fr);gap:12px}.obory a{display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;padding:14px 6px 12px;border-radius:18px;background:var(--b);color:var(--i);font-weight:700;font-size:.93rem;line-height:1.2;text-align:center;text-decoration:none}.obory a:hover{color:var(--i);text-decoration:underline}
+.obor__hlava{align-items:center}.obor__hlava h2{flex:1}.obor__hlava .postava{margin:-10px -4px -6px 0}
+.kat__hlava{display:flex;align-items:center;gap:16px}.kat>.kat__hlava:first-child{padding-top:34px}
+.verdikt__hlava:has(.postava){grid-template-columns:auto 1fr auto}.verdikt__hlava .postava{margin:-6px -4px -6px 0}
+.pod__postava{display:flex;justify-content:flex-end;height:58px;margin:-20px 2px 0;pointer-events:none}.pod__postava .postava{width:62px;height:62px}
+.zebricek>li{position:relative}body:not([data-klid]) .zebricek>li:nth-child(-n+3) .zebricek__n{display:grid;place-items:center;width:38px;height:38px;margin-left:-6px;border-radius:50%;font-size:1.2rem;background:#ffc95c;border:2.5px solid var(--i)}body:not([data-klid]) .zebricek>li:nth-child(2) .zebricek__n{background:#dfe5e2}body:not([data-klid]) .zebricek>li:nth-child(3) .zebricek__n{background:#f0a878}
+#nic{margin-top:18px}
+@media(max-width:1000px){.uvod__in{grid-template-columns:1fr}.obory ul{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:640px){.uvod__scena{grid-template-columns:104px 1fr;gap:12px}.bubliny{gap:18px}.bubliny a{padding:12px 14px;font-size:.95rem}.uvod__in{padding-bottom:46px}.zastavit{bottom:8px}.obory{padding-top:16px}.obory ul{gap:8px}.obory a{font-size:.78rem;padding:8px 2px;border-radius:14px}.obory .postava{width:58px;height:58px}.obor__hlava .postava{width:52px;height:52px}.kat__hlava .postava{width:64px;height:64px}.verdikt__hlava{position:relative}.verdikt__hlava:has(.postava){grid-template-columns:1fr}.verdikt__hlava .postava{position:absolute;right:16px;top:14px;margin:0;width:88px;height:88px}body:not([data-klid]) .zebricek>li:nth-child(-n+3) .zebricek__n{width:28px;height:28px;margin-left:-5px;font-size:1rem;border-width:2px}}
+
+@keyframes houpe{0%,100%{transform:translateY(0) rotate(-2.5deg)}50%{transform:translateY(-10px) rotate(3deg)}}
+@keyframes vyskoci{0%{opacity:0;scale:.6}60%{opacity:1;scale:1.05}100%{scale:1}}
+@keyframes prijede{from{opacity:0;translate:0 34px}}
+@keyframes poskoci{0%,100%{transform:none}30%{transform:translateY(-10px) rotate(-6deg)}55%{transform:translateY(0) rotate(5deg)}75%{transform:translateY(-4px)}}
+@keyframes kyvne{0%,100%{transform:none}25%{transform:rotate(-9deg)}60%{transform:rotate(7deg)}}
+@keyframes rozhlizi{0%,20%,100%{transform:none}35%,50%{transform:translateX(-8px) rotate(-5deg)}70%,85%{transform:translateX(8px) rotate(5deg)}}
+@keyframes plni{from{transform:scaleX(0)}}
+@keyframes leskne{from{transform:translateX(-120%) skewX(-18deg)}to{transform:translateX(900%) skewX(-18deg)}}
+@keyframes kresli{from{stroke-dashoffset:24}to{stroke-dashoffset:0}}
+.ceka{opacity:0}@media print{.ceka{opacity:1}}
+@keyframes mrka{0%,93.9%,97.1%,100%{opacity:0}94%,97%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.ceka{opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+html:not(.klid) body:not([data-klid]){
+.hrdina{animation:houpe 3.6s ease-in-out infinite}.hrdina i{animation:mrka 4.3s linear infinite}.uvod.mimo .hrdina,.uvod.mimo .hrdina i{animation-play-state:paused}
+.bubliny li{animation:vyskoci .5s backwards;transition:transform .2s,opacity .25s,scale .25s}.bubliny li:nth-child(1){animation-delay:.15s}.bubliny li:nth-child(2){animation-delay:.4s}.bubliny li:nth-child(3){animation-delay:.65s}.bubliny li.mizi{opacity:0;scale:.8}
+.obory li{animation:vyskoci .45s backwards;animation-delay:calc(.3s + var(--p,0)*.06s)}.obory li:nth-child(2){--p:1}.obory li:nth-child(3){--p:2}.obory li:nth-child(4){--p:3}.obory li:nth-child(5){--p:4}.obory li:nth-child(6){--p:5}.obory li:nth-child(7){--p:6}.obory li:nth-child(8){--p:7}
+.obory a:hover .postava,.obor__hlava:hover .postava{animation:poskoci .6s}
+.prijel{animation:prijede .55s cubic-bezier(.2,.8,.3,1) backwards;animation-delay:calc(var(--i,0)*.07s)}.prijel .skore{animation:vyskoci .45s backwards;animation-delay:calc(.3s + var(--i,0)*.07s)}.obor__hlava.prijel .postava{animation:kyvne .8s .35s}
+.karta a{transition:transform .22s}.karta a:hover{transform:translateY(-7px) rotate(-.6deg)}.radky a .znak{transition:transform .2s}.radky a:hover .znak{transform:rotate(-7deg) scale(1.1)}
+.kat__hlava:not(.kat__hlava--klid) .postava{animation:poskoci .8s .25s}.zebricek>li:first-child{overflow:hidden}.zebricek>li:first-child::after{content:"";position:absolute;inset:0 auto 0 0;width:12%;background:#fff;opacity:.45;pointer-events:none;transform:translateX(-120%) skewX(-18deg);animation:leskne 1.1s .7s}
+.verdikt:not(.verdikt--klid) .postava{animation:poskoci .8s .7s}.verdikt:not(.verdikt--klid) .skore--velke{animation:vyskoci .5s backwards}
+.kriteria[open] .pruh i{transform-origin:0 50%;animation:plni .7s cubic-bezier(.2,.8,.3,1)}.zk-hvezdy input:checked+label{animation:poskoci .5s}
+.postava--ztracena{animation:rozhlizi 4s ease-in-out 3}.logo:hover svg{animation:kyvne .6s}.logo:hover path:last-child{stroke-dasharray:24;animation:kresli .5s}
+.menu .pod{animation:prijede .22s}.pod__postava .postava{animation:poskoci .6s .1s}
+}}

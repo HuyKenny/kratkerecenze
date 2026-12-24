@@ -4,8 +4,9 @@ import '../styles/web.css';
 import latin from '@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2?url';
 import ext from '@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-ext-wght-normal.woff2?url';
 import Logo from '../components/Logo.astro';
+import Postava from '../components/Postava.astro';
 import { deti, kategorie, pocetV } from '../lib/data';
-const { m, path, ld, typ = 'website', clanek, hledani = true } = Astro.props as { m: any; path: string; ld?: unknown; typ?: string; clanek?: { date: string; modified: string }; hledani?: boolean };
+const { m, path, ld, typ = 'website', clanek, hledani = true, bezPohybu = false } = Astro.props as { m: any; path: string; ld?: unknown; typ?: string; clanek?: { date: string; modified: string }; hledani?: boolean; bezPohybu?: boolean };
 const B = 'https://kratkerecenze.cz';
 const og = m.ogimg || `${B}/og.png`;
 const koreny = ['finance', 'e-shopy', 'elektronika', 'sluzby', 'cestovani', 'zabava', 'zdravi', 'nastroje'].map((s) => kategorie.find((k) => k.slug === s && !k.parent)!).filter((k) => k && pocetV(k.id));
@@ -37,9 +38,10 @@ const kratce: Record<string, string> = { elektronika: 'Elektronika', sluzby: 'Sl
 <link rel="alternate" type="application/rss+xml" title="Krátké recenze" href="/feed/" />
 <link rel="preload" as="font" type="font/woff2" href={latin} crossorigin />
 <link rel="preload" as="font" type="font/woff2" href={ext} crossorigin />
+<script is:inline>try{localStorage.pohyb==='0'&&document.documentElement.classList.add('klid')}catch{}</script>
 {ld && <script is:inline type="application/ld+json" set:html={JSON.stringify(ld).replace(/</g, '\\u003c')} />}
 </head>
-<body>
+<body data-klid={bezPohybu ? '' : undefined}>
 <a class="preskocit" href="#obsah">Přejít na obsah</a>
 <header class="hlava">
 	<div class="obal hlava__nahore">
@@ -51,7 +53,7 @@ const kratce: Record<string, string> = { elektronika: 'Elektronika', sluzby: 'Sl
 		{koreny.map((k) => { const d = deti(k.id); return (
 			<li class={d.length ? 'ma-deti' : undefined}><a href={k.path}>{kratce[k.slug] ?? k.name}</a>
 				{d.length > 0 && <><button class="rozbal" aria-expanded="false" aria-label={`Rozbalit ${k.name}`}><svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="m1.5 1.5 4.5 4.5 4.5-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
-				<ul class="pod">{d.map((x) => <li><a href={x.path}>{x.name}</a></li>)}</ul></>}
+				<ul class="pod">{d.map((x) => <li><a href={x.path}>{x.name}</a></li>)}<li class="pod__postava" role="presentation"><Postava n={k.slug} v={72} /></li></ul></>}
 			</li>); })}
 		<li><a href="/blog/">Blog</a></li>
 	</ul></nav>
@@ -65,5 +67,6 @@ const kratce: Record<string, string> = { elektronika: 'Elektronika', sluzby: 'Sl
 	<div class="obal pata__spodek"><span>© {new Date().getFullYear()} Krátké recenze</span><span>Proškolený affiliate partner dle <a href="https://www.iprh.cz/kodex-reklamy/#seznam" rel="noopener" target="_blank">Kodexu reklamy na hazardní hry (IPRH)</a></span></div>
 </footer>
 <script src="../lib/web.ts"></script>
+<script src="../lib/pohyb.ts"></script>
 </body>
 </html>

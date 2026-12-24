@@ -2,7 +2,8 @@
 import Base from '../layouts/Base.astro';
 import Radky from '../components/Radky.astro';
 import Karta from '../components/Karta.astro';
-import { blog, datum, head, hlavniKat, jeHazard, jeVyrobek, kategorie, logo, predci, recenze, vsechnyKomentare, zebricek } from '../lib/data';
+import Postava from '../components/Postava.astro';
+import { blog, datum, head, hlavniKat, jeHazard, jePujcka, jeVyrobek, kategorie, logo, predci, recenze, vsechnyKomentare, zebricek } from '../lib/data';
 import { ldHome } from '../lib/schema';
 const m = head('/');
 const K = (p: string) => kategorie.find((k) => k.path === p)!;
@@ -20,6 +21,10 @@ const videno: Record<number, number> = {};
 const sest = recenze.filter((r) => r.skore && r.zapory[0] && !jeHazard(r) && hlavniKat(r) && (logo(r) || (jeVyrobek(r) && r.cover)) && (videno[obor(r)] = (videno[obor(r)] ?? 0) + 1) <= 1).slice(0, 6);
 // Real cons quoted in the hero bubbles.
 const citace = ['Zonky', 'Sinsay', 'Revolut'].map((n) => recenze.find((r) => r.nazev === n)).filter((r) => r?.zapory[0]).slice(0, 3) as typeof recenze;
+// More real cons for the rotation, short enough for two lines, one per category.
+const vKat = new Set<number>();
+const dalsi = recenze.filter((r) => { const z = r.zapory[0], k = r.cats[0]; if (!r.skore || !z || z.length < 24 || z.length > 66 || !logo(r) || jeHazard(r) || jePujcka(r) || citace.includes(r) || vKat.has(k)) return false; vKat.add(k); return true; }).slice(0, 14).map((r) => [r.path, r.nazev, r.zapory[0].replace(/(\d) (?=\d|Kč|%|€)/g, '$1\u00a0')]);
+const obory = [['finance', 'Finance'], ['e-shopy', 'E-shopy'], ['elektronika', 'Elektronika'], ['sluzby', 'Služby'], ['cestovani', 'Cestování'], ['zabava', 'Zábava'], ['zdravi', 'Zdraví'], ['nastroje', 'Podnikání a web']].map(([s, n]) => [s, n, kategorie.find((k) => k.slug === s && !k.parent)!.path]);
 const nejhur = recenze.filter((r) => r.skore && !jeHazard(r)).sort((a, b) => a.skore! - b.skore!).slice(0, 6);
 // Recently re-checked reviews: strong links from the homepage help Google come back to them.
 const overene = recenze.filter((r) => !jeHazard(r) && r.modified.slice(0, 10) > r.date.slice(0, 10) && !sest.includes(r) && !/noindex/.test(head(r.path).robots || '')).sort((a, b) => (a.modified < b.modified ? 1 : -1)).slice(0, 24);
@@ -29,14 +34,16 @@ const nazor = vsechnyKomentare.filter((k) => !k.parent && !k.redakce).sort((a, b
 	<div class="uvod"><div class="obal uvod__in">
 		<div><h1>{m.h1}</h1>
 			<p>U každé recenze najdete skóre z 10, klady i zápory. A také pro koho se to nehodí.</p></div>
-		<ul class="bubliny">{citace.map((r) => <li><a href={r.path}><b>{r.nazev}</b>{r.zapory[0]}</a></li>)}</ul>
+		<div class="uvod__scena"><span class="hrdina"><Postava n="hlavni" v={240} hned /><i></i><i></i></span><ul class="bubliny" data-dalsi={JSON.stringify(dalsi)}>{citace.map((r) => <li><a href={r.path}><b>{r.nazev}</b>{r.zapory[0]}</a></li>)}</ul></div>
+		<button class="zastavit" type="button" hidden>Zastavit pohyb</button>
 	</div></div>
+	<nav class="obal obory" aria-label="Obory"><ul>{obory.map(([s, n, p], i) => <li data-b={i % 6}><a href={p}><Postava n={s} v={84} hned /><span>{n}</span></a></li>)}</ul></nav>
 	<section class="obal sest"><h2>Čerstvě z redakce</h2><ul class="karty">{sest.map((r, i) => <Karta r={r} barva={i} />)}</ul></section>
 	<section class="obal obor prehled"><div class="obor__hlava"><h2>Nedávno aktualizované recenze</h2><a href="/kategorie/">Přehled všech recenzí</a></div>
 		<ul class="sloupce">{overene.map((r) => <li><a href={r.path}>{r.nazev}</a></li>)}</ul></section>
 	{sekce.map((s, i) => (
 		<section class="obal obor" data-b={i}>
-			<div class="obor__hlava"><h2>{s.nazev}</h2><a href={s.vse}>Všechny recenze</a></div>
+			<div class="obor__hlava"><Postava n={s.vse.replaceAll('/', '')} v={64} /><h2>{s.nazev}</h2><a href={s.vse}>Všechny recenze</a></div>
 			<div class="obor__sloupce">{s.sloupce.map(([n, p]) => <div><h3><a href={p}>{n}</a></h3><Radky polozky={top(p)} /></div>)}</div>
 			<p class="casto"><strong>Často hledáte</strong>{s.casto.filter(([, p]) => K(p)).map(([n, p]) => <a href={p}>{n}</a>)}</p>
 		</section>
