@@ -7010,5 +7010,56 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-breuninger/": {
+"status": 200,
+"title": "Breuninger recenze: ceny, doprava, vrácení a slevy",
+"desc": "Breuninger je německý obchodní dům s českým e-shopem. Doprava 49 Kč, vrácení 30 dnů zdarma. Kdy je sleva skutečná a co tu vyjde dráž.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-breuninger/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/breuninger-homepage-2026-12.webp",
+"h1": "Breuninger recenze: drahá móda, vrácení zdarma a slevy, které je dobré si ověřit",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-brasty-cz/": {
+"status": 200,
+"title": "Brasty recenze: parfémy, doprava, vrácení a zkušenosti",
+"desc": "Versace Eros 100 ml za 1 531 Kč, doprava od 49 Kč. Proč v košíku zkontrolovat příplatek 29 Kč, co je tester a proč otevřený parfém nevrátíte.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-brasty-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/brasty-homepage-2026-12.webp",
+"h1": "Brasty recenze: levné parfémy a 29 Kč, které si v košíku odškrtněte",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-axa-cestovni-pojisteni/": {
+"status": 200,
+"title": "AXA cestovní pojištění recenze: ceny, storno, lyže 2027",
+"desc": "AXA cestovní pojištění pro dva na týden stojí 875 až 1 523 Kč. Srovnání variant i cen se Slavií, storno, alkohol, lyže bez přilby a další výluky.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-axa-cestovni-pojisteni/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/axa-assistance-homepage-2026-12.webp",
+"h1": "AXA cestovní pojištění recenze: kolik stojí týden na lyžích a kdy nezaplatí",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
