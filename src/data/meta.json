@@ -7129,5 +7129,22 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-blue-style/": {
+"status": 200,
+"title": "Blue Style recenze 2027: ceny, storno a palivový příplatek",
+"desc": "Zájezd s Blue Style zrušíte 60 dnů předem za 1 500 Kč na osobu. Spočítali jsme, kolik může přidat palivo a kdy se vyplatí garance ceny.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-blue-style/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/blue-style-homepage-2026-12.webp",
+"h1": "Blue Style recenze: včas zrušíte levně, u léta 2027 ale hlídejte cenu paliva",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
