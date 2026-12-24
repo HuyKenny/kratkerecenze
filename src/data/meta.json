@@ -7095,5 +7095,22 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-lepsi-tv/": {
+"status": 200,
+"title": "Lepší.TV recenze 2027: ceny, stanice a háčky balíčků",
+"desc": "Lepší.TV stojí 149 až 309 Kč měsíčně a zkusíte ji za 10 Kč. Který balíček stačí, proč Nova není 100 dní zpětně a kdy vám už peníze nevrátí.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-lepsi-tv/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/lepsi-tv-homepage-2026-12.webp",
+"h1": "Lepší.TV recenze: levná televize bez smlouvy, ale 100 dní zpětně mají jen některé stanice",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
