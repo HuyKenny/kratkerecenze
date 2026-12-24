@@ -7078,5 +7078,22 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-cedok/": {
+"status": 200,
+"title": "Čedok recenze 2027: ceny, storno a na co si dát pozor",
+"desc": "Čedok je spolehlivá volba pro první zájezd k moři. Kolik stojí Egypt pro dva, kdy je storno zdarma, kdy přijdete o 30 % a kde hlídat cenu.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-cedok/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/cedok-homepage-2026-12.webp",
+"h1": "Čedok recenze: storno zdarma jen na pár dnů a co si pohlídat před zaplacením zálohy",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
