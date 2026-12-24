@@ -6942,5 +6942,22 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/povanocni-vyprodeje-falesne-slevy/": {
+"status": 200,
+"title": "Povánoční výprodeje: jak nenaletět na falešné slevy",
+"desc": "Pravidlo 30 dní u slev, přeškrtnutá doporučená cena, zdražení před výprodejem a vaše práva: 14 dní na vrácení a 24 měsíců na reklamaci i u zlevněného zboží.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/povanocni-vyprodeje-falesne-slevy/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/povanocni-vyprodeje-falesne-slevy-pexels-3567685.webp",
+"h1": "Povánoční výprodeje: jak nenaletět na falešné slevy",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
