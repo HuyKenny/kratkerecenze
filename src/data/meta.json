@@ -7061,5 +7061,22 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-direct-pojistovna/": {
+"status": 200,
+"title": "Direct pojišťovna recenze: ceny, zrušení a výluky 2027",
+"desc": "Direct pojišťovna je levná a vyřídíte ji online. Cestovní pojištění pro dva na týden za 416 Kč, srovnání s AXA a Slavií, storno, povinné ručení, výluky.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-direct-pojistovna/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/direct-homepage-2026-12.webp",
+"h1": "Direct pojišťovna recenze: levné cestovko, povinné ručení a co znamená „zrušíte kdykoliv“",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
