@@ -7214,5 +7214,56 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-zoohit-cz/": {
+"status": 200,
+"title": "Zoohit recenze 2027: ceny, Autobalík a doprava",
+"desc": "Zoohit porovnaný se čtyřmi obchody na stejném pytli granulí. Kolik ušetří Autobalík, kdy se vyplatí Premium a proč zkontrolovat i Bitibu.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-zoohit-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/zoohit-homepage-2026-12.webp",
+"h1": "zoohit.cz recenze: levné krmivo ve velkém, sesterská Bitiba je ale občas ještě levnější",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-skyshowtime/": {
+"status": 200,
+"title": "SkyShowtime recenze 2027: cena, konec a vyplatí se?",
+"desc": "SkyShowtime koncem roku 2027 končí. Kolik stojí dnes, kdy se vyplatí půlroční tarif, co se stane s předplatným a čím službu nahradit.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-skyshowtime/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/skyshowtime-homepage-2026-12.webp",
+"h1": "SkyShowtime recenze: služba koncem roku 2027 skončí. Má ještě cenu si ji předplatit?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-dedra-cz/": {
+"status": 200,
+"title": "Dedra recenze 2027: ceny, klub a slevy až 30 %",
+"desc": "Dedra slibuje slevu až 30 %. Kolik musíte utratit, proč zmizí doprava zdarma, jak funguje síť koordinátorů a kdy je levnější dm.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-dedra-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/dedra-homepage-2026-12.webp",
+"h1": "Dedra recenze: slušná česká drogerie, u které cena závisí na tom, jestli jste v klubu",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
