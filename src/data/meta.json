@@ -7265,5 +7265,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-viagogo/": {
+"status": 200,
+"title": "Viagogo recenze 2027: podvod, nebo bezpečný nákup?",
+"desc": "Viagogo není oficiální předprodej. Kolik přidají poplatky, proč nákup nejde zrušit, kdy vrátí peníze a co ověřit, než zaplatíte.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-viagogo/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/viagogo-homepage-2026-12.webp",
+"h1": "viagogo recenze: vstupenky od cizích lidí, dražší než v předprodeji a bez možnosti storna",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-myheritage-dna/": {
+"status": 200,
+"title": "MyHeritage DNA recenze 2027: cena a skryté předplatné",
+"desc": "DNA test stojí 1 950 Kč. Doprava zdarma ale znamená zkušební předplatné, které se po 30 dnech strhne. Co se dozvíte a jak nepřeplatit.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-myheritage-dna/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/myheritage-homepage-2026-12.webp",
+"h1": "MyHeritage DNA recenze: test za 1 950 Kč, u kterého po měsíci čeká předplatné za tisíce",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-expondo-cz/": {
+"status": 200,
+"title": "Expondo recenze 2027: doprava zdarma a drahé vrácení",
+"desc": "Expondo vozí stroje do dílny i kuchyně zdarma. Kolik ušetří zboží z druhé ruky, kdo platí vrácení a kdy se vyplatí prodloužená záruka.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-expondo-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/expondo-homepage-2026-12.webp",
+"h1": "Expondo recenze: levnější vybavení do dílny a gastra s dopravou zdarma, vrácení si ale zaplatíte",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-4home-cz/": {
+"status": 200,
+"title": "4Home recenze 2027: insolvence, reorganizace a nákup",
+"desc": "4Home prochází povolenou reorganizací. Jak nakoupit bez zbytečného rizika, co s reklamací a poukazem a kolik stojí doprava.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-4home-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/4home-homepage-2026-12.webp",
+"h1": "4Home recenze: obchod je v reorganizaci. Dá se tam teď bezpečně nakoupit?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }

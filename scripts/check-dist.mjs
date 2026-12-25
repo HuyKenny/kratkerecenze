@@ -59,12 +59,13 @@ for (const s of files.filter((f) => /sitemap\d?\.xml$/.test(f))) {
 	now.forEach((p) => vSitemape.add(p));
 }
 // Sites that refuse automated access: no screenshots possible, the review says so.
+const BEZ_PARTNERA = new Set(['recenze-4home-cz.json']); // direct link on purpose, the text says so
 const BEZ_SNIMKU = new Set(['creditea', 'answear', 'rich-meet-beautiful']);
 for (const f of readdirSync('src/content/recenze')) { const r = J('src/content/recenze/' + f); if (r.zdroj === 'test' && !r.dukaz) err('review labelled as own test without evidence (field "dukaz")', f); if (!r.overeno) continue;
 	if (r.overeno >= '2026-12-23' && (r.faq?.length || 0) < 4) err('re-checked review with fewer than 4 questions', f);
 	if (r.overeno >= '2026-12-24' && [...r.body.matchAll(/<img/g)].length < 2 && ![...BEZ_SNIMKU].some((x) => f.includes(x))) err('re-checked review with fewer than 2 pictures in the text', f); // re-checked reviews keep the agreed parts
-	if (!/<table/.test(r.body)) err('re-checked review without a table', f); if (!(r.faq?.length >= 3)) err('re-checked review without questions', f); if (!r.zdroje?.length) err('re-checked review without sources', f); if (r.id > 5540) { const im = [...r.body.matchAll(/<img [^>]*>/g)]; if (im.length < 2 || im.some(([t]) => !/alt="[^"]{15,}"/.test(t))) err('new review needs 2+ pictures with alt besides the cover', f); if (!(r.faq?.length >= 4)) err('new review with fewer than 4 questions', f); if (r.body.replace(/<[^>]+>/g, ' ').split(/\s+/).length < 850) err('new review is too short', f); if (!jePartner(affiliate(r.odkaz))) err('new review without a partner link', f); }
-	if (r.modified.slice(0, 10) < r.overeno) err('re-checked review with an old date', f); }
+	if (!/<table/.test(r.body)) err('re-checked review without a table', f); if (!(r.faq?.length >= 3)) err('re-checked review without questions', f); if (!r.zdroje?.length) err('re-checked review without sources', f); if (r.id > 5540) { const im = [...r.body.matchAll(/<img [^>]*>/g)]; if (im.length < 2 || im.some(([t]) => !/alt="[^"]{15,}"/.test(t))) err('new review needs 2+ pictures with alt besides the cover', f); if (!(r.faq?.length >= 4)) err('new review with fewer than 4 questions', f); if (r.body.replace(/<[^>]+>/g, ' ').split(/\s+/).length < 850) err('new review is too short', f); if (!BEZ_PARTNERA.has(f) && !jePartner(affiliate(r.odkaz))) err('new review without a partner link', f); }
+	if (new Date(r.modified).toLocaleDateString('sv-SE', { timeZone: 'Europe/Prague' }) < r.overeno) err('re-checked review with an old date', f); }
 for (const f of readdirSync('seed').filter((x) => /sitemap/.test(x))) for (const [u] of J('seed/' + f)) if (!vSitemape.has(u.replace(B, ''))) err('gone from sitemap', `${f} ${u}`);
 if (files.length > 19000) err('limit', files.length); for (const f of files) if (statSync(D + f).size > 25e6) err('file over 25 MB', f);
 if (/[\w.]+@(?!kratkerecenze)[\w-]+\.\w+/.test(existsSync('src/data/komentare.local.json') ? readFileSync('src/data/komentare.local.json', 'utf8') : '')) err('e-mail in comments', '');
