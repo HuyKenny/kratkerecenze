@@ -7146,5 +7146,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-exim-tours/": {
+"status": 200,
+"title": "Exim Tours recenze 2027: ceny, storno zdarma a háčky",
+"desc": "Exim Tours láká na storno zdarma a zálohu 990 Kč. Kdy zrušení opravdu nic nestojí, kdy zaplatíte 30 % a proč má stejné ceny jako Fischer.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-exim-tours/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/exim-tours-homepage-2026-12.webp",
+"h1": "Exim Tours recenze: storno zdarma platí jen šestnáct dní, předtím vás může stát tisíce",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-fischer/": {
+"status": 200,
+"title": "CK Fischer recenze 2027: ceny, pojištění a DynamiX",
+"desc": "CK Fischer prodává stejné zájezdy jako Exim Tours. Kolik stojí pojištění storna, co je DynamiX a proč zkontrolovat místo odletu.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-fischer/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/fischer-homepage-2026-12.webp",
+"h1": "CK Fischer recenze: tradiční jméno, stejné ceny jako Exim a jeden typ zájezdu, na který pozor",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-asko-nabytek/": {
+"status": 200,
+"title": "Asko nábytek recenze 2027: doprava, vrácení a pokuty",
+"desc": "Sedačku z Aska přivezou za 1 299 Kč, ale jen k prvním dveřím. Kolik stojí vynáška, vrácení a proč se vyhnout zmařenému doručení.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-asko-nabytek/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/asko-homepage-2026-12.webp",
+"h1": "Asko nábytek recenze: férová doprava sedačky, ale vrácení a zmeškané doručení vyjdou draho",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-queens-cz/": {
+"status": 200,
+"title": "Queens.cz recenze 2027: doprava, vrácení a Footshop",
+"desc": "Queens.cz patří Footshopu, dopravu má ale levnější. Kolik stojí vrácení bot, proč nejde výměna a kdy je doprava opravdu zdarma.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-queens-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/queens-homepage-2026-12.webp",
+"h1": "Queens.cz recenze: tenisky od Footshopu s levnější dopravou, za výměnu velikosti ale zaplatíte",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
