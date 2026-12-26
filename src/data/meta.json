@@ -7333,5 +7333,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-leo-express/": {
+"status": 200,
+"title": "Leo Express recenze 2027: storno, zpoždění a ceny",
+"desc": "Leo Express jezdí z Prahy do Ostravy od 99 Kč. Kdy vrátí peníze, proč člen klubu dostane jen kredity a jak získat náhradu za zpoždění.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-leo-express/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/leo-express-homepage-2026-12.webp",
+"h1": "Leo Express recenze: levné jízdenky od 99 Kč, ale na storno a zpoždění si dejte pozor",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-bondster/": {
+"status": 200,
+"title": "Bondster recenze 2027: výnos, poplatky a rizika",
+"desc": "Bondster láká na výnos až 12 %. Co zbude po poplatku, co znamená garance zpětného odkupu a kteří poskytovatelé teď mají problém s výplatou.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-bondster/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/bondster-homepage-2026-12.webp",
+"h1": "Bondster recenze: úrok kolem 8 %, za kterým stojí skutečné riziko ztráty",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-worldee/": {
+"status": 200,
+"title": "Worldee recenze 2027: ceny, storno a kdo zájezd pořádá",
+"desc": "Worldee prodá letenky, hotel i auto s plánem v mobilu. Kolik stojí Tenerife, o co přijdete při stornu a co ověřit před platbou.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-worldee/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/worldee-homepage-2026-12.webp",
+"h1": "Worldee recenze: hotová dovolená bez skupiny. Co znamená, že ji pořádá bulharská firma",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-agoda/": {
+"status": 200,
+"title": "Agoda recenze 2027: skryté poplatky, měna a storno",
+"desc": "Agoda ukazuje ceny bez daní a za platbu v korunách si může přirážku až 5 % vzít navíc. Jak rezervovat levněji a kdy vrátí peníze.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-agoda/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/agoda-homepage-2026-12.webp",
+"h1": "Agoda recenze: silná v Asii, ale platba v korunách může stát až o 5 % víc",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
