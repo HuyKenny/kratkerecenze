@@ -7537,5 +7537,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-slavia-pojistovna/": {
+"status": 200,
+"title": "Slavia pojišťovna recenze: cestovní pojištění a výluky",
+"desc": "Cestovní pojištění Slavia stojí pro dva na týden 224 až 1 098 Kč. Co v nejlevnější variantě chybí, kdy neplatí storno a které sporty se připlácejí.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-slavia-pojistovna/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/slavia-homepage-2026-12.webp",
+"h1": "Slavia pojišťovna recenze: týden v Rakousku od 224 Kč, bez odpovědnosti a úrazu",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-mobilegear-cz/": {
+"status": 200,
+"title": "Mobilegear recenze: použité iPhony, baterie a záruka",
+"desc": "Použitý iPhone 14 od 7 919 Kč, záruka 12 měsíců. Dva telefony stejné třídy se liší baterií i cenou její výměny. Jak vybrat ten správný kus.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-mobilegear-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/mobilegear-homepage-2026-12.webp",
+"h1": "Mobilegear recenze: u použitého iPhonu hlídejte baterii, ne jen třídu",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-honzovy-longboardy/": {
+"status": 200,
+"title": "Honzovy longboardy recenze: ceny, doprava, půjčovna",
+"desc": "Longboard od 1 190 Kč, půjčení na víkend za 400 Kč, které vám odečtou z nákupu. Jak je to s dopravou zdarma a kdo zaplatí vrácení prkna.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-honzovy-longboardy/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/honzovy-longboardy-homepage-2026-12.webp",
+"h1": "Honzovy longboardy recenze: doprava zdarma nad 1 000 Kč platí jen na výdejní místo",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-zlatoproradost-cz/": {
+"status": 200,
+"title": "Zlatoproradost recenze: ceny zlatých mincí a vrácení",
+"desc": "Unce zlata s přirážkou 7,5 %, nejmenší mince s 51 %. Proč u investičního kovu neplatí 14 dnů na vrácení a kterou dopravu v košíku přepnout.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-zlatoproradost-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/zlatoproradost-homepage-2026-12.webp",
+"h1": "Zlatoproradost recenze: malá zlatá mince stojí o polovinu víc než její zlato",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
