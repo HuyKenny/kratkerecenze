@@ -15,7 +15,7 @@
   122
  ],
  "tags": [],
- "skore": 5,
+ "skore": 5.0,
  "shrnuti": "Největší český slevový portál s pobyty, zážitky a zbožím. Kupujete voucher s omezenou platností u zprostředkovatele, takže termín i skutečnou cenu ověřte přímo u dodavatele. Službu jsme sami netestovali.",
  "klady": [
   "Největší nabídka zážitků a pobytů na českém trhu",
@@ -50,7 +50,7 @@
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 5,
-   "zduvodneni": "Reklamaci řešíte přes zprostředkovatele, a jak rychle to jde, recenze neuvádí.",
+   "zduvodneni": "Reklamaci řešíte přes zprostředkovatele, ne přímo s hotelem nebo podnikem.",
    "zdroj": "odhad redakce"
   },
   {

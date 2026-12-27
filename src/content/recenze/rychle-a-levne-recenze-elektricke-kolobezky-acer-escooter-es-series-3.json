@@ -3,7 +3,7 @@
  "path": "/rychle-a-levne-recenze-elektricke-kolobezky-acer-escooter-es-series-3/",
  "title": "Acer eScooter ES Series 3 recenze: jednoduchá koloběžka do města",
  "date": "2023-10-01T11:18:07Z",
- "modified": "2026-12-09T11:14:27Z",
+ "modified": "2026-12-27T15:18:57Z",
  "cover": {
   "src": "/wp-content/uploads/2023/10/kolobezka-1.webp",
   "alt": "Acer eScooter ES Series 3",
@@ -15,16 +15,16 @@
   41
  ],
  "tags": [],
- "skore": 8,
- "shrnuti": "Za zhruba 8000 Kč elektrická koloběžka na dojíždění po městě, složená do rozměrů 107 × 49 × 54 cm. Váží ale přes 15 kilogramů, unese nejvýš 100 kilogramů a výška řídítek se nedá nastavit. Nabíjení trvá 3,5 až 4 hodiny.",
+ "skore": 8.0,
+ "shrnuti": "Jednoduchá koloběžka do města za zhruba 8 000 Kč. Váží ale přes 15 kg, unese nejvýš 100 kg a řídítka nenastavíte. Na nošení po schodech ani pro vysoké jezdce není.",
  "klady": [
   "Cena kolem 8000 Kč",
   "Složená má rozměry 107 × 49 × 54 cm a vejde se do MHD",
   "Jednoduché skládání"
  ],
  "zapory": [
-  "Váha přes 15 kilogramů je při nošení znát",
-  "Maximální zatížení 100 kilogramů včetně zavazadel",
+  "Přes 15 kilogramů je při nošení znát",
+  "Unese nejvýš 100 kilogramů i se zavazadly",
   "Výška řídítek se nedá nastavit",
   "Nabíjení trvá 3,5 až 4 hodiny"
  ],
@@ -49,8 +49,8 @@
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 5,
-   "zduvodneni": "Acer koloběžky prodává přes distributory, o záruce a servisu recenze nic neříká.",
+   "hodnota": 6,
+   "zduvodneni": "Na nové zboží máte dva roky na reklamaci u prodejce. Servis elektrokoloběžek si ověřte předem.",
    "zdroj": "odhad redakce"
   },
   {

@@ -1,102 +1,126 @@
 {
  "id": 3446,
  "path": "/recenze-espoluprace-cz/",
- "title": "Recenze: eSpolupráce.cz – Affiliate platforma pro hledání obchodních partnerů a spoluprací",
+ "title": "eSpolupráce.cz recenze: komu se affiliate síť vyplatí a kolik vyplácí",
  "date": "2024-03-26T18:11:29Z",
- "modified": "2026-11-14T21:36:18Z",
+ "modified": "2026-12-27T15:18:57Z",
  "cover": {
-  "src": "/wp-content/uploads/2026/10/espoluprce-cz-homepage-2026-10.webp",
-  "alt": "eSpolupráce.cz: úvodní stránka webu, stav k 11. 10. 2026",
+  "src": "/wp-content/uploads/2026/12/espoluprace-web-2026-12.webp",
+  "alt": "Úvodní stránka eSpolupráce.cz s volbou pro partnery a inzerenty",
   "w": 1100,
-  "h": 619
+  "h": 640
  },
  "nazev": "eSpolupráce.cz",
  "cats": [
   114
  ],
  "tags": [],
- "skore": 4.5,
- "shrnuti": "Portál spojující firmy s poptávkami a obchodními partnery s přehledným rozhraním. Recenze ale neuvádí cenu, nezmiňuje, jak se prověřují zadavatelé poptávek, a neříká, kolik zakázek portálem projde. Obojí jsme v hodnocení zohlednili.",
+ "skore": 7.0,
+ "shrnuti": "Menší česká affiliate síť se 74 kampaněmi, hodně kolem pojištění a financí. Registrace je zdarma a vyplácí každý měsíc. Výši provizí uvidíte až po přihlášení.",
  "klady": [
-  "Zaměření na propojování firem s poptávkami a partnery",
-  "Přehledné rozhraní podle popisu v recenzi"
+  "Registrace i vedení kampaní bez poplatků",
+  "Výplata provizí každý měsíc",
+  "Funguje od roku 2009 a provozovatele snadno dohledáte",
+  "Účet si jde vyzkoušet v demu"
  ],
  "zapory": [
-  "Cena služby není v recenzi uvedená",
-  "Není uvedeno, jestli se zadavatelé poptávek prověřují",
-  "Chybí údaj o počtu poptávek, které portálem procházejí"
+  "Výši provizí ukáže až po přihlášení",
+  "Méně kampaní než u velkých sítí",
+  "Poslední novinka na webu je z června 2024",
+  "Průměrná výplata na webu neříká nic o začátečnících"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 5,
-   "zduvodneni": "Cena služby v recenzi není. Portál firmě šetří hledání zakázek, návratnost si ale musí spočítat sama.",
-   "zdroj": "odhad redakce"
+   "hodnota": 7,
+   "zduvodneni": "Partner ani inzerent neplatí za registraci a správu, inzerent dává jen provizi.",
+   "zdroj": "espoluprace.cz, 27. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
-   "hodnota": 6,
-   "zduvodneni": "Postup registrace i práce s poptávkami jsou popsané, ale bez vlastní zkušenosti.",
-   "zdroj": "text recenze"
+   "hodnota": 7,
+   "zduvodneni": "Registrace, výběr kampaně, odkaz. Před registrací jde projít demo.",
+   "zdroj": "espoluprace.cz, 27. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
    "hodnota": 5,
-   "zduvodneni": "Jestli se zadavatelé poptávek prověřují, se z textu nedozvíte. Zeptat se na to má smysl předem.",
-   "zdroj": "odhad redakce"
+   "zduvodneni": "Sazby provizí a podmínky kampaní uvidíte až po přihlášení.",
+   "zdroj": "espoluprace.cz, 27. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 4,
-   "zduvodneni": "Jestli se zadavatelé poptávek prověřují, text neuvádí. U zprostředkování zakázek je to podstatné.",
-   "zdroj": "odhad redakce"
+   "hodnota": 7,
+   "zduvodneni": "Provozovatel, telefon i e-mail jsou na webu, novinky ale nepřibývají.",
+   "zdroj": "espoluprace.cz, 27. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
-   "hodnota": 5,
-   "zduvodneni": "Pro firmu, která hledá nové zakázky a chce zkusit další kanál. Ne pro toho, kdo potřebuje předem znát náklady.",
-   "zdroj": "text recenze"
+   "hodnota": 7,
+   "zduvodneni": "Pro weby o financích, autech a cestování. Pro módu nebo elektroniku je jinde větší výběr.",
+   "zdroj": "odhad redakce"
   }
  ],
  "zdroj": "prehled",
  "odkaz": "https://www.espoluprace.cz/partner/registrace?a_aid=18313",
  "toc": [
   [
-   "co-espoluprace-cz-nabizi",
-   "Co eSpolupráce.cz nabízí?"
+   "jak-si-partner-vydela",
+   "Jak si partner vydělá"
   ],
   [
-   "jak-espoluprace-cz-funguje",
-   "Jak eSpolupráce.cz funguje?"
+   "kolik-se-da-vydelat",
+   "Kolik se dá vydělat"
   ],
   [
-   "hlavni-vyhody-espoluprace-cz",
-   "Hlavní výhody eSpolupráce.cz"
+   "co-z-toho-ma-firma",
+   "Co z toho má firma"
   ],
   [
-   "co-je-v-podminkach-napsane-malym-pismem",
-   "Co je v podmínkách napsané malým písmem"
+   "na-co-si-dat-pozor",
+   "Na co si dát pozor"
   ],
   [
-   "pro-koho-to-dava-smysl",
-   "Pro koho to dává smysl"
+   "pro-koho-sit-je-a-pro-koho-ne",
+   "Pro koho síť je a pro koho ne"
   ],
   [
-   "zkusenosti-uzivatelu",
-   "Zkušenosti uživatelů"
-  ],
-  [
-   "hlavni-prinosy-a-vlastnosti-espoluprace-cz",
-   "Hlavní přínosy a vlastnosti eSpolupráce.cz"
-  ],
-  [
-   "kolik-espoluprace-cz-stoji-a-na-co-si-dat-pozor",
-   "Kolik eSpolupráce.cz stojí a na co si dát pozor"
-  ],
-  [
-   "secteno-a-podtrzeno",
-   "Sečteno a podtrženo"
+   "verdikt",
+   "Verdikt"
   ]
  ],
- "body": "<p>eSpolupráce.cz je unikátní česká platforma, která usnadňuje firmám, živnostníkům i jednotlivcům najít vhodné obchodní partnery nebo navázat nové spolupráce. Portál funguje jako tržiště nabídek a poptávek zaměřené na různé typy obchodních vztahů, jako je zprostředkování prodeje, hledání distributorů, marketingové spolupráce, poskytování služeb nebo jednorázové zakázky.</p>\n<p>Platforma je užitečná pro podnikatele, kteří chtějí rozšířit své podnikání, najít nové příležitosti nebo rychle reagovat na aktuální potřeby trhu. Díky intuitivnímu rozhraní a přehlednému systému kategorií je hledání nebo publikování inzerátů na eSpolupráce.cz snadné a efektivní. Navíc služba podporuje různé obory a typy podnikání, což z ní činí všestranný nástroj pro různé typy uživatelů.</p>\n<h2 id=\"co-espoluprace-cz-nabizi\">Co eSpolupráce.cz nabízí?</h2>\n<p>Hlavním cílem eSpolupráce.cz je propojit firmy, podnikatele a jednotlivce s podobnými zájmy, ať už se jedná o obchodní partnery, spolupracovníky nebo dodavatele služeb. Platforma funguje na principu inzerátů, kde můžete zveřejnit svou poptávku nebo nabídku a následně být kontaktováni zájemci.</p>\n<h4>Klíčové funkce eSpolupráce.cz:</h4>\n<ol>\n<li>Publikování poptávek a nabídek:<br/>\nUživatelé mohou jednoduše vytvořit inzerát, ve kterém specifikují, co hledají (např. obchodního zástupce, marketingového partnera, nebo zákazníky) nebo co nabízejí.</li>\n<li>Propojení obchodních partnerů:<br/>\nPlatforma propojuje uživatele na základě jejich potřeb a zájmů. Můžete zde najít distributory, dodavatele, prodejce nebo partnery pro dlouhodobou spolupráci.</li>\n<li>Přehledné kategorie:<br/>\neSpolupráce.cz nabízí jasně definované kategorie, jako je obchod, marketing, distribuce, služby, zakázky, e-commerce a další, což usnadňuje rychlé vyhledávání relevantních příležitostí.</li>\n<li>Vyhledávání nabídek:<br/>\nUživatelé mohou procházet nabídky a poptávky ostatních podle oborů, lokalit nebo typu spolupráce, což výrazně šetří čas.</li>\n<li>Podpora malých a středních podniků:<br/>\nPlatforma je ideální nástroj pro podnikatele, kteří hledají partnery nebo chtějí rozšířit svou činnost na trhu.</li>\n<li>Možnost kontaktování inzerenta:<br/>\nPokud najdete zajímavou nabídku nebo poptávku, můžete inzerenta kontaktovat přímo prostřednictvím platformy.</li>\n<li>Jednoduché ovládání a přehledné rozhraní:<br/>\nCelá služba je uživatelsky přívětivá – od registrace až po publikování inzerátu.</li>\n</ol>\n<h2 id=\"jak-espoluprace-cz-funguje\">Jak eSpolupráce.cz funguje?</h2>\n<h4>1. Registrace:</h4>\n<p>Registrace na eSpolupráce.cz je snadná a rychlá. Stačí vyplnit základní údaje, jako je jméno, e-mail a případně IČO, pokud zastupujete firmu.</p>\n<h4>2. Vytvoření inzerátu:</h4>\n<p>Po registraci můžete zdarma vytvořit vlastní inzerát, ve kterém uvedete, co nabízíte nebo co hledáte. Inzerát můžete umístit do odpovídající kategorie a specifikovat klíčové detaily, aby byl pro ostatní co nejatraktivnější.</p>\n<h4>3. Vyhledávání příležitostí:</h4>\n<p>Pokud nehledáte aktivní zveřejňování inzerátů, můžete jednoduše procházet již existující nabídky a poptávky podle kategorií, oborů nebo klíčových slov.</p>\n<h4>4. Kontaktování zájemců:</h4>\n<p>Jakmile najdete vhodnou nabídku nebo obdržíte odpověď na svůj inzerát, můžete komunikovat přímo přes platformu a domluvit se na podrobnostech spolupráce.</p>\n<h2 id=\"hlavni-vyhody-espoluprace-cz\">Hlavní výhody eSpolupráce.cz</h2>\n<ol>\n<li>Propojení firem a podnikatelů:<br/>\neSpolupráce.cz umožňuje snadné navázání obchodních vztahů mezi firmami a podnikateli, což je klíčové pro rozvoj podnikání.</li>\n<li>Jednoduché ovládání:<br/>\nPlatforma je navržena tak, aby ji mohli využívat i ti, kteří nemají zkušenosti s podobnými službami. Vytvoření inzerátu nebo vyhledání příležitostí je rychlé a intuitivní.</li>\n<li>Široká nabídka kategorií:<br/>\neSpolupráce.cz pokrývá spoustu oborů, což znamená, že zde najdete relevantní nabídky a poptávky bez ohledu na to, v jakém sektoru podnikáte.</li>\n<li>Úspora času:<br/>\nMísto zdlouhavého hledání partnerů nebo zákazníků na vlastní pěst stačí publikovat inzerát a počkat, až vás kontaktují relevantní zájemci.</li>\n<li>Podpora malých a středních podnikatelů:<br/>\nPlatforma je skvělým nástrojem pro malé a střední podniky, které hledají nové příležitosti, ale nemají rozpočet na drahé marketingové kampaně nebo externí služby.</li>\n<li>Flexibilita:<br/>\neSpolupráce.cz umožňuje najít nejen dlouhodobé partnery, ale i jednorázové zakázky, což je ideální pro živnostníky a malé podnikatele.</li>\n<li>Možnost bezplatného využití:<br/>\nZákladní funkce platformy, jako je vytváření inzerátů a vyhledávání nabídek, jsou zdarma, což dává příležitost i těm, kteří nemají velký rozpočet.</li>\n</ol>\n<h2 id=\"co-je-v-podminkach-napsane-malym-pismem\">Co je v podmínkách napsané malým písmem</h2>\n<ol>\n<li>Nižší povědomí na trhu:<br/>\nAčkoli je platforma užitečná, není tak známá jako některé jiné české inzertní weby, což může vést k menšímu počtu odpovědí na inzeráty.</li>\n<li>Kvalita některých inzerátů:<br/>\nNěkteré inzeráty mohou být méně kvalitní nebo nejasně formulované, což může komplikovat nalezení vhodného partnera.</li>\n<li>Chybějící pokročilé filtry:<br/>\nPlatforma sice umožňuje vyhledávání podle kategorií, ale chybí pokročilejší filtrační možnosti, které by urychlily hledání.</li>\n<li>Závislost na počtu uživatelů:<br/>\nÚspěšnost nalezení partnera závisí na tom, kolik aktivních uživatelů platformu využívá. V méně populárních kategoriích může být nabídka omezená.</li>\n</ol>\n<h2 id=\"pro-koho-to-dava-smysl\">Pro koho to dává smysl</h2>\n<ul>\n<li>Pro malé a střední podniky: Platforma je ideální pro firmy, které hledají partnery, distributory, zákazníky nebo nové příležitosti pro rozvoj podnikání.</li>\n<li>Pro živnostníky: Jednotlivci a živnostníci zde mohou najít jednorázové zakázky nebo dlouhodobé spolupráce.</li>\n<li>Pro startupy: Začínající podniky mohou eSpolupráce.cz využít k navázání obchodních vztahů nebo získání zákazníků.</li>\n<li>Pro kohokoliv hledajícího partnerství: Jestli hledáte spolupracovníky, obchodní partnery nebo služby, eSpolupráce.cz je přístupná širokému spektru uživatelů.</li>\n</ul>\n<h2 id=\"zkusenosti-uzivatelu\">Zkušenosti uživatelů</h2>\n<h4>Pozitiva:</h4>\n<ul>\n<li>Snadná registrace a publikování inzerátů.</li>\n<li>Přehledné rozdělení do kategorií.</li>\n<li>Možnost najít obchodní partnery zdarma.</li>\n<li>Vhodné pro malé podniky a živnostníky.</li>\n</ul>\n<h4>Negativa:</h4>\n<ul>\n<li>Méně aktivních uživatelů v některých kategoriích.</li>\n<li>Některé inzeráty mají nízkou kvalitu (např. nedostatek informací).</li>\n</ul>\n<h2 id=\"hlavni-prinosy-a-vlastnosti-espoluprace-cz\">Hlavní přínosy a vlastnosti eSpolupráce.cz</h2>\n<ol>\n<li>Snadné hledání obchodních partnerů nebo zakázek.</li>\n<li>Široká nabídka kategorií, která pokrývá různé sektory podnikání.</li>\n<li>Bezplatné základní funkce dostupné pro všechny uživatele.</li>\n<li>Intuitivní ovládání a jednoduchý systém inzerátů.</li>\n<li>Možnost propojit se s firmami nebo jednotlivci na českém trhu.</li>\n</ol>\n<h2 id=\"kolik-espoluprace-cz-stoji-a-na-co-si-dat-pozor\">Kolik eSpolupráce.cz stojí a na co si dát pozor</h2>\n<p>Cena v recenzi není. U služby, která má firmám přinášet zakázky, je to první otázka — jestli se platí za členství, za kontakt, nebo za uzavřený obchod. Odpověď se nedozvíte.</p>\n<p>Druhá věc je ověřování. Portál spojuje firmy s poptávkami, ale recenze neříká, jestli někdo prověřuje, že zadavatel poptávky existuje a má na zakázku peníze. U B2B služeb je právě tohle rozdíl mezi užitečným nástrojem a seznamem slepých kontaktů.</p>\n<p>A není jasné, kolik poptávek portálem projde. Bez toho nejde odhadnout, jestli se členství vrátí.</p>\n<p>Sami jsme to nezkoušeli. Podklad k téhle recenzi tvoří veřejně dostupné podmínky a parametry.</p>\n<p>Inzerát je jen jedna cesta k zákazníkům, druhou je vlastní web, který lidé najdou ve vyhledávači. Jak začít s analýzou levně, popisuje naše <a href=\"/seo-nastroje-pro-male-weby-srovnani/\">srovnání SEO nástrojů pro malé weby</a>.</p>\n<h2 id=\"secteno-a-podtrzeno\">Sečteno a podtrženo</h2>\n<p>eSpolupráce.cz je užitečná platforma pro všechny, kdo hledají obchodní partnery, nové zakázky nebo příležitosti k rozšíření podnikání. Díky přehlednému rozhraní, široké nabídce kategorií a možnosti bezplatného využití je ideální zejména pro malé a střední podniky nebo živnostníky. Ačkoli má své drobné nedostatky, jako je nižší povědomí na trhu nebo kvalita některých inzerátů, celkově se jedná o hodnotný nástroj, který může pomoci v rozvoji podnikání.</p>"
+ "body": "<p>eSpolupráce.cz je affiliate síť. Spojuje firmy, které chtějí víc zákazníků, s lidmi, kteří mají web, blog nebo profil na sociálních sítích. Když někdo přes váš odkaz nakoupí nebo vyplní formulář, dostanete provizi.</p>\n<p>Údaje jsme prošli na webu sítě 27. 12. 2026. KrátkéRecenze.cz jsou jejím partnerem: za některé odkazy z ní dostáváme provizi a registrační odkaz v této recenzi je také partnerský.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co jsme zjistili</th></tr></thead><tbody><tr><td>Co to je</td><td>affiliate síť, tedy zprostředkovatel provizí</td></tr><tr><td>Cena</td><td>registrace zdarma pro partnery i inzerenty, bez poplatků za správu</td></tr><tr><td>Kampaně</td><td>74 aktivních</td></tr><tr><td>Výplata</td><td>každý měsíc</td></tr><tr><td>Průměrná výplata partnera</td><td>93 762 Kč, údaj sítě</td></tr><tr><td>Na trhu od</td><td>2009</td></tr><tr><td>Provozovatel</td><td>Elephant Orchestra s.r.o., skupina Klik.cz & ePojisteni.cz</td></tr><tr><td>Podpora</td><td>+420 730 702 393, podpora.espoluprace@srovnejto.cz</td></tr></tbody></table><figcaption>eSpolupráce.cz, stav k 27. 12. 2026</figcaption></figure>\n<h2 id=\"jak-si-partner-vydela\">Jak si partner vydělá</h2>\n<ol><li>Zaregistrujete se a popíšete, kde budete propagovat.</li><li>V nabídce si vyberete kampaň a počkáte na schválení, pokud ho inzerent vyžaduje.</li><li>Dostanete sledovací odkaz nebo banner a dáte ho na web.</li><li>Když návštěvník splní cíl, třeba sjedná pojištění, připíše se vám provize.</li></ol>\n<figure><img src=\"/wp-content/uploads/2026/12/espoluprace-partner-2026-12.webp\" alt=\"Čtyři kroky partnera v eSpolupráci od propagace po výplatu\" loading=\"lazy\"><figcaption>Jak síť vysvětluje roli partnera, stav k 27. 12. 2026.</figcaption></figure>\n<p>Web přitom nemusíte mít velký. Síť bere i blogy, profily na sociálních sítích a e-mailové databáze. Na e-maily ale potřebujete souhlas příjemců.</p>\n<h2 id=\"kolik-se-da-vydelat\">Kolik se dá vydělat</h2>\n<p>Síť na úvodní stránce uvádí průměrnou výplatu 93 762 Kč na partnera. Neberte to jako odhad pro sebe. Průměr táhnou nahoru velké srovnávače a web neříká, za jaké období ho počítá ani kolik partnerů do něj patří.</p>\n<p>Víc napoví jiná dvojice čísel ze stejné stránky: 9 171 812 prokliků a 6 570 vyplněných poptávek za měsíc. Na jednu poptávku tak vychází asi 1 400 prokliků. Je to průměr celé sítě, dobře zacílený článek na tom bývá líp.</p>\n<p>Než napíšete první text, zjistěte si u kampaně tři věci: výši provize, jak dlouho platí cookie a za co se provize neschválí.</p>\n<h2 id=\"co-z-toho-ma-firma\">Co z toho má firma</h2>\n<p>Inzerent platí za výsledek, ne za zobrazení nebo proklik. Registrace ani správa kampaně nic nestojí.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/espoluprace-inzerent-2026-12.webp\" alt=\"Čtyři kroky inzerenta v eSpolupráci od nabídky po vyplacení provize\" loading=\"lazy\"><figcaption>Stejný postup z pohledu inzerenta, stav k 27. 12. 2026.</figcaption></figure>\n<h2 id=\"na-co-si-dat-pozor\">Na co si dát pozor</h2>\n<p>Seznam kampaní i s provizemi uvidíte až po přihlášení. Předem si proto projděte aspoň demo účet, na který web odkazuje.</p>\n<p>Poslední novinka na webu má datum 24. 6. 2024. Síť dál funguje a kampaně běží, ale nečekejte, že vás web bude o změnách informovat.</p>\n<p>Provize je příjem. Od určité výše ji musíte danit a obvykle na ni potřebujete živnost. A každý placený odkaz na svém webu označte, vyžaduje to zákon.</p>\n<h2 id=\"pro-koho-sit-je-a-pro-koho-ne\">Pro koho síť je a pro koho ne</h2>\n<p>Dává smysl, když píšete o pojištění, půjčkách, energiích, autech nebo cestování. Síť patří do skupiny, která provozuje <a href=\"/recenze-epojisteni-cz-kompletni-srovnavac-pojisteni-pro-kazdeho/\">ePojištění.cz</a> a <a href=\"/recenze-srovnejto-cz/\">Srovnejto.cz</a>, a na nabídce je to znát.</p>\n<p>Když máte web o módě, elektronice nebo kosmetice, najdete větší výběr e-shopů u jiných sítí. Registrovat se můžete do víc sítí najednou, nic to nestojí. Čím web změřit a zlepšit, popisuje naše <a href=\"/seo-nastroje-pro-male-weby-srovnani/\">srovnání SEO nástrojů pro malé weby</a>.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Pro web o financích je eSpolupráce rozumná druhá nebo třetí síť: nic nestojí a vyplácí každý měsíc. Jako jedinou bychom ji nevolili, na to je kampaní málo.</p>",
+ "faq": [
+  [
+   "Je registrace do eSpolupráce zdarma?",
+   "Ano, pro partnery i pro inzerenty. Síť si neúčtuje ani poplatek za správu."
+  ],
+  [
+   "Jak často eSpolupráce vyplácí provize?",
+   "Podle webu pravidelně každý měsíc."
+  ],
+  [
+   "Potřebuju vlastní web?",
+   "Ne nutně. Partnerem může být i ten, kdo má profil na sociálních sítích, blog nebo e-mailovou databázi."
+  ],
+  [
+   "Kdo eSpolupráci provozuje?",
+   "Elephant Orchestra s.r.o. ze skupiny Klik.cz & ePojisteni.cz."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Úvodní stránka eSpolupráce (27. 12. 2026)",
+   "https://www.espoluprace.cz/"
+  ],
+  [
+   "Informace pro partnery (27. 12. 2026)",
+   "https://www.espoluprace.cz/partner"
+  ],
+  [
+   "Informace pro inzerenty (27. 12. 2026)",
+   "https://www.espoluprace.cz/inzerent"
+  ]
+ ],
+ "overeno": "2026-12-27"
 }

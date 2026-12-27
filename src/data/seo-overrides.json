@@ -358,7 +358,9 @@
   "h1": "Bezrealitky.cz recenze: ceník inzerce, výhody a rizika"
  },
  "/recenze-bit-plus-jednoducha-a-spolehliva-smenarna-kryptomen-v-ceske-republice/": {
-  "desc": "Bit.plus: nákup a prodej kryptoměn v korunách bez účtu na zahraniční burze. Na co se ptát u kurzu a poplatků, než pošlete peníze."
+  "desc": "Bit.plus má povolení ČNB podle MiCA a pobočku v Praze. Koupíte bitcoin, ether a USDC. Jak poznat skutečnou cenu, když je marže v kurzu.",
+  "title": "Bit.plus recenze: poplatky, povolení ČNB a kurz",
+  "h1": "Bit.plus recenze: česká směnárna s povolením ČNB, marže je schovaná v kurzu"
  },
  "/recenze-cbg-cbd-gummies-od-cbdcko/": {
   "desc": "CBG + CBD gummies od CBDčko.cz: obsah v jednom kusu, ceny balení, rozbor šarže a kdy se před koupí poradit s lékařem.",
@@ -369,13 +371,15 @@
   "desc": "ČeskéKormidlo.cz: levné zájezdy hlavně autobusem do Itálie a Chorvatska. Kde se šetří na pohodlí a co si ověřit před platbou."
  },
  "/recenze-dr-spanek-kapky-na-spanek-5-cbn-a-3-cbd-10-ml/": {
-  "desc": "Kapky dr.spánek s 5 % CBN a 3 % CBD: co o složení víme, jaké údaje výrobce neuvádí a komu se doplněk na spaní nehodí."
+  "desc": "Kapky dr.spánek s 5 % CBN a 3 % CBD: co je v lahvičce, na co se zeptat prodejce a komu se doplněk nehodí."
  },
  "/recenze-dreame-x40-ultra-complete/": {
   "desc": "Robot, který si sám vypere i vysuší mopy, na koberci je zvedne o 10 mm."
  },
  "/recenze-e-shopu-kytary-cz/": {
-  "desc": "Kytary.cz dávají 90 dní na vrácení, což je mezi e-shopy nadstandard. Jak probíhá nákup nástroje, platby a co nás zarazilo."
+  "desc": "Kytary.cz dávají 30 dnů na vrácení, u použitých nástrojů 14. Kolik stojí doprava, kdy platí kurýra zpátky obchod a co vrátit nejde.",
+  "title": "Kytary.cz recenze: vrácení, doprava a prodejny",
+  "h1": "Kytary.cz recenze: 30 dnů na vrácení a doprava zdarma od 2 500 Kč"
  },
  "/recenze-e-shopu-olivie-cz/": {
   "desc": "Na Olivie.cz stálý slevový kód není, ušetříte přes body Olivie⁺. Doprava zdarma od 3 000 Kč, vrácení do 30 dnů. Ověřeno 12/2026.",
@@ -386,7 +390,7 @@
   "desc": "Easylingo: kurz jde vyzkoušet zdarma, celá úroveň ale vyjde na dva balíčky po 2 490 Kč. Jak výuka probíhá a komu sedne."
  },
  "/recenze-epojisteni-cz-kompletni-srovnavac-pojisteni-pro-kazdeho/": {
-  "desc": "ePojištění.cz zdarma porovná 16 pojišťoven a smlouvu sjednáte online. Co srovnávač umí a proč si nabídku ověřit i jinde."
+  "desc": "ePojištění.cz zdarma porovná nabídky 20 pojišťoven a smlouvu sjednáte online. Kdo srovnávač platí a proč si nabídku ověřit i jinde."
  },
  "/recenze-fen-na-vlasy-dyson-supersonic-hd07/": {
   "desc": "Fén Dyson Supersonic HD07 stojí od 6 790 Kč. Suší rychle, ale v testu naměřili 77 dB a váží přes 600 g. Komu se vyplatí a kdy stačí levnější.",
@@ -453,7 +457,7 @@
   "desc": "Lihovarek.cz nabízí destiláty malých českých palíren a většinou odesílá do 24 hodin. Ceny, výběr a komu se nákup vyplatí. 18+."
  },
  "/recenze-luckybet/": {
-  "desc": "LuckyBet: na bonus 100 000 Kč musíte vložit 50 000 vlastních. Podmínky vkladového bonusu, cashback a výběry. 18+, hazard je rizikový."
+  "desc": "LuckyBet: bonus 200 % musíte protočit 40× do 7 dnů. Kolik to je v korunách, kdo kasino provozuje a jak vybrat výhru. 18+, hazard je rizikový."
  },
  "/recenze-macbook-air-m2/": {
   "desc": "MacBook Air M2 repasovaný stojí od 16 790 Kč, nový Air M5 od 30 529 Kč. Pozor na 8 GB paměti a pomalejší 256GB disk. Kterou verzi koupit.",
@@ -461,10 +465,14 @@
   "h1": "MacBook Air M2 recenze: repasovaný od 16 790 Kč, nebo nový M5?"
  },
  "/recenze-magic-planet-casino-svet-zabavy-a-vyher-na-dosah-ruky/": {
-  "desc": "Magic Planet: široký výběr her a bonus 500 Kč, podmínky protočení ale kasino neuvádí. Co ověřit předem. 18+, hazard je rizikový."
+  "desc": "Magic Planet: na bonus 500 Kč stačí prosázet 2 500 Kč do 14 dnů. Jak rychle chodí výběry a kdo kasino provozuje. 18+, hazard je rizikový.",
+  "title": "Magic Planet recenze: bonus 500 Kč a výběry",
+  "h1": "Magic Planet recenze: bonus 500 Kč s protočením jen 5×"
  },
  "/recenze-maxa-cz-moderni-ceske-online-kasino-ktere-prinasi-zabavu-i-sanci-na-velke-vyhry/": {
-  "desc": "Maxa.cz: 300 Kč za dokončenou registraci a 100% bonus ke vkladu, strop ale chybí. Podmínky a rizika. 18+, hazard je rizikový."
+  "desc": "Maxa.cz: 300 Kč za registraci, 50 Kč na bingo a bonus 100 % do 3 000 Kč. Na obrat máte 90 dnů. Kdo kasino provozuje. 18+, hazard je rizikový.",
+  "title": "Maxa.cz recenze: registrační bonus a podmínky",
+  "h1": "Maxa.cz recenze: 300 Kč za registraci a bonus do 3 000 Kč"
  },
  "/recenze-mbank/": {
   "desc": "mBank: vedení účtu i eurové platby zdarma, výběr pod 1 500 Kč za 29 Kč a karta v eurech o 3,55 % nad kurzem ECB. Komu se účet vyplatí."
@@ -531,7 +539,9 @@
   "h1": "PROFI CREDIT recenze: web nefunguje, půjčuje přes Razdva půjčku"
  },
  "/recenze-pojisteni-domacich-mazlicku-od-petexpert-cz-kdyz-chcete-svemu-mazlickovi-zajistit-maximalni-peci/": {
-  "desc": "PetExpert pojistí psa i kočku od osmi týdnů věku, spoluúčast je 10 až 20 %. Co pojištění hradí a co si přečíst ve výlukách."
+  "desc": "PetExpert platí veterináři přímo, vy doplatíte aspoň 1 000 Kč. Do kolika let psa pojistíte, jak dlouho čekáte a co pojistka nekryje.",
+  "title": "PetExpert recenze: spoluúčast, výluky, věk",
+  "h1": "PetExpert recenze: co pojištění psa a kočky zaplatí a co ne"
  },
  "/recenze-portu-investicni-portal-s-sirokou-nabidkou/": {
   "desc": "Portu: 1 % ročně do 500 000 Kč, DIP 0,3 %, sleva za závazek 20 až 40 %. Podle sazebníku od 13. 12. 2026. Pro koho se vyplatí.",
@@ -706,7 +716,9 @@
   "desc": "Tipsport má nejširší nabídku sázek a živé přenosy, podmínky bonusů ale ukáže až po přihlášení. Co víme předem. 18+, hrajte zodpovědně."
  },
  "/recenze-tokyo-casino/": {
-  "desc": "Tokyo Casino: 100% bonus třikrát, pokaždé do 20 000 Kč, podmínky protočení ale neuvádí. Co ověřit. 18+, hazard je rizikový."
+  "desc": "Tokyo Casino: na bonus musíte prosázet 35násobek vkladu do 30 dnů. Co to znamená v korunách a kdo kasino provozuje. 18+, hazard je rizikový.",
+  "title": "Tokyo Casino recenze: bonus a protočení 35×",
+  "h1": "Tokyo Casino recenze: bonus 100 % až třikrát, protočení 35×"
  },
  "/recenze-top-pojisteni-cz-moderni-a-prehledne-srovnani-pojisteni-na-jednom-miste/": {
   "desc": "Top-Pojištění.cz: srovnání zdarma a sjednání online bez pobočky. Co srovnávač neprozradí a proč porovnat i jinde."
@@ -732,7 +744,9 @@
   "h1": "Ušetřeno.cz recenze: srovnávač ze skupiny ČSOB, podvod to není"
  },
  "/recenze-veepn-stoji-tato-vpn-za-vyzkouseni/": {
-  "desc": "VeePN Pro: 2,49 $ měsíčně, zaplatíte ale 69,72 $ najednou za 28 měsíců. Servery, rychlost a co neříká o ceně obnovení."
+  "desc": "VeePN Pro vyjde na 2,40 $ měsíčně, platí se ale 69,72 $ najednou. Rozdíl mezi Basic, Pro a Max, servery v Česku i na Slovensku a vrácení peněz.",
+  "title": "VeePN recenze: cena, servery a zkušební doba",
+  "h1": "VeePN recenze: 69,72 $ na 29 měsíců, cenu obnovení neřekne"
  },
  "/recenze-vodafone/": {
   "desc": "Pevný internet Vodafone stojí rok 299 Kč, pak 399 až 699 Kč. Neomezený tarif od 576 Kč jede jen 8 Mb/s. Co vybrat a kolik zaplatíte za dva roky.",
@@ -745,10 +759,14 @@
   "h1": "War Thunder recenze: co stojí a jestli jde hrát zdarma"
  },
  "/recenze-witopia-vpn-stoji-tato-vpn-za-vyzkouseni/": {
-  "desc": "WiTopia: 4,99 $ měsíčně při roční platbě, po dvou letech 47 $ ročně. Cenu obnovení na rozdíl od jiných VPN přiznává."
+  "desc": "WiTopia stojí 2,49 $ měsíčně při platbě na dva roky, potom 47,88 $ ročně. Cenu obnovení řekne předem, počet serverů ne. Komu se hodí.",
+  "title": "WiTopia recenze: cena VPN a obnovení",
+  "h1": "WiTopia recenze: 59,76 $ na dva roky a pak 47,88 $ ročně"
  },
  "/recenze-wolt-rozvoz-jidel-a-vice/": {
-  "desc": "Wolt: rozvoz jídla i nákupů, předplatné Wolt+ a promo kód pro nové zákazníky. Kolik stojí doručení a kdy se předplatné vyplatí."
+  "desc": "Wolt: doprava obvykle 29 až 69 Kč, předplatné Wolt+ 99 Kč měsíčně. Od kolika objednávek se vyplatí a proč porovnat cenu jídla s restaurací.",
+  "title": "Wolt recenze: cena dopravy a kdy se vyplatí Wolt+",
+  "h1": "Wolt recenze: Wolt+ za 99 Kč se zaplatí asi od tří objednávek měsíčně"
  },
  "/recenze-world-of-warships-epicke-namorni-bitvy-plne-taktiky-a-akce/": {
   "desc": "World of Warships je zdarma a má české texty. Balíčky na Steamu stojí 7 až 22 €, z nedávných recenzí je 92 % kladných. Co čekat a komu nesedne.",
@@ -1042,7 +1060,7 @@
  "/test-a-recenze-xiaomi-redmi-note-10-pro/": {
   "h1": "Xiaomi Redmi Note 10 Pro recenze",
   "title": "Xiaomi Redmi Note 10 Pro recenze",
-  "desc": "Rok starý telefon, který zlevnil pod 7000 Kč."
+  "desc": "Redmi Note 10 Pro: výborný displej z roku 2021, ale bez 5G a jen do Androidu 13. Proč ho na konci roku 2026 už nekupovat."
  },
  "/test-kavovaru-delonghi-ecam-23-460sb-s-funkci-cappuccina-recenze-pouziti/": {
   "h1": "De’Longhi ECAM 23.460SB recenze: kávovar s mléčnou karafou",
@@ -1266,5 +1284,29 @@
   "title": "Portu Gallery recenze: výnosy, poplatky a prodej",
   "h1": "Portu Gallery recenze: investice od 1 Kč, o prodeji se hlasuje",
   "desc": "Portu Gallery bez reklamy: kdo oceňuje obrazy a hodinky, kolik stojí dřívější prodej, jak dopadly prodeje v roce 2025 a pro koho to není."
- }
+ },
+ "/recenze-espoluprace-cz/": {
+  "title": "eSpolupráce.cz recenze: provize a zkušenosti",
+  "h1": "eSpolupráce.cz recenze: komu se affiliate síť vyplatí a kolik vyplácí",
+  "desc": "eSpolupráce.cz je česká affiliate síť: 74 kampaní, registrace zdarma, výplata každý měsíc. Kdo za ní stojí, pro koho má smysl a co si ověřit předem."
+ },
+ "/recenze-cbd-focus-olej-10-cbd/": {
+  "title": "CBD Focus 10 % recenze: cena, složení a dávka",
+  "h1": "CBD Focus olej 10 %: 48 Kč na den a soustředění neslibuje ani výrobce",
+  "desc": "CBD Focus: 10 ml s 1 000 mg CBD za 1 590 Kč vydrží asi 33 dnů. Co je ve složení, proč může obsahovat stopy THC a komu olej není určený."
+ },
+ "/recenze-audioknihy-ctyri-tisice-tydnu-od-olivera-burkemana/": {},
+ "/recenze-staly-najem/": {},
+ "/recenze-apollo-games-cesky-mistr-v-online-kasinovych-hrach-a-vyhernich-automatech/": {
+  "title": "Apollo Games recenze: bonus, protočení a výběry",
+  "h1": "Apollo Games recenze: bonus do 5 000 Kč s protočením 30×",
+  "desc": "Apollo Games: bonus 100 % do 5 000 Kč musíte protočit 30×. Kolik to je v korunách, jak se vybírá a kdo kasino provozuje. 18+, hazard je rizikový."
+ },
+ "/recenze-chance-cz-moderni-sazkova-kancelar-s-bohatou-nabidkou-a-komunitou-sazkaru/": {
+  "title": "Chance recenze: kurzy, marže a bonus Vegas",
+  "h1": "Chance recenze: marže kolem 7,7 % a bonus v kasinu 25×",
+  "desc": "Chance si z každé prosázené stovky nechá v průměru 7,70 Kč. Jaký má bonus v kasinu, kdo ji provozuje a pro koho se hodí. 18+, hazard je rizikový."
+ },
+ "/recenze-samsung-q990c-pravdepodobne-nejlepsi-soundbar-na-trhu/": {},
+ "/recenze-tp-link-tapo-rv30-roboticky-vysavac-a-mop-s-lidar-senzorem/": {}
 }

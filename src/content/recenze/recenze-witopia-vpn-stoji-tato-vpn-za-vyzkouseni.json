@@ -1,97 +1,122 @@
 {
  "id": 3591,
  "path": "/recenze-witopia-vpn-stoji-tato-vpn-za-vyzkouseni/",
- "title": "WiTopia recenze: 4,99 $ měsíčně, po dvou letech 47 $ ročně",
+ "title": "WiTopia recenze: 59,76 $ na dva roky a pak 47,88 $ ročně",
  "date": "2024-07-01T21:19:13Z",
- "modified": "2026-10-11T09:09:02Z",
+ "modified": "2026-12-27T15:18:57Z",
  "cover": {
-  "src": "/wp-content/uploads/2026/10/witopia-homepage-2026-10.webp",
-  "alt": "WiTopia: úvodní stránka webu, stav k 11. 10. 2026",
+  "src": "/wp-content/uploads/2026/12/witopia-web-2026-12.webp",
+  "alt": "Úvodní stránka WiTopia s ukázkou aplikace",
   "w": 1100,
-  "h": 619
+  "h": 640
  },
  "nazev": "WiTopia",
  "cats": [
   102
  ],
  "tags": [],
- "skore": 5.5,
- "shrnuti": "WiTopia vyjde na 4,99 $ měsíčně při ročním předplatném placeném najednou (59,88 $), bez závazku na 12,99 $. Po prvních 24 měsících se přechází na 47 $ ročně — obnovovací cenu na rozdíl od většiny konkurence uvádí. Na trhu je od roku 2005 a dává bezpodmínečnou 30denní záruku vrácení peněz. Počet serverů a zemí ale neuvádí.",
+ "skore": 6.0,
+ "shrnuti": "Americká VPN, která rovnou řekne, kolik zaplatíte po obnovení. Peníze vrátí do 30 dnů bez podmínek. Počet serverů a zemí ale na webu nenajdete, zeptejte se předem.",
  "klady": [
-  "Roční plán za 49,99 €, tedy zhruba čtyři eura měsíčně",
-  "Společnost na trhu od roku 2005",
-  "Ochrana připojení na veřejné wi-fi",
-  "Jednoduché ovládání"
+  "Cenu obnovení uvádí přímo v ceníku",
+  "Na konec období vás upozorní předem",
+  "Vrácení peněz do 30 dnů bez udání důvodu",
+  "Prodává i routery s nastavenou VPN"
  ],
  "zapory": [
-  "Rychlost u vzdálenějších serverů výrazně klesá",
-  "Pro streamování si konkurence vede lépe",
-  "Počet serverů a zemí není v recenzi uvedený",
-  "Obnovovací cena po skončení akce chybí"
+  "Počet serverů ani seznam zemí na webu není",
+  "Web a podpora jen v angličtině",
+  "Firma sídlí v USA",
+  "Po dvou letech cena stoupne o 60 %"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 6,
-   "zduvodneni": "Ceny 5,99 € měsíčně nebo 49,99 € ročně jsou uvedené, ale platí při platbě dopředu.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Dva roky za 59,76 $, pak 47,88 $ ročně. Průměrná cena, ale bez překvapení.",
+   "zdroj": "witopia.com, 27. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 6,
-   "zduvodneni": "Připojení a ovládání jsou podle recenze v pořádku, rychlost u vzdálenějších serverů klesá.",
-   "zdroj": "text recenze"
+   "zduvodneni": "VPN na počítač, telefon i router. Web je jen anglicky.",
+   "zdroj": "witopia.com, 27. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 5,
-   "zduvodneni": "Nízká sazba platí jen při platbě dopředu a obnovovací cena není uvedená.",
-   "zdroj": "text recenze"
+   "hodnota": 7,
+   "zduvodneni": "Ceník sám říká, na kolik se předplatné obnoví. Chybí počet serverů.",
+   "zdroj": "witopia.com, 27. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 6,
-   "zduvodneni": "Recenze uvádí ohlasy uživatelů jako smíšené až kladné.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Peníze zpět do 30 dnů e-mailem bez udání důvodu.",
+   "zdroj": "witopia.com, 27. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
-   "hodnota": 6,
-   "zduvodneni": "Pro běžné surfování a veřejné wi-fi. Ne pro streamování ani pro nejvyšší rychlost.",
-   "zdroj": "text recenze"
+   "hodnota": 5,
+   "zduvodneni": "Pro toho, kdo chce jasnou cenu a angličtina mu nevadí.",
+   "zdroj": "odhad redakce"
   }
  ],
  "zdroj": "reserse",
  "odkaz": "https://www.jdoqocy.com/click-100738307-15618345",
  "toc": [
   [
-   "klicove-vlastnosti-witopia-vpn",
-   "Klíčové vlastnosti WiTopia VPN"
+   "kolik-zaplatite-za-ctyri-roky",
+   "Kolik zaplatíte za čtyři roky"
   ],
   [
-   "bezpecnost-a-ochrana-soukromi",
-   "Bezpečnost a ochrana soukromí"
+   "vyplati-se-balicek-s-e-mailem",
+   "Vyplatí se balíček s e-mailem?"
   ],
   [
-   "srovnani-s-konkurenci",
-   "Srovnání s konkurencí"
+   "na-co-si-dat-pozor",
+   "Na co si dát pozor"
   ],
   [
-   "cena-a-dostupnost",
-   "Cena a dostupnost"
+   "srovnani-s-jinymi-vpn",
+   "Srovnání s jinými VPN"
   ],
   [
-   "na-co-si-dat-u-witopia-vpn-pozor",
-   "Na co si dát u WiTopia VPN pozor"
+   "pro-koho-je-a-pro-koho-ne",
+   "Pro koho je a pro koho ne"
   ],
   [
-   "pro-koho-je-witopia-vpn-a-pro-koho-ne",
-   "Pro koho je WiTopia VPN a pro koho ne"
-  ],
-  [
-   "vyplati-se-witopia-vpn",
-   "Vyplatí se WiTopia VPN?"
+   "verdikt",
+   "Verdikt"
   ]
  ],
- "body": "<p><strong>WiTopia stojí 4,99 $ měsíčně při ročním předplatném, které se platí najednou jako 59,88 $. Měsíčně bez závazku vyjde na 12,99 $.</strong> A je tu jeden háček, který WiTopia na rozdíl od většiny konkurence uvádí: <strong>po prvních 24 měsících se předplatné překlápí na sazbu 47 $ ročně</strong>. Ověřeno na ceníku WiTopie 20. 9. 2026.</p>\n<p>WiTopia je méně známá služba, která se zaměřuje na <strong>šifrované připojení, flexibilní konfiguraci a soukromí uživatelů</strong>. Na trhu působí od roku 2005 a nabízí několik typů VPN včetně PersonalVPN pro běžné uživatele. Platí <strong>bezpodmínečná 30denní záruka vrácení peněz</strong>.</p>\n\n<h2 id=\"klicove-vlastnosti-witopia-vpn\">Klíčové vlastnosti WiTopia VPN</h2>\n<ul>\n<li>Více než 300 serverů ve 45+ zemích – solidní pokrytí, ale méně než u špičkových VPN.</li>\n<li>Neomezená šířka pásma – žádné omezení rychlosti ani datového přenosu.</li>\n<li>Šifrování AES-256 – silná úroveň ochrany dat.</li>\n<li>Podpora více protokolů (OpenVPN, IKEv2, L2TP/IPSec, PPTP) – flexibilní volba mezi bezpečností a rychlostí.</li>\n<li>Politika no-logs – WiTopia tvrdí, že neuchovává žádná data o uživatelských aktivitách.</li>\n<li>Kill Switch – ochrana proti úniku dat při výpadku VPN.</li>\n<li>Možnost připojit až 5 zařízení současně – kompatibilita s Windows, macOS, Android, iOS a routery.</li>\n<li>30denní záruka vrácení peněz – možnost VPN vyzkoušet bez rizika.</li>\n</ul>\n<h2 id=\"bezpecnost-a-ochrana-soukromi\">Bezpečnost a ochrana soukromí</h2>\n<p>WiTopia VPN využívá AES-256 šifrování, což je průmyslový standard pro ochranu dat. Na výběr je několik VPN protokolů, včetně OpenVPN, IKEv2, L2TP/IPSec a PPTP. PPTP je však zastaralý a méně bezpečný, takže jeho použití nedoporučujeme.</p>\n<p>Společnost tvrdí, že neuplatňuje logování uživatelských dat. Nicméně WiTopia sídlí v USA, což znamená, že podléhá zákonům o dohledu a může být nucena sdílet informace se zpravodajskými službami. Na rozdíl od poskytovatelů jako <a href=\"/recenze-proton-vpn-nejlepsi-vpn-pro-soukromi-a-bezpecnost/\">Proton VPN</a> nebo <a href=\"/podrobna-recenze-nordvp-nejlepsi-vpn-na-trhu-nebo-jen-dobre-propagovana/\">NordVPN</a>, kteří mají nezávislé audity, zde neexistují žádné veřejné důkazy o přísné politice no-logs.</p>\n<p>VPN obsahuje Kill Switch, který chrání uživatele před únikem IP adresy při výpadku připojení. Zároveň nabízí ochranu proti úniku DNS a IPv6, což pomáhá zajistit anonymitu při surfování.</p>\n<p>Celkově lze WiTopia označit za bezpečnou VPN, ale kvůli absenci auditu a sídlu v USA není nejlepší volbou pro uživatele, kteří hledají maximální anonymitu.</p>\n<h2 id=\"srovnani-s-konkurenci\">Srovnání s konkurencí</h2>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Funkce</th>\n<th>WiTopia VPN</th>\n<th>NordVPN</th>\n<th>ExpressVPN</th>\n<th>Surfshark</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Počet serverů</td>\n<td>300+</td>\n<td>5500+</td>\n<td>3000+</td>\n<td>3200+</td>\n</tr>\n<tr>\n<td>Země</td>\n<td>45+</td>\n<td>60+</td>\n<td>94+</td>\n<td>100+</td>\n</tr>\n<tr>\n<td>Kill Switch</td>\n<td>Ano</td>\n<td>Ano</td>\n<td>Ano</td>\n<td>Ano</td>\n</tr>\n<tr>\n<td>Politika no-logs</td>\n<td>Neověřená</td>\n<td>Ano</td>\n<td>Ano</td>\n<td>Ano</td>\n</tr>\n\n<tr>\n<td>Cena (měsíčně)</td>\n<td>5,99 €</td>\n<td>4 €</td>\n<td>6,67 €</td>\n<td>2,49 €</td>\n</tr>\n</tbody>\n</table></div>\n<p>WiTopia VPN zaostává v počtu serverů a neověřené politice záznamů. Pokud však hledáte VPN se širokou podporou protokolů a flexibilním nastavením, může být zajímavou volbou.</p>\n<h2 id=\"cena-a-dostupnost\">Cena a dostupnost</h2>\n<p>WiTopia VPN nabízí několik cenových plánů:</p>\n<ul>\n<li>1 měsíc – 5,99 €</li>\n<li>1 rok – 49,99 € (4,16 € měsíčně)</li>\n<li>2 roky – 69,98 € (2,91 € měsíčně)</li>\n</ul>\n\n<p>Cena je konkurenceschopná, ale s ohledem na slabší funkce v porovnání s jinými VPN nemusí být pro každého nejlepším řešením.</p>\n<h2 id=\"na-co-si-dat-u-witopia-vpn-pozor\">Na co si dát u WiTopia VPN pozor</h2>\n<p>Roční plán za 49,99 € vychází zhruba na čtyři eura měsíčně proti 5,99 € u měsíčního. Rozdíl není tak velký jako u konkurence, což znamená, že měsíční plán tu dává smysl i pro vyzkoušení.</p>\n<p>Za nejnižší cenu se platí závazkem na roky dopředu. Než se pro něj rozhodnete, zjistěte si, za kolik se předplatné obnoví, protože to bývá jiná částka.</p>\n<p>Kolik má služba serverů a v kolika zemích, se z recenze nedozvíte. Právě na tom přitom záleží, jestli se připojíte do země, kterou potřebujete.</p>\n<h2 id=\"pro-koho-je-witopia-vpn-a-pro-koho-ne\">Pro koho je WiTopia VPN a pro koho ne</h2>\n<p>Sedí tomu, kdo chce flexibilní VPN s podporou více protokolů a jednoduchým nastavením. Společnost na trhu od roku 2005 má za sebou delší historii než většina konkurence.</p>\n<p>Nesedí tomu, kdo míří na streamování nebo na nejvyšší rychlost.</p>\n<h2 id=\"vyplati-se-witopia-vpn\">Vyplatí se WiTopia VPN?</h2>\n<p>WiTopia VPN je slušná volba pro uživatele, kteří hledají flexibilní VPN s podporou více protokolů a jednoduchým ovládáním. Pokud ale hledáte nejvyšší rychlost, anonymitu nebo spolehlivé streamování, existují lepší alternativy.</p>\n<h3>Co vážit před nákupem</h3>\n<p>Dobrá pro základní použití, ale za konkurencí zaostává v klíčových oblastech, hlavně v počtu serverů a v doložené ochraně soukromí.</p>"
+ "body": "<p>WiTopia je menší americká VPN. Na dva roky zaplatíte 59,76 $, tedy 2,49 $ měsíčně. Pak se předplatné obnovuje za 47,88 $ ročně. Tohle číslo většina konkurence schovává, tady stojí přímo v ceníku.</p>\n<p>Ceník jsme prošli 27. 12. 2026. Službu jsme nezkoušeli a rychlost jsme neměřili.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co jsme zjistili</th></tr></thead><tbody><tr><td>Samotná VPN</td><td>9,99 $ měsíčně, 47,88 $ ročně nebo 59,76 $ na dva roky</td></tr><tr><td>VPN a šifrovaný e-mail</td><td>12,99 $ měsíčně nebo 59,88 $ ročně</td></tr><tr><td>Obnovení</td><td>47,88 $ ročně po dvouletém tarifu</td></tr><tr><td>Vrácení peněz</td><td>do 30 dnů bez udání důvodu</td></tr><tr><td>Počet serverů</td><td>na webu není</td></tr><tr><td>Sídlo</td><td>USA</td></tr></tbody></table><figcaption>WiTopia, stav k 27. 12. 2026</figcaption></figure>\n<h2 id=\"kolik-zaplatite-za-ctyri-roky\">Kolik zaplatíte za čtyři roky</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Tarif</th><th>První dva roky</th><th>Další dva roky</th><th>Celkem</th></tr></thead><tbody><tr><td>Dvouletý</td><td>59,76 $</td><td>95,76 $</td><td>155,52 $</td></tr><tr><td>Roční</td><td>95,76 $</td><td>95,76 $</td><td>191,52 $</td></tr><tr><td>Měsíční</td><td>239,76 $</td><td>239,76 $</td><td>479,52 $</td></tr></tbody></table><figcaption>Náš výpočet z ceníku samotné VPN, stav k 27. 12. 2026</figcaption></figure>\n<p>Dvouletý tarif je nejlevnější, i když po něm cena stoupne. Slevu na další dvouleté období web neslibuje. Firma to vysvětluje tím, že jí platební brány dovolí jen roční obnovení. Měsíční tarif můžete zrušit kdykoli.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/witopia-ceny-2026-12.webp\" alt=\"Ceník WiTopia se třemi tarify samotné VPN\" loading=\"lazy\"><figcaption>Ceník samotné VPN, stav k 27. 12. 2026.</figcaption></figure>\n<h2 id=\"vyplati-se-balicek-s-e-mailem\">Vyplatí se balíček s e-mailem?</h2>\n<p>Za 59,88 $ ročně dostanete k VPN i SecureMyEmail, tedy šifrování e-mailů. Příplatek je 12 $ na rok. Pro jednu adresu na Gmailu, Outlooku nebo Yahoo je ale tahle služba zdarma i bez VPN. Balíček se vyplatí, jen když šifrujete víc adres nebo firemní poštu.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/witopia-balicek-2026-12.webp\" alt=\"Ceník balíčku VPN a SecureMyEmail u WiTopia\" loading=\"lazy\"><figcaption>Ceník balíčku s šifrovaným e-mailem, stav k 27. 12. 2026.</figcaption></figure>\n<h2 id=\"na-co-si-dat-pozor\">Na co si dát pozor</h2>\n<p>Kolik má WiTopia serverů a ve kterých zemích, jsme na webu nenašli. Když potřebujete Česko nebo jinou konkrétní zemi, zeptejte se podpory ještě před platbou.</p>\n<p>Firma sídlí v USA a musí se řídit tamními zákony o vydávání dat úřadům. Komu na tom záleží, najde VPN ze Švýcarska v <a href=\"/recenze-proton-vpn-nejlepsi-vpn-pro-soukromi-a-bezpecnost/\">recenzi Proton VPN</a>.</p>\n<p>U tarifů na ceníku je popis „12-month subscription“ i nad měsíčním balíčkem. Před zaplacením proto zkontrolujte v košíku, jaké období kupujete.</p>\n<h2 id=\"srovnani-s-jinymi-vpn\">Srovnání s jinými VPN</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Služba</th><th>Za první období</th><th>Na měsíc</th><th>Co potom</th></tr></thead><tbody><tr><td>WiTopia</td><td>59,76 $ na 24 měsíců</td><td>2,49 $</td><td>47,88 $ ročně</td></tr><tr><td><a href=\"/recenze-veepn-stoji-tato-vpn-za-vyzkouseni/\">VeePN Pro</a></td><td>69,72 $ na 29 měsíců</td><td>2,40 $</td><td>neuvádí</td></tr><tr><td><a href=\"/recenze-privatevpn-kvalitni-vpn-za-skvelou-cenu/\">PrivateVPN</a></td><td>75 € na 36 měsíců</td><td>2,08 €</td><td>75 € ročně</td></tr></tbody></table><figcaption>Tarify na dva a více let, stav k 27. 12. 2026</figcaption></figure>\n<p>Známější jméno s velkou sítí serverů je <a href=\"/podrobna-recenze-nordvp-nejlepsi-vpn-na-trhu-nebo-jen-dobre-propagovana/\">NordVPN</a>.</p>\n<h2 id=\"pro-koho-je-a-pro-koho-ne\">Pro koho je a pro koho ne</h2>\n<p>Hodí se, když chcete předem vědět, kolik zaplatíte i za tři roky, nebo když hledáte router s hotovým nastavením. Nehodí se, když chcete češtinu, konkrétní zemi nebo VPN hlavně na filmy.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>WiTopia hraje s cenou poctivě, a to se u VPN cení. O serverech ale řekne málo. Kupujte ji, až vám podpora potvrdí země, které potřebujete.</p>",
+ "faq": [
+  [
+   "Kolik WiTopia stojí?",
+   "Samotná VPN 9,99 $ měsíčně, 47,88 $ ročně nebo 59,76 $ na dva roky."
+  ],
+  [
+   "Za kolik se WiTopia obnoví?",
+   "Po dvouletém tarifu za 47,88 $ ročně. Firma pošle předem upozornění."
+  ],
+  [
+   "Vrátí WiTopia peníze?",
+   "Ano, do 30 dnů od nákupu bez udání důvodu. Stačí napsat podpoře."
+  ],
+  [
+   "Má WiTopia češtinu?",
+   "Ne, web i podpora jsou v angličtině."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Ceník WiTopia (27. 12. 2026)",
+   "https://www.witopia.com/pricing/"
+  ],
+  [
+   "Úvodní stránka WiTopia (27. 12. 2026)",
+   "https://www.witopia.com/"
+  ]
+ ],
+ "overeno": "2026-12-27"
 }

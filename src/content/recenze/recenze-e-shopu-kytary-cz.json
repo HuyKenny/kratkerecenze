@@ -1,95 +1,135 @@
 {
  "id": 2586,
  "path": "/recenze-e-shopu-kytary-cz/",
- "title": "Recenze e-shopu Kytary.cz",
+ "title": "Kytary.cz recenze: 30 dnů na vrácení a doprava zdarma od 2 500 Kč",
  "date": "2023-01-14T10:55:33Z",
- "modified": "2026-10-11T16:44:22Z",
+ "modified": "2026-12-27T15:18:57Z",
  "cover": {
-  "src": "/wp-content/uploads/2026/10/kytary-cz-homepage-2026-10.webp",
-  "alt": "Kytary.cz: úvodní stránka webu, stav k 11. 10. 2026",
+  "src": "/wp-content/uploads/2026/12/kytary-cz-web-2026-12.webp",
+  "alt": "Úvodní stránka e-shopu Kytary.cz",
   "w": 1100,
-  "h": 619
+  "h": 640
  },
  "nazev": "Kytary.cz",
  "cats": [
   123
  ],
  "tags": [],
- "skore": 6,
- "shrnuti": "Lhůta 90 dní na vrácení zboží je mezi českými e-shopy nadstandard a informace o produktech jsou podle recenze dostupné a důvěryhodné. Chybí ale volba u reklamních e-mailů, platební metody jsou jen dvě a ceny recenze neuvádí.",
+ "skore": 7.5,
+ "shrnuti": "Největší výhoda je 30 dnů na vrácení a zpáteční kurýr jednou za 90 dnů zdarma. Doprava je zdarma od 2 500 Kč. Na použité nástroje a sekci Boutique máte jen 14 dnů.",
  "klady": [
-  "Prodloužená lhůta na vrácení zboží až 90 dní",
-  "Dostupné a přehledné informace o produktech",
-  "Kladné hodnocení od zákazníků"
+  "30 dnů na vrácení místo zákonných 14",
+  "Jednou za 90 dnů odvoz vráceného zboží zdarma",
+  "Doprava zdarma od 2 500 Kč",
+  "Nástroj si vyzkoušíte v Praze a v Brně",
+  "Odložená platba i třetiny bez navýšení"
  ],
  "zapory": [
-  "U registrace chybí volba, jestli chcete dostávat reklamní e-maily",
-  "K dispozici jsou jen dvě platební metody",
-  "Recenze neuvádí ceny ani cenu dopravy"
+  "Použité nástroje a Boutique jen 14 dnů",
+  "Nákup na firmu standardně vrátit nejde",
+  "Velké a těžké zboží vyjde na dopravě na 690 až 750 Kč",
+  "Mimo Prahu a Brno prodejna není"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 6,
-   "zduvodneni": "Devadesát dní na vrácení je nadstandard, ceny ani dopravu ale recenze neuvádí.",
-   "zdroj": "odhad redakce"
+   "hodnota": 7,
+   "zduvodneni": "Doprava zdarma od 2 500 Kč a platba na třetiny bez navýšení. Ceny nástrojů si porovnejte.",
+   "zdroj": "kytary.cz, 27. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
-   "hodnota": 7,
-   "zduvodneni": "Výběr i nákup jsou popsané jako pohodlné a informace o zboží dostupné.",
-   "zdroj": "text recenze"
+   "hodnota": 8,
+   "zduvodneni": "Skladové zboží odchází týž den, když objednáte do 16 hodin.",
+   "zdroj": "kytary.cz/doprava, 27. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 6,
-   "zduvodneni": "Devadesátidenní lhůta na vrácení je plus, ale chybí volba u reklamních e-mailů a platební metody jsou omezené.",
-   "zdroj": "text recenze"
+   "hodnota": 7,
+   "zduvodneni": "Podmínky vrácení jsou jasně popsané, u použitého zboží a Boutique jsou kratší.",
+   "zdroj": "kytary.cz/vraceni-zbozi, 27. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 7,
-   "zduvodneni": "Recenze uvádí důvěryhodnost e-shopu a kladná hodnocení zákazníků.",
-   "zdroj": "text recenze"
+   "hodnota": 8,
+   "zduvodneni": "Dvě prodejny, telefon a servisní portál pro vrácení i reklamaci.",
+   "zdroj": "kytary.cz, 27. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
-   "hodnota": 7,
-   "zduvodneni": "Pro nákup nástroje na dálku s dlouhou lhůtou na rozmyšlenou. Ne pro toho, kdo potřebuje konkrétní platební metodu.",
-   "zdroj": "text recenze"
+   "hodnota": 8,
+   "zduvodneni": "Pro nákup nástroje na dálku s možností si to rozmyslet.",
+   "zdroj": "odhad redakce"
   }
  ],
  "zdroj": "prehled",
  "odkaz": "https://obchody.heureka.cz/kytary-cz/recenze/?haff=175236&utm_medium=affiliate",
  "toc": [
   [
-   "duveryhodnost-a-dostupnost-informaci",
-   "Důvěryhodnost a dostupnost informací"
+   "kolik-stoji-doprava",
+   "Kolik stojí doprava"
   ],
   [
-   "pohodli-vyberu",
-   "Pohodlí výběru"
+   "jak-je-to-s-vracenim",
+   "Jak je to s vrácením"
   ],
   [
-   "nakup-doruceni-a-vraceni-zbozi",
-   "Nákup, doručení a vrácení zboží"
+   "smite-na-nastroj-hrat",
+   "Smíte na nástroj hrát?"
   ],
   [
-   "hodnoceni-zakazniku",
-   "Hodnocení zákazníků"
+   "na-co-si-dat-pozor",
+   "Na co si dát pozor"
   ],
   [
-   "na-co-si-dat-u-kytary-cz-pozor",
-   "Na co si dát u Kytary.cz pozor"
+   "jak-se-da-platit",
+   "Jak se dá platit"
   ],
   [
-   "pro-koho-je-kytary-cz-a-pro-koho-ne",
-   "Pro koho je Kytary.cz a pro koho ne"
+   "pro-koho-kytary-cz-jsou-a-pro-koho-ne",
+   "Pro koho Kytary.cz jsou a pro koho ne"
   ],
   [
-   "shrnuti-na-zaver",
-   "Shrnutí na závěr"
+   "verdikt",
+   "Verdikt"
   ]
  ],
- "body": "<h2 id=\"duveryhodnost-a-dostupnost-informaci\">Důvěryhodnost a dostupnost informací</h2>\n<p>Kytary.cz je e-shop specializující se na hudební nástroje, který se může pochlubit svou spoluprácí s programem Ověřeno zákazníky. V době, kdy píšeme tuto recenzi (srpen 2020), e-shop obléká téměř dvacet tisíc ověřených uživatelských recenzí a dosahuje výtečného hodnocení 4,9 z 5. Tento vysoký rating je důkazem spokojených zákazníků. E-shop Kytary.cz zajišťuje bezpečný online nákup s protokolem HTTPS a vyniká svou schopností poskytovat užitečné informace. Na webových stránkách naleznete důležité podrobnosti ohledně nákupu, včetně obchodních podmínek, platebních a dopravních možností, procedury vrácení zboží a řízení reklamací, stejně jako jasné zásady ochrany osobních údajů. E-shop Kytary.cz také poskytuje speciální stránky s dodatečnými informacemi, které mohou být mimořádně užitečné, protože obchodní podmínky nemusí vždy obsahovat všechny důležité informace. Pokud potřebujete pomoc s výběrem produktu a nákupním procesem, e-shop disponuje průvodci, a na další otázky vám rádi odpoví na zákaznické lince nebo v chatovacím okénku. Mnoho e-shopů může mít také oddělenou sekci s často kladenými otázkami nebo poradnu, i když tato možnost není standardem.</p>\n<h2 id=\"pohodli-vyberu\">Pohodlí výběru</h2>\n<p>E-shop Kytary.cz nemá k dispozici mobilní aplikaci, ale to není v tomto odvětví běžné. Naštěstí webové stránky e-shopu jsou optimalizovány pro mobilní telefony a nabízejí efektivní možnosti filtrování a třídění produktů. Filtrování na této platformě je velmi pokročilé a umožňuje vám detailně omezit výběr produktů podle vašich preferencí. Můžete je řadit podle různých kritérií, včetně ceny, oblíbenosti, výše slevy, data přidání a názvu. Tato rozmanitost je v tomto ohledu výjimečná. Na stránkách produktů naleznete také hodnocení a recenze od zákazníků, což vám pomůže při rozhodování, zda je produkt na skladě. Některé e-shopy také nabízejí odhadované datum dodání, což by bylo dalším krokem k zlepšení uživatelského zážitku. Bohužel chybí možnost srovnání produktů a platforma pro diskuzi, i když to nejsou nezbytné prvky.</p>\n<h2 id=\"nakup-doruceni-a-vraceni-zbozi\">Nákup, doručení a vrácení zboží</h2>\n<p>Pro zákazníky, kteří by preferovali osobní vyzvednutí, e-shop Kytary.cz nabízí tuto možnost na dvou pobočkách v Brně a Praze. Naštěstí, pro zákazníky z dalších lokalit, e-shop umožňuje doručení zboží prostřednictvím České pošty nebo jiných dopravních společností. Výběr platební metody je pestrý, ať už preferujete platbu kartou, bankovním převodem nebo na dobírku. Klademe pozitivní důraz na prodlouženou lhůtu na vrácení zboží, která činí až 90 dní. To dává zákazníkům dostatek času na zvážení svého nákupu. Je třeba poznamenat, že k nákupu není vyžadována registrace, ale zakoupením zboží automaticky udělujete souhlas se zasíláním marketingových e-mailů.</p>\n<h2 id=\"hodnoceni-zakazniku\">Hodnocení zákazníků</h2>\n<p>E-shop Kytary.cz získal velkou popularitu mezi tisíci zákazníky, kteří si chválí rychlou dodávku a vstřícný přístup personálu. Samozřejmě, jako u jakéhokoli e-shopu, se objevují i negativní recenze. Někteří zákazníci narazili na problémy, zejména v podobě pozdní dodávky nebo nedodání zboží. Naproti tomu, e-shop reaguje na negativní zpětnou vazbu, což je vždy kladné znamení.</p>\n<h2 id=\"na-co-si-dat-u-kytary-cz-pozor\">Na co si dát u Kytary.cz pozor</h2>\n<p>Devadesátidenní lhůta na vrácení je nadstandard, na který jinde nenarazíte. Recenze ale neuvádí, jestli platí i na zboží, které jste rozbalili a hráli na něj — a u hudebních nástrojů je to přesně ten případ, kdy na tom záleží.</p>\n<p>Reklamní e-maily si podle recenze nevyberete. Chybí volba, jestli je chcete dostávat, což je u registrace do e-shopu věc, kterou byste měli rozhodovat vy.</p>\n<p>Platební metody jsou jen dvě. U e-shopu s dražším zbožím, jako jsou nástroje, to omezuje možnosti financování nákupu.</p>\n<p>Ceny ani doprava v recenzi nejsou. Před nákupem je porovnejte, u nástrojů jsou rozdíly mezi obchody znatelné.</p>\n<p>Vlastní test za tím nestojí. Čerpáme z toho, co o produktu zveřejnil výrobce, a z veřejných podmínek.</p>\n<h2 id=\"pro-koho-je-kytary-cz-a-pro-koho-ne\">Pro koho je Kytary.cz a pro koho ne</h2>\n<p>Sedí tomu, kdo nástroj kupuje na dálku a chce mít čas si ho doma vyzkoušet. Devadesát dní je na rozmyšlenou opravdu hodně.</p>\n<p>Nesedí tomu, komu vadí reklamní e-maily nebo kdo potřebuje konkrétní platební metodu.</p>\n<h2 id=\"shrnuti-na-zaver\">Shrnutí na závěr</h2>\n<p>Podobně jako mnoho spokojených zákazníků, i my jsme nenašli v e-shopu Kytary.cz žádné zásadní nedostatky. Bylo by vítáno, kdyby e-shop poskytoval volbu ohledně zasílání reklamních e-mailů. K dispozici jsou pouze dvě pobočky pro osobní vyzvednutí, což může být nevýhodou pro zákazníky mimo Brno a Prahu. Naproti tomu, e-shop Kytary.cz vyniká dostupností informací, důvěryhodností a prodlouženou lhůtou na vrácení zboží. Rovněž chválíme různé detaily, jako je chatovací okénko na stránkách obchodu.</p>"
+ "body": "<p>Kytary.cz jsou velký český obchod s hudebními nástroji. Koupíte tu kytaru, klávesy, bicí i vybavení do studia a na vrácení nového zboží máte 30 dnů. Zákon přitom chce jen 14.</p>\n<p>Podmínky jsme prošli na webu obchodu 27. 12. 2026. Nákup jsme nedělali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co jsme zjistili</th></tr></thead><tbody><tr><td>Vrácení nového zboží</td><td>30 dnů</td></tr><tr><td>Použité zboží a Boutique</td><td>14 dnů</td></tr><tr><td>Doprava zpět</td><td>jednou za 90 dnů zdarma, na prodejně zdarma vždy</td></tr><tr><td>Doprava</td><td>na výdejní místo od 59 Kč, od 2 500 Kč zdarma</td></tr><tr><td>Velké zboží</td><td>690 až 750 Kč</td></tr><tr><td>Prodejny</td><td>Praha-Modřany a Brno</td></tr><tr><td>Telefon</td><td>244 090 430</td></tr></tbody></table><figcaption>Kytary.cz, stav k 27. 12. 2026</figcaption></figure>\n<h2 id=\"kolik-stoji-doprava\">Kolik stojí doprava</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Způsob</th><th>Cena</th><th>Nad 2 500 Kč</th></tr></thead><tbody><tr><td>Prodejna Praha nebo Brno</td><td>zdarma</td><td>zdarma</td></tr><tr><td>Výdejní místo GLS</td><td>59 Kč</td><td>zdarma</td></tr><tr><td>Výdejní místo DPD</td><td>69 Kč</td><td>zdarma</td></tr><tr><td>Zásilkovna</td><td>69 Kč</td><td>zdarma</td></tr><tr><td>Výdejní místo PPL</td><td>75 Kč</td><td>zdarma</td></tr></tbody></table><figcaption>Doprava na Kytary.cz, stav k 27. 12. 2026</figcaption></figure>\n<p>U malého nákupu doprava bolí. Sada strun za 250 Kč s doručením na výdejní místo vyjde na 309 Kč. Vyplatí se koupit struny do zásoby nebo spojit objednávku s někým dalším.</p>\n<p>Výdejní místa mají limit na velikost: GLS bere balík do 55 cm, DPD do 65 cm a PPL do jednoho metru. Kytara v obalu bývá delší, takže počítejte s doručením na adresu.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/kytary-cz-doprava-2026-12.webp\" alt=\"Přehled dopravy na Kytary.cz s cenami výdejních míst\" loading=\"lazy\"><figcaption>Doprava na webu obchodu, stav k 27. 12. 2026.</figcaption></figure>\n<h2 id=\"jak-je-to-s-vracenim\">Jak je to s vrácením</h2>\n<p>Do 30 dnů od převzetí stačí oznámit, že nástroj vracíte. Vyřídíte to v Servisním portálu na webu. Kurýra GLS nebo Zásilkovnu zaplatí obchod, ale jen jednou za 90 dnů a u jednoho kusu do 15 kg. Další vrácení ve stejné době už platíte vy.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/kytary-cz-vraceni-2026-12.webp\" alt=\"Stránka Vrácení zboží na Kytary.cz s lhůtou 30 dnů\" loading=\"lazy\"><figcaption>Podmínky vrácení na webu obchodu, stav k 27. 12. 2026.</figcaption></figure>\n<p>Peníze přijdou do 14 dnů od odstoupení. Obchod s nimi ale může počkat, dokud zboží nedostane zpátky.</p>\n<h2 id=\"smite-na-nastroj-hrat\">Smíte na nástroj hrát?</h2>\n<p>Vyzkoušet ho můžete zhruba tak, jak byste to udělali v prodejně. Když ho odřete nebo opotřebujete, může obchod vrátit méně. Hygienické zboží, třeba náustky, a nahrávky po rozbalení vrátit nejde.</p>\n<p>Nechte si proto obal i všechny štítky, dokud se nerozhodnete. Zboží neposílejte zpátky na dobírku, obchod ji nepřevezme.</p>\n<h2 id=\"na-co-si-dat-pozor\">Na co si dát pozor</h2>\n<ul><li>Na nákup na IČO se vrácení bez důvodu nevztahuje. Obchod se jen pokusí domluvit.</li><li>Když vrátíte část zvýhodněné sestavy, zbytek vám přepočítají na běžnou cenu.</li><li>U sekce Boutique a u použitých nástrojů máte 14 dnů, ne 30.</li></ul>\n<h2 id=\"jak-se-da-platit\">Jak se dá platit</h2>\n<p>Kartou, Apple Pay, Google Pay, rychlým převodem, hotově na prodejně i při převzetí. Odložit platbu o 30 dnů nebo ji rozdělit na třetiny jde přes Twisto a Skip Pay, podle obchodu bez navýšení. Když ale nezaplatíte včas, přijdou poplatky.</p>\n<h2 id=\"pro-koho-kytary-cz-jsou-a-pro-koho-ne\">Pro koho Kytary.cz jsou a pro koho ne</h2>\n<p>Hodí se, když kupujete první nástroj na dálku a nejste si jistí. Měsíc doma ukáže víc než pět minut v prodejně. Hodí se i pro nákup v Praze a v Brně, kde si nástroj nejdřív vyzkoušíte.</p>\n<p>Méně se hodí pro drobnosti za pár stovek, kde doprava tvoří velkou část ceny, a pro firmy, které by chtěly zboží vracet.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>U nového nástroje jsou podmínky lepší, než musí být. Před zaplacením se jen podívejte, jestli nekupujete použitý kus nebo Boutique, a u dražších nástrojů porovnejte cenu ještě jinde.</p>",
+ "faq": [
+  [
+   "Kolik dnů mám na vrácení na Kytary.cz?",
+   "U nového zboží 30 dnů od převzetí. U použitého a u sekce Boutique 14 dnů."
+  ],
+  [
+   "Kdo platí dopravu při vrácení?",
+   "Jednou za 90 dnů obchod, pak už vy. Na prodejně vrátíte zboží zdarma vždy."
+  ],
+  [
+   "Od kolika je doprava zdarma?",
+   "Od 2 500 Kč. Neplatí to pro velké a těžké zboží."
+  ],
+  [
+   "Kde má obchod prodejny?",
+   "V Praze-Modřanech a v Brně."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Doprava (27. 12. 2026)",
+   "https://kytary.cz/doprava"
+  ],
+  [
+   "Vrácení zboží (27. 12. 2026)",
+   "https://kytary.cz/vraceni-zbozi"
+  ],
+  [
+   "Platba (27. 12. 2026)",
+   "https://kytary.cz/platba"
+  ],
+  [
+   "Obchodní podmínky (27. 12. 2026)",
+   "https://kytary.cz/obchodni-podminky/"
+  ]
+ ],
+ "overeno": "2026-12-27"
 }
