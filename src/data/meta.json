@@ -7401,5 +7401,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-novakid/": {
+"status": 200,
+"title": "Novakid recenze 2027: cena, zrušení a propadlé lekce",
+"desc": "Novakid učí děti anglicky od 2 520 Kč měsíčně. Kdy propadnou lekce, jak zastavit obnovení a na co se zeptat před první platbou.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-novakid/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/novakid-homepage-2026-12.webp",
+"h1": "Novakid recenze: dítě mluví celou lekci, nevyužité hodiny ale každý měsíc propadnou",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-cebia/": {
+"status": 200,
+"title": "Cebia recenze 2027: cena, ukázka a srovnání s carVertical",
+"desc": "Prověření auta u Cebie stojí 699 Kč. Co zjistíte zdarma předem, jak číst výsledek a kdy zvolit radši carVertical.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-cebia/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/cebia-homepage-2026-12.webp",
+"h1": "Cebia recenze: kdy se 699 Kč za prověření ojetiny vyplatí a co zjistíte zdarma",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-telly/": {
+"status": 200,
+"title": "Telly recenze 2027: ceny balíčků, HBO a výpověď",
+"desc": "Telly láká na 249 Kč a šest obrazovek. Kolik zaplatíte od pátého měsíce, proč Střední s HBO vyjde dráž než Velký a jak dát výpověď.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-telly/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/telly-homepage-2026-12.webp",
+"h1": "Telly recenze: televize od 249 Kč bez závazku. Spočítali jsme, který balíček se vyplatí",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-audioteka/": {
+"status": 200,
+"title": "Audioteka recenze 2027: klub za 199 Kč, nebo koupě?",
+"desc": "Audioteka Klub stojí 199 Kč měsíčně, přes Apple a Google 249 Kč. Co v něm není, kolik ušetříte a co vám zůstane po zrušení.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-audioteka/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/audioteka-homepage-2026-12.webp",
+"h1": "Audioteka recenze: kdy se vyplatí klub za 199 Kč a kdy radši kupovat jednotlivě",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
