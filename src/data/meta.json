@@ -7469,5 +7469,22 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-feedo-cz/": {
+"status": 200,
+"title": "Feedo.cz recenze 2027: klub, doprava, vrácení a pleny",
+"desc": "Feedo má vlastní pleny za 2,45 Kč, ale ukázka klubových cen je zastaralá. Kolik opravdu ušetříte a kam poslat vrácený kočárek.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-feedo-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/feedo-homepage-2026-12.webp",
+"h1": "Feedo recenze: levné pleny a výhodný klub, ale pozor na zastaralé ceny a zavřenou prodejnu",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
