@@ -1,9 +1,9 @@
 {
  "id": 3291,
  "path": "/expresscash-recenze-nebankovni-hotovostni-pujcky-s-rychlym-vyrizenim/",
- "title": "ExpressCash recenze: RPSN 41,3 %, hotovost až domů",
+ "title": "ExpressCash recenze: RPSN 41,3 % a nově patří Providentu",
  "date": "2024-03-21T21:51:22Z",
- "modified": "2026-10-11T16:45:14Z",
+ "modified": "2026-12-27T13:21:17Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/expresscash-homepage-2026-10.webp",
   "alt": "ExpressCash: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,49 +15,48 @@
   136
  ],
  "tags": [],
- "skore": 5,
- "shrnuti": "ExpressCash má podle vlastního příkladu RPSN 41,30 % a úrok 35 % ročně: za 6 000 Kč ve dvanácti splátkách vrátíte 7 200 Kč. Na nebankovní půjčku je to nízko. Zvláštností je doručení hotovosti až domů, což ocení lidé bez účtu.",
+ "skore": 5.0,
+ "shrnuti": "ExpressCash je dnes značka Providentu. Roční půjčka 6 000 Kč s RPSN 41,30 % je na nebankovní trh snesitelná. Úrok ale může jít až na 69 % ročně, a na to si dejte pozor u delšího splácení.",
  "klady": [
-  "RPSN 41,30 % je na nebankovní půjčku nízké číslo",
-  "Peníze v hotovosti doručené domů — funguje i bez bankovního účtu",
-  "Splácení v pravidelných měsíčních splátkách",
-  "Reprezentativní příklad i celková částka jsou u kalkulačky"
+  "Příklad s RPSN 41,30 % je na nebankovní půjčku nízký",
+  "Peníze v hotovosti až domů, i bez účtu v bance",
+  "Poskytovatel má licenci České národní banky",
+  "Roční půjčka bez poplatku za sjednání"
  ],
  "zapory": [
-  "41,30 % je pořád mnohonásobek bankovní půjčky",
-  "Hotovostní doručení znamená osobní návštěvu zástupce",
-  "Nabídka částek a délek splátek je omezená — kalkulačka řadu kombinací nenabídne",
-  "Cena případného odkladu splátky v podmínkách chybí"
+  "Úrok může být až 69 % ročně",
+  "Přesnou cenu řekne až obchodní zástupce",
+  "Bývalý provozovatel dostal v roce 2026 pokutu od ČNB"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 5,
-   "zduvodneni": "RPSN 41,30 % za 6 000 Kč na rok znamená přeplatek 1 200 Kč. Mezi nebankovkami nadprůměr, proti bance pořád drahé.",
-   "zdroj": "ceník poskytovatele"
+   "zduvodneni": "6 000 Kč na rok stojí 1 200 Kč. Delší půjčky mohou mít úrok až 69 % ročně.",
+   "zdroj": "expresscash.cz, 27. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 6,
-   "zduvodneni": "Sjednání i doručení hotovosti domů, splácení měsíčně; osobní návštěva ale zabere čas.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Online žádost, pak návštěva zástupce, výplata i splátky v hotovosti.",
+   "zdroj": "expresscash.cz, 27. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 7,
-   "zduvodneni": "Reprezentativní příklad i složení celkové částky jsou na webu přehledně.",
-   "zdroj": "ceník poskytovatele"
+   "hodnota": 5,
+   "zduvodneni": "Příklad na webu je, cenu vyšších a delších půjček se dozvíte až od zástupce.",
+   "zdroj": "expresscash.cz, 27. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 6,
-   "zduvodneni": "Licencovaný poskytovatel pod dohledem ČNB.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Za značkou stojí Provident s licencí ČNB, v Indexu 22. z 37.",
+   "zdroj": "Index 11/2026, 27. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
-   "hodnota": 5,
-   "zduvodneni": "Pro toho, kdo nemá bankovní účet nebo potřebuje hotovost a chce splácet po měsících.",
+   "hodnota": 4,
+   "zduvodneni": "Pro toho, kdo chce hotovost a na banku nedosáhne.",
    "zdroj": "text recenze"
   }
  ],
@@ -65,37 +64,71 @@
  "odkaz": "https://espolupracecz.go2cloud.org/aff_c?offer_id=951&aff_id=18313&source=kr-expresscash",
  "toc": [
   [
-   "proc-si-vybrat-pujcku-od-expresscash",
-   "Proč si vybrat půjčku od ExpressCash?"
+   "co-znamena-ze-expresscash-patri-providentu",
+   "Co znamená, že ExpressCash patří Providentu"
   ],
   [
-   "hodnoceni-pujcky-expresscash",
-   "Hodnocení půjčky ExpressCash"
+   "na-cem-se-pujcka-prodrazi",
+   "Na čem se půjčka prodraží"
   ],
   [
-   "cemu-se-u-expresscash-vyhnout",
-   "Čemu se u ExpressCash vyhnout"
+   "jak-probiha-vyplata-a-splaceni",
+   "Jak probíhá výplata a splácení"
   ],
   [
-   "podminky-pro-ziskani-pujcky-expresscash",
-   "Podmínky pro získání půjčky ExpressCash"
+   "co-kdyz-nezvladnete-splatku",
+   "Co když nezvládnete splátku"
   ],
   [
-   "co-expresscash-nabizi",
-   "Co ExpressCash nabízí?"
+   "co-se-zmeni-v-unoru-2027",
+   "Co se změní v únoru 2027"
   ],
   [
-   "jak-funguje-pujcka-expresscash",
-   "Jak funguje půjčka ExpressCash?"
-  ],
-  [
-   "komu-expresscash-doporucime-a-komu-ne",
-   "Komu ExpressCash doporučíme a komu ne"
-  ],
-  [
-   "secteno-a-podtrzeno",
-   "Sečteno a podtrženo"
+   "komu-se-expresscash-hodi",
+   "Komu se ExpressCash hodí"
   ]
  ],
- "body": "<p><strong>Reprezentativní příklad: úvěr 6 000 Kč, 12 splátek po 600 Kč, úrok 35 % ročně, RPSN 41,30 %, celkem zaplatíte 7 200 Kč.</strong> Přeplatíte tedy 1 200 Kč za rok — na nebankovní půjčku je to nízko a proti mikropůjčkám s RPSN v tisících procent je to jiná kategorie.</p>\n\n<p>Jako nebankovní poskytovatel spotřebitelského úvěru podléhá dohledu <strong>České národní banky</strong>. Údaje z webu poskytovatele, ověřeno 17. 9. 2026.</p>\n<p>Služba se zaměřuje na jednoduchost, flexibilitu a transparentnost podmínek. Zákazníci si mohou půjčit částky od několika tisíc až po vyšší částky s možností nastavit si délku splácení podle svých finančních možností. Díky přímému doručení peněz a osobnímu přístupu se ExpressCash řadí mezi oblíbené poskytovatele hotovostních půjček na českém trhu.<br/>\n<iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/U9hnIVIc_58?si=WVL1-iCcqjVCEn6w\" title=\"YouTube video player\"></iframe></p>\n<h2 id=\"proc-si-vybrat-pujcku-od-expresscash\">Proč si vybrat půjčku od ExpressCash?</h2>\n<p>ExpressCash je dobrou volbou pro zákazníky, kteří hledají hotovostní půjčku s rychlým a osobním vyřízením. Mezi hlavní důvody, proč si vybrat tuto půjčku, patří:</p>\n<ol>\n<li><strong>Hotovostní půjčka přímo k vám domů:</strong> Peníze vám přinese obchodní zástupce ExpressCash až k vašim dveřím.</li>\n<li>Široká dostupnost: Půjčka je dostupná i pro žadatele, kteří nemají bankovní účet nebo mají nízkou bonitu.</li>\n<li><strong>Flexibilní výše půjčky:</strong> Možnost půjčit si částky od 5 000 Kč do 70 000 Kč.</li>\n<li>Dlouhá doba splatnosti: Splátky si můžete rozložit na 14, 17 nebo 20 měsíců podle svých potřeb.</li>\n<li>Rychlost vyřízení: Žádost je zpracována během několika hodin, peníze můžete mít k dispozici tentýž den.</li>\n<li>Osobní přístup: Celý proces probíhá za přítomnosti obchodního zástupce, který vás provede všemi kroky.</li>\n<li>Transparentní podmínky: Všechny poplatky a podmínky jsou jasně stanoveny a předem uvedeny.</li>\n</ol>\n<h2 id=\"hodnoceni-pujcky-expresscash\">Hodnocení půjčky ExpressCash</h2>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Parametr</th>\n<th>Hodnocení</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Rychlost doručení</td>\n<td>9,7/10</td>\n</tr>\n<tr>\n<td>Dostupnost pro klienty</td>\n<td>9,6/10</td>\n</tr>\n<tr>\n<td>Flexibilita splátek</td>\n<td>9,5/10</td>\n</tr>\n<tr>\n<td>Transparentnost podmínek</td>\n<td>9,4/10</td>\n</tr>\n<tr>\n<td>Klientská podpora</td>\n<td>9,5/10</td>\n</tr>\n<tr>\n<td>Celkové hodnocení</td>\n<td>9,6/10</td>\n</tr>\n</tbody>\n</table></div>\n<h2 id=\"cemu-se-u-expresscash-vyhnout\">Čemu se u ExpressCash vyhnout</h2>\n<h4>Výhody:</h4>\n<ol>\n<li>Hotovostní půjčka: Ideální pro ty, kteří preferují peníze v hotovosti nebo nemají bankovní účet.</li>\n<li>Rychlé doručení: Peníze jsou doručeny přímo k vám domů do několika hodin od schválení žádosti.</li>\n<li>Osobní přístup: Obchodní zástupce s vámi vše projedná a vysvětlí podmínky smlouvy.</li>\n<li>Dlouhá doba splatnosti: Možnost rozložit splátky na až 20 měsíců.</li>\n<li>Dostupnost: Půjčka je dostupná i pro osoby s nižší bonitou nebo nepravidelným příjmem.</li>\n<li>Žádné skryté poplatky: Podmínky jsou přehledné a všechny náklady jsou uvedeny dopředu.</li>\n</ol>\n<h4>Nevýhody:</h4>\n<ol>\n<li>Vyšší úrokové sazby: Jako u většiny nebankovních půjček mohou být úroky vyšší než u bankovních produktů.</li>\n<li>Osobní návštěva zástupce: Proces vyžaduje osobní kontakt s obchodním zástupcem, což nemusí vyhovovat všem klientům.</li>\n<li>Hotovostní splácení: Splátky probíhají rovněž v hotovosti, což může být pro některé méně pohodlné než bankovní převod.</li>\n</ol>\n<p>Chybí RPSN. Recenze popisuje výši půjčky od 5 000 do 70 000 Kč i splatnost na 14, 17 nebo 20 měsíců, ale roční procentní sazbu nákladů neuvádí nikde, a bez ní nejde říct, kolik si ve výsledku připlatíte. U hotovostní půjčky doručené domů bývá RPSN výrazně vyšší než u bankovního úvěru, protože se do ní promítá i práce člověka, který peníze přiveze.</p>\n<p>A právě ta služba je druhá mezera. Kolik stojí doručení peněz domů a inkaso splátek, se z recenze nedozvíte.</p>\n<p>Není uvedeno ani to, pod jakým dohledem poskytovatel působí. Ověřte si ho v registru České národní banky dřív, než podepíšete smlouvu.</p>\n<h2 id=\"podminky-pro-ziskani-pujcky-expresscash\">Podmínky pro získání půjčky ExpressCash</h2>\n<p>Půjčku od ExpressCash může získat každý, kdo splňuje následující podmínky:</p>\n<ul>\n<li>Minimální věk 18 let.</li>\n<li>Trvalý pobyt v České republice.</li>\n<li>Platný doklad totožnosti (občanský průkaz nebo pas).</li>\n<li>Pravidelný příjem (ze zaměstnání, podnikání, důchodu nebo jiných zdrojů).</li>\n<li>Adresa, na které lze doručit půjčku a provádět osobní splátky.</li>\n</ul>\n<p>Celý proces žádosti začíná online nebo telefonicky, následně se s vámi spojí obchodní zástupce, který vše vysvětlí a domluví podmínky doručení půjčky.</p>\n<h2 id=\"co-expresscash-nabizi\">Co ExpressCash nabízí?</h2>\n<p>ExpressCash se specializuje na hotovostní půjčky s osobním přístupem.</p>\n<ol>\n<li>Výše půjčky:\n<ul>\n<li>Možnost půjčit si od 5 000 Kč do 70 000 Kč.</li>\n</ul>\n</li>\n<li>Doba splatnosti:\n<ul>\n<li>Splátky lze rozložit na 14, 17 nebo 20 měsíců, podle vašich možností.</li>\n</ul>\n</li>\n<li>Rychlost vyřízení:\n<ul>\n<li>Půjčka může být schválena a doručena do několika hodin od podání žádosti.</li>\n</ul>\n</li>\n<li>Úrokové sazby:\n<ul>\n<li>Výše úroků závisí na půjčené částce a délce splatnosti. Před uzavřením smlouvy jsou všechny podmínky jasně uvedeny.</li>\n</ul>\n</li>\n<li>Systém splácení:\n<ul>\n<li>Splátky probíhají v hotovosti přímo obchodnímu zástupci při pravidelných osobních návštěvách.</li>\n</ul>\n</li>\n</ol>\n<h2 id=\"jak-funguje-pujcka-expresscash\">Jak funguje půjčka ExpressCash?</h2>\n<ol>\n<li>Podání žádosti:\n<ul>\n<li>Žádost lze podat online nebo telefonicky. Stačí vyplnit základní údaje a uvést požadovanou výši půjčky a dobu splatnosti.</li>\n</ul>\n</li>\n<li>Kontaktování obchodním zástupcem:\n<ul>\n<li>Po podání žádosti vás kontaktuje obchodní zástupce, který s vámi domluví všechny detaily a odpoví na vaše otázky.</li>\n</ul>\n</li>\n<li>Schválení půjčky:\n<ul>\n<li>Po rychlém posouzení vaší žádosti je půjčka schválena.</li>\n</ul>\n</li>\n<li>Doručení peněz:\n<ul>\n<li>Peníze vám přinese obchodní zástupce přímo k vám domů, kde zároveň podepíšete smlouvu.</li>\n</ul>\n</li>\n<li>Splácení půjčky:\n<ul>\n<li>Splátky probíhají v hotovosti při osobní návštěvě obchodního zástupce podle předem domluveného splátkového kalendáře.</li>\n</ul>\n</li>\n</ol>\n<h2 id=\"komu-expresscash-doporucime-a-komu-ne\">Komu ExpressCash doporučíme a komu ne</h2>\n<p>ExpressCash je dobrou volbou pro:</p>\n<ul>\n<li>Zákazníky, kteří preferují hotovostní půjčku před bezhotovostními převody.</li>\n<li>Ty, kteří nemají bankovní účet nebo nemohou čekat na převod peněz.</li>\n<li>Lidi s nižší bonitou, kteří hledají přístupnou půjčku.</li>\n<li>Klienty, kteří ocení osobní přístup obchodního zástupce.</li>\n</ul>\n<h2 id=\"secteno-a-podtrzeno\">Sečteno a podtrženo</h2>\n<p>ExpressCash je spolehlivá a rychlá nebankovní půjčka, která vyniká svou flexibilitou a osobním přístupem. Díky možnosti doručení peněz přímo k vám domů a jednoduchému splátkovému systému je tato půjčka ideálním řešením pro ty, kteří potřebují rychle získat hotovost bez zbytečných komplikací. Transparentní podmínky a dostupnost pro široké spektrum klientů činí z ExpressCash jednu z nejlepších možností na českém trhu pro hotovostní půjčky.</p>"
+ "body": "<p>Za 6 000 Kč od ExpressCash vrátíte za rok 7 200 Kč. RPSN je 41,30 %, což je na nebankovní půjčku málo. Značka ale letos změnila majitele: půjčky teď poskytuje Provident a delší splácení u něj vyjde mnohem dráž.</p>\n<p>Web a příklad výpočtu jsme ověřili 27. 12. 2026. O půjčku jsme nežádali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co jsme zjistili</th></tr></thead><tbody><tr><td>Kdo půjčuje</td><td>Provident Financial s.r.o., Praha 4, IČO 25621351, licence ČNB</td></tr><tr><td>Příklad na webu</td><td>6 000 Kč, 12 splátek po 600 Kč</td></tr><tr><td>Úrok a RPSN v příkladu</td><td>35 % ročně, RPSN 41,30 %</td></tr><tr><td>Celkem zaplatíte</td><td>7 200 Kč</td></tr><tr><td>Výše půjčky</td><td>3 000 až 130 000 Kč, v hotovosti web nabízí do 70 000 Kč</td></tr><tr><td>Doba splácení</td><td>3 až 36 měsíců</td></tr><tr><td>Nejvyšší úrok</td><td>69 % ročně</td></tr><tr><td>Kontakt</td><td>844 13 14 15, pracovní dny 8–16</td></tr></tbody></table><figcaption>ExpressCash na jednu stránku, stav k 27. 12. 2026</figcaption></figure>\n<h2 id=\"co-znamena-ze-expresscash-patri-providentu\">Co znamená, že ExpressCash patří Providentu</h2>\n<p>Dřív půjčovala firma EC Financial Services. Provident převzal část jejího podnikání a ExpressCash je dnes jeho značka. Stejnou sazbu má u Providentu Provi Desetinka. Obě půjčky si nechte spočítat, než jednu podepíšete.</p>\n<p>EC Financial Services dostala v roce 2026 pokutu od České národní banky v souvislosti s tím, jak posuzovala schopnost klientů splácet. Uvádí to listopadový Index odpovědného úvěrování.</p>\n<h2 id=\"na-cem-se-pujcka-prodrazi\">Na čem se půjčka prodraží</h2>\n<p>Na délce. Provident na webu ExpressCash uvádí úrok až 69 % ročně. V kalkulačce Providentu vyjde 30 000 Kč na tři roky na 73 778 Kč, zatímco roční Desetinka na 35 999 Kč. Rozpis máme v <a href=\"/recenze-pujcky-provident/\">recenzi Providentu</a>.</p>\n<p>Zástupci řekněte rovnou, že chcete roční půjčku bez poplatku, a zeptejte se na RPSN a celkovou částku. Obojí musí stát ve smlouvě.</p>\n<h2 id=\"jak-probiha-vyplata-a-splaceni\">Jak probíhá výplata a splácení</h2>\n<ol><li>Vyplníte žádost na webu nebo zavoláte.</li><li>Ozve se zástupce a domluví schůzku.</li><li>Projdete smlouvu a dostanete hotovost.</li><li>Splátky si zástupce vyzvedává v domluvený den.</li></ol>\n<p>Od smlouvy můžete ze zákona odstoupit do 14 dnů bez udání důvodu. Vrátíte půjčené peníze a úrok za ty dny.</p>\n<h2 id=\"co-kdyz-nezvladnete-splatku\">Co když nezvládnete splátku</h2>\n<p>Volejte dřív, než ji vynecháte. Za zpoždění hrozí zákonný úrok z prodlení a další náklady podle smlouvy. Přečtěte si, co přesně smlouva dovoluje účtovat.</p>\n<h2 id=\"co-se-zmeni-v-unoru-2027\">Co se změní v únoru 2027</h2>\n<p>Úvěry nad 20 000 Kč nebo delší než rok nesmí mít od 1. února 2027 RPSN nad 48 %. Roční půjčka s RPSN 41,30 % se do limitu vejde. Dražší dlouhé půjčky ne, takže s nimi do února raději počkejte.</p>\n<h2 id=\"komu-se-expresscash-hodi\">Komu se ExpressCash hodí</h2>\n<p>Tomu, kdo potřebuje pár tisíc v hotovosti, nemá účet a zvládne je vrátit do roka.</p>\n<p>Než podepíšete, zkuste <a href=\"/recenze-pujcka-od-air-bank-moderni-a-flexibilni-reseni-pro-kazdeho/\">Air Bank</a>, <a href=\"/recenze-mpujcka-od-mbank-flexibilni-bankovni-pujcka-bez-poplatku/\">mBank</a> nebo <a href=\"/recenze-home-credit/\">Home Credit</a>. Index odpovědného úvěrování u nich uvádí typickou sazbu 8 až 10 % ročně.</p>\n<p>Už teď nevycházíte s penězi? Zavolejte do bezplatné dluhové poradny dřív, než podepíšete další půjčku. Linka Člověka v tísni má číslo 770 600 800.</p>",
+ "faq": [
+  [
+   "Kdo dnes provozuje ExpressCash?",
+   "Provident Financial s.r.o. Značku převzal od firmy EC Financial Services."
+  ],
+  [
+   "Kolik zaplatím za 6 000 Kč od ExpressCash?",
+   "Celkem 7 200 Kč ve dvanácti splátkách po 600 Kč, RPSN 41,30 %."
+  ],
+  [
+   "Půjčí mi ExpressCash bez účtu v bance?",
+   "Ano, peníze vám zástupce přiveze v hotovosti."
+  ],
+  [
+   "Můžu od smlouvy odstoupit?",
+   "Ano, do 14 dnů od podpisu a bez udání důvodu."
+  ]
+ ],
+ "zdroje": [
+  [
+   "ExpressCash: příklad a podmínky (27. 12. 2026)",
+   "https://www.expresscash.cz/"
+  ],
+  [
+   "Provident: podmínky poskytnutí půjčky (27. 12. 2026)",
+   "https://www.expresscash.cz/o-spolecnosti/podminky-poskytnuti-pujcky"
+  ],
+  [
+   "Index odpovědného úvěrování, listopad 2026, Člověk v tísni (27. 12. 2026)",
+   "https://www.clovekvtisni.cz/index-odpovedneho-uverovani-9433gp"
+  ],
+  [
+   "Rozbor zákona č. 217/2026 Sb., ARROWS (27. 12. 2026)",
+   "https://arws.cz/novinky-v-arrows/co-meni-novela-zakona-o-spotrebitelskem-uveru"
+  ]
+ ],
+ "porovnani": [
+  "recenze-pujcky-provident",
+  "recenze-home-credit",
+  "recenze-cofidis"
+ ],
+ "overeno": "2026-12-27"
 }

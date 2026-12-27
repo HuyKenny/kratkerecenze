@@ -1,9 +1,9 @@
 {
  "id": 3311,
  "path": "/recenze-pujcka-zaplonasplatky-cz-flexibilni-reseni-pro-moderni-financni-potreby/",
- "title": "ZaploNaSplátky recenze: RPSN 112,9 %, za 25 000 vrátíte 32 847",
+ "title": "ZaploNaSplátky recenze: za 25 000 Kč vrátíte 34 776 Kč",
  "date": "2024-01-24T18:11:20Z",
- "modified": "2026-10-11T16:45:24Z",
+ "modified": "2026-12-27T13:21:17Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/zaplonaspltky-homepage-2026-10.webp",
   "alt": "ZaploNaSplátky: úvodní stránka webu, stav k 11. 10. 2026",
@@ -16,48 +16,47 @@
  ],
  "tags": [],
  "skore": 3.5,
- "shrnuti": "ZaploNaSplátky je splátková verze Zapla: 25 000 Kč na osm měsíců znamená sazbu 78 % ročně, RPSN 112,9 % a celkem 32 847 Kč. Proti jednorázovému Zaplu s RPSN 1141 % je to výrazně levnější, proti bance pořád mnohonásobně dražší.",
+ "shrnuti": "ZaploNaSplátky rozloží půjčku nejvýš na rok a dá se bez poplatku splatit dřív. Cena je ale vysoká: za 25 000 Kč na deset měsíců vrátíte 34 776 Kč, RPSN 112,9 %.",
  "klady": [
-  "Rozložení do měsíčních splátek místo jednorázového vrácení",
-  "RPSN 112,9 % je desetina toho, co má jednorázová půjčka Zaplo",
-  "Reprezentativní příklad i celková částka jsou u kalkulačky",
-  "Splatnost 3 až 12 měsíců, žádost online"
+  "Pevné splátky a jasné datum konce",
+  "Předčasné splacení bez poplatku",
+  "Sazebník sankcí je veřejný",
+  "Nejvyšší RPSN 113,6 % se skoro neliší od příkladu"
  ],
  "zapory": [
-  "Pevná sazba 78 % ročně a RPSN 112,9 %",
-  "Za 25 000 Kč vrátíte 32 847 Kč, tedy o 7 847 Kč víc",
-  "Splatnost nejvýš 12 měsíců, takže splátky zůstávají vysoké",
-  "Cena prodloužení nebo odkladu splátky v podmínkách chybí"
+  "Úrok 78 % ročně, RPSN 112,9 %",
+  "Za 25 000 Kč na deset měsíců přeplatíte 9 776 Kč",
+  "Pokuta 0,1 % denně a až 1 800 Kč za vymáhání"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 2,
-   "zduvodneni": "RPSN 112,9 % a 78 % ročně. Levnější než jednorázové Zaplo, dražší než prakticky cokoli jiného.",
-   "zdroj": "ceník poskytovatele"
+   "zduvodneni": "Za 25 000 Kč na deset měsíců zaplatíte navíc 9 776 Kč.",
+   "zdroj": "zaplonasplatky.cz, 27. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 7,
-   "zduvodneni": "Žádost online, splácení v měsíčních splátkách, kalkulačka s celkovou částkou.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Žádost online, pevné splátky, nejvýš 12 měsíců.",
+   "zdroj": "zaplonasplatky.cz, 27. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
    "hodnota": 6,
-   "zduvodneni": "Reprezentativní příklad je zveřejněný, cena odkladu či prodloužení splátky ale ne.",
-   "zdroj": "ceník poskytovatele"
+   "zduvodneni": "Cena i sankce jsou veřejné a předčasné splacení nic nestojí.",
+   "zdroj": "zaplonasplatky.cz, 27. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 6,
-   "zduvodneni": "Zaplo Finance s.r.o., licencovaný poskytovatel pod dohledem ČNB.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Licence ČNB, v Indexu dělené 24. místo z 37.",
+   "zdroj": "Index 11/2026, 27. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
    "hodnota": 3,
-   "zduvodneni": "Pro toho, kdo už potřebuje nebankovní půjčku a chce ji splácet postupně místo jednorázově.",
+   "zduvodneni": "Jen když banka odmítne a peníze vrátíte do pár měsíců.",
    "zdroj": "text recenze"
   }
  ],
@@ -65,33 +64,63 @@
  "odkaz": "https://www.zaplonasplatky.cz/",
  "toc": [
   [
-   "zakladni-charakteristika-pujcky",
-   "Základní charakteristika půjčky"
+   "kolik-zaplonasplatky-stoji",
+   "Kolik ZaploNaSplátky stojí"
   ],
   [
-   "hlavni-vyhody-zaplonasplatky-cz",
-   "Hlavní výhody ZaploNaSplátky.cz"
+   "co-stoji-zpozdeni",
+   "Co stojí zpoždění"
   ],
   [
-   "na-co-si-dat-u-zaplonasplatky-cz-pozor",
-   "Na co si dát u ZaploNaSplátky.cz pozor"
+   "co-se-zmeni-v-unoru-2027",
+   "Co se změní v únoru 2027"
   ],
   [
-   "pro-koho-je-zaplonasplatky-cz-a-pro-koho-ne",
-   "Pro koho je ZaploNaSplátky.cz a pro koho ne"
-  ],
-  [
-   "zkusenosti-klientu",
-   "Zkušenosti klientů"
-  ],
-  [
-   "hlavni-prinosy-a-vlastnosti-zaplonasplatky-cz",
-   "Hlavní přínosy a vlastnosti ZaploNaSplátky.cz"
-  ],
-  [
-   "verdikt-vyplati-se-zaplonasplatky-cz",
-   "Verdikt: vyplatí se ZaploNaSplátky.cz?"
+   "komu-se-zaplonasplatky-hodi",
+   "Komu se ZaploNaSplátky hodí"
   ]
  ],
- "body": "<p><strong>Reprezentativní příklad: 25 000 Kč na 8 měsíců, měsíční splátka 4 106 Kč, pevná sazba 78 % ročně, RPSN 112,9 %, celkem zaplatíte 32 847 Kč.</strong> Za osm měsíců tedy přeplatíte 7 847 Kč, tj. skoro třetinu půjčené částky.</p>\n<p>Oproti jednorázové <a href=\"/recenze-pujcky-zaplo/\">půjčce Zaplo</a>, kde RPSN vychází na 1141 %, je splátkový produkt výrazně levnější — pořád je to ale několikanásobek toho, co stojí bankovní úvěr. Rozložení do splátek hlavně znamená, že nemusíte celou částku vrátit najednou.</p>\n<p>Splatnost je 3 až 12 měsíců. Poskytovatelem je <strong>Zaplo Finance s.r.o.</strong>; jako nebankovní poskytovatel spotřebitelského úvěru podléhá dohledu <strong>České národní banky</strong>. Údaje ověřeny 17. 9. 2026.</p>\n<p>Jaké výhody a nevýhody přináší půjčka od ZaploNaSplátky.cz? Vyplatí se využít jejich služeb? V následující recenzi vám přinášíme komplexní pohled na tento finanční produkt.</p>\n<h2 id=\"zakladni-charakteristika-pujcky\">Základní charakteristika půjčky</h2>\n<p>ZaploNaSplátky.cz je navrženo tak, aby klientům umožnilo flexibilně řešit jejich finanční potřeby. Půjčka je poskytována v rozmezí od 10 000 Kč do 60 000 Kč s možností rozložení splátek až na 24 měsíců. Tento dlouhodobější rámec splácení představuje zásadní rozdíl oproti klasickým krátkodobým půjčkám, které Zaplo tradičně nabízí.</p>\n<p>Půjčka je neúčelová, což znamená, že ji můžete použít na jakýkoli účel – ať už na opravu domácnosti, pořízení spotřebiče, nebo pokrytí nečekaných výdajů.</p>\n<h2 id=\"hlavni-vyhody-zaplonasplatky-cz\">Hlavní výhody ZaploNaSplátky.cz</h2>\n<p><strong>Jednoduchý proces žádosti</strong><br/>\nŽádost o půjčku probíhá online prostřednictvím intuitivního webového rozhraní. Proces je velmi jednoduchý a nezabere více než několik minut. Stačí vyplnit základní údaje, doložit příjem a vyčkat na posouzení.</p>\n<p>Rychlé schválení<br/>\nSchválení žádosti obvykle probíhá během několika hodin, což ocení ti, kteří potřebují peníze co nejdříve. Po schválení je částka rychle převedena na účet klienta.</p>\n<p>Přehledné splácení<br/>\nMožnost rozložit splátky až na 24 měsíců činí tento produkt přívětivým pro rozpočet většiny domácností. Každá měsíční splátka je pevná, což umožňuje snadnější plánování výdajů.</p>\n<p>Transparentnost<br/>\nZaplo Finance je známé svou transparentností – na stránkách ZaploNaSplátky.cz najdete přehledné kalkulačky, které vám přesně ukážou výši splátek, celkovou částku k zaplacení a úrokovou sazbu.</p>\n<p>Žádné skryté poplatky<br/>\nJednou z výhod této půjčky je absence skrytých poplatků. Klient platí pouze to, co je uvedeno v úvěrové smlouvě, a nemusí se bát žádných dodatečných nákladů.</p>\n<h2 id=\"na-co-si-dat-u-zaplonasplatky-cz-pozor\">Na co si dát u ZaploNaSplátky.cz pozor</h2>\n<p>Vyšší úroková sazba<br/>\nJak je u nebankovních půjček běžné, úroková sazba bývá vyšší než u bankovních produktů. To může být nevýhodné pro klienty, kteří mají možnost dosáhnout na výhodnější podmínky u své banky. Před sjednáním je tedy vhodné pečlivě zvážit, zda půjčku skutečně potřebujete a zda vám nebankovní řešení vyhovuje.</p>\n<p>Doložení příjmu<br/>\nPřestože Zaplo nevyžaduje zástavu nebo ručitele, klienti musí doložit svůj pravidelný příjem. To může být komplikací pro osoby s nepravidelnými příjmy, například OSVČ, kteří nemají jasně definované měsíční výdělky.</p>\n<p>Riziko předlužení<br/>\nPřestože je možnost rozložit splátky velkou výhodou, neodpovědné chování klienta (například sjednání více půjček najednou) může vést k problémům se splácením a dalšímu zadlužování.</p>\n<h2 id=\"pro-koho-je-zaplonasplatky-cz-a-pro-koho-ne\">Pro koho je ZaploNaSplátky.cz a pro koho ne</h2>\n<p>Půjčka od ZaploNaSplátky.cz je určena především pro klienty, kteří:</p>\n<ul>\n<li>Potřebují rychlý přístup k vyšší částce (10 000–60 000 Kč).</li>\n<li>Preferují rozložení splátek do delšího časového období.</li>\n<li>Nemají možnost získat půjčku v bance, například kvůli přísnějším podmínkám.</li>\n<li>Hledají jednoduchý a přehledný proces žádosti o půjčku.</li>\n</ul>\n<h2 id=\"zkusenosti-klientu\">Zkušenosti klientů</h2>\n<p>Zákazníci, kteří službu ZaploNaSplátky.cz využili, často zmiňují následující pozitivní zkušenosti:</p>\n<ul>\n<li>Rychlost vyřízení žádosti – Peníze mají na účtu již druhý den od podání žádosti.</li>\n<li>Přehlednost smluvních podmínek – Klienti oceňují, že podmínky jsou jasné a srozumitelné.</li>\n<li>Vstřícný zákaznický servis – Při dotazech nebo komplikacích klienti chválí ochotu a profesionalitu zákaznické podpory.</li>\n</ul>\n<p>Zaznívá ale i opak. Část uživatelů upozorňuje na vyšší úroky, což je u nebankovního sektoru běžné. Doporučují tedy pečlivě zvážit, zda je půjčka pro danou situaci nejvhodnějším řešením.</p>\n<h2 id=\"hlavni-prinosy-a-vlastnosti-zaplonasplatky-cz\">Hlavní přínosy a vlastnosti ZaploNaSplátky.cz</h2>\n<ol>\n<li>Rychlost a flexibilita – Peníze můžete mít k dispozici rychle, což je ideální při neočekávaných výdajích.</li>\n<li>Možnost rozložení splátek – Měsíční splátky lze nastavit podle vašich možností, což usnadňuje jejich splácení.</li>\n<li>Transparentní podmínky – Žádné skryté poplatky ani nepřehledné smluvní podmínky.</li>\n<li>Jednoduchost – Online proces je intuitivní a dostupný pro většinu klientů.</li>\n</ol>\n<h2 id=\"verdikt-vyplati-se-zaplonasplatky-cz\">Verdikt: vyplatí se ZaploNaSplátky.cz?</h2>\n<p>ZaploNaSplátky.cz představuje spolehlivé řešení pro klienty, kteří hledají nebankovní půjčku s možností dlouhodobého splácení. Silnou stránkou této služby je rychlost vyřízení, transparentní podmínky a flexibilita splátek. Počítejte ale s vyšší úrokovou sazbou, jakou mívají nebankovní půjčky.</p>\n<p>Pokud potřebujete rychle vyřešit finanční problém a splňuje vám podmínky tohoto produktu, ZaploNaSplátky.cz může být vhodnou volbou. Důležité je však zachovat zodpovědnost a pečlivě zvážit, zda půjčku skutečně potřebujete.</p>\n<p>Prošli jsme podmínky a jedno číslo v nich chybí. RPSN, tedy celková roční cena úvěru, není uvedené nikde. Recenze přitom mluví o transparentních podmínkách. Transparentní podmínky bez RPSN neexistují — je to jediné číslo, kterým se dvě půjčky dají porovnat.</p>\n<p>Rozložení do 24 měsíců splátku sníží, ale celkovou cenu zvýší. U částky do 60 000 Kč je rozdíl mezi krátkým a dlouhým splácením v tisících.</p>\n<p>A není uvedeno ani to, pod jakým dohledem poskytovatel působí. U nebankovní půjčky si to ověřte v registru České národní banky dřív, než podepíšete.</p>"
+ "body": "<p>U ZaploNaSplátky si půjčíte 25 000 Kč na deset měsíců a vrátíte 34 776 Kč. RPSN je 112,9 %. Proti jednorázovému <a href=\"/recenze-pujcky-zaplo/\">Zaplu</a> je to levnější, proti bance pořád mnohem dražší.</p>\n<p>Příklad, časté dotazy i sazebník jsme ověřili 27. 12. 2026. O půjčku jsme nežádali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co jsme zjistili</th></tr></thead><tbody><tr><td>Kdo půjčuje</td><td>Zaplo Finance s.r.o., Praha 1, zapsaná v seznamu ČNB</td></tr><tr><td>Výše půjčky</td><td>10 000 až 60 000 Kč</td></tr><tr><td>Doba splácení</td><td>3 až 12 měsíců</td></tr><tr><td>Úrok</td><td>78 % ročně, pevný</td></tr><tr><td>RPSN</td><td>112,9 %, nejvýš 113,6 %</td></tr><tr><td>Předčasné splacení</td><td>bez poplatku i náhrady nákladů</td></tr><tr><td>Kontakt</td><td>info@zaplonasplatky.cz</td></tr></tbody></table><figcaption>ZaploNaSplátky na jednu stránku, stav k 27. 12. 2026</figcaption></figure>\n<h2 id=\"kolik-zaplonasplatky-stoji\">Kolik ZaploNaSplátky stojí</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>25 000 Kč na 10 měsíců</th></tr></thead><tbody><tr><td>Měsíční splátka</td><td>3 478 Kč</td></tr><tr><td>Celkem vrátíte</td><td>34 776 Kč</td></tr><tr><td>Zaplatíte navíc</td><td><strong>9 776 Kč</strong></td></tr></tbody></table><figcaption>Příklad z webu, stav k 27. 12. 2026</figcaption></figure>\n<p>Cenu srazíte jen kratším splácením. Protože je předčasné splacení zdarma, posílejte při každé příležitosti víc.</p>\n<h2 id=\"co-stoji-zpozdeni\">Co stojí zpoždění</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Kdy</th><th>Co zaplatíte</th></tr></thead><tbody><tr><td>každý den</td><td>pokuta 0,1 % z dlužné jistiny a zákonný úrok z prodlení</td></tr><tr><td>31. den</td><td>300 Kč</td></tr><tr><td>61. den</td><td>600 Kč</td></tr><tr><td>91. den</td><td>900 Kč a věřitel může chtít celý dluh najednou</td></tr></tbody></table><figcaption>Sazebník ZaploNaSplátky, stav k 27. 12. 2026</figcaption></figure>\n<p>U dluhu 20 000 Kč dělá samotná pokuta 600 Kč za měsíc. Když víte, že nezaplatíte, ozvěte se předem.</p>\n<h2 id=\"co-se-zmeni-v-unoru-2027\">Co se změní v únoru 2027</h2>\n<p>Úvěry nad 20 000 Kč nebo delší než rok nesmí mít od 1. února 2027 RPSN nad 48 %. Dnešní příklad s 25 000 Kč a RPSN 112,9 % by neprošel. Pokud výdaj snese odklad, počkejte.</p>\n<h2 id=\"komu-se-zaplonasplatky-hodi\">Komu se ZaploNaSplátky hodí</h2>\n<p>Jen tomu, koho odmítla banka a kdo peníze vrátí během několika měsíců.</p>\n<p>Než podepíšete, zkuste <a href=\"/recenze-pujcka-od-air-bank-moderni-a-flexibilni-reseni-pro-kazdeho/\">Air Bank</a>, <a href=\"/recenze-mpujcka-od-mbank-flexibilni-bankovni-pujcka-bez-poplatku/\">mBank</a> nebo <a href=\"/recenze-home-credit/\">Home Credit</a>. Index odpovědného úvěrování u nich uvádí typickou sazbu 8 až 10 % ročně.</p>\n<p>Už teď nevycházíte s penězi? Zavolejte do bezplatné dluhové poradny dřív, než podepíšete další půjčku. Linka Člověka v tísni má číslo 770 600 800.</p>",
+ "faq": [
+  [
+   "Na jak dlouho ZaploNaSplátky půjčí?",
+   "Na 3 až 12 měsíců."
+  ],
+  [
+   "Kolik zaplatím za 25 000 Kč?",
+   "Na deset měsíců celkem 34 776 Kč, měsíčně 3 478 Kč."
+  ],
+  [
+   "Můžu půjčku splatit dřív?",
+   "Ano, bez poplatku a bez náhrady nákladů."
+  ],
+  [
+   "Jaký je rozdíl mezi Zaplem a ZaploNaSplátky?",
+   "Zaplo je krátkodobý úvěr s RPSN 1 141 %. ZaploNaSplátky má pevné měsíční splátky a RPSN 112,9 %."
+  ]
+ ],
+ "zdroje": [
+  [
+   "ZaploNaSplátky: příklad a dotazy (27. 12. 2026)",
+   "https://www.zaplonasplatky.cz/casto-kladene-otazky"
+  ],
+  [
+   "ZaploNaSplátky: sazebník (27. 12. 2026)",
+   "https://www.zaplonasplatky.cz/seznam-poplatku"
+  ],
+  [
+   "Index odpovědného úvěrování, listopad 2026, Člověk v tísni (27. 12. 2026)",
+   "https://www.clovekvtisni.cz/index-odpovedneho-uverovani-9433gp"
+  ],
+  [
+   "Rozbor zákona č. 217/2026 Sb., ARROWS (27. 12. 2026)",
+   "https://arws.cz/novinky-v-arrows/co-meni-novela-zakona-o-spotrebitelskem-uveru"
+  ]
+ ],
+ "porovnani": [
+  "recenze-pujcky-zaplo",
+  "recenze-pujcky-provident",
+  "recenze-home-credit"
+ ],
+ "overeno": "2026-12-27"
 }

@@ -1,9 +1,9 @@
 {
  "id": 3355,
  "path": "/recenze-pojistena-pujcka-bezpecne-a-flexibilni-reseni-vasich-financnich-potreb/",
- "title": "ProfiCredit recenze: RPSN 7,45 %, za 120 000 vrátíte 138 480",
+ "title": "PROFI CREDIT recenze: web nefunguje, půjčuje přes Razdva půjčku",
  "date": "2024-02-25T17:00:50Z",
- "modified": "2026-10-11T16:45:17Z",
+ "modified": "2026-12-27T13:21:17Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/proficredit-homepage-2026-10.webp",
   "alt": "ProfiCredit: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,50 +15,47 @@
   136
  ],
  "tags": [],
- "skore": 7,
- "shrnuti": "Produkt dřív známý jako Pojištěná půjčka dnes běží pod značkou PROFI CREDIT a patří k levnějším nebankovkám: 120 000 Kč na 48 měsíců vyjde na 138 480 Kč, tedy RPSN 7,45 %. Odložení splátek je zdarma. Pojištění schopnosti splácet plní přímo poskytovateli, ne vám.",
+ "skore": 2.0,
+ "shrnuti": "Web PROFI CREDIT je mimo provoz a zájemce posílá na Razdva půjčku stejné firmy. Příklad v reklamě má RPSN kolem 7 %, typický úrok je ale podle Indexu 68,82 % ročně. Známku jsme proto výrazně snížili.",
  "klady": [
-  "RPSN 7,45 % podle reprezentativního příkladu — na nebankovku nízko",
-  "Pevná úroková sazba 7,21 % p. a. po celou dobu",
-  "Odložení splátek zdarma",
-  "Splátka podle poskytovatele neobsahuje poplatky za doplňkové služby",
-  "Rozsah 10 000 až 250 000 Kč na 12 až 48 měsíců"
+  "Zavedený poskytovatel, za značkou stojí PROFI CREDIT Czech, a.s.",
+  "Podpora na bezplatné lince 800 800 646",
+  "Odložení splátek web v září uváděl zdarma"
  ],
  "zapory": [
-  "Značka „Pojištěná půjčka\" fakticky zanikla, doména neodpovídá — hledejte PROFI CREDIT",
-  "Pojistné plnění nejde vám, ale poskytovateli na úhradu dluhu",
-  "Sazba je reprezentativní, konkrétní nabídku dostanete až po posouzení",
-  "Žádost běží přes telefonát obchodníka, ne čistě online"
+  "Web nefunguje a podmínky si na něm neověříte",
+  "Typický úrok 68,82 % ročně, v reklamě jen kolem 7 %",
+  "Pojistné plnění jde věřiteli, ne vám"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 7,
-   "zduvodneni": "RPSN 7,45 % a pevná sazba 7,21 % p. a. Za 120 000 Kč na čtyři roky zaplatíte navíc 18 480 Kč — mezi nebankovkami výrazně podprůměrná cena.",
-   "zdroj": "ceník poskytovatele"
+   "hodnota": 3,
+   "zduvodneni": "Typická sazba 68,82 % ročně je daleko od příkladu v reklamě.",
+   "zdroj": "Index 11/2026, 27. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
-   "hodnota": 6,
-   "zduvodneni": "Žádost se dokončuje po telefonu s obchodníkem, ne celá online. Odložení splátek jde zdarma.",
-   "zdroj": "text recenze"
+   "hodnota": 3,
+   "zduvodneni": "Web je mimo provoz, žádost jde jen přes Razdva půjčku.",
+   "zdroj": "proficredit.cz, 27. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 6,
-   "zduvodneni": "Reprezentativní příklad je zveřejněný. Že pojistné plnění jde poskytovateli a ne klientovi, se ale z názvu produktu nepozná.",
-   "zdroj": "ceník poskytovatele"
+   "hodnota": 3,
+   "zduvodneni": "Reklamní příklad o skutečné ceně skoro nic neříká.",
+   "zdroj": "proficredit.cz a Index 11/2026, 27. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 7,
-   "zduvodneni": "PROFI CREDIT je zavedený nebankovní poskytovatel s dlouhou historií na trhu a smluvní dokumentací na webu.",
-   "zdroj": "text recenze"
+   "hodnota": 6,
+   "zduvodneni": "Zavedená firma s bezplatnou linkou, v Indexu dělená 26. z 37.",
+   "zdroj": "Index 11/2026, 27. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
-   "hodnota": 6,
-   "zduvodneni": "Pro toho, kdo chce střední částku na několik let a nedosáhne na banku. Na rychlou malou půjčku to není.",
+   "hodnota": 3,
+   "zduvodneni": "Pro současné klienty. Nový zájemce ať zkusí banku.",
    "zdroj": "text recenze"
   }
  ],
@@ -66,33 +63,67 @@
  "odkaz": "https://proficredit.cz/osobni-pujcka",
  "toc": [
   [
-   "zakladni-parametry-pojistene-pujcky",
-   "Základní parametry Pojištěné půjčky"
+   "proc-neverit-prikladu-z-reklamy",
+   "Proč nevěřit příkladu z reklamy"
   ],
   [
-   "co-pojistena-pujcka-umi",
-   "Co Pojištěná půjčka umí"
+   "co-byla-pojistena-pujcka",
+   "Co byla Pojištěná půjčka"
   ],
   [
-   "na-co-si-dat-u-pojistene-pujcky-pozor",
-   "Na co si dát u Pojištěné půjčky pozor"
+   "uz-splacite-profi-credit",
+   "Už splácíte PROFI CREDIT?"
   ],
   [
-   "pro-koho-je-pojistena-pujcka-a-pro-koho-ne",
-   "Pro koho je Pojištěná půjčka a pro koho ne"
+   "co-se-zmeni-v-unoru-2027",
+   "Co se změní v únoru 2027"
   ],
   [
-   "zkusenosti-klientu",
-   "Zkušenosti klientů"
-  ],
-  [
-   "hlavni-prinosy-a-vlastnosti-pojistene-pujcky",
-   "Hlavní přínosy a vlastnosti Pojištěné půjčky"
-  ],
-  [
-   "verdikt-vyplati-se-pojistena-pujcka",
-   "Verdikt: vyplatí se Pojištěná půjčka?"
+   "kam-jit-misto-toho",
+   "Kam jít místo toho"
   ]
  ],
- "body": "<p><strong>Reprezentativní příklad ProfiCreditu: úvěr 120 000 Kč na 48 měsíců, splátka 2 885 Kč, celkem zaplatíte 138 480 Kč. Pevná úroková sazba 7,21 % p. a., RPSN 7,45 %.</strong> Na nebankovní půjčku je to nízko — blíží se to bankovním sazbám.</p>\n<p><strong>Pozor na název.</strong> Tuhle recenzi jsme původně psali o značce „Pojištěná půjčka“; doména <code>pojistenapujcka.cz</code> už ale neodpovídá a produkt dnes běží pod jménem <strong>PROFI CREDIT</strong>. Půjčuje 10 000 až 250 000 Kč na 12 až 48 měsíců, odložení splátek je zdarma a splátka podle poskytovatele neobsahuje poplatky za doplňkové služby.</p>\n<p>Pojištění schopnosti splácet, po kterém se produkt jmenoval, funguje tak, že <strong>pojistné plnění jde přímo PROFI CREDITu</strong>, který ho připíše ve prospěch vaší úvěrové smlouvy — nedostanete tedy peníze na ruku, sníží se dluh. Ověřeno na webu poskytovatele 17. 9. 2026.</p>\n<p>Poskytovatelem je <strong>PROFI CREDIT Czech, a.s.</strong> (IČ 618 60 069, sídlo Praha 1, Thunovská 192/27). Nebankovní úvěry smí poskytovat jen licencovaná společnost pod dohledem <strong>České národní banky</strong>.</p>\n<h2 id=\"zakladni-parametry-pojistene-pujcky\">Základní parametry Pojištěné půjčky</h2>\n<ul>\n<li>Výše půjčky: od 10 000 Kč do 250 000 Kč.</li>\n<li>Doba splatnosti: od 12 do 96 měsíců (1–8 let), což nabízí velkou flexibilitu v rozložení splátek podle finančních možností klienta.</li>\n<li>Úroková sazba: od 7,9 % ročně, v závislosti na výši půjčky, době splatnosti a bonitě klienta.</li>\n<li>Pojištění schopnosti splácet: Součástí produktu je možnost sjednat pojištění, které kryje rizika jako ztráta zaměstnání, nemoc nebo úraz.</li>\n<li>Způsob sjednání: Online, telefonicky nebo osobně – rychlé a pohodlné sjednání bez zbytečné administrativy.</li>\n</ul>\n<p>Pojištěná půjčka je bezúčelová, což znamená, že finance lze využít na cokoliv – od rekonstrukce bydlení až po splnění osobních přání, jako je dovolená nebo nákup nového vybavení.</p>\n<h2 id=\"co-pojistena-pujcka-umi\">Co Pojištěná půjčka umí</h2>\n<p>Pojištění schopnosti splácet jako součást produktu<br/>\nHlavní výhodou této půjčky je možnost sjednání pojištění schopnosti splácet. To znamená, že v případě ztráty zaměstnání, pracovní neschopnosti, úrazu nebo jiných nepředvídaných událostí bude vaše půjčka pokryta pojišťovnou. Tím získáváte jistotu, že vaše závazky nezatíží vaši rodinu ani váš rozpočet.</p>\n<p>Rychlé sjednání a vyplacení peněz<br/>\nProces sjednání půjčky je rychlý a jednoduchý. Žádost lze vyplnit online během několika minut. Po schválení jsou peníze obvykle převedeny na účet klienta během 24 hodin, což je ideální pro urgentní potřeby.</p>\n<p>Flexibilní splatnost a výše půjčky<br/>\nRozsah půjčky od 10 000 Kč do 250 000 Kč s dobou splatnosti až 96 měsíců poskytuje dostatečnou flexibilitu. Klienti si mohou nastavit výši splátek tak, aby vyhovovala jejich rozpočtu a schopnosti splácet.</p>\n<p>Bezúčelovost půjčky<br/>\nPeníze z půjčky můžete využít na cokoliv, což ji činí univerzálním řešením pro různé životní situace, od pokrytí nečekaných výdajů po financování velkých projektů, jako je rekonstrukce nebo nákup auta.</p>\n<p>Transparentní podmínky<br/>\nPojištěná půjčka si zakládá na jasně nastavených podmínkách. Klienti předem vědí, kolik zaplatí, jaká je úroková sazba a jaké jsou celkové náklady na půjčku. Na webových stránkách je k dispozici kalkulačka, která usnadňuje orientaci v nabídce.</p>\n<p>Bez zajištění a ručitele<br/>\nPůjčka nevyžaduje žádné zajištění majetkem ani ručitele, což zjednodušuje proces schválení a zpřístupňuje půjčku širšímu okruhu klientů.</p>\n<p>Podpora při finančních potížích<br/>\nPokud se klient dostane do finančních potíží, je možné kontaktovat poskytovatele a domluvit se na individuálním řešení, jako je odklad splátek nebo refinancování.</p>\n<h2 id=\"na-co-si-dat-u-pojistene-pujcky-pozor\">Na co si dát u Pojištěné půjčky pozor</h2>\n<p>Vyšší náklady kvůli pojištění<br/>\nSjednání pojištění schopnosti splácet sice přináší klid a jistotu, ale zároveň zvyšuje celkové náklady na půjčku. Klienti by měli pečlivě zvážit, zda tuto ochranu skutečně potřebují, a spočítat si, kolik za ni zaplatí.</p>\n<p>Přísnější posouzení bonity<br/>\nJako u každé bankovní nebo nebankovní půjčky je třeba projít procesem schvalování, během kterého je posuzována bonita klienta. Lidé s nízkými příjmy nebo záznamy v registrech dlužníků mohou mít problém půjčku získat.</p>\n<p>Vyšší úrokové sazby oproti bankovním půjčkám<br/>\nI když jsou úroky Pojištěné půjčky poměrně konkurenceschopné, u bankovních úvěrů mohou být stále nižší. Je proto dobré porovnat nabídky a vybrat tu nejvýhodnější.</p>\n<p>Sankce za opožděné splácení<br/>\nJako u většiny půjček, i zde hrozí sankce za opožděné splácení. Pokud by klient nesplnil své závazky, může dojít k nárůstu dluhu o poplatky za prodlení.</p>\n<h2 id=\"pro-koho-je-pojistena-pujcka-a-pro-koho-ne\">Pro koho je Pojištěná půjčka a pro koho ne</h2>\n<p>Pojištěná půjčka je vhodná zejména pro:</p>\n<ul>\n<li>Lidi, kteří hledají jistotu při splácení – díky pojištění budou kryti v případě nečekaných životních událostí, jako je ztráta zaměstnání nebo nemoc.</li>\n<li>Ty, kteří potřebují flexibilní půjčku – nastavení výše splátek a doby splatnosti umožňuje přizpůsobit půjčku konkrétní situaci.</li>\n<li>Zájemce o univerzální bezúčelový úvěr – půjčku lze využít na cokoliv, bez nutnosti dokládat, na co byly peníze použity.</li>\n<li>Lidi, kteří hledají rychlé řešení – díky jednoduchému procesu sjednání a rychlému vyplacení peněz je půjčka vhodná pro urgentní potřeby.</li>\n</ul>\n<p>Naopak, pokud máte možnost získat bankovní půjčku s nižším úrokem, může být výhodnější zvolit tuto variantu.</p>\n<h2 id=\"zkusenosti-klientu\">Zkušenosti klientů</h2>\n<p>Klienti Pojištěné půjčky si často pochvalují:</p>\n<ul>\n<li>Pocit jistoty díky pojištění – mnozí oceňují, že v případě finančních problémů budou jejich závazky kryty.</li>\n<li>Flexibilitu splácení – možnost přizpůsobit splátky rozpočtu.</li>\n<li>Rychlost vyřízení – půjčka bývá schválena rychle a peníze jsou často na účtu ještě tentýž den.</li>\n<li>Transparentnost – klienti oceňují jasně stanovené podmínky a absenci skrytých poplatků.</li>\n</ul>\n<p>Mezi negativními zkušenostmi se objevují:</p>\n<ul>\n<li>Vyšší náklady na půjčku při sjednání pojištění, které mohou být překvapivé pro klienty, kteří si pečlivě nepřečtou smluvní podmínky.</li>\n<li>Přísnější požadavky na bonitu, což ztěžuje získání půjčky některým žadatelům.</li>\n</ul>\n<h2 id=\"hlavni-prinosy-a-vlastnosti-pojistene-pujcky\">Hlavní přínosy a vlastnosti Pojištěné půjčky</h2>\n<ol>\n<li>Pojištění schopnosti splácet – jistota pro nečekané životní situace.</li>\n<li>Rychlé a snadné sjednání online.</li>\n<li>Flexibilní výše splátek a délka splatnosti až 96 měsíců.</li>\n<li>Bezúčelovost – půjčku lze využít na cokoliv.</li>\n<li>Transparentní podmínky bez skrytých poplatků.</li>\n</ol>\n<h2 id=\"verdikt-vyplati-se-pojistena-pujcka\">Verdikt: vyplatí se Pojištěná půjčka?</h2>\n<p>Pojištěná půjčka představuje ideální řešení pro klienty, kteří chtějí mít jistotu, že v případě neočekávaných událostí budou jejich finanční závazky pokryty. Spojení klasického úvěru s možností pojištění schopnosti splácet zvyšuje atraktivitu tohoto produktu, zejména pro ty, kteří hledají flexibilitu a rychlost vyřízení.</p>\n<p>Pojištění ale půjčku prodraží. O kolik, to se nikde nedočtete. Pokud si však klient plánuje půjčku zodpovědně a je ochoten připlatit za pocit jistoty, Pojištěná půjčka je dobrým řešením.</p>\n<p>Prošli jsme podmínky a dvě čísla v nich nejsou. Celkovou cenu úvěru recenze neuvádí. A neuvádí ani cenu samotného pojištění, přestože právě ono je důvod, proč si tenhle produkt někdo vybere.</p>\n<p>Sazba od 7,9 % ročně je na nebankovní půjčku slušná. Jenže sazba není cena. Dokud nevíte, kolik celkem zaplatíte i s pojištěním, nemáte co s čím porovnat.</p>\n<p>Chybí i to, kdo půjčku poskytuje a pod čím dohledem. U nebankovního úvěru to patří k prvním věcem, které si má člověk ověřit.</p>"
+ "body": "<p>Na webu PROFI CREDIT najdete jen omluvu, že je dočasně mimo provoz, a odkaz na Razdva půjčku. Obě patří stejné firmě. V září tu byl příklad s RPSN 7,45 %, typický úrok Razdva půjčky je ale podle Indexu odpovědného úvěrování 68,82 % ročně.</p>\n<p>Web jsme zkoušeli 27. 12. 2026. Zářijový příklad pochází z naší kontroly 17. 9. 2026. O půjčku jsme nežádali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co jsme zjistili</th></tr></thead><tbody><tr><td>Kdo půjčuje</td><td>PROFI CREDIT Czech, a.s., Praha 1, IČO 61860069</td></tr><tr><td>Web k 27. 12. 2026</td><td>mimo provoz, odkaz na Razdva půjčku</td></tr><tr><td>Příklad v září</td><td>120 000 Kč na 48 měsíců, splátka 2 885 Kč</td></tr><tr><td>Celkem v příkladu</td><td>138 480 Kč, RPSN 7,45 %</td></tr><tr><td>Typický úrok podle Indexu</td><td>68,82 % ročně, nejvyšší 73 %</td></tr><tr><td>Kontakt</td><td>800 800 646, po–pá 8–18</td></tr></tbody></table><figcaption>PROFI CREDIT na jednu stránku, stav k 27. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/proficredit-mimo-provoz-2026-12.webp\" alt=\"Oznámení, že web PROFI CREDIT je dočasně nedostupný a odkazuje na Razdva půjčku\" loading=\"lazy\"><figcaption>Oznámení na webu PROFI CREDIT, stav k 27. 12. 2026.</figcaption></figure>\n<h2 id=\"proc-neverit-prikladu-z-reklamy\">Proč nevěřit příkladu z reklamy</h2>\n<p>Reprezentativní příklad ukazuje jednu možnou půjčku, ne tu vaši. Razdva půjčka sama uvádí RPSN od 7,43 do 212,32 %. Index sleduje, za kolik firma půjčuje typicky, a tam vychází skoro 69 % ročně. O ceně rozhodne až nabídka ve smlouvě.</p>\n<p>Splátky, menší půjčku i sankce rozebíráme v <a href=\"/recenze-pujcky-razdvapujcka/\">recenzi Razdva půjčky</a>.</p>\n<h2 id=\"co-byla-pojistena-pujcka\">Co byla Pojištěná půjčka</h2>\n<p>Pod tímto názvem se půjčka nabízela dřív a k úvěru šlo přidat pojištění schopnosti splácet. Když pojišťovna uzná událost, pošle peníze přímo věřiteli a ten je odečte od dluhu. Na ruku nic nedostanete. Ověřte si výluky a čekací dobu.</p>\n<h2 id=\"uz-splacite-profi-credit\">Už splácíte PROFI CREDIT?</h2>\n<p>Výpadek webu na smlouvě nic nemění. Posílejte splátky dál na účet uvedený ve smlouvě a schovávejte si potvrzení. Kdyby vám někdo e-mailem nebo SMS poslal jiné číslo účtu, nejdřív si ho ověřte na lince 800 800 646. Čerstvě podepsanou půjčku můžete do 14 dnů zrušit odstoupením.</p>\n<h2 id=\"co-se-zmeni-v-unoru-2027\">Co se změní v únoru 2027</h2>\n<p>Úvěry nad 20 000 Kč nebo delší než rok nesmí mít od 1. února 2027 RPSN nad 48 %. Typická půjčka by se do limitu nevešla, takže se vyplatí počkat.</p>\n<h2 id=\"kam-jit-misto-toho\">Kam jít místo toho</h2>\n<p>Než podepíšete, zkuste <a href=\"/recenze-pujcka-od-air-bank-moderni-a-flexibilni-reseni-pro-kazdeho/\">Air Bank</a>, <a href=\"/recenze-mpujcka-od-mbank-flexibilni-bankovni-pujcka-bez-poplatku/\">mBank</a> nebo <a href=\"/recenze-home-credit/\">Home Credit</a>. Index odpovědného úvěrování u nich uvádí typickou sazbu 8 až 10 % ročně.</p>\n<p>Už teď nevycházíte s penězi? Zavolejte do bezplatné dluhové poradny dřív, než podepíšete další půjčku. Linka Člověka v tísni má číslo 770 600 800.</p>",
+ "faq": [
+  [
+   "Proč nefunguje web PROFI CREDIT?",
+   "Firma uvádí technické důvody a dočasný výpadek. Kdy web spustí, nepíše."
+  ],
+  [
+   "Patří Razdva půjčka k PROFI CREDITu?",
+   "Ano, poskytuje ji stejná firma, PROFI CREDIT Czech, a.s."
+  ],
+  [
+   "Musím při výpadku webu dál splácet?",
+   "Ano. Smlouva platí dál, splátky posílejte na účet, který v ní stojí."
+  ],
+  [
+   "Vyplatí pojištění peníze mně?",
+   "Ne, pojistné plnění jde věřiteli a sníží váš dluh."
+  ]
+ ],
+ "zdroje": [
+  [
+   "PROFI CREDIT: oznámení o výpadku (27. 12. 2026)",
+   "https://www.proficredit.cz/"
+  ],
+  [
+   "Razdva půjčka: rozpětí RPSN a kontakt (23. 12. 2026)",
+   "https://www.razdvapujcka.cz/"
+  ],
+  [
+   "Index odpovědného úvěrování, listopad 2026, Člověk v tísni (27. 12. 2026)",
+   "https://www.clovekvtisni.cz/index-odpovedneho-uverovani-9433gp"
+  ],
+  [
+   "Rozbor zákona č. 217/2026 Sb., ARROWS (27. 12. 2026)",
+   "https://arws.cz/novinky-v-arrows/co-meni-novela-zakona-o-spotrebitelskem-uveru"
+  ]
+ ],
+ "porovnani": [
+  "recenze-pujcky-razdvapujcka",
+  "recenze-home-credit",
+  "recenze-pujcka-od-air-bank-moderni-a-flexibilni-reseni-pro-kazdeho"
+ ],
+ "overeno": "2026-12-27"
 }

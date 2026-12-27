@@ -1,101 +1,139 @@
 {
  "id": 3350,
  "path": "/recenze-pujcka-crediton-rychla-nebankovni-pujcka-pro-kratkodobe-financni-potreby/",
- "title": "CreditOn recenze: kalkulačka 44 %, v příkladu RPSN 5 629 %",
+ "title": "CreditOn recenze: nově AvaFin a výrazně nižší cena",
  "date": "2024-04-25T11:43:55Z",
- "modified": "2026-10-11T16:45:11Z",
+ "modified": "2026-12-27T13:21:17Z",
  "cover": {
-  "src": "/wp-content/uploads/2026/09/crediton-2026-09.webp",
-  "alt": "Úvodní stránka CreditOn, snímek z 17. 9. 2026",
-  "w": 1600,
-  "h": 1000
+  "src": "/wp-content/uploads/2026/12/avafin-homepage-2026-12.webp",
+  "alt": "Úvodní stránka AvaFin, nástupce CreditOnu",
+  "w": 1100,
+  "h": 639
  },
- "nazev": "CreditOn",
+ "nazev": "AvaFin (CreditOn)",
  "cats": [
   136
  ],
  "tags": [],
- "skore": 2,
- "shrnuti": "CreditOn ukazuje v kalkulačce měsíční sazbu 3,05 % a RPSN 44 %, zatímco jeho vlastní reprezentativní příklad počítá se 40 % měsíčně a maximálním RPSN 5 628,84 %. Ten rozpor je hlavní důvod k opatrnosti — před podpisem si nechte potvrdit RPSN pro svou částku a dobu.",
+ "skore": 3.0,
+ "shrnuti": "CreditOn se jmenuje AvaFin a zlevnil: místo 40 % měsíčně uvádí 3,05 %, RPSN nejvýš 44 %. Starý web crediton.cz ale dál ukazuje původní ceny. Smlouvu proto sjednávejte jen na avafin.cz a sazbu si v ní zkontrolujte.",
  "klady": [
-  "Úvěrový rámec lze čerpat opakovaně bez nové žádosti",
-  "Minimální doba trvání 61 dní, tedy delší než u mikropůjček na pár dní",
-  "Žádost online, kalkulačka ukazuje minimální měsíční platbu",
-  "Poskytovatel uvádí obchodní firmu i právní rámec podnikání"
+  "Nová cena 1 Kč denně za každých 1 000 Kč se snadno počítá",
+  "RPSN nejvýš 44 %, bez dalších poplatků při včasném splácení",
+  "Úrok platíte jen z vyčerpaných peněz",
+  "Licence ČNB"
  ],
  "zapory": [
-  "Kalkulačka uvádí 3,05 % měsíčně, reprezentativní příklad 40 % měsíčně — třináctinásobný rozdíl",
-  "Maximální RPSN podle vlastního příkladu 5 628,84 %",
-  "Maximální doba trvání úvěru je neurčitá, takže dluh může běžet bez konce",
-  "Z webu se nepozná, za jakých podmínek platí která sazba"
+  "Starý web pořád ukazuje 40 % měsíčně a RPSN 5 828 %",
+  "Úvěr nemá konec, dluh se dá táhnout roky",
+  "Za 25 dní zpoždění až 1 450 Kč nákladů na vymáhání",
+  "Web mluví o speciální nabídce pro nové klienty, konec neuvádí"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 2,
-   "zduvodneni": "Maximální RPSN 5 628,84 % podle vlastního příkladu. I inzerovaných 44 % je násobek bankovní půjčky.",
-   "zdroj": "ceník poskytovatele"
+   "hodnota": 4,
+   "zduvodneni": "RPSN 44 % je na nebankovní úvěr málo, banka ale půjčí za čtvrtinu.",
+   "zdroj": "avafin.cz, 27. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 6,
-   "zduvodneni": "Žádost online, opakované čerpání úvěrového rámce, kalkulačka s minimální platbou.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Úvěrový rámec do 50 000 Kč, žádost online, ověření přes Bankovní identitu.",
+   "zdroj": "avafin.cz, 27. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 2,
-   "zduvodneni": "Dvě neslučitelné sazby na jedné stránce bez vysvětlení, kdy platí která, je vážný nedostatek transparentnosti.",
-   "zdroj": "ceník poskytovatele"
+   "hodnota": 4,
+   "zduvodneni": "Nová cena je srozumitelná, starý web s jinými čísly ale mate.",
+   "zdroj": "avafin.cz a crediton.cz, 27. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 5,
-   "zduvodneni": "Poskytovatel se identifikuje obchodní firmou a odkazuje na zákon o spotřebitelském úvěru.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Licence ČNB, v Indexu 29. z 37 se dvěma hvězdami.",
+   "zdroj": "Index 11/2026, 27. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
-   "hodnota": 2,
-   "zduvodneni": "Jen pro toho, kdo si předem písemně vyjedná RPSN a celkovou částku. Bez toho se nedá odhadnout, co zaplatíte.",
+   "hodnota": 3,
+   "zduvodneni": "Na pár týdnů a menší částku, kterou určitě vrátíte.",
    "zdroj": "text recenze"
   }
  ],
  "zdroj": "reserse",
- "odkaz": "https://www.crediton.cz/",
+ "odkaz": "https://www.avafin.cz/",
  "toc": [
   [
-   "zakladni-parametry-pujcky-crediton",
-   "Základní parametry půjčky CreditOn"
+   "pozor-stary-web-ukazuje-stare-ceny",
+   "Pozor, starý web ukazuje staré ceny"
   ],
   [
-   "hlavni-vyhody-pujcky-crediton",
-   "Hlavní výhody půjčky CreditOn"
+   "kolik-avafin-stoji",
+   "Kolik AvaFin stojí"
   ],
   [
-   "slaba-mista-ktera-stoji-za-pozornost",
-   "Slabá místa, která stojí za pozornost"
+   "proc-nestaci-platit-minimum",
+   "Proč nestačí platit minimum"
   ],
   [
-   "komu-to-doporucime",
-   "Komu to doporučíme"
+   "co-stoji-zpozdeni",
+   "Co stojí zpoždění"
   ],
   [
-   "zkusenosti-klientu",
-   "Zkušenosti klientů"
+   "co-se-zmeni-v-unoru-2027",
+   "Co se změní v únoru 2027"
   ],
   [
-   "hlavni-prinosy-a-vlastnosti-pujcky-crediton",
-   "Hlavní přínosy a vlastnosti půjčky CreditOn"
-  ],
-  [
-   "kolik-crediton-opravdu-stoji-a-na-co-si-dat-pozor",
-   "Kolik CreditOn opravdu stojí a na co si dát pozor"
-  ],
-  [
-   "jak-to-dopadlo",
-   "Jak to dopadlo"
+   "komu-se-avafin-hodi",
+   "Komu se AvaFin hodí"
   ]
  ],
- "body": "<p><strong>Na webu CreditOnu jsou dvě velmi odlišná čísla vedle sebe.</strong> Kalkulačka u úvěrového limitu 50 000 Kč ukazuje <strong>měsíční sazbu 3,05 % a RPSN 44 %</strong>. Reprezentativní příklad pod ní ale počítá s <strong>úrokovou sazbou 40 % měsíčně</strong> a uvádí <strong>maximální RPSN 5 628,84 %</strong>.</p>\n<p>To není detail. Rozdíl mezi 3,05 % a 40 % měsíčně je třináctinásobek a z toho, co je na stránce, se nepozná, za jakých podmínek platí které. <strong>Než podepíšete, nechte si písemně potvrdit RPSN a celkovou splatnou částku pro vaši konkrétní částku a dobu.</strong></p>\n<p>CreditOn je úvěrový rámec: minimální doba trvání je 61 dní, maximální doba neurčitá, čerpáte a splácíte opakovaně. Poskytovatelem je podle údajů na webu <strong>AvaFin Czech s.r.o.</strong>, která uvádí, že podniká podle zákona o spotřebitelském úvěru — jako nebankovní poskytovatel tedy musí mít oprávnění <strong>České národní banky</strong>. Údaje ověřeny 17. 9. 2026.</p>\n<h2 id=\"zakladni-parametry-pujcky-crediton\">Základní parametry půjčky CreditOn</h2>\n<ul>\n<li>Výše půjčky: od 500 Kč do 20 000 Kč (pro nové klienty maximálně 8 000 Kč).</li>\n<li>Doba splatnosti: od 1 do 30 dnů s možností prodloužení splatnosti za poplatek.</li>\n<li>Úroková sazba a RPSN: Úrok závisí na výši půjčky a době splatnosti, přičemž RPSN bývá vyšší (často přes 200 %), což je typické pro krátkodobé půjčky.</li>\n<li>Poplatky: Všechny poplatky a náklady spojené s půjčkou jsou jasně uvedeny před podpisem smlouvy.</li>\n<li>Způsob výplaty: Peníze jsou převáděny na bankovní účet klienta.</li>\n<li>Forma půjčky: Bezúčelová – půjčku lze využít na cokoliv.</li>\n</ul>\n<p>CreditOn cílí především na klienty, kteří potřebují menší finanční částky a ocení rychlý proces vyřízení žádosti.</p>\n<h2 id=\"hlavni-vyhody-pujcky-crediton\">Hlavní výhody půjčky CreditOn</h2>\n<p>Rychlé schválení a výplata peněz<br/>\nCreditOn je známý svou rychlostí – žádost o půjčku můžete vyplnit online během několika minut a schválení probíhá téměř okamžitě. Peníze jsou na účtu klienta často ještě tentýž den, což je ideální pro urgentní situace.</p>\n<p>Jednoduchý proces sjednání<br/>\nCelý proces sjednání půjčky probíhá online, bez nutnosti osobní návštěvy nebo zdlouhavé administrativy. K žádosti stačí mít občanský průkaz, bankovní účet a doložit pravidelný příjem.</p>\n<p>Transparentní podmínky<br/>\nCreditOn si zakládá na férovosti a transparentnosti. Všechny náklady na půjčku jsou jasně uvedeny v kalkulačce na webu, takže klient přesně ví, kolik zaplatí.</p>\n<p>Možnost prodloužení splatnosti<br/>\nPokud klient není schopen půjčku splatit včas, může si za poplatek prodloužit dobu splatnosti. Tato flexibilita je užitečná pro ty, kteří se dostanou do neočekávaných finančních potíží.</p>\n<p>Bez ručitele a zástavy<br/>\nPůjčka CreditOn nevyžaduje ručitele ani zástavu, což zjednodušuje proces sjednání a zvyšuje dostupnost pro klienty.</p>\n<p>Dostupnost pro širší okruh klientů<br/>\nCreditOn poskytuje půjčky i klientům, kteří mají nižší bonitu nebo záznam v registru dlužníků. Důležité však je, aby klient prokázal schopnost půjčku splácet.</p>\n<p>Akce pro nové klienty<br/>\nCreditOn často nabízí zvýhodněné podmínky pro nové klienty – například první půjčku zdarma (bez úroků a poplatků) při včasném splacení.</p>\n<h2 id=\"slaba-mista-ktera-stoji-za-pozornost\">Slabá místa, která stojí za pozornost</h2>\n<p>Vysoké náklady na půjčku (RPSN)<br/>\nStejně jako u jiných mikropůjček, i zde jsou náklady na půjčku vyšší. RPSN dosahuje stovek procent, což z této půjčky činí dražší alternativu ke klasickým bankovním produktům. Je proto vhodná pouze pro krátkodobé financování.</p>\n<p>Krátká doba splatnosti<br/>\nMaximální doba splatnosti 30 dní může být problémem pro klienty, kteří potřebují více času na splacení. Pokud půjčku nesplatíte včas, můžete čelit vysokým sankcím nebo nákladům za prodloužení splatnosti.</p>\n<p>Poplatky za prodloužení splatnosti<br/>\nProdloužení splatnosti je zpoplatněno a může výrazně navýšit celkové náklady na půjčku.</p>\n<p>Nízký limit pro nové klienty<br/>\nPrvní půjčka je omezena maximální částkou 8 000 Kč, což může být nedostatečné pro některé finanční potřeby. Vyšší limity jsou dostupné až pro opakované klienty.</p>\n<p>Riziko předlužení<br/>\nSnadná dostupnost půjčky a rychlý proces sjednání mohou vést k tomu, že si klienti půjčují více, než jsou schopni splatit. To může vyústit ve finanční problémy.</p>\n<p>Nároky na doložení příjmu<br/>\nI když je CreditOn nebankovní společnost, stále vyžaduje doložení příjmu, což může být komplikace pro osoby bez pravidelného zaměstnání.</p>\n<h2 id=\"komu-to-doporucime\">Komu to doporučíme</h2>\n<p>Půjčka CreditOn je ideální pro:</p>\n<ul>\n<li>Lidi, kteří potřebují rychlé peníze na pokrytí krátkodobých výdajů, například na opravu spotřebiče, úhradu faktury nebo nečekané výdaje.</li>\n<li>Ty, kteří hledají krátkodobé řešení a jsou si jisti, že budou schopni půjčku splatit do 30 dnů.</li>\n<li>Nové klienty, kteří chtějí využít první půjčku zdarma.</li>\n<li>Zákazníky, kteří ocení rychlý proces sjednání a výplaty peněz.</li>\n<li>Ty, kteří nepotřebují vysoké částky – maximální půjčka je 20 000 Kč.</li>\n</ul>\n<p>Naopak není vhodná pro lidi, kteří hledají dlouhodobé financování nebo mají potíže se splácením svých závazků.</p>\n<h2 id=\"zkusenosti-klientu\">Zkušenosti klientů</h2>\n<p>Zákazníci CreditOn si často pochvalují:</p>\n<ul>\n<li>Rychlost schválení: Peníze jsou na účtu do několika hodin od podání žádosti.</li>\n<li>Transparentnost podmínek: Kalkulačka na webu umožňuje přesně spočítat náklady na půjčku.</li>\n<li>Akce pro nové klienty: První půjčka zdarma je oblíbenou volbou, pokud je splatná včas.</li>\n<li>Jednoduchý proces žádosti: Žádost o půjčku je intuitivní a zvládne ji každý.</li>\n</ul>\n<p>Mezi negativními zkušenostmi klienti uvádějí:</p>\n<ul>\n<li>Vysoké náklady na půjčku, pokud není splacena včas.</li>\n<li>Sankce za opožděné splácení, které mohou rychle navyšovat dluh.</li>\n<li>Nízký limit pro první půjčku, což může být nedostatečné pro větší výdaje.</li>\n</ul>\n<h2 id=\"hlavni-prinosy-a-vlastnosti-pujcky-crediton\">Hlavní přínosy a vlastnosti půjčky CreditOn</h2>\n<ol>\n<li>Rychlé schválení a výplata peněz do několika hodin.</li>\n<li>Snadný proces sjednání online bez nutnosti ručitele.</li>\n<li>Transparentní podmínky – bez skrytých poplatků.</li>\n<li>Možnost první půjčky zdarma pro nové klienty.</li>\n<li>Flexibilní doba splatnosti s možností prodloužení.</li>\n</ol>\n<h2 id=\"kolik-crediton-opravdu-stoji-a-na-co-si-dat-pozor\">Kolik CreditOn opravdu stojí a na co si dát pozor</h2>\n<p>RPSN recenze neuvádí žádným číslem, jen konstatuje, že náklady jsou u mikropůjček vyšší. To je málo. U půjčky na pár dní je RPSN jediné číslo, kterým se dá porovnat s konkurencí, a bez něj nevíte, kolik vrátíte.</p>\n<p>Splatnost 1 až 30 dnů je krátká. Znamená to, že peníze musíte vrátit prakticky z příští výplaty, a když to nevyjde, sáhnete po prodloužení.</p>\n<p>Kolik stojí odklad splátky, se z recenze nedozvíte. Přitom je to nejčastější situace, do které se dlužník dostane, a poskytovatelé si ji nechávají zaplatit.</p>\n<p>Noví klienti navíc dosáhnou nejvýš na 8 000 Kč. Kdo potřebuje víc, musí jinam nebo si nejdřív vybudovat historii, což znamená vzít si půjčku, kterou nepotřebuje.</p>\n<p>Půjčka na pár týdnů je nástroj na překlenutí, ne na vyřešení. Kdo jí zalepí díru v rozpočtu, bude za měsíc řešit tutéž díru o něco větší.</p>\n<h2 id=\"jak-to-dopadlo\">Jak to dopadlo</h2>\n<p>Půjčka CreditOn je vhodná pro klienty, kteří potřebují rychlé řešení svých finančních potřeb a hledají spolehlivého nebankovního poskytovatele. Její hlavní výhodou je rychlost a jednoduchost sjednání, přehledné podmínky a možnost využít akce na první půjčku zdarma. Proti tomu je nutné být opatrný při plánování splátek, protože vysoké náklady na půjčku a sankce za prodlení mohou způsobit další finanční problémy.</p>\n<p>Hledáte-li mikropůjčku na krátkodobé výdaje a jste si jisti, že ji dokážete včas splatit, CreditOn je dobrá volba. Půjčku však doporučujeme využívat s rozmyslem a pouze jako nouzové řešení.</p>"
+ "body": "<p>CreditOn už najdete pod jménem AvaFin a s novou cenou. Místo úroku 40 % měsíčně platíte 1 Kč denně za každých 1 000 Kč, tedy 3,05 % měsíčně. RPSN je nejvýš 44 %.</p>\n<p>Oba weby jsme porovnali 27. 12. 2026. O půjčku jsme nežádali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co jsme zjistili</th></tr></thead><tbody><tr><td>Kdo půjčuje</td><td>AvaFin Czech s.r.o., Praha 7, IČO 24849707, licence ČNB</td></tr><tr><td>Typ půjčky</td><td>úvěrový rámec, čerpáte opakovaně</td></tr><tr><td>Výše</td><td>1 000 až 50 000 Kč</td></tr><tr><td>Úrok</td><td>3,05 % měsíčně</td></tr><tr><td>Nejvyšší RPSN</td><td>44 %</td></tr><tr><td>Poplatky při včasném splácení</td><td>žádné</td></tr><tr><td>Doba trvání</td><td>nejméně 61 dní, konec stanovený není</td></tr><tr><td>Kontakt</td><td>222 200 523, po–pá 7–18</td></tr></tbody></table><figcaption>AvaFin (dříve CreditOn) na jednu stránku, stav k 27. 12. 2026</figcaption></figure>\n<h2 id=\"pozor-stary-web-ukazuje-stare-ceny\">Pozor, starý web ukazuje staré ceny</h2>\n<figure class=\"tabulka\"><table><thead><tr><th></th><th>avafin.cz</th><th>crediton.cz</th></tr></thead><tbody><tr><td>Úrok měsíčně</td><td>3,05 %</td><td>40 %</td></tr><tr><td>Nejvyšší RPSN</td><td>44 %</td><td>5 628,84 %</td></tr><tr><td>Příklad na 61 dní</td><td>40 000 Kč</td><td>20 000 Kč</td></tr><tr><td>Celkem vrátíte</td><td>42 480,67 Kč</td><td>36 266,67 Kč</td></tr><tr><td>Zaplatíte navíc</td><td><strong>2 480,67 Kč</strong></td><td><strong>16 266,67 Kč</strong></td></tr></tbody></table><figcaption>Příklady z obou webů, stav k 27. 12. 2026</figcaption></figure>\n<p>Ze stránky crediton.cz vás okno pošle na AvaFin. Když ho zavřete, kalkulačka dál počítá postaru. Žádost proto vyplňujte jen na avafin.cz a před podpisem ve smlouvě zkontrolujte, že úrok je 3,05 % měsíčně.</p>\n<p>Listopadový Index odpovědného úvěrování uvádí u AvaFinu typickou sazbu 36,6 % ročně. To nové ceně odpovídá.</p>\n<h2 id=\"kolik-avafin-stoji\">Kolik AvaFin stojí</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Vyčerpáte</th><th>Na 10 dní</th><th>Na 30 dní</th><th>Na 60 dní</th></tr></thead><tbody><tr><td>5 000 Kč</td><td>50 Kč</td><td>150 Kč</td><td>300 Kč</td></tr><tr><td>10 000 Kč</td><td>100 Kč</td><td>300 Kč</td><td>600 Kč</td></tr><tr><td>20 000 Kč</td><td>200 Kč</td><td>600 Kč</td><td>1 200 Kč</td></tr></tbody></table><figcaption>Náš orientační výpočet podle pravidla 1 Kč za den a 1 000 Kč, bez splácení během doby</figcaption></figure>\n<h2 id=\"proc-nestaci-platit-minimum\">Proč nestačí platit minimum</h2>\n<p>Smlouva nemá konec. Když platíte jen minimální splátku, dluh klesá pomalu a úrok běží dál. Určete si datum, do kdy peníze vrátíte, a splátku podle toho zvyšte.</p>\n<p>Od smlouvy můžete ze zákona odstoupit do 14 dnů bez udání důvodu. Vrátíte půjčené peníze a úrok za ty dny.</p>\n<h2 id=\"co-stoji-zpozdeni\">Co stojí zpoždění</h2>\n<p>Sazebník z dubna 2025 počítá s pokutou 0,1 % denně z dlužné částky a zákonným úrokem z prodlení. Přidává náklady na vymáhání: 150 Kč třetí den, po 500 Kč sedmý a čtrnáctý den, 200 Kč dvacátý a 100 Kč pětadvacátý den. Dohromady 1 450 Kč.</p>\n<h2 id=\"co-se-zmeni-v-unoru-2027\">Co se změní v únoru 2027</h2>\n<p>Úvěry nad 20 000 Kč nebo delší než rok nesmí mít od 1. února 2027 RPSN nad 48 %. AvaFin se s 44 % do limitu vejde.</p>\n<h2 id=\"komu-se-avafin-hodi\">Komu se AvaFin hodí</h2>\n<p>Tomu, kdo potřebuje menší částku na pár týdnů a ví, kdy ji vrátí. Na delší dobu je levnější banka.</p>\n<p>Než podepíšete, zkuste <a href=\"/recenze-pujcka-od-air-bank-moderni-a-flexibilni-reseni-pro-kazdeho/\">Air Bank</a>, <a href=\"/recenze-mpujcka-od-mbank-flexibilni-bankovni-pujcka-bez-poplatku/\">mBank</a> nebo <a href=\"/recenze-home-credit/\">Home Credit</a>. Index odpovědného úvěrování u nich uvádí typickou sazbu 8 až 10 % ročně.</p>\n<p>Už teď nevycházíte s penězi? Zavolejte do bezplatné dluhové poradny dřív, než podepíšete další půjčku. Linka Člověka v tísni má číslo 770 600 800.</p>",
+ "faq": [
+  [
+   "Co se stalo s CreditOnem?",
+   "Přejmenoval se na AvaFin. Půjčuje stejná firma, AvaFin Czech s.r.o."
+  ],
+  [
+   "Kolik zaplatím za 10 000 Kč na měsíc?",
+   "Zhruba 300 Kč podle pravidla 1 Kč denně za každých 1 000 Kč."
+  ],
+  [
+   "Proč crediton.cz ukazuje RPSN přes 5 000 %?",
+   "Na starém webu zůstaly původní ceny. Žádost vyplňujte na avafin.cz a sazbu zkontrolujte ve smlouvě."
+  ],
+  [
+   "Má AvaFin licenci?",
+   "Ano, uvádí oprávnění České národní banky k poskytování spotřebitelských úvěrů."
+  ]
+ ],
+ "zdroje": [
+  [
+   "AvaFin: cena a reprezentativní příklad (27. 12. 2026)",
+   "https://www.avafin.cz/"
+  ],
+  [
+   "CreditOn: původní kalkulačka (27. 12. 2026)",
+   "https://www.crediton.cz/"
+  ],
+  [
+   "AvaFin: sazebník poplatků z 23. 4. 2025 (27. 12. 2026)",
+   "https://media.crediton.cz/wp-content/uploads/2025/04/AvaFin_Sazebnik-poplatku_2025.04.23.pdf"
+  ],
+  [
+   "Index odpovědného úvěrování, listopad 2026, Člověk v tísni (27. 12. 2026)",
+   "https://www.clovekvtisni.cz/index-odpovedneho-uverovani-9433gp"
+  ],
+  [
+   "Rozbor zákona č. 217/2026 Sb., ARROWS (27. 12. 2026)",
+   "https://arws.cz/novinky-v-arrows/co-meni-novela-zakona-o-spotrebitelskem-uveru"
+  ]
+ ],
+ "porovnani": [
+  "recenze-pujcky-provident",
+  "recenze-pujcky-zaplo",
+  "recenze-home-credit"
+ ],
+ "overeno": "2026-12-27"
 }

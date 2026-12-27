@@ -1,9 +1,9 @@
 {
  "id": 3334,
  "path": "/recenze-pujcka-od-raiffeisenbank-spolehliva-bankovni-pujcka-s-sirokymi-moznostmi/",
- "title": "Raiffeisenbank půjčka recenze: RPSN 5,0 %, ale 70 % lidí má do 8,5 %",
+ "title": "Raiffeisenbank půjčka recenze: RPSN 5 %, ale typicky 11,6 %",
  "date": "2024-08-25T11:21:37Z",
- "modified": "2026-10-11T16:44:57Z",
+ "modified": "2026-12-27T13:21:17Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/raiffeisenbank-homepage-2026-10.webp",
   "alt": "Raiffeisenbank: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,49 +15,48 @@
   135
  ],
  "tags": [],
- "skore": 8,
- "shrnuti": "Raiffeisenbank uvádí pevnou sazbu 4,9 % p.a. a RPSN 5,0 % — za 400 000 Kč na osm let vrátíte 502 848 Kč. Sama ale zveřejňuje, že na úrok do 8,5 % dosáhlo 70 % klientů, takže inzerovaná sazba je spodní hranice. Ta otevřenost je vzácná a počítá se jí to k dobru.",
+ "skore": 7.5,
+ "shrnuti": "Raiffeisenbank je v Indexu odpovědného úvěrování třetí z 37 a předčasné splacení má zdarma. Reklamních 4,9 % dostane málokdo, u větších půjček se ale 74 % klientů vešlo do 8,5 %.",
  "klady": [
-  "Pevná sazba 4,9 % p.a. a RPSN 5,0 % v reprezentativním příkladu",
-  "Banka zveřejňuje rozložení skutečně poskytnutých sazeb, ne jen tu nejnižší",
-  "Žádné poplatky za sjednání ani předčasné splacení",
-  "Banka pod dohledem ČNB s pojištěnými vklady"
+  "Třetí místo z 37 v Indexu odpovědného úvěrování",
+  "Předčasné i částečné splacení zdarma",
+  "Zveřejňuje, jaké úroky klienti opravdu dostali",
+  "Sjednání online během chvíle"
  ],
  "zapory": [
-  "Inzerovaných 4,9 % je spodní hranice — 70 % klientů dostalo úrok do 8,5 %, tedy podstatně výš",
-  "Za 400 000 Kč vrátíte podle příkladu 502 848 Kč",
-  "Statistika se týká jen půjček od 250 tisíc, u menších částek bývá sazba vyšší",
-  "Posouzení bonity je přísnější než u nebankovních poskytovatelů"
+  "Typická sazba je podle Indexu 11,6 %, ne 4,9 %",
+  "U menších půjček banka rozdělení sazeb neuvádí",
+  "Potřebujete doložit příjem a mít čisté registry"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 8,
-   "zduvodneni": "RPSN 5,0 % v příkladu, realisticky spíš kolem 8,5 %. I tak je to zlomek ceny nebankovní půjčky.",
-   "zdroj": "ceník poskytovatele"
+   "hodnota": 7,
+   "zduvodneni": "400 000 Kč na 8 let při nejlepší sazbě vyjde na 502 848 Kč. Typická sazba je 11,6 %.",
+   "zdroj": "rb.cz a Index 11/2026, 27. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
-   "hodnota": 7,
-   "zduvodneni": "Sjednání online i na pobočce, bez poplatku za sjednání i předčasné splacení.",
-   "zdroj": "text recenze"
+   "hodnota": 8,
+   "zduvodneni": "Online sjednání, předčasné splacení bez poplatku.",
+   "zdroj": "rb.cz, 27. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
    "hodnota": 8,
-   "zduvodneni": "Banka sama zveřejňuje, jaké sazby klienti reálně dostali. To dělá málokdo a zaslouží si to plusový bod.",
-   "zdroj": "ceník poskytovatele"
+   "zduvodneni": "Banka ukazuje rozdělení skutečných sazeb i jejich strop.",
+   "zdroj": "rb.cz, 27. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 8,
-   "zduvodneni": "Banka pod dohledem ČNB, pojištěné vklady, dlouhá historie na trhu.",
-   "zdroj": "text recenze"
+   "hodnota": 9,
+   "zduvodneni": "Čtyři hvězdy v Indexu, 3. místo z 37.",
+   "zdroj": "Index 11/2026, 27. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
    "hodnota": 7,
-   "zduvodneni": "Pro každého, kdo projde posouzením bonity a potřebuje větší částku na delší dobu.",
+   "zduvodneni": "Hlavně pro půjčky nad 250 000 Kč a klienty se stálým příjmem.",
    "zdroj": "text recenze"
   }
  ],
@@ -65,37 +64,63 @@
  "odkaz": "https://espolupracecz.go2cloud.org/aff_c?offer_id=736&aff_id=18313&source=kr-raiffeisenbank",
  "toc": [
   [
-   "zakladni-parametry-pujcky-od-raiffeisenbank",
-   "Základní parametry půjčky od Raiffeisenbank"
+   "na-jaky-urok-dosahnete",
+   "Na jaký úrok dosáhnete"
   ],
   [
-   "vyhody-pujcky-od-raiffeisenbank",
-   "Výhody půjčky od Raiffeisenbank"
+   "kolik-stoji-predcasne-splaceni",
+   "Kolik stojí předčasné splacení"
   ],
   [
-   "co-nam-na-pujcka-od-raiffeisenbank-vadi",
-   "Co nám na Půjčka od Raiffeisenbank vadí"
+   "co-pripravit-pred-zadosti",
+   "Co připravit před žádostí"
   ],
   [
-   "komu-se-pujcka-od-raiffeisenbank-vyplati",
-   "Komu se Půjčka od Raiffeisenbank vyplatí"
+   "na-co-se-zeptat",
+   "Na co se zeptat"
   ],
   [
-   "zkusenosti-klientu",
-   "Zkušenosti klientů"
+   "raiffeisenbank-mbank-nebo-air-bank",
+   "Raiffeisenbank, mBank, nebo Air Bank?"
   ],
   [
-   "hlavni-prinosy-a-vlastnosti-pujcky-od-raiffeisenbank",
-   "Hlavní přínosy a vlastnosti půjčky od Raiffeisenbank"
-  ],
-  [
-   "kolik-pujcka-od-raiffeisenbank-stoji-a-na-co-si-dat-pozor",
-   "Kolik půjčka od Raiffeisenbank stojí a na co si dát pozor"
-  ],
-  [
-   "secteno-a-podtrzeno",
-   "Sečteno a podtrženo"
+   "komu-se-pujcka-hodi",
+   "Komu se půjčka hodí"
   ]
  ],
- "body": "<p><strong>Reprezentativní příklad Raiffeisenbank: 400 000 Kč na 96 měsíců, měsíční splátka 5 238 Kč, pevná sazba 4,9 % p.a., RPSN 5,0 %, celkem zaplatíte 502 848 Kč.</strong></p>\n<p>Banka k tomu ale zveřejňuje i to, co obvykle nikdo neuvádí — <strong>jaké sazby klienti opravdu dostali</strong>. U všech půjček od 250 tisíc poskytnutých mezi 1. 10. 2025 a 28. 2. 2026 dosáhlo <strong>70 % klientů na úrok do 8,5 % p.a.</strong> Inzerovaných 4,9 % je tedy spodní hranice, na kterou dosáhne menšina; realističtější je počítat s číslem kolem 8 %.</p>\n<p>Tahle otevřenost je plus, ne minus: díky ní si dokážete spočítat, co vás půjčka nejspíš bude stát, místo abyste se spolehli na číslo z reklamy. Raiffeisenbank je banka pod dohledem <strong>České národní banky</strong>, vklady jsou ze zákona pojištěné. Údaje z webu banky, ověřeno 17. 9. 2026.</p>\n<h2 id=\"zakladni-parametry-pujcky-od-raiffeisenbank\">Základní parametry půjčky od Raiffeisenbank</h2>\n<ul>\n<li>Výše půjčky: od 5 000 Kč do 2 000 000 Kč.</li>\n<li>Doba splatnosti: od 6 měsíců do 10 let – umožňuje rozložení splátek podle vašich finančních možností.</li>\n<li>Úroková sazba: od 4,9 % ročně (ověřeno 16. 9. 2026).</li>\n<li>RPSN: 5,0 % podle reprezentativního příkladu banky — půjčka 400 000 Kč na 96 měsíců se splátkou 5 238 Kč.</li>\n<li>Typ půjčky: Bezúčelová (lze využít na cokoliv).</li>\n<li>Poplatky: Půjčka je bez poplatků za sjednání, vedení účtu a předčasné splacení.</li>\n<li>Schválení půjčky: Obvykle do několika hodin, peníze jsou po schválení rychle převedeny na účet.</li>\n</ul>\n<p>Raiffeisenbank si klade za cíl nabídnout moderní půjčku, která kombinuje přehlednost, flexibilitu a výhodné podmínky, a to bez zbytečných skrytých poplatků.</p>\n<h2 id=\"vyhody-pujcky-od-raiffeisenbank\">Výhody půjčky od Raiffeisenbank</h2>\n<ol>\n<li>Bezúčelová půjčka – peníze na cokoliv<br/>\nHlavní výhodou této půjčky je, že nemusíte uvádět účel, na který peníze využijete. Můžete je použít na rekonstrukci, vybavení domácnosti, koupi auta, cestování nebo jiné výdaje.</li>\n<li>Nízké úrokové sazby<br/>\nS pevnou sazbou od 4,9 % ročně a RPSN 5,0 % patří půjčka od Raiffeisenbank mezi levnější bankovní produkty na českém trhu. Nižší sazby dosáhnete zejména při delší době splatnosti nebo vyšší částce půjčky.</li>\n<li>Flexibilita splácení\n<ul>\n<li>Možnost změny výše splátek: Během splácení můžete požádat o změnu výše měsíční splátky, pokud to vaše finanční situace vyžaduje.</li>\n<li>Mimořádné splátky a předčasné splacení: banka je u této půjčky uvádí bez poplatku. Zákon jí přitom umožňuje naúčtovat si náhradu účelně vynaložených nákladů, takže si podmínku ověřte ve smlouvě, než na ni budete spoléhat.</li>\n</ul>\n</li>\n<li>Refinancování stávajících půjček<br/>\nRaiffeisenbank umožňuje sloučení a refinancování stávajících půjček do jedné, čímž můžete ušetřit na úrocích a zjednodušit si správu svých finančních závazků.</li>\n<li>Rychlý proces sjednání<br/>\nPůjčka je schválena během několika hodin a peníze jsou klientovi k dispozici velmi rychle. Proces žádosti je intuitivní, a to jak na pobočce, tak přes internetové bankovnictví nebo mobilní aplikaci.</li>\n<li>Žádné skryté poplatky<br/>\nPůjčka je bez poplatků za sjednání, vedení účtu nebo předčasné splacení, což zajišťuje maximální transparentnost. Klienti platí pouze úroky z půjčené částky.</li>\n<li>Profesionální poradenství<br/>\nRaiffeisenbank poskytuje kvalitní zákaznickou podporu a odborné poradenství, které ocení zejména klienti, kteří potřebují detailní informace nebo pomoc s výběrem vhodného produktu.</li>\n</ol>\n<h2 id=\"co-nam-na-pujcka-od-raiffeisenbank-vadi\">Co nám na Půjčka od Raiffeisenbank vadí</h2>\n<p>Vyšší požadavky na bonitu klienta<br/>\nJako tradiční bankovní instituce si Raiffeisenbank zakládá na pečlivém posouzení schopnosti splácet. Klienti s nepravidelnými příjmy, nízkými příjmy nebo záznamy v registrech dlužníků mohou mít problém půjčku získat.</p>\n<p>Náročnější doložení příjmů<br/>\nPro schválení půjčky je nutné doložit výši příjmů. To může být komplikací zejména pro osoby samostatně výdělečně činné (OSVČ), které musí dodat například daňové přiznání.</p>\n<p>Úroková sazba závisí na bonitě klienta<br/>\nNejnižší sazbu od 4,9 % získají pouze klienti s výbornou platební historií a vysokou bonitou. O kolik se sazba zvedne u průměrné bonity, banka veřejně neuvádí. Pro klienty s vyšší rizikovostí může být sazba vyšší.</p>\n<p>Omezené možnosti pro klienty bez účtu v Raiffeisenbank<br/>\nI když lze půjčku sjednat, pokud nemáte účet u Raiffeisenbank, pro klienty banky bývají podmínky výhodnější. Je proto výhodné stát se klientem banky předem.</p>\n<p>Zaměření na vyšší půjčky<br/>\nDolní hranice se mezitím posunula na 5 000 Kč, takže banka pokryje i menší výdaje — dřív začínala až na dvaceti tisících.</p>\n<h2 id=\"komu-se-pujcka-od-raiffeisenbank-vyplati\">Komu se Půjčka od Raiffeisenbank vyplatí</h2>\n<p>Půjčka od Raiffeisenbank je rozumnou volbou pro:</p>\n<ul>\n<li>Klienty s dobrou bonitou: Pokud máte stabilní příjem a dobrou finanční historii, můžete získat výhodné podmínky.</li>\n<li>Ty, kteří hledají větší půjčku: Díky maximální částce až 2 000 000 Kč je půjčka vhodná i pro větší projekty, jako je rekonstrukce nebo koupě auta.</li>\n<li>Zájemce o transparentní bankovní produkt: Raiffeisenbank je známá svou férovostí a přehlednými podmínkami.</li>\n<li>Klienty, kteří chtějí refinancovat své závazky: Banka nabízí atraktivní podmínky pro refinancování a konsolidaci.</li>\n<li>Lidi, kteří ocení flexibilitu splácení: Možnost změny splátek nebo předčasného splacení zdarma je ideální pro ty, kteří chtějí mít kontrolu nad svými financemi.</li>\n</ul>\n<h2 id=\"zkusenosti-klientu\">Zkušenosti klientů</h2>\n<p>Klienti Raiffeisenbank si často pochvalují:</p>\n<ul>\n<li>Přehledné podmínky: Žádné skryté poplatky a jasně definované náklady půjčky.</li>\n<li>Rychlost schválení: Peníze jsou na účtu obvykle během jednoho dne od schválení žádosti.</li>\n<li>Flexibilitu splácení: Možnost mimořádných splátek zdarma a přizpůsobení splátek podle aktuální situace.</li>\n<li>Úrokové sazby: Klienti s dobrou bonitou často získají velmi výhodné podmínky.</li>\n</ul>\n<p>Proti tomu, někteří klienti uvádějí jako nevýhodu vyšší požadavky na doložení příjmů a delší proces pro osoby samostatně výdělečně činné.</p>\n<h2 id=\"hlavni-prinosy-a-vlastnosti-pujcky-od-raiffeisenbank\">Hlavní přínosy a vlastnosti půjčky od Raiffeisenbank</h2>\n<ol>\n<li>Pevná úroková sazba od 4,9 % ročně, RPSN 5,0 %.</li>\n<li>Bezúčelová půjčka s flexibilní splatností až na 10 let.</li>\n<li>Možnost předčasného splacení zdarma.</li>\n<li>Široká nabídka výše půjček od 5 000 Kč do 2 000 000 Kč.</li>\n<li>Transparentnost – žádné skryté poplatky.</li>\n</ol>\n<h2 id=\"kolik-pujcka-od-raiffeisenbank-stoji-a-na-co-si-dat-pozor\">Kolik půjčka od Raiffeisenbank stojí a na co si dát pozor</h2>\n<p>Sazba 4,9 % ročně a RPSN 5,0 % platí podle reprezentativního příkladu, tedy pro půjčku 400 000 Kč na 96 měsíců. Na nižší částce nebo kratší splatnosti čekejte víc — a o kolik, banka předem neřekne.</p>\n<p>Rozsah od 5 000 Kč do 2 000 000 Kč a splatnost od 6 měsíců do 10 let pokryjí od menšího nákupu po rekonstrukci. U delší splatnosti si ale spočítejte celkovou zaplacenou částku, ne měsíční splátku — prodloužení o dva roky splátku sníží a celek zdraží.</p>\n<p>Do nákladů patří i případné pojištění schopnosti splácet, které banky často nabízejí spolu s úvěrem. Recenze ho nezmiňuje, ale na splátce se projeví.</p>\n<p>Raiffeisenbank má licenci České národní banky, která nad ní zároveň vykonává dohled. Na úvěr se proto vztahuje zákon o spotřebitelském úvěru — včetně práva odstoupit od smlouvy do čtrnácti dnů bez udání důvodu.</p>\n<p>Splatit předčasně jde ze zákona kdykoli, banka si za to ale může naúčtovat náhradu účelně vynaložených nákladů. Zeptejte se na ni dřív, než podepíšete.</p>\n<h2 id=\"secteno-a-podtrzeno\">Sečteno a podtrženo</h2>\n<p>Půjčka od Raiffeisenbank je kvalitní bankovní produkt, který spojuje výhodné podmínky, přehlednost a flexibilitu. Díky možnosti přizpůsobit splácení, atraktivním úrokovým sazbám a transparentním podmínkám je vhodná pro spoustu klientů, kteří hledají spolehlivou půjčku na větší finanční projekty nebo konsolidaci závazků.</p>\n<p>Ačkoliv je schválení podmíněno vyššími nároky na bonitu a doložení příjmů, klienti s dobrou finanční historií mohou dosáhnout na výhodné podmínky, které konkurenční produkty jen těžko překonají.</p>"
+ "body": "<p>Raiffeisenbank ukazuje úrok od 4,9 % ročně a RPSN 5 %. Zároveň poctivě přiznává, kolik lidí se k nízké sazbě dostane: u půjček od 250 000 Kč mělo 74 % klientů úrok do 8,5 %.</p>\n<p>Web banky jsme ověřili 27. 12. 2026. O půjčku jsme nežádali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co jsme zjistili</th></tr></thead><tbody><tr><td>Kdo půjčuje</td><td>Raiffeisenbank, banka pod dohledem ČNB</td></tr><tr><td>Výše půjčky</td><td>až 2 000 000 Kč</td></tr><tr><td>Úrok</td><td>od 4,9 %, podle banky nejvýš 17,9 % ročně</td></tr><tr><td>Příklad</td><td>400 000 Kč na 96 měsíců, splátka 5 238 Kč</td></tr><tr><td>Celkem v příkladu</td><td>502 848 Kč, RPSN 5,0 %</td></tr><tr><td>Typická sazba podle Indexu</td><td>11,6 % ročně</td></tr><tr><td>Předčasné splacení</td><td>zdarma</td></tr></tbody></table><figcaption>Minutová půjčka Raiffeisenbank na jednu stránku, stav k 27. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/raiffeisenbank-pujcka-2026-12.webp\" alt=\"Stránka Minutové půjčky Raiffeisenbank s úrokem od 4,9 procenta\" loading=\"lazy\"><figcaption>Minutová půjčka na webu Raiffeisenbank, stav k 27. 12. 2026.</figcaption></figure>\n<h2 id=\"na-jaky-urok-dosahnete\">Na jaký úrok dosáhnete</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Úrok ročně</th><th>Kolik klientů ho dostalo</th></tr></thead><tbody><tr><td>do 8,5 %</td><td>74 %</td></tr><tr><td>8,5 až 10 %</td><td>11 %</td></tr><tr><td>nad 10 %</td><td>16 %</td></tr></tbody></table><figcaption>Půjčky od 250 000 Kč z dubna až září 2026 podle Raiffeisenbank, součet je zaokrouhlený</figcaption></figure>\n<p>Čísla platí jen pro velké půjčky. Listopadový Index odpovědného úvěrování uvádí typickou sazbu 11,6 % ročně, takže u menší částky čekejte víc než v reklamě.</p>\n<p>Zdroje se liší i v horní hranici: banka píše 17,9 %, Index 30 %. Rozhoduje úrok a RPSN ve vaší smlouvě.</p>\n<h2 id=\"kolik-stoji-predcasne-splaceni\">Kolik stojí předčasné splacení</h2>\n<p>Nic. Banka na webu uvádí, že půjčku můžete kdykoli splatit celou nebo zčásti zdarma. Prémie od zaměstnavatele nebo vratka daně vám tak zkrátí dluh bez poplatku.</p>\n<h2 id=\"co-pripravit-pred-zadosti\">Co připravit před žádostí</h2>\n<ul><li>Občanský průkaz a doklad o příjmu.</li><li>Seznam současných splátek.</li><li>Nabídku aspoň od jedné další banky na stejnou částku a dobu.</li></ul>\n<h2 id=\"na-co-se-zeptat\">Na co se zeptat</h2>\n<p>Je v ceně pojištění schopnosti splácet? Je dobrovolné a zvyšuje splátku. Nechte si ukázat nabídku s ním i bez něj a porovnejte celkovou částku.</p>\n<p>Od smlouvy můžete do 14 dnů odstoupit bez udání důvodu.</p>\n<h2 id=\"raiffeisenbank-mbank-nebo-air-bank\">Raiffeisenbank, mBank, nebo Air Bank?</h2>\n<p>Raiffeisenbank skončila v Indexu třetí, <a href=\"/recenze-pujcka-od-air-bank-moderni-a-flexibilni-reseni-pro-kazdeho/\">Air Bank</a> a <a href=\"/recenze-mpujcka-od-mbank-flexibilni-bankovni-pujcka-bez-poplatku/\">mBank</a> se dělí o čtvrté místo. Obě mají nižší typickou sazbu, 9,9 a 8,07 % ročně. Rozdíl ve službách je malý, vyberte si podle konkrétní nabídky.</p>\n<h2 id=\"komu-se-pujcka-hodi\">Komu se půjčka hodí</h2>\n<p>Tomu, kdo si půjčuje čtvrt milionu a víc, má stálý příjem a chce splácet rychleji bez poplatku.</p>",
+ "faq": [
+  [
+   "Jaký úrok má půjčka Raiffeisenbank?",
+   "Od 4,9 % ročně. Podle Indexu je typická sazba 11,6 %."
+  ],
+  [
+   "Je předčasné splacení zdarma?",
+   "Ano, banka uvádí celé i částečné splacení bez poplatku."
+  ],
+  [
+   "Kolik zaplatím za 400 000 Kč?",
+   "V příkladu banky 5 238 Kč měsíčně po 96 měsíců, celkem 502 848 Kč."
+  ],
+  [
+   "Kolik si můžu u Raiffeisenbank půjčit?",
+   "Až 2 000 000 Kč."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Raiffeisenbank: Minutová půjčka (27. 12. 2026)",
+   "https://www.rb.cz/osobni/pujcky/minutova-pujcka"
+  ],
+  [
+   "Index odpovědného úvěrování, listopad 2026, Člověk v tísni (27. 12. 2026)",
+   "https://www.clovekvtisni.cz/index-odpovedneho-uverovani-9433gp"
+  ]
+ ],
+ "porovnani": [
+  "recenze-mpujcka-od-mbank-flexibilni-bankovni-pujcka-bez-poplatku",
+  "recenze-pujcka-od-air-bank-moderni-a-flexibilni-reseni-pro-kazdeho",
+  "recenze-pujcka-od-ceske-sporitelny-spolehlivy-a-flexibilni-bankovni-uver-pro-kazdeho"
+ ],
+ "overeno": "2026-12-27"
 }

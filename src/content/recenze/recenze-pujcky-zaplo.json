@@ -1,9 +1,9 @@
 {
  "id": 3264,
  "path": "/recenze-pujcky-zaplo/",
- "title": "Zaplo recenze: RPSN 1141 %, za 16 000 Kč vrátíte 19 680",
+ "title": "Zaplo recenze: za 10 000 Kč na měsíc vrátíte 12 300 Kč",
  "date": "2024-05-21T19:00:03Z",
- "modified": "2026-12-23T12:00:00Z",
+ "modified": "2026-12-27T13:21:17Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/zaplo-homepage-2026-10.webp",
   "alt": "Zaplo: úvodní stránka webu, stav k 11. 10. 2026",
@@ -15,48 +15,47 @@
   136
  ],
  "tags": [],
- "skore": 3,
- "shrnuti": "Zaplo si za 16 000 Kč na 30 dní účtuje 3 680 Kč, což dělá RPSN 1141 % a roční sazbu 279,83 % podle jeho vlastního reprezentativního příkladu. První půjčku zdarma, kterou bývala známá, dnes na webu neinzeruje. Vyřízení je rychlé a online, ale cena je jedna z nejvyšších, jaké se u nás dají potkat.",
+ "skore": 3.0,
+ "shrnuti": "Zaplo pošle peníze rychle, ale draze: za 10 000 Kč na 30 dní vrátíte 12 300 Kč. Kdo platí jen minimální splátky, zaplatí za rok 31 144 Kč. První půjčka zdarma už na webu není.",
  "klady": [
-  "Vyřízení plně online a peníze obvykle týž den",
-  "Splatnost i částku vidíte v kalkulačce před podáním žádosti",
-  "Poskytovatel má licenci ČNB a reprezentativní příklad uvádí přehledně"
+  "Cenu i sankce ukazuje veřejně",
+  "Předčasné splacení bez poplatku",
+  "Zápis v seznamu ČNB"
  ],
  "zapory": [
-  "RPSN 1141 % a roční úroková sazba 279,83 % podle vlastního příkladu Zapla",
-  "Za 16 000 Kč na měsíc zaplatíte navíc 3 680 Kč",
-  "První půjčku zdarma už neinzeruje, ačkoli se s ní značka spojuje",
-  "Splatnost jen do 30 dnů, takže na větší výdaj se nehodí"
+  "Úrok 279,83 % ročně, RPSN 1 141 %",
+  "Při minimálních splátkách vrátíte za rok trojnásobek",
+  "První půjčka zdarma už není"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 1,
-   "zduvodneni": "RPSN 1141 % a 279,83 % ročně podle vlastního reprezentativního příkladu. Za měsíc zaplatíte navíc 23 % z půjčené částky.",
-   "zdroj": "ceník poskytovatele"
+   "zduvodneni": "10 000 Kč na měsíc stojí 2 300 Kč, při minimálních splátkách na rok 21 144 Kč.",
+   "zdroj": "zaplo.cz, 27. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 7,
-   "zduvodneni": "Vyřízení online, peníze obvykle týž den, kalkulačka ukazuje cenu předem.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Žádost online i v mobilu, vrátíte najednou nebo po částech.",
+   "zdroj": "zaplo.cz, 27. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 5,
-   "zduvodneni": "Reprezentativní příklad je na webu vidět, cena prodloužení splatnosti ale ne. Chybí i dřívější akce pro nové klienty.",
-   "zdroj": "ceník poskytovatele"
+   "hodnota": 6,
+   "zduvodneni": "Oba příklady i sazebník jsou veřejné.",
+   "zdroj": "zaplo.cz, 27. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 6,
-   "zduvodneni": "Zaplo Finance s.r.o. má licenci ČNB, smluvní podmínky jsou dostupné.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Zápis u ČNB, v Indexu dělené 24. místo z 37.",
+   "zdroj": "Index 11/2026, 27. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
-   "hodnota": 3,
-   "zduvodneni": "Jen pro krátkodobý výpadek u toho, kdo má jistotu, že do 30 dnů splatí. Na cokoli většího je to špatná volba.",
+   "hodnota": 2,
+   "zduvodneni": "Jen na pár dní a s jistotou, že peníze vrátíte.",
    "zdroj": "text recenze"
   }
  ],
@@ -64,41 +63,71 @@
  "odkaz": "https://espolupracecz.go2cloud.org/aff_c?offer_id=372&aff_id=18313&source=kr-zaplo",
  "toc": [
   [
-   "hlavni-parametry-pujcky-zaplo",
-   "Hlavní parametry půjčky Zaplo"
+   "past-minimalni-splatky",
+   "Past minimální splátky"
   ],
   [
-   "vyhody-pujcky-zaplo",
-   "Výhody půjčky Zaplo"
+   "je-prvni-pujcka-od-zapla-zdarma",
+   "Je první půjčka od Zapla zdarma?"
   ],
   [
-   "na-co-si-dat-pozor",
-   "Na co si dát pozor"
+   "co-stoji-zpozdeni",
+   "Co stojí zpoždění"
   ],
   [
-   "jak-pozadat-o-pujcku-zaplo",
-   "Jak požádat o půjčku Zaplo?"
+   "co-se-zmeni-v-unoru-2027",
+   "Co se změní v únoru 2027"
   ],
   [
-   "splaceni-pujcky-zaplo",
-   "Splácení půjčky Zaplo"
-  ],
-  [
-   "podminky-pro-ziskani-pujcky-zaplo",
-   "Podmínky pro získání půjčky Zaplo"
-  ],
-  [
-   "komu-to-doporucime",
-   "Komu to doporučíme"
-  ],
-  [
-   "kolik-zaplo-opravdu-stoji-a-na-co-si-dat-pozor",
-   "Kolik Zaplo opravdu stojí a na co si dát pozor"
-  ],
-  [
-   "jak-to-dopadlo",
-   "Jak to dopadlo"
+   "vyplati-se-zaplo",
+   "Vyplatí se Zaplo?"
   ]
  ],
- "body": "<p><strong>Reprezentativní příklad, který Zaplo uvádí na svém webu: 16 000 Kč na 30 dní, pevná roční úroková sazba 279,83 %, RPSN 1141 %.</strong> Celkem vrátíte <strong>19 680 Kč</strong>, tedy o 3 680 Kč víc, než jste si půjčili — za jeden měsíc.</p>\n<p>Půjčku zdarma pro nové klienty, kvůli které byla Zaplo známá, dnes na svém webu neinzeruje: k 17. 9. 2026 se tam slovo „zdarma“ ani nulová sazba nevyskytuje a příklad výše je uvedený pod záložkou <em>první půjčka</em>.</p>\n<p>Zaplo.cz je jeden z nejznámějších nebankovních poskytovatelů krátkodobých půjček u nás. Vyřízení je rychlé a online — cena za tu rychlost je ale právě v čísle nahoře.</p>\n<p>Poskytovatelem je <strong>Zaplo Finance s.r.o.</strong> Nebankovní poskytovatel spotřebitelského úvěru musí mít ze zákona oprávnění od <strong>České národní banky</strong>; zápis konkrétní firmy si můžete ověřit v registru ČNB.</p>\n<p>Zaplo se zaměřuje na rychlost, jednoduchost a dostupnost, takže si o <a href=\"/finance/pujcky/\">půjčku</a> může zažádat téměř každý, kdo splní základní podmínky. Tento produkt je určen hlavně pro krátkodobé půjčení menších částek, a díky automatizovanému procesu je možné získat peníze do několika minut.</p>\n<p>V téhle recenzi jsme se detailně podíváme na parametry půjčky Zaplo, její výhody, nevýhody, postup žádosti a splácení. Zjistíte také, pro koho je půjčka nejvhodnější a jaké má specifické vlastnosti.</p>\n<p><iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/7u0-hJk1jv0?si=OhQc8Q6Fd8EILjb5\" title=\"YouTube video player\"></iframe></p>\n<h2 id=\"hlavni-parametry-pujcky-zaplo\">Hlavní parametry půjčky Zaplo</h2>\n<h3>Specifikace půjčky:</h3>\n<ul>\n<li>Výše půjčky: od 1 000 Kč do 30 000 Kč</li>\n<li>Doba splatnosti: 7 až 30 dní s možností prodloužení</li>\n<li>Úroková sazba: pevná 279,83 % ročně, a to i u první půjčky</li>\n<li>RPSN: 1 141 %</li>\n<li>Poplatky: transparentní a předem jasné, bez skrytých nákladů</li>\n<li>Vyřízení půjčky: online, rychlé a bez zbytečného papírování</li>\n<li>Způsob vyplacení: převod na bankovní účet</li>\n</ul>\n<h2 id=\"vyhody-pujcky-zaplo\">Výhody půjčky Zaplo</h2>\n<ol>\n<li>Rychlost vyřízení: Peníze můžete mít na účtu již do 15 minut od schválení žádosti. Proces je plně automatizovaný.</li>\n<li>Jednoduchá online žádost: Půjčku si sjednáte kompletně online z pohodlí domova. Není potřeba žádné papírování nebo osobní návštěva pobočky.</li>\n<li>Transparentní podmínky: Žádné skryté poplatky – vše je jasně uvedeno ještě před schválením půjčky.</li>\n<li>Možnost prodloužení splatnosti: Pokud nemůžete půjčku splatit včas, můžete si za poplatek prodloužit splatnost až o 30 dní.</li>\n<li>Široká dostupnost: Půjčka je dostupná téměř každému, kdo má pravidelný příjem a splní základní podmínky.</li>\n<li>Flexibilní částky: Možnost půjčit si menší částky už od 1 000 Kč, což je ideální pro pokrytí drobných výdajů.</li>\n</ol>\n<h2 id=\"na-co-si-dat-pozor\">Na co si dát pozor</h2>\n<ol>\n<li>RPSN 1 141 % už u první půjčky: Zaplo ho uvádí v reprezentativním příkladu první půjčky. Dřívější nabídka zdarma na webu není.</li>\n<li>Minimální splátky: Když 10 000 Kč splácíte rok po minimálních částkách, zaplatíte podle příkladu na webu celkem 31 144 Kč.</li>\n<li>Krátká doba splatnosti: Standardní splatnost je 7–30 dní, což může být pro někoho příliš krátká doba.</li>\n<li>Poplatek za prodloužení: I když je možné splatnost prodloužit, tato služba je zpoplatněná a může půjčku prodražit.</li>\n<li>Nevhodná pro dlouhodobé financování: Zaplo je určeno pro krátkodobé půjčky, ne pro dlouhodobé úvěry.</li>\n</ol>\n<h2 id=\"jak-pozadat-o-pujcku-zaplo\">Jak požádat o půjčku Zaplo?</h2>\n<h3>Krok za krokem: Jak získat půjčku od Zaplo?</h3>\n<ol>\n<li>Vyplnění žádosti:\n<ul>\n<li>Na webových stránkách Zaplo si pomocí posuvníku zvolíte výši půjčky a dobu splatnosti.</li>\n<li>Vyplníte základní údaje – jméno, příjmení, datum narození, kontaktní údaje a informace o vašem příjmu.</li>\n</ul>\n</li>\n<li>Ověření identity:\n<ul>\n<li>Pro ověření totožnosti je třeba nahrát kopii vašeho občanského průkazu.</li>\n<li>Často je také vyžadována ověřovací platba 1 Kč z vašeho bankovního účtu pro potvrzení vlastnictví účtu.</li>\n</ul>\n</li>\n<li>Posouzení žádosti:\n<ul>\n<li>Vaše žádost je posouzena během několika minut. Pokud splníte podmínky a projdete prověřením v registrech dlužníků, půjčka je schválena.</li>\n</ul>\n</li>\n<li>Vyplacení půjčky:\n<ul>\n<li>Po schválení žádosti jsou peníze odeslány na váš bankovní účet. U stejné banky můžete peníze očekávat do 15 minut.</li>\n</ul>\n</li>\n</ol>\n<h2 id=\"splaceni-pujcky-zaplo\">Splácení půjčky Zaplo</h2>\n<ul>\n<li>Standardní doba splatnosti je 7 až 30 dní, přičemž datum splatnosti je jasně uvedeno ve smlouvě.</li>\n<li>Půjčku splácíte bankovním převodem na účet Zaplo.</li>\n<li>Pokud nemáte možnost půjčku včas splatit, můžete za poplatek prodloužit splatnost o dalších 30 dní.</li>\n</ul>\n<p>Příklad splácení:<br/>\nZaplo uvádí 10 000 Kč na 30 dní, vrátíte 12 300 Kč (ověřeno 23. 12. 2026).<br/>\nPři stejné sazbě vyjde 5 000 Kč na 30 dní na 6 150 Kč.</p>\n<h2 id=\"podminky-pro-ziskani-pujcky-zaplo\">Podmínky pro získání půjčky Zaplo</h2>\n<p>Aby vám byla půjčka Zaplo schválena, musíte splnit následující podmínky:</p>\n<ol>\n<li>Věk minimálně 18 let.</li>\n<li>Trvalý pobyt v České republice.</li>\n<li>Pravidelný příjem (zaměstnání, podnikání, důchod, brigáda apod.).</li>\n<li>Vlastní bankovní účet.</li>\n<li>Bez negativního záznamu v registrech dlužníků (v některých případech může být menší záznam tolerován).</li>\n</ol>\n<h2 id=\"komu-to-doporucime\">Komu to doporučíme</h2>\n<ul>\n<li>Pro ty, kteří potřebují rychle menší finanční částku na krátkou dobu.</li>\n<li>Pro osoby s pravidelným příjmem, které mají jistotu, že půjčku splatí včas.</li>\n<li>Pro lidi, kteří potřebují překlenout krátkodobý finanční nedostatek.</li>\n</ul>\n<h2 id=\"kolik-zaplo-opravdu-stoji-a-na-co-si-dat-pozor\">Kolik Zaplo opravdu stojí a na co si dát pozor</h2>\n<p>RPSN 1 141 % není překlep. Za tisícikorunu půjčenou na měsíc vrátíte 1 230 Kč, a je to jedna z nejvyšších sazeb, jaké se na českém trhu dají potkat.</p>\n<p>Ve starších recenzích a diskusích se dočtete, že první půjčka je zdarma. Na webu Zapla to dnes nenajdete, a tak s tím nepočítejte.</p>\n<p>Splatnost 7 až 30 dní je rámec, ve kterém se pohybujete. U kratší varianty počítejte s tím, že peníze vracíte z příští výplaty.</p>\n<p>Poplatek za posunutí splatnosti v textu chybí. Zjistěte si ho předem, ne až ve chvíli, kdy peníze na splátku nemáte.</p>\n<p>Než sáhnete po mikropůjčce, zkuste kontokorent nebo posunutí splatnosti u dodavatele. Obojí bývá levnější a nikdo vám za to nepočítá poplatek za odklad.</p>\n<h2 id=\"jak-to-dopadlo\">Jak to dopadlo</h2>\n<p>Zaplo je rychlé, žádost je jednoduchá a cenu ukáže předem. Tím výhody končí. Bez první půjčky zdarma zůstává jedna z nejdražších cest k pár tisícům.</p>\n<p>Smysl dává jen tehdy, když peníze určitě vrátíte do 30 dnů a levnější možnost opravdu není. Splácení po minimálních částkách se vyhněte, za rok zaplatíte trojnásobek.</p>\n<p>Než žádost odešlete, porovnejte ji s dalšími nabídkami v článku <a href=\"/pujcka-na-obcanku-recenze/\">půjčka na občanku</a>.</p>"
+ "body": "<p>Za 10 000 Kč od Zapla vrátíte po měsíci 12 300 Kč. Horší je splácet jen předepsané minimum: stejná půjčka pak za rok vyjde na 31 144 Kč.</p>\n<p>Příklady, dotazy i sazebník jsme ověřili 27. 12. 2026. O půjčku jsme nežádali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co jsme zjistili</th></tr></thead><tbody><tr><td>Kdo půjčuje</td><td>Zaplo Finance s.r.o., Praha 1, zapsaná v seznamu ČNB</td></tr><tr><td>První půjčka</td><td>1 000 až 16 000 Kč</td></tr><tr><td>Nejvyšší půjčka</td><td>30 000 Kč podle sazebníku, 35 000 Kč podle úvodní stránky</td></tr><tr><td>Doba splácení</td><td>30 dní, po minimálních splátkách až 12 měsíců</td></tr><tr><td>Úrok</td><td>279,83 % ročně</td></tr><tr><td>RPSN</td><td>1 141 %</td></tr><tr><td>Předčasné splacení</td><td>zdarma</td></tr><tr><td>Kontakt</td><td>225 852 311, po–pá 8–17:30</td></tr></tbody></table><figcaption>Zaplo na jednu stránku, stav k 27. 12. 2026</figcaption></figure>\n<h2 id=\"past-minimalni-splatky\">Past minimální splátky</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Půjčíte si 10 000 Kč</th><th>Vrátíte za 30 dní</th><th>Platíte minimum 12 měsíců</th></tr></thead><tbody><tr><td>Celkem zaplatíte</td><td>12 300 Kč</td><td>31 144 Kč</td></tr><tr><td>Zaplatíte navíc</td><td><strong>2 300 Kč</strong></td><td><strong>21 144 Kč</strong></td></tr></tbody></table><figcaption>Oba příklady uvádí Zaplo, stav k 27. 12. 2026</figcaption></figure>\n<p>První minimální splátka je 2 800 Kč, poslední 6 966 Kč. Většina peněz mezi tím jde na úrok. Pokud půjčku už máte, plaťte co nejvíc nad minimum, předčasné splacení nic nestojí.</p>\n<h2 id=\"je-prvni-pujcka-od-zapla-zdarma\">Je první půjčka od Zapla zdarma?</h2>\n<p>Dnes ne. Starší články a videa nabídku zdarma zmiňují, web ale u první půjčky uvádí RPSN 1 141 % a placenou cenu.</p>\n<h2 id=\"co-stoji-zpozdeni\">Co stojí zpoždění</h2>\n<p>Pokuta 0,1 % z dlužné jistiny za každý den, zákonný úrok z prodlení a náklady na vymáhání od 300 Kč. Když víte, že termín nestihnete, zavolejte předem.</p>\n<h2 id=\"co-se-zmeni-v-unoru-2027\">Co se změní v únoru 2027</h2>\n<p>U malých krátkých půjček nesmí od 1. února 2027 celkové přeplacení překročit polovinu půjčené částky. Roční splácení po minimálních splátkách, kde z 10 000 Kč přeplatíte 21 144 Kč, tak v dnešní podobě skončí.</p>\n<h2 id=\"vyplati-se-zaplo\">Vyplatí se Zaplo?</h2>\n<p>Jen na pár dní, když víte přesně, z čeho půjčku vrátíte, a levnější možnost není. Potřebujete delší čas? Stejná firma nabízí levnější <a href=\"/recenze-pujcka-zaplonasplatky-cz-flexibilni-reseni-pro-moderni-financni-potreby/\">ZaploNaSplátky</a> s RPSN 112,9 %.</p>\n<p>Než podepíšete, zkuste <a href=\"/recenze-pujcka-od-air-bank-moderni-a-flexibilni-reseni-pro-kazdeho/\">Air Bank</a>, <a href=\"/recenze-mpujcka-od-mbank-flexibilni-bankovni-pujcka-bez-poplatku/\">mBank</a> nebo <a href=\"/recenze-home-credit/\">Home Credit</a>. Index odpovědného úvěrování u nich uvádí typickou sazbu 8 až 10 % ročně.</p>\n<p>Už teď nevycházíte s penězi? Zavolejte do bezplatné dluhové poradny dřív, než podepíšete další půjčku. Linka Člověka v tísni má číslo 770 600 800.</p>",
+ "faq": [
+  [
+   "Je první půjčka Zaplo zdarma?",
+   "Ne. Web u první půjčky uvádí RPSN 1 141 %, za 10 000 Kč na 30 dní vrátíte 12 300 Kč."
+  ],
+  [
+   "Kolik si můžu napoprvé půjčit?",
+   "1 000 až 16 000 Kč."
+  ],
+  [
+   "Co se stane, když budu platit jen minimum?",
+   "Z 10 000 Kč zaplatíte za 12 měsíců celkem 31 144 Kč."
+  ],
+  [
+   "Můžu Zaplo splatit dřív?",
+   "Ano, bez poplatku."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Zaplo: oba reprezentativní příklady (27. 12. 2026)",
+   "https://www.zaplo.cz/"
+  ],
+  [
+   "Zaplo: sazebník (27. 12. 2026)",
+   "https://www.zaplo.cz/obchodni-podminky/seznam-poplatku"
+  ],
+  [
+   "Zaplo: dotazy o půjčce (27. 12. 2026)",
+   "https://www.zaplo.cz/faq/o-pujcce"
+  ],
+  [
+   "Index odpovědného úvěrování, listopad 2026, Člověk v tísni (27. 12. 2026)",
+   "https://www.clovekvtisni.cz/index-odpovedneho-uverovani-9433gp"
+  ],
+  [
+   "Rozbor zákona č. 217/2026 Sb., ARROWS (27. 12. 2026)",
+   "https://arws.cz/novinky-v-arrows/co-meni-novela-zakona-o-spotrebitelskem-uveru"
+  ]
+ ],
+ "porovnani": [
+  "recenze-pujcka-zaplonasplatky-cz-flexibilni-reseni-pro-moderni-financni-potreby",
+  "recenze-pujcka-crediton-rychla-nebankovni-pujcka-pro-kratkodobe-financni-potreby",
+  "recenze-pujcky-provident"
+ ],
+ "overeno": "2026-12-27"
 }
