@@ -300,14 +300,16 @@
   "h1": "Investown recenze: výnos 8,7 % ročně, ale v roce 2025 selhalo 6,76 % úvěrů"
  },
  "/irobot-roomba-combo-j7-recenze-spickoveho-robotickeho-vysavace-s-funkci-mopovani/": {
-  "desc": "Kartáček zvládne vlasy a srst do délky 15 centimetrů, mopování přidává praktickou funkci a základna se vyprazdňuje sama."
+  "desc": "Roomba Combo j7+ za 15 999 Kč: výborný kartáč na chlupy, ale kamera potřebuje světlo. Proč se podívat i na konkurenci."
  },
  "/marshall-major-v-recenze-salut-pane-majore/": {
-  "desc": "Výrobce uvádí přes 100 hodin provozu na jedno nabití, což je u náušních sluchátek výjimečné.",
-  "h1": "Marshall Major V recenze: náušní sluchátka s velkou výdrží"
+  "desc": "Marshall Major V za 2 490 Kč: přes 100 hodin poslechu, ale bez potlačení hluku. Kdy stačí o tisícovku levnější Major IV.",
+  "h1": "Marshall Major V recenze: náušní sluchátka s velkou výdrží",
+  "title": "Marshall Major V recenze: 100 hodin na jedno nabití"
  },
  "/motorola-edge-40-recenze/": {
-  "desc": "Motorola Edge 40 za zhruba 9 500 Kč: pOLED displej se 144 Hz, 256 GB a jen 167 gramů. Kde ztrácí na vlajkové telefony."
+  "desc": "Motorola Edge 40 za zhruba 9 500 Kč: displej 144 Hz a 256 GB. Android skončil u verze 15, záplaty mají přestat během roku 2027.",
+  "title": "Motorola Edge 40 recenze: vyplatí se ještě?"
  },
  "/na-takovy-model-jsem-cekal-dva-roky-samsung-galaxy-a40-recenze/": {
   "desc": "Samsung Galaxy A40 je malý a lehký, ale skončil na Androidu 11 a bezpečnostní opravy už nedostává. Parametry, výdrž a čím ho nahradit.",
@@ -374,7 +376,7 @@
   "desc": "Kapky dr.spánek s 5 % CBN a 3 % CBD: co je v lahvičce, na co se zeptat prodejce a komu se doplněk nehodí."
  },
  "/recenze-dreame-x40-ultra-complete/": {
-  "desc": "Robot, který si sám vypere i vysuší mopy, na koberci je zvedne o 10 mm."
+  "desc": "Dreame X40 Ultra Complete si sám vypere i vysuší mopy. V březnu 2026 zlevnil na 13 799 Kč. Pro koho je a kam se nevejde."
  },
  "/recenze-e-shopu-kytary-cz/": {
   "desc": "Kytary.cz dávají 30 dnů na vrácení, u použitých nástrojů 14. Kolik stojí doprava, kdy platí kurýra zpátky obchod a co vrátit nejde.",
@@ -790,7 +792,8 @@
   "h1": "Acer eScooter ES Series 3 recenze: jednoduchá koloběžka do města"
  },
  "/samsung-galaxy-a53-5g-s-velkym-displejem-amoled-recenze/": {
-  "desc": "Samsung Galaxy A53 5G: 6,5\" AMOLED se 120 Hz a slot na kartu. Nabíječka v balení chybí a systém občas zaškobrtne. Stojí za to?"
+  "desc": "Samsung Galaxy A53 5G: displej AMOLED se 120 Hz a slot na kartu. Záplaty končí v dubnu 2027. Vyplatí se ho ještě koupit?",
+  "title": "Samsung Galaxy A53 5G recenze: podpora končí 2027"
  },
  "/sea-of-conquest-strategicka-hra-na-mori-plna-dobrodruzstvi/": {
   "desc": "Pirátská strategie Sea of Conquest je zdarma, ale bez češtiny. Smaragdy stojí 29 až 1 290 Kč a větší balíček není levnější. Komu se hra vyplatí.",
@@ -1042,15 +1045,20 @@
   "desc": "Galaxy Watch Ultra recenze: parametry, rozdíly proti Watch6 Classic, co nefunguje bez telefonu Samsung a pro koho se titanové hodinky vyplatí.",
   "h1": "Samsung Galaxy Watch Ultra recenze: odolné hodinky bez otočného rámečku"
  },
- "/dreame-mova-j30-recenze-cenove-dostupny-tycovy-vysavac-s-podsvicenym-kartacem/": {},
+ "/dreame-mova-j30-recenze-cenove-dostupny-tycovy-vysavac-s-podsvicenym-kartacem/": {
+  "desc": "Dreame Mova J30: lehký tyčový vysavač s podsvícením za necelé 4 000 Kč. Je hlučný a hodinu vydrží jen v úsporném režimu."
+ },
  "/energie-v-ruce-v-podobe-powerbanku-xtorm-titan-60w-recenze/": {
   "desc": "Kapacita 24 000 mAh, výkon 60 W a tři USB-C porty za přibližně 3300 Kč dají dobít i notebook."
  },
  "/meta-quest-3-recenze-vr-bryli-ktere-prinaseji-smisenou-realitu-nastala-nova-uroven-virtualniho-hrani/": {},
  "/recenze-iphonu-15-proste-dobry-smartphone/": {},
- "/roborock-s7-recenze-uklidoveho-robota-se-sonickym-mopem/": {},
+ "/roborock-s7-recenze-uklidoveho-robota-se-sonickym-mopem/": {
+  "title": "Roborock S7 recenze: má ještě smysl ho kupovat?",
+  "desc": "Roborock S7 umí na koberci zvednout mop, je ale z roku 2021. Novější model stojí od 6 990 Kč. Kdy starší robot ještě dává smysl."
+ },
  "/solidigm-p41-plus-2-tb-recenze-levny-prostorny-a-rychly-ssd/": {
-  "desc": "Dvouterabajtový disk do cenové kategorie do 3000 Kč s TBW 800 TB a rychlostmi, které při plnění bufferu vypadají dobře."
+  "desc": "Solidigm P41 Plus 2 TB: pětiletá záruka a 800 TB zápisu. Při kopírování velkých souborů ale zpomalí. Komu disk stačí."
  },
  "/test-a-recenze-irobot-roomba-i7/": {
   "h1": "iRobot Roomba i7 recenze",
@@ -1072,7 +1080,7 @@
   "h1": "Samsung Galaxy S24 recenze: má ho v roce 2027 ještě smysl koupit?"
  },
  "/honor-magic5-pro-recenze-vlajkova-lod-ktera-okouzluje-fotografiemi/": {
-  "desc": "Snapdragon 8 Gen 2, 12 GB paměti, OLED displej 6,81 palce s rozlišením 2848 x 1312 a baterie 5100 mAh dávají dohromady vlajkovou loď bez kompromisů ve výbavě."
+  "desc": "Honor Magic5 Pro výborně fotí, ale je z roku 2023 a váží 219 gramů. Dokdy dostane záplaty a za kolik ho ještě kupovat."
  },
  "/jak-si-novy-samsung-a32-vedl-recenze/": {
   "title": "Samsung Galaxy A32 recenze: co umí a kde šetří",
@@ -1295,7 +1303,9 @@
   "h1": "CBD Focus olej 10 %: 48 Kč na den a soustředění neslibuje ani výrobce",
   "desc": "CBD Focus: 10 ml s 1 000 mg CBD za 1 590 Kč vydrží asi 33 dnů. Co je ve složení, proč může obsahovat stopy THC a komu olej není určený."
  },
- "/recenze-audioknihy-ctyri-tisice-tydnu-od-olivera-burkemana/": {},
+ "/recenze-audioknihy-ctyri-tisice-tydnu-od-olivera-burkemana/": {
+  "desc": "Čtyři tisíce týdnů od Olivera Burkemana: proč nikdy nestihnete všechno a co s tím. Komu audiokniha sedne a komu ne."
+ },
  "/recenze-staly-najem/": {},
  "/recenze-apollo-games-cesky-mistr-v-online-kasinovych-hrach-a-vyhernich-automatech/": {
   "title": "Apollo Games recenze: bonus, protočení a výběry",
@@ -1307,6 +1317,11 @@
   "h1": "Chance recenze: marže kolem 7,7 % a bonus v kasinu 25×",
   "desc": "Chance si z každé prosázené stovky nechá v průměru 7,70 Kč. Jaký má bonus v kasinu, kdo ji provozuje a pro koho se hodí. 18+, hazard je rizikový."
  },
- "/recenze-samsung-q990c-pravdepodobne-nejlepsi-soundbar-na-trhu/": {},
- "/recenze-tp-link-tapo-rv30-roboticky-vysavac-a-mop-s-lidar-senzorem/": {}
+ "/recenze-samsung-q990c-pravdepodobne-nejlepsi-soundbar-na-trhu/": {
+  "title": "Samsung Q990C recenze: vyplatí se ještě vedle Q990H?",
+  "desc": "Samsung Q990C: soundbar 11.1.4 z roku 2023 se subwooferem a zadními reproduktory. Nový Q990H stojí 25 990 Kč, kdy sáhnout po starším?"
+ },
+ "/recenze-tp-link-tapo-rv30-roboticky-vysavac-a-mop-s-lidar-senzorem/": {
+  "desc": "TP-Link Tapo RV30: laserová navigace za zhruba 8 000 Kč. Kolik opravdu uklidí na jedno nabití a přes jaké prahy nepřejede."
+ }
 }
