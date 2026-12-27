@@ -1,9 +1,9 @@
 {
  "id": 3530,
  "path": "/recenze-world-of-tanks-legendarni-tankova-hra-ktera-vas-vtahne-do-epickych-bitev/",
- "title": "Recenze: World of Tanks – Legendární tanková hra, která vás vtáhne do epických bitev",
+ "title": "World of Tanks recenze: měsíc prémia za 15,40 € a tank za 37 €",
  "date": "2022-12-30T11:04:56Z",
- "modified": "2026-10-11T16:45:30Z",
+ "modified": "2026-12-27T13:37:23Z",
  "cover": {
   "src": "/wp-content/uploads/2024/12/World-of-Tanks.jpg",
   "alt": "World of Tanks",
@@ -15,47 +15,49 @@
   140
  ],
  "tags": [],
- "skore": 4,
- "shrnuti": "World of Tanks nabízí to, co slibuje, a jako free-to-play titul se dá zkusit bez rizika. Recenze ale u monetizace neuvádí jedinou částku a neříká, jestli se za peníze dá koupit výhoda v souboji. Postup na vyšších úrovních se výrazně zpomaluje.",
+ "skore": 4.5,
+ "shrnuti": "Tankové bitvy zdarma a kompletně v češtině. Měsíc prémia stojí na Steamu 15,40 €, tank VIII. úrovně 37,40 €. Bez placení se hrát dá, vyšší úrovně ale trvají dlouho.",
  "klady": [
-  "Vstup do hry je zdarma",
-  "Zpracování a atmosféra odpovídají žánru",
-  "Pravidelný obsah a aktualizace"
+  "Čeština v textech i dabingu",
+  "Na Steamu hraje v jednu chvíli přes 16 000 lidí",
+  "Tři měsíce prémia vyjdou levněji než tři samostatné",
+  "Hra běží i na starším počítači"
  ],
  "zapory": [
-  "Postup na vyšších úrovních se výrazně zpomaluje",
-  "Ekonomika na vyšších úrovních tlačí k prémiovému účtu",
-  "U free-to-play hry recenze neuvádí jedinou konkrétní částku"
+  "Prémiový tank VIII. úrovně stojí 37,40 €",
+  "Postup na vyšších úrovních je bez prémia pomalý",
+  "Nákupy ve hře zahrnují i náhodné položky",
+  "Potřebuje 120 GB na disku"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 5,
-   "zduvodneni": "Zdarma se hrát dá, postup na vyšších úrovních ale tlačí k prémiovému účtu.",
-   "zdroj": "odhad redakce"
+   "zduvodneni": "Hra je zdarma, jeden prémiový tank ale stojí skoro tolik co běžná velká hra ve slevě.",
+   "zdroj": "Steam, 27. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 7,
-   "zduvodneni": "Zpracování i rozsah techniky odpovídají tomu, proč hra po letech pořád žije.",
-   "zdroj": "odhad redakce"
+   "zduvodneni": "Živá hra v češtině, z nedávných recenzí na Steamu je kladných 62 %.",
+   "zdroj": "Steam, 27. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
    "hodnota": 4,
-   "zduvodneni": "Že se postup na vyšších úrovních zpomalí až k placení, zjistíte po desítkách hodin.",
-   "zdroj": "odhad redakce"
+   "zduvodneni": "Prémium zrychluje postup a část nákupů má prvek náhody.",
+   "zdroj": "Steam, 27. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 6,
-   "zduvodneni": "Hra dostává pravidelné aktualizace, o podpoře hráčů text nic neříká.",
-   "zdroj": "odhad redakce"
+   "hodnota": 7,
+   "zduvodneni": "Velký vydavatel, české stránky i podpora pro hráče.",
+   "zdroj": "worldoftanks.eu, 27. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
    "hodnota": 6,
-   "zduvodneni": "Pro hráče, kterého baví tanky a týmová taktika a nevadí mu dlouhý postup. Ne pro toho, kdo chce rychle nahoru. Bez prémiového účtu je to na vyšších úrovních běh na dlouhou trať.",
+   "zduvodneni": "Pro trpělivé hráče, které baví taktika a pomalejší tempo.",
    "zdroj": "text recenze"
   }
  ],
@@ -63,37 +65,59 @@
  "odkaz": "https://espolupracecz.go2cloud.org/aff_c?offer_id=312&aff_id=18313",
  "toc": [
   [
-   "herni-koncept-a-atmosfera",
-   "Herní koncept a atmosféra"
+   "za-co-se-ve-hre-plati",
+   "Za co se ve hře platí"
   ],
   [
-   "herni-mechanismy",
-   "Herní mechanismy"
+   "da-se-hrat-bez-placeni",
+   "Dá se hrát bez placení?"
   ],
   [
-   "grafika-a-zvuk",
-   "Grafika a zvuk"
+   "jak-se-hraje",
+   "Jak se hraje"
   ],
   [
-   "monetizace-a-free-to-play-model",
-   "Monetizace a free-to-play model"
+   "world-of-tanks-na-mobilu",
+   "World of Tanks na mobilu"
   ],
   [
-   "co-nam-na-world-of-tanks-vadi",
-   "Co nám na World of Tanks vadí"
-  ],
-  [
-   "komu-to-doporucime",
-   "Komu to doporučíme"
-  ],
-  [
-   "na-co-si-dat-u-world-of-tanks-pozor",
-   "Na co si dát u World of Tanks pozor"
-  ],
-  [
-   "zaverem",
-   "Závěrem"
+   "komu-world-of-tanks-sedne",
+   "Komu World of Tanks sedne"
   ]
  ],
- "body": "<p>World of Tanks je multiplayerová online hra, která se od svého vydání v roce 2010 stala jednou z nejznámějších a nejoblíbenějších válečných her na světě. Vyvinutá a publikovaná společností Wargaming.net, hra nabízí intenzivní taktické bitvy, kde se hráči ujímají velení nad historickými tanky z první poloviny 20. století. Když jste fanoušek historie, tanků nebo strategických her, World of Tanks vám nabídne unikátní zážitek, který kombinuje akci, taktiku a týmovou spolupráci.</p>\n<p>Hra je zdarma ke stažení (free-to-play) na PC, konzolích i mobilních zařízeních (ve verzi World of Tanks Blitz), což ji činí dostupnou širokému publiku. Svým realistickým zpracováním, rozmanitostí obsahu a komunitou hráčů si World of Tanks právem udržuje svou pozici jako jeden z pilířů žánru válečných her.<br/>\n<iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/aVAgoHHc-Sw?si=uUAuMcRzWduUi4fP\" title=\"YouTube video player\"></iframe></p>\n<h2 id=\"herni-koncept-a-atmosfera\">Herní koncept a atmosféra</h2>\n<p>World of Tanks vás vtáhne do světa tankových bitev, kde hráči ovládají obrněné stroje a bojují na různých mapách inspirovaných skutečnými i fiktivními lokacemi. Cílem hry je nejen porazit nepřátelský tým, ale také takticky ovládnout bojiště a maximalizovat efektivitu svého tanku.</p>\n<p>Historická přesnost: Hra zahrnuje přes 600 různých tanků z období první a druhé světové války až po ranou studenou válku, které jsou detailně zpracované podle historických předloh.</p>\n<p>Atmosféra: Mapa a prostředí vás přenesou na rozlehlé pláně, do měst v ruinách, hustých lesů nebo zasněžených horských oblastí. Každé prostředí ovlivňuje vaši strategii a způsob boje.</p>\n<h2 id=\"herni-mechanismy\">Herní mechanismy</h2>\n<p>World of Tanks nabízí komplexní a dynamický herní systém, který vyžaduje jak precizní ovládání tanků, tak i schopnost spolupracovat s týmem.</p>\n<h4>1. Typy tanků</h4>\n<p>Ve hře si můžete vybrat z pěti hlavních tříd tanků, z nichž každá má své specifické role a herní styl:</p>\n<ul>\n<li>Lehké tanky (Light Tanks):\n<ul>\n<li>Rychlé a agilní stroje, které slouží k průzkumu a odhalování nepřátel.</li>\n<li>Jejich nízké pancéřování a slabší výzbroj je kompenzováno rychlostí a schopností skrývat se.</li>\n<li>Ideální pro hráče, kteří preferují pohyblivost a taktiku.</li>\n</ul>\n</li>\n<li>Střední tanky (Medium Tanks):\n<ul>\n<li>Univerzální tanky s vyváženou kombinací pohyblivosti, palebné síly a pancíře.</li>\n<li>Vhodné pro podporu ostatních tříd nebo pro rychlé útoky na oslabené nepřátele.</li>\n</ul>\n</li>\n<li>Těžké tanky (Heavy Tanks):\n<ul>\n<li>Masivní stroje s těžkým pancéřováním a silnými děly.</li>\n<li>Tyto tanky dominují v přímých střetech, ale jsou pomalé a náchylné k obklíčení.</li>\n</ul>\n</li>\n<li>Stíhače tanků (Tank Destroyers):\n<ul>\n<li>Specializované na likvidaci nepřátelských tanků na velké vzdálenosti.</li>\n<li>Mají silná děla, ale obvykle slabé pancéřování a omezenou pohyblivost.</li>\n</ul>\n</li>\n<li>Samohybné dělostřelectvo (SPG):\n<ul>\n<li>Artilerie, která poskytuje palebnou podporu z dálky.</li>\n<li>Ideální pro hráče, kteří preferují strategický přístup a plánování útoků.</li>\n</ul>\n</li>\n</ul>\n<h4>2. Herní režimy</h4>\n<p>World of Tanks nabízí různé herní režimy, které přidávají na variabilitě a zábavě:</p>\n<ul>\n<li>Náhodné bitvy (Random Battles): Základní režim, kde se hráči utkávají v týmech 15v15 na náhodně zvolených mapách.</li>\n<li>Hodnocené bitvy (Ranked Battles): Kompetitivní režim pro zkušené hráče, kteří chtějí získat prestižní odměny a postupovat v žebříčku.</li>\n<li>Frontline: Rozšířený režim na obrovských mapách s cíli, jako je obsazování a obrana zón.</li>\n<li>Speciální eventy: Časově omezené režimy s unikátními pravidly, jako je například režim s historickými bitvami nebo tankové závody.</li>\n<li>Klanové války: Režim, kde klany soupeří o kontrolu nad územími na globální mapě a získávají exkluzivní odměny.</li>\n</ul>\n<h4>3. Hratelnost a taktika</h4>\n<p>World of Tanks není jen o bezhlavém boji. Úspěch v bitvách závisí na kombinaci taktiky, spolupráce a znalosti svého tanku.</p>\n<ul>\n<li>Mapy a prostředí: Každá mapa je unikátní a nabízí různé strategické možnosti, jako jsou kryty, vyvýšené pozice nebo úzké průchody.</li>\n<li>Mechanika pancíře: Hra obsahuje realistický model pancéřování, kde záleží na úhlu zásahu a kalibru střely. Správné natočení tanku může rozhodnout o vaší přežití.</li>\n<li>Spolupráce: Klíčem k vítězství je týmová hra – komunikace a koordinace mezi hráči často převáží individuální dovednosti.</li>\n</ul>\n<h4>4. Progrese a vylepšování</h4>\n<p>World of Tanks má propracovaný systém vývoje, který hráče motivuje k dlouhodobému hraní.</p>\n<ul>\n<li>Technologické stromy: Každý národ má vlastní strom tanků, kde můžete postupně odemykat nové stroje a vybavení.</li>\n<li>Moduly: Tanky lze vylepšovat pomocí modulů, jako jsou lepší děla, motory nebo radiostanice.</li>\n<li>Posádka: Každý tank má svou posádku, kterou můžete trénovat a vybavit speciálními schopnostmi, jako je lepší zaměřování nebo rychlejší opravy.</li>\n</ul>\n<h2 id=\"grafika-a-zvuk\">Grafika a zvuk</h2>\n<h4>Grafika</h4>\n<p>World of Tanks nabízí detailní grafiku, která dokonale zachycuje válečnou atmosféru. Tanky jsou věrně zpracované, včetně realistických textur, efektů poškození a animací. Prostředí je bohaté na detaily – od zničených budov po stopy po výbuchu na zemi.</p>\n<h4>Zvuk</h4>\n<p>Zvukový design je stejně působivý. Burácení motorů, výstřely děl a exploze vás vtáhnou do akce. Hudební doprovod je dynamický a přidává na intenzitě během bitev.</p>\n<h2 id=\"monetizace-a-free-to-play-model\">Monetizace a free-to-play model</h2>\n<p>World of Tanks je zdarma, ale obsahuje mikrotransakce. Hráči mohou investovat do prémiového obsahu, který zjednodušuje a urychluje postup hrou.</p>\n<ul>\n<li>Premium účet: Poskytuje zvýšené množství zkušeností a kreditů za bitvy.</li>\n<li>Prémiové tanky: Speciální stroje, které nejsou dostupné v technologickém stromu.</li>\n<li>Zlatá měna: Lze ji použít k nákupu kosmetických úprav, prémiového času nebo spotřebních materiálů.</li>\n<li>Fair play: Hra není přímým „pay-to-win“, protože většinu obsahu lze získat běžným hraním, i když pomalejším tempem.</li>\n</ul>\n<h2 id=\"co-nam-na-world-of-tanks-vadi\">Co nám na World of Tanks vadí</h2>\n<h4>Výhody:</h4>\n<ul>\n<li>Rozmanitý obsah: Desítky národů, stovky tanků a množství herních režimů.</li>\n<li>Strategická hloubka: Realistická mechanika pancíře a taktická hratelnost.</li>\n<li>Komunita: Aktivní hráčská základna a podpora od vývojářů.</li>\n<li>Pravidelné aktualizace: Nové tanky, mapy a eventy udržují hru čerstvou.</li>\n<li>Historická věrnost: Ideální pro milovníky historie a válečné techniky.</li>\n</ul>\n<h4>Nevýhody:</h4>\n<ul>\n<li>Strmá křivka učení: Nováčci mohou mít potíže se zvládnutím komplexní hratelnosti.</li>\n<li>Mikrotransakce: Prémiový obsah může urychlit postup hrou, což někteří hráči považují za neférové.</li>\n<li>Závislost na týmu: Jednotlivci nemohou sami rozhodnout bitvu, což může být frustrující v případě špatné týmové spolupráce.</li>\n</ul>\n<h2 id=\"komu-to-doporucime\">Komu to doporučíme</h2>\n<p>World of Tanks je ideální pro hráče, kteří mají rádi taktické akční hry s realistickým zpracováním. Pokud vás baví válečná technika, strategické myšlení a týmová spolupráce, tato hra vás určitě zaujme.</p>\n<h2 id=\"na-co-si-dat-u-world-of-tanks-pozor\">Na co si dát u World of Tanks pozor</h2>\n<p>Recenze mluví o free-to-play modelu, ale neuvádí, kolik stojí obvyklý balíček ani prémiový účet. Bez toho nevíte, jestli hrajete zdarma, nebo jen do chvíle, než narazíte na někoho, kdo platil.</p>\n<p>Postup přes vývojové stromy je dlouhý a na vyšších úrovních se prudce zpomaluje. Prémiový účet a prémiové tanky ho zkracují, což je jádro celého obchodního modelu.</p>\n<p>Na vyšších úrovních stojí každá bitva víc, než vydělá, pokud nedopadne dobře. Hráči tomu říkají ekonomika a je to hlavní důvod, proč lidé nakonec platí.</p>\n<p>Tenhle text nevznikl u nás na stole. Opírá se o veřejně dostupný popis a o podmínky prodeje.</p>\n<h2 id=\"zaverem\">Závěrem</h2>\n<p>World of Tanks je ikonickou hrou ve svém žánru, která nabízí kombinaci realismu, strategie a dynamické akce. Díky bohatému obsahu, detailní grafice a aktivní komunitě si hra udržuje svou popularitu i více než deset let po svém vydání. I přes drobné nedostatky je World of Tanks jednou z nejlepších válečných her, kterou si můžete zdarma zahrát.</p>"
+ "body": "<p>World of Tanks stáhnete zdarma a hrát můžete celé měsíce bez placení. Kdo chce postupovat rychleji, zaplatí na Steamu 15,40 € za měsíc prémia. Jeden prémiový tank VIII. úrovně stojí 37,40 €.</p>\n<p>Ceny, jazyky a hodnocení jsme ověřili 27. 12. 2026. Hru jsme sami nehráli.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co jsme zjistili</th></tr></thead><tbody><tr><td>Cena hry</td><td>zdarma</td></tr><tr><td>Měsíc prémia</td><td>15,40 €</td></tr><tr><td>90 dní prémia</td><td>30,50 €, tedy asi 10 € na měsíc</td></tr><tr><td>Tank VIII. úrovně</td><td>37,40 € (Chrysler K)</td></tr><tr><td>Čeština</td><td>texty i dabing</td></tr><tr><td>Věk</td><td>PEGI 16, nákupy s náhodnými položkami</td></tr><tr><td>Hráči na Steamu</td><td>asi 16 700 v jednu chvíli, bez hráčů mimo Steam</td></tr><tr><td>Hodnocení</td><td>62 % kladných z 1 247 recenzí za 30 dní</td></tr><tr><td>Místo na disku</td><td>120 GB</td></tr></tbody></table><figcaption>World of Tanks na jednu stránku, stav k 27. 12. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/wot-steam-balicky-2026-12.webp\" alt=\"Balíčky World of Tanks na Steamu: měsíc prémia 15,40 €, 90 dní 30,50 €\" loading=\"lazy\"><figcaption>Placené balíčky na Steamu, stav k 27. 12. 2026.</figcaption></figure>\n<h2 id=\"za-co-se-ve-hre-plati\">Za co se ve hře platí</h2>\n<p>Prémium přidává za každou bitvu víc zkušeností a kreditů, takže se rychleji dostanete k vyšším tankům. Prémiové tanky jsou hotové stroje, které nemusíte odemykat. Vyplatí se 90denní balíček, měsíc v něm vyjde o třetinu levněji.</p>\n<h2 id=\"da-se-hrat-bez-placeni\">Dá se hrát bez placení?</h2>\n<p>Ano, na nižších a středních úrovních bez potíží. Nahoře opravy a munice spolknou víc kreditů a postup se zpomalí. Právě tam hra tlačí na nákup prémia nejvíc. Začněte zdarma a peníze utraťte, až když vás bude bavit i po pár týdnech.</p>\n<h2 id=\"jak-se-hraje\">Jak se hraje</h2>\n<p>Proti sobě stojí dva týmy tanků. Vyhrává ten, kdo zničí soupeře nebo obsadí základnu. Každý tank má jeden život na bitvu, proto víc než rychlé reflexy rozhoduje krytí, pozice a trpělivost. Lehké tanky hledají nepřátele, těžké drží linii a dělostřelectvo pálí z dálky.</p>\n<p><iframe allowfullscreen=\"\" class=\"video\" src=\"https://www.youtube-nocookie.com/embed/aVAgoHHc-Sw?si=uUAuMcRzWduUi4fP\" title=\"YouTube video player\"></iframe></p>\n<h2 id=\"world-of-tanks-na-mobilu\">World of Tanks na mobilu</h2>\n<p>Pro telefony je samostatná hra World of Tanks Blitz. V App Storu stojí zlato od 79 do 2 790 Kč.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/wot-blitz-app-store-2026-12.webp\" alt=\"World of Tanks Blitz v českém App Storu\" loading=\"lazy\"><figcaption>Mobilní World of Tanks Blitz, stav k 27. 12. 2026.</figcaption></figure>\n<h2 id=\"komu-world-of-tanks-sedne\">Komu World of Tanks sedne</h2>\n<p>Hráčům, kteří mají rádi taktiku a historickou techniku. Kdo chce i letadla a realističtější poškození, ať zkusí <a href=\"/recenze-war-thunder-nejkomplexnejsi-valecny-simulator-soucasnosti/\">War Thunder</a>.</p>",
+ "faq": [
+  [
+   "Je World of Tanks zdarma?",
+   "Ano. Platí se jen za prémium, zlato a prémiové tanky."
+  ],
+  [
+   "Kolik stojí prémium?",
+   "Na Steamu 15,40 € za měsíc nebo 30,50 € za 90 dní."
+  ],
+  [
+   "Je World of Tanks česky?",
+   "Ano, na Steamu má české texty i dabing."
+  ],
+  [
+   "Od kolika let je hra?",
+   "Na Steamu má označení PEGI 16, mimo jiné kvůli nákupům s náhodnými položkami."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Steam: World of Tanks, ceny a hodnocení (27. 12. 2026)",
+   "https://store.steampowered.com/app/1407200/"
+  ],
+  [
+   "App Store: World of Tanks Blitz (27. 12. 2026)",
+   "https://apps.apple.com/cz/app/world-of-tanks-blitz/id859204347"
+  ]
+ ],
+ "porovnani": [
+  "recenze-war-thunder-nejkomplexnejsi-valecny-simulator-soucasnosti",
+  "recenze-world-of-warships-epicke-namorni-bitvy-plne-taktiky-a-akce",
+  "recenze-enlisted-realisticka-valecna-strilecka-s-taktickym-pristupem"
+ ],
+ "overeno": "2026-12-27"
 }

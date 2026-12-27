@@ -513,7 +513,9 @@
   "h1": "Twisto recenze: 45 dní zdarma, potom drahé splátky"
  },
  "/recenze-playstation-5-jak-si-vede-next-gen-od-sony/": {
-  "desc": "PlayStation 5: haptický ovladač, rychlé načítání a hry z PS4. Rozměry, cena a jestli se vyplatí přejít ze starší konzole."
+  "desc": "Sony v dubnu 2026 zdražilo PS5 na 649,99 € a verzi bez mechaniky na 599,99 €. V čem je konzole dobrá, co vadí a kdo by měl počkat na slevu.",
+  "title": "PlayStation 5 recenze: cena po zdražení a pro koho je",
+  "h1": "PlayStation 5 recenze: vyplatí se i po zdražení?"
  },
  "/recenze-pojistena-pujcka-bezpecne-a-flexibilni-reseni-vasich-financnich-potreb/": {
   "desc": "Web PROFI CREDIT je mimo provoz a posílá na Razdva půjčku stejné firmy. Reklama ukazuje RPSN 7 %, typický úrok je ale skoro 69 % ročně.",
@@ -622,7 +624,9 @@
   "h1": "Zaplo recenze: za 10 000 Kč na měsíc vrátíte 12 300 Kč"
  },
  "/recenze-raid-shadow-legends-temne-fantasy-rpg-s-velkolepymi-souboji/": {
-  "desc": "Raid: Shadow Legends jde hrát zdarma. Jak fungují souboje, sbírání hrdinů a kde hra začne tlačit na placení."
+  "desc": "RAID je zdarma, balíčky v App Storu ale stojí 19 až 1 290 Kč a hrdiny získáváte náhodou. Kde hra tlačí na peněženku a jak se nenechat nachytat.",
+  "title": "RAID: Shadow Legends recenze: kolik stojí balíčky",
+  "h1": "RAID: Shadow Legends recenze: hezká hra, drahé balíčky"
  },
  "/recenze-redmi-note-12-pro-koho-je-tento-smartphone/": {
   "desc": "Redmi Note 12 má pěkný displej a v testu hrál video 23 hodin. Podpora se ale blíží konci. Kolik za něj dát a kdy vzít novější telefon.",
@@ -668,7 +672,9 @@
   "h1": "Victoria Milan recenze: cena, systémové profily a zrušení"
  },
  "/recenze-seznamky-yellobar/": {
-  "desc": "Yellobar nemá předplatné, jen jednorázový poplatek 299 Kč. Zdarma si seznamku nevyzkoušíte. Pro koho je a jaké jsou profily."
+  "desc": "Yellobar chce jednorázově 299 Kč a pak už nic. Poplatek je ale nevratný a bez něj nikomu nenapíšete. Co je zdarma a komu se česká seznamka hodí.",
+  "title": "Yellobar recenze: poplatek 299 Kč, který vám nevrátí",
+  "h1": "Yellobar recenze: 299 Kč jednou a nevratně"
  },
  "/recenze-silvercrest-sswr-a1-jak-se-ma-roboticky-cistic-od-lidl/": {
   "desc": "Robotický vysavač Silvercrest z Lidlu vysává 70 až 90 minut a ovládá se dálkovým ovladačem. Aplikaci nemá. Komu stačí a kdy připlatit za laser.",
@@ -722,7 +728,9 @@
   "h1": "Vodafone recenze: internet na doma a neomezené tarify"
  },
  "/recenze-war-thunder-nejkomplexnejsi-valecny-simulator-soucasnosti/": {
-  "desc": "War Thunder: letadla, tanky a lodě zdarma. Jak náročný simulátor je, kolik času chce a kde hra začne nabízet placení."
+  "desc": "War Thunder je zdarma, v češtině a hraje ho na Steamu přes 100 tisíc lidí najednou. Prémiové balíčky stojí 5 až 80 €. Kdy na nich ušetříte.",
+  "title": "War Thunder recenze: ceny balíčků, čeština a pay-to-win",
+  "h1": "War Thunder recenze: co stojí a jestli jde hrát zdarma"
  },
  "/recenze-witopia-vpn-stoji-tato-vpn-za-vyzkouseni/": {
   "desc": "WiTopia: 4,99 $ měsíčně při roční platbě, po dvou letech 47 $ ročně. Cenu obnovení na rozdíl od jiných VPN přiznává."
@@ -731,7 +739,9 @@
   "desc": "Wolt: rozvoz jídla i nákupů, předplatné Wolt+ a promo kód pro nové zákazníky. Kolik stojí doručení a kdy se předplatné vyplatí."
  },
  "/recenze-world-of-warships-epicke-namorni-bitvy-plne-taktiky-a-akce/": {
-  "desc": "World of Warships: námořní bitvy zdarma, pomalejší tempo a hodně taktiky. Jak se hraje a za co hra chce peníze."
+  "desc": "World of Warships je zdarma a má české texty. Balíčky na Steamu stojí 7 až 22 €, z nedávných recenzí je 92 % kladných. Co čekat a komu nesedne.",
+  "title": "World of Warships recenze: ceny lodí, čeština, hodnocení",
+  "h1": "World of Warships recenze: námořní bitvy zdarma a s češtinou"
  },
  "/recenze-xiaomi-mi-robot-vacuum-mop-2/": {
   "desc": "Xiaomi Mi Robot Vacuum-Mop 2 recenze: co robot umí, proč mop zaschlé skvrny nevydrhne a komu levnější robotický vysavač stačí."
@@ -783,7 +793,9 @@
   "h1": "Roborock Q8 Max+ recenze: robot se samovyprazdňovací stanicí"
  },
  "/war-robots-recenze-futuristickych-boju-robotu/": {
-  "desc": "War Robots: souboje šesti na šest s obřími roboty, zdarma na mobil i počítač. Jak se hraje a jak moc záleží na placení."
+  "desc": "War Robots je zdarma na mobilu, PC i konzolích. Nabídky v App Storu stojí od 9 Kč, nákupy ale obsahují náhodné položky. Jak hrát a neutratit.",
+  "title": "War Robots recenze: ceny, náhodné položky a pay-to-win",
+  "h1": "War Robots recenze: rychlé bitvy robotů, kde peníze pomáhají"
  },
  "/xiaomi-redmi-12-recenze-smartphone-do-kazde-kapsy/": {
   "desc": "Xiaomi Redmi 12 za 3 990 Kč: baterie 5 000 mAh, NFC, jack a microSD. Stereo ani nabíječku nečekejte. Komu levný telefon stačí."
@@ -1211,5 +1223,31 @@
   "h1": "Kamali skončila: co platí pro starou půjčku a co ji nahradilo",
   "desc": "Půjčku Kamali od 1. června 2026 nesjednáte. Staré smlouvy běží dál a nahrazuje ji Klasická půjčka Home Creditu. Porovnali jsme cenu."
  },
- "/recenze-cofidis/": {}
+ "/recenze-cofidis/": {},
+ "/recenze-world-of-tanks-legendarni-tankova-hra-ktera-vas-vtahne-do-epickych-bitev/": {
+  "title": "World of Tanks recenze: co stojí prémium a tanky",
+  "h1": "World of Tanks recenze: kolik stojí hrát vážně",
+  "desc": "World of Tanks je zdarma a celá v češtině. Měsíc prémia stojí na Steamu 15,40 €, prémiový tank VIII. úrovně 37,40 €. Komu se hra vyplatí."
+ },
+ "/podrobna-recenze-crossout-postapokalypticka-akcni-hra-s-neomezenymi-moznostmi-destrukce/": {
+  "title": "Crossout recenze: ceny balíčků, čeština a hodnocení",
+  "h1": "Crossout Remastered recenze: stavba aut zdarma, balíčky až za 70 €",
+  "desc": "Crossout se teď jmenuje Crossout Remastered. Je zdarma, ale bez češtiny, a balíčky stojí 10 až 70 €. Co říkají hráči a komu se hodí."
+ },
+ "/recenze-enlisted-realisticka-valecna-strilecka-s-taktickym-pristupem/": {
+  "title": "Enlisted recenze: ceny, čeština a kolik lidí hraje",
+  "h1": "Enlisted recenze: velíte celé četě a hrajete zdarma",
+  "desc": "Enlisted je střílečka z druhé světové války zdarma. Češtinu nemá, prémiové čety stojí 20 až 35 €. Kolik lidí hraje a jestli si koupíte výhodu."
+ },
+ "/recenze-crsed-f-o-a-d-battle-royale-s-unikatnimi-prvky-a-temnou-atmosferou/": {
+  "title": "CRSED: Cuisine Royale recenze: kolik lidí ještě hraje",
+  "h1": "CRSED: Cuisine Royale recenze: zábavný nápad, málo hráčů",
+  "desc": "CRSED se vrátilo k názvu Cuisine Royale. Je zdarma a vtipné, na Steamu ho ale hraje jen kolem stovky lidí najednou. Co to znamená pro zápasy."
+ },
+ "/recenze-star-conflict-akcni-vesmirna-mmo-strilecka-s-taktickym-pristupem/": {
+  "title": "Star Conflict skončil: jak hrát bez oficiálních serverů",
+  "h1": "Star Conflict recenze: servery skončily 9. října 2026",
+  "desc": "Oficiální servery Star Conflict se vypnuly 9. října 2026. Hru spustíte už jen s vlastním lokálním serverem ze Steamu. Jak na to a co hrát místo ní."
+ },
+ "/recenze-seznamky-edarling/": {}
 }
