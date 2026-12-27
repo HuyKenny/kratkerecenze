@@ -3,7 +3,7 @@
  "path": "/test-kavovaru-delonghi-ecam-23-460sb-s-funkci-cappuccina-recenze-pouziti/",
  "title": "De’Longhi ECAM 23.460SB recenze: kávovar s mléčnou karafou",
  "date": "2022-12-02T10:46:51Z",
- "modified": "2026-09-16T19:23:50Z",
+ "modified": "2026-12-27T14:58:14Z",
  "cover": {
   "src": "/wp-content/uploads/2022/12/ecam-1.jpg",
   "alt": "De'Longhi ECAM 23.460.SB",
@@ -27,13 +27,13 @@
  ],
  "zapory": [
   "Karafu je nutné po každém použití ručně vyčistit a dát do lednice",
-  "Cenu ani provozní náklady recenze neuvádí"
+  "K ceně připočtěte odvápňovač a vodní filtry"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 6,
-   "zduvodneni": "Kávovar odvede, co má, cenu ani provozní náklady ale recenze neuvádí.",
+   "zduvodneni": "Kávovar odvede, co má. K ceně ale připočtěte odvápňovač a vodní filtry.",
    "zdroj": "odhad redakce"
   },
   {
@@ -51,14 +51,14 @@
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 6,
-   "zduvodneni": "De'Longhi má v Česku servisní síť, o záruce se text nezmiňuje.",
+   "zduvodneni": "De'Longhi má v Česku servisní síť.",
    "zdroj": "odhad redakce"
   },
   {
    "nazev": "Pro koho to je",
    "hodnota": 7,
    "zduvodneni": "Pro milovníky mléčné kávy do malé kuchyně, kterým nevadí mytí karafy.",
-   "zdroj": "text recenze"
+   "zdroj": "parametry výrobce"
   }
  ],
  "zdroj": "reserse",

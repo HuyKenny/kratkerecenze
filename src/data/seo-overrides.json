@@ -277,7 +277,9 @@
   "h1": "Rockrider recenze: elektrokolo E-ST100, dojezd a pro koho je"
  },
  "/degiro-kompletni-recenze/": {
-  "desc": "Degiro v recenzi: poplatky za akcie a ETF, nabídka burz a co si ověřit před otevřením účtu. Klady, zápory a komu se broker hodí."
+  "desc": "DEGIRO: kolik opravdu stojí nákup akcie v USA, v Praze a ETF, co udělá převod měny 0,25 %, kdo na brokera dohlíží a kolik je chráněno.",
+  "title": "DEGIRO recenze: poplatky na příkladech a dohled",
+  "h1": "DEGIRO recenze: americká akcie za 2 eura, k tomu převod měny"
  },
  "/etoro-recenze-profesionalni-pohled-na-popularni-obchodni-platformu/": {
   "desc": "eToro usnadňuje kopírování obchodů, bere si ale 5 USD za výběr a 10 USD měsíčně za neaktivitu. Poplatky, rizika a pro koho je."
@@ -392,7 +394,9 @@
   "h1": "Dyson fén recenze: Supersonic HD07 od 6 790 Kč, vyplatí se?"
  },
  "/recenze-fermakleri-cz-spojeni-s-proverenymi-realitnimi-makleri-jednoduse-a-zdarma/": {
-  "desc": "FérMakléři.cz spojí prodávajícího s makléřem a pro vás je služba zdarma. Jak to funguje a na co se zeptat, než něco podepíšete."
+  "desc": "FérMakléři.cz vám doporučí jednoho makléře zdarma. Kdo službu platí, co znamená prověřený makléř a na co se ptát, než podepíšete smlouvu.",
+  "title": "FérMakléři.cz recenze: kdo platí a jak vybírají",
+  "h1": "FérMakléři.cz recenze: zdarma pro vás, platí je makléř"
  },
  "/recenze-ferratum-credit-flexibilni-rezerva-ktera-funguje-jako-financni-polstar/": {
   "desc": "Ferratum má úrok 146,95 % ročně a úvěr bez konce. Kolik stojí minimální splátka, kdo na firmu dohlíží a co přinese únor 2027.",
@@ -419,7 +423,9 @@
   "desc": "Huawei Watch GT 4 Elite 41 mm: šperk na menší zápěstí s měřením zdraví a pohybu. Výdrž, funkce a omezení mimo Huawei telefony."
  },
  "/recenze-hypoteka-od-ceske-sporitelny-stabilni-reseni-pro-splneni-vasich-snu-o-bydleni/": {
-  "desc": "Hypotéka České spořitelny: až 90 % hodnoty nemovitosti, splatnost 30 let, fixace 1 až 10 let. Podmínky a na co se zeptat."
+  "desc": "Hypotéka České spořitelny začíná na 5,49 %, bez slev je to 6,09 až 7,29 %. Kolik ušetří účet a pojištění u úvěru 3 miliony a co chtít písemně.",
+  "title": "Hypotéka České spořitelny recenze: sazby a podmínky",
+  "h1": "Hypotéka České spořitelny recenze: za 5,49 % musíte splnit tři podmínky"
  },
  "/recenze-infinix-note-30-pro-cenove-dostupny-smartphone-s-bezdratovym-nabijenim/": {
   "desc": "Infinix Note 30 Pro: AMOLED, 256 GB a rychlé nabíjení 68 W včetně bezdrátového. Kde je znát nižší třída a komu telefon sedne."
@@ -461,7 +467,7 @@
   "desc": "Maxa.cz: 300 Kč za dokončenou registraci a 100% bonus ke vkladu, strop ale chybí. Podmínky a rizika. 18+, hazard je rizikový."
  },
  "/recenze-mbank/": {
-  "desc": "mBank: vedení účtu i eurové platby zdarma, výběr pod 1 500 Kč ale stojí 29 Kč. Poplatky, spoření a komu se běžný účet vyplatí."
+  "desc": "mBank: vedení účtu i eurové platby zdarma, výběr pod 1 500 Kč za 29 Kč a karta v eurech o 3,55 % nad kurzem ECB. Komu se účet vyplatí."
  },
  "/recenze-modivo-cz/": {
   "desc": "Modivo vrací peníze do 14 dnů, členům klubu nabízí 30 dnů. Doprava je zdarma od 1 500 Kč, jinak 89 nebo 99 Kč. Kdy se vyplatí MODIVOclub GOLD.",
@@ -474,7 +480,9 @@
   "h1": "mPůjčka od mBank recenze: úrok od 4,49 % a strop 12,99 %"
  },
  "/recenze-mutumutu-cz-zivotni-pojisteni-ktere-odmenuje-zdravy-zivotni-styl/": {
-  "desc": "Mutumutu vrací až 30 % pojistného za pohyb a prevenci. Jak životní pojištění funguje, jaká data sdílíte a co si přečíst předem."
+  "desc": "Mutumutu vrací až 30 % pojistného. Spočítali jsme, kolik kroků na to potřebujete, jaká data sdílíte a kdy životní pojištění nezaplatí.",
+  "title": "Mutumutu recenze: kolik se vrátí a co nekryje",
+  "h1": "Mutumutu recenze: kolik se musíte hýbat, aby se vrátilo 30 %"
  },
  "/recenze-na-dji-mini-4-pro/": {
   "desc": "DJI Mini 4 Pro váží pod 249 gramů a vejde se do batohu. Kvalita videa, výdrž a jaké povinnosti jako pilot v Česku máte."
@@ -536,7 +544,9 @@
   "h1": "Přehraj.to recenze: cena, registrace a legální náhrady"
  },
  "/recenze-privatevpn-kvalitni-vpn-za-skvelou-cenu/": {
-  "desc": "PrivateVPN: 9,90 € měsíčně, nejnižší sazba jen při tříletém závazku. Streaming, soukromí a co služba o ceně obnovení neříká."
+  "desc": "PrivateVPN stojí 2,08 € měsíčně jen první tři roky, pak 75 € ročně. Servery v Praze a Bratislavě, 10 zařízení a kdy se vyplatí jiná VPN.",
+  "title": "PrivateVPN recenze: cena, obnovení a servery",
+  "h1": "PrivateVPN recenze: 2,08 € měsíčně, po třech letech trojnásobek"
  },
  "/recenze-proton-vpn-nejlepsi-vpn-pro-soukromi-a-bezpecnost/": {
   "desc": "Proton VPN je zdarma bez limitu dat, ale zemi si nevyberete. Placená verze stojí 3,49 € měsíčně, po dvou letech dvojnásobek. Komu stačí zdarma.",
@@ -707,7 +717,9 @@
   "h1": "Trading 212 recenze: poplatky, bezpečnost a pro koho je"
  },
  "/recenze-unlocator-vpn-stoji-za-to-tuto-vpn-pouzivat/": {
-  "desc": "Unlocator: Smart DNS za 4,99 €, s VPN 9,99 € měsíčně. K čemu se hodí, co služba neuvádí a jestli vystačí místo běžné VPN."
+  "desc": "Unlocator v korunách: Smart DNS 159 Kč, s VPN 279 Kč měsíčně, na dva roky 116 Kč. Co z toho šifruje a proč zkoušku zdarma včas zrušit.",
+  "title": "Unlocator recenze: ceny v Kč a rozdíl DNS a VPN",
+  "h1": "Unlocator recenze: Smart DNS za 159 Kč, s VPN 279 Kč měsíčně"
  },
  "/recenze-upgates-cz/": {
   "desc": "Do 100 produktů stojí Upgates i Shoptet skoro stejně. Od 1 000 produktů je Upgates levnější o stovky měsíčně. Srovnání tarifů a kdo se k čemu hodí.",
@@ -1249,5 +1261,10 @@
   "h1": "Star Conflict recenze: servery skončily 9. října 2026",
   "desc": "Oficiální servery Star Conflict se vypnuly 9. října 2026. Hru spustíte už jen s vlastním lokálním serverem ze Steamu. Jak na to a co hrát místo ní."
  },
- "/recenze-seznamky-edarling/": {}
+ "/recenze-seznamky-edarling/": {},
+ "/recenze-portu-gallery-investice-do-unikatnich-sberatelskych-predmetu-jednoduse-a-online/": {
+  "title": "Portu Gallery recenze: výnosy, poplatky a prodej",
+  "h1": "Portu Gallery recenze: investice od 1 Kč, o prodeji se hlasuje",
+  "desc": "Portu Gallery bez reklamy: kdo oceňuje obrazy a hodinky, kolik stojí dřívější prodej, jak dopadly prodeje v roce 2025 a pro koho to není."
+ }
 }

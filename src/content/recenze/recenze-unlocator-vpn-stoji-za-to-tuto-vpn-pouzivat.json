@@ -1,14 +1,14 @@
 {
  "id": 3585,
  "path": "/recenze-unlocator-vpn-stoji-za-to-tuto-vpn-pouzivat/",
- "title": "Unlocator recenze: Smart DNS 4,99 €, s VPN 9,99 € měsíčně",
+ "title": "Unlocator recenze: Smart DNS za 159 Kč, s VPN 279 Kč měsíčně",
  "date": "2024-03-01T18:54:02Z",
- "modified": "2026-10-11T09:12:39Z",
+ "modified": "2026-12-27T14:58:14Z",
  "cover": {
-  "src": "/wp-content/uploads/2026/10/unlocator-homepage-2026-10.webp",
-  "alt": "Unlocator: úvodní stránka webu, stav k 11. 10. 2026",
-  "w": 1100,
-  "h": 619
+  "src": "/wp-content/uploads/2026/12/unlocator-web-2026-12.webp",
+  "alt": "Úvodní stránka služby Unlocator",
+  "w": 1050,
+  "h": 528
  },
  "nazev": "Unlocator",
  "cats": [
@@ -16,79 +16,103 @@
  ],
  "tags": [],
  "skore": 4.5,
- "shrnuti": "Unlocator nabízí předplatné, jehož ceny recenze neuvádí. Počet serverů a zemí ale v recenzi chybí a nízká sazba platí jen při platbě za celé období dopředu.",
+ "shrnuti": "Levnější Smart DNS mění jen to, odkud se tváříte, a nic nešifruje. S VPN stojí Unlocator 279 Kč měsíčně nebo 2 790 Kč na dva roky. Sedm dní je zdarma.",
  "klady": [
-  "Ochrana připojení na veřejné wi-fi",
-  "Jednoduché ovládání"
+  "Ceník v korunách včetně DPH",
+  "Sedm dní na zkoušku a 30 dní na vrácení peněz",
+  "Smart DNS bez omezení počtu zařízení",
+  "Funguje i na televizích a konzolích, kam VPN nenainstalujete"
  ],
  "zapory": [
-  "Ceny plánů nejsou v recenzi uvedené",
-  "Počet serverů a zemí není v recenzi uvedený",
-  "Obnovovací cena po skončení akce chybí"
+  "Samotné Smart DNS nic nešifruje",
+  "VPN jen na 5 zařízeních najednou",
+  "Seznam zemí s VPN jsme na webu nenašli",
+  "Po zkoušce se platí celé období najednou"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
    "hodnota": 5,
-   "zduvodneni": "Ceny plánů recenze neuvádí, u VPN téhle třídy jde o nižší stovky měsíčně při platbě dopředu.",
-   "zdroj": "odhad redakce"
+   "zduvodneni": "S VPN 279 Kč za měsíc, za podobné peníze koupíte větší VPN.",
+   "zdroj": "unlocator.com, 27. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 6,
-   "zduvodneni": "Připojení a ovládání jsou podle recenze v pořádku, rychlost u vzdálenějších serverů klesá.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Smart DNS nastavíte i na televizi, VPN jen na pěti zařízeních.",
+   "zdroj": "unlocator.com, 27. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 5,
-   "zduvodneni": "Nízká sazba platí jen při platbě dopředu a obnovovací cena není uvedená.",
-   "zdroj": "text recenze"
+   "hodnota": 6,
+   "zduvodneni": "Ceny i obnovení ukáže objednávka, seznam zemí chybí.",
+   "zdroj": "unlocator.com, 27. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
    "hodnota": 6,
-   "zduvodneni": "Recenze uvádí ohlasy uživatelů jako smíšené až kladné.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Dánská firma, podpora chatem a e-mailem, před obnovením pošle upozornění.",
+   "zdroj": "unlocator.com, 27. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
    "hodnota": 6,
-   "zduvodneni": "Pro běžné surfování a veřejné wi-fi. Ne pro streamování ani pro nejvyšší rychlost.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Pro streamování na televizi. Ne pro ochranu soukromí.",
+   "zdroj": "ceník a popis služby"
   }
  ],
  "zdroj": "reserse",
  "odkaz": "https://unlocator.com/pricing/",
  "toc": [
   [
-   "klicove-vlastnosti-unlocator-vpn",
-   "Klíčové vlastnosti Unlocator VPN"
+   "cenik-v-korunach",
+   "Ceník v korunách"
   ],
   [
-   "bezpecnost-a-ochrana-soukromi",
-   "Bezpečnost a ochrana soukromí"
+   "zkouska-zdarma-zruste-ji-vcas",
+   "Zkouška zdarma: zrušte ji včas"
   ],
   [
-   "srovnani-s-konkurenci",
-   "Srovnání s konkurencí"
+   "smart-dns-nebo-vpn",
+   "Smart DNS, nebo VPN?"
   ],
   [
-   "cena-a-dostupnost",
-   "Cena a dostupnost"
+   "kdy-vybrat-neco-jineho",
+   "Kdy vybrat něco jiného"
   ],
   [
-   "na-co-si-dat-u-unlocator-pozor",
-   "Na co si dát u Unlocator pozor"
-  ],
-  [
-   "pro-koho-je-unlocator-a-pro-koho-ne",
-   "Pro koho je Unlocator a pro koho ne"
-  ],
-  [
-   "zaverem",
-   "Závěrem"
+   "verdikt",
+   "Verdikt"
   ]
  ],
- "body": "<p>Unlocator VPN je méně známá služba, která kombinuje klasickou VPN ochranu a inteligentní Smart DNS technologii, což jí umožňuje efektivně obcházet geografická omezení u streamovacích platforem. Tato dánská VPN slibuje silné zabezpečení, anonymitu a přístup k blokovanému obsahu, ale jak si skutečně vede v porovnání s konkurencí?</p>\n\n<h2 id=\"klicove-vlastnosti-unlocator-vpn\">Klíčové vlastnosti Unlocator VPN</h2>\n<ul>\n<li>Kombinace VPN a Smart DNS – lze použít buď jako VPN, nebo jako Smart DNS pro rychlejší odblokování obsahu.</li>\n<li>Servery v 40+ zemích – rozumný počet serverů, ale méně než u špičkových VPN.</li>\n<li>Silné šifrování AES-256 – standardní ochrana dat pro bezpečné připojení.</li>\n<li>Kill Switch – ochrana proti úniku dat při výpadku připojení.</li>\n<li>Neomezená šířka pásma – žádné omezení datového přenosu.</li>\n<li>Odblokování streamovacích služeb – umožňuje sledovat Netflix, Hulu, BBC iPlayer, Disney+ a další.</li>\n<li>Připojení až 5 zařízení současně – kompatibilní s Windows, macOS, iOS, Android, Smart TV a routery.</li>\n<li>30denní záruka vrácení peněz – možnost vyzkoušení bez rizika.</li>\n</ul>\n<h2 id=\"bezpecnost-a-ochrana-soukromi\">Bezpečnost a ochrana soukromí</h2>\n<p>Unlocator VPN používá šifrování AES-256, což je standardní úroveň ochrany využívaná vládami a bankami. Podporuje protokoly OpenVPN, IKEv2, L2TP/IPSec a WireGuard, což umožňuje vybrat si mezi rychlostí a zabezpečením.</p>\n<p>VPN má funkci Kill Switch, která zajistí, že se při výpadku VPN odpojí internetové připojení, aby se předešlo úniku dat. Také nabízí ochranu proti úniku DNS a IPv6, což pomáhá skrýt vaši skutečnou IP adresu.</p>\n<p>Co se týče zásad ochrany soukromí, Unlocator tvrdí, že má politiku no-logs a neuchovává žádná uživatelská data. Nicméně společnost sídlí v Dánsku, které je součástí aliance 14 Eyes, což znamená, že může být povinna sdílet informace se zpravodajskými agenturami jiných zemí. Na rozdíl od poskytovatelů jako <a href=\"/recenze-proton-vpn-nejlepsi-vpn-pro-soukromi-a-bezpecnost/\">Proton VPN</a> nebo <a href=\"/podrobna-recenze-nordvp-nejlepsi-vpn-na-trhu-nebo-jen-dobre-propagovana/\">NordVPN</a>, kteří mají jasně ověřené zásady no-logs, zde není transparentnost úplně na stejné úrovni.</p>\n<h2 id=\"srovnani-s-konkurenci\">Srovnání s konkurencí</h2>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Funkce</th>\n<th>Unlocator VPN</th>\n<th>NordVPN</th>\n<th>ExpressVPN</th>\n<th>Surfshark</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Počet serverů</td>\n<td>200+</td>\n<td>5500+</td>\n<td>3000+</td>\n<td>3200+</td>\n</tr>\n<tr>\n<td>Země</td>\n<td>40+</td>\n<td>60+</td>\n<td>94+</td>\n<td>100+</td>\n</tr>\n<tr>\n<td>Kill Switch</td>\n<td>Ano</td>\n<td>Ano</td>\n<td>Ano</td>\n<td>Ano</td>\n</tr>\n<tr>\n<td>Smart DNS</td>\n<td>Ano</td>\n<td>Ne</td>\n<td>Ano</td>\n<td>Ano</td>\n</tr>\n<tr>\n<td>Politika no-logs</td>\n<td>Částečně ověřená</td>\n<td>Striktní</td>\n<td>Striktní</td>\n<td>Striktní</td>\n</tr>\n\n<tr>\n<td>Cena (měsíčně)</td>\n<td>4,99 €</td>\n<td>4 €</td>\n<td>6,67 €</td>\n<td>2,49 €</td>\n</tr>\n</tbody>\n</table></div>\n<p>Unlocator VPN vyniká svou Smart DNS funkcí, která ji činí jednou z nejlepších VPN pro streamování. Pokud však hledáte VPN pro anonymitu a bezpečnost, konkurence jako NordVPN nebo Proton VPN nabízí lepší ochranu soukromí.</p>\n<h2 id=\"cena-a-dostupnost\">Cena a dostupnost</h2>\n<p>Unlocator VPN nabízí dvě varianty předplatného:</p>\n<ul>\n<li>Pouze Smart DNS – 4,99 €/měsíc</li>\n<li>Smart DNS + VPN – 9,99 €/měsíc</li>\n</ul>\n\n<h2 id=\"na-co-si-dat-u-unlocator-pozor\">Na co si dát u Unlocator pozor</h2>\n<p>Unlocator prodává dvě věci zvlášť: <strong>Smart DNS za 4,99 € měsíčně</strong> pro odblokování streamování a <strong>Smart DNS + VPN za 9,99 € měsíčně</strong>, když chcete i šifrovaný provoz. Samotné Smart DNS <strong>vaše připojení nešifruje</strong> — mění jen to, odkud se tváříte. Kdo kupuje VPN kvůli soukromí, potřebuje dražší variantu.</p>\n<p>Za nejnižší cenu se platí závazkem na roky dopředu. Než se pro něj rozhodnete, zjistěte si, za kolik se předplatné obnoví, protože to bývá jiná částka.</p>\n<p>Počet serverů a zemí Unlocator na webu neuvádí, což se u VPN běžně dělá a je to podstatný údaj. Ke Smart DNS láká neomezeným počtem zařízení, u VPN části slibuje 10 současných připojení.</p>\n<h2 id=\"pro-koho-je-unlocator-a-pro-koho-ne\">Pro koho je Unlocator a pro koho ne</h2>\n<p>Sedí tomu, kdo chce VPN na běžné surfování a ochranu na veřejné wi-fi.</p>\n<p>Nesedí tomu, kdo si ji pořizuje kvůli konkrétní streamovací službě nebo kvůli nejvyšší rychlosti. Tam si konkurence vede lépe.</p>\n<h2 id=\"zaverem\">Závěrem</h2>\n<p>Unlocator VPN je rozumnou volbou pro uživatele, kteří chtějí hlavně sledovat streamovací služby a obejít geografická omezení. Díky Smart DNS technologii poskytuje stabilní a rychlé připojení pro sledování obsahu ve Full HD a 4K.</p>\n<p>Pokud však hledáte VPN primárně kvůli ochraně soukromí a bezpečnosti, existují lepší alternativy jako Proton VPN nebo NordVPN.</p>\n<h3>Co vážit před nákupem</h3>\n<p>Ideální pro streamování, ale méně vhodná pro uživatele, kteří chtějí pokročilé zabezpečení.</p>"
+ "body": "<p>Unlocator prodává dvě věci. Smart DNS za 159 Kč měsíčně změní, z jaké země vás web vidí, ale nic nešifruje. Za 279 Kč k němu dostanete i VPN. Pokud vám jde o soukromí, potřebujete tu druhou.</p>\n<p>Ceník a objednávku jsme prošli 27. 12. 2026. Předplatné jsme nekoupili a rychlost ani streamování neměřili.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co jsme zjistili</th></tr></thead><tbody><tr><td>Smart DNS</td><td>159 Kč měsíčně, 1 599 Kč na 2 roky</td></tr><tr><td>Smart DNS + VPN</td><td>279 Kč měsíčně, 2 790 Kč na 2 roky</td></tr><tr><td>Zkouška</td><td>7 dní zdarma pro nové zákazníky</td></tr><tr><td>Vrácení peněz</td><td>do 30 dnů</td></tr><tr><td>Zařízení</td><td>Smart DNS bez omezení, VPN 5 najednou</td></tr><tr><td>Země s VPN</td><td>veřejný seznam jsme nenašli</td></tr><tr><td>Sídlo</td><td>Dánsko</td></tr><tr><td>Podpora</td><td>chat, support@unlocator.com</td></tr></tbody></table><figcaption>Unlocator, stav k 27. 12. 2026</figcaption></figure>\n<h2 id=\"cenik-v-korunach\">Ceník v korunách</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Období</th><th>Smart DNS</th><th>Smart DNS + VPN</th></tr></thead><tbody><tr><td>1 měsíc</td><td>159 Kč</td><td>279 Kč</td></tr><tr><td>6 měsíců</td><td>679 Kč (113 Kč měsíčně)</td><td>1 149 Kč (192 Kč měsíčně)</td></tr><tr><td>1 rok</td><td>1 149 Kč (96 Kč měsíčně)</td><td>1 850 Kč (154 Kč měsíčně)</td></tr><tr><td>2 roky</td><td>1 599 Kč (67 Kč měsíčně)</td><td>2 790 Kč (116 Kč měsíčně)</td></tr></tbody></table><figcaption>Ceny včetně DPH, stav k 27. 12. 2026</figcaption></figure>\n<p>Podle objednávky se předplatné obnovuje za stejnou částku na stejně dlouhou dobu. Dvouletý plán vám tedy po dvou letech strhne znovu 2 790 Kč. Služba slibuje, že před tím pošle upozornění.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/unlocator-ceny-2026-12.webp\" alt=\"Objednávka Unlocator: dvouletý plán 2 790 Kč, sedm dní zdarma\" loading=\"lazy\"><figcaption>Objednávka varianty s VPN, stav k 27. 12. 2026.</figcaption></figure>\n<h2 id=\"zkouska-zdarma-zruste-ji-vcas\">Zkouška zdarma: zrušte ji včas</h2>\n<p>Zkouška trvá sedm dní, potom se strhne celé zvolené období. Předvybraný je dvouletý plán. Kdo si chce službu jen vyzkoušet, ať přepne na měsíční a do kalendáře si dá šestý den.</p>\n<h2 id=\"smart-dns-nebo-vpn\">Smart DNS, nebo VPN?</h2>\n<figure class=\"tabulka\"><table><thead><tr><th>Co chcete</th><th>Smart DNS</th><th>VPN</th></tr></thead><tbody><tr><td>Změnit zemi pro streamování</td><td>ano</td><td>ano</td></tr><tr><td>Šifrovat provoz na veřejné wi-fi</td><td>ne</td><td>ano</td></tr><tr><td>Skrýt adresu před weby</td><td>ne</td><td>ano</td></tr><tr><td>Použít na televizi nebo konzoli</td><td>obvykle ano</td><td>často jen přes router</td></tr></tbody></table><figcaption>Rozdíl mezi oběma variantami</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/unlocator-smart-dns-2026-12.webp\" alt=\"Ceník Smart DNS s poznámkou, že pro ochranu soukromí je potřeba varianta s VPN\" loading=\"lazy\"><figcaption>Sama služba u Smart DNS upozorňuje, že kvůli soukromí máte zvolit VPN, stav k 27. 12. 2026.</figcaption></figure>\n<p>Streamovací služby se obcházení polohy brání. Která právě funguje, zjistíte jen zkouškou. Před placením proto otevřete přesně ten pořad, kvůli kterému službu kupujete.</p>\n<h2 id=\"kdy-vybrat-neco-jineho\">Kdy vybrat něco jiného</h2>\n<ul><li><strong>Jde vám o soukromí:</strong> <a href=\"/recenze-proton-vpn-nejlepsi-vpn-pro-soukromi-a-bezpecnost/\">Proton VPN</a> má i verzi zdarma.</li><li><strong>Chcete VPN pro celou rodinu:</strong> <a href=\"/surfshark-recenze-levna-vpn-s-premiovymi-funkcemi-vyplati-se-ji-poridit/\">Surfshark</a> zařízení nepočítá.</li><li><strong>Potřebujete konkrétní zemi:</strong> seznam na webu není, zeptejte se podpory. Veřejný ho má třeba <a href=\"/podrobna-recenze-nordvp-nejlepsi-vpn-na-trhu-nebo-jen-dobre-propagovana/\">NordVPN</a>.</li></ul>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Unlocator má smysl jako Smart DNS k televizi, která VPN neumí. Jako běžná VPN prohrává s většími službami počtem zařízení i cenou.</p>",
+ "faq": [
+  [
+   "Kolik stojí Unlocator?",
+   "Smart DNS 159 Kč měsíčně, s VPN 279 Kč. Na dva roky 1 599 Kč, nebo 2 790 Kč."
+  ],
+  [
+   "Je Smart DNS totéž co VPN?",
+   "Ne. Změní jen zemi, ze které vás web vidí. Připojení nešifruje."
+  ],
+  [
+   "Dá se Unlocator vyzkoušet zdarma?",
+   "Ano, sedm dní. Pak se strhne celé vybrané období, zrušit ho můžete v nastavení účtu."
+  ],
+  [
+   "Na kolika zařízeních funguje?",
+   "Smart DNS bez omezení, VPN na pěti najednou."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Unlocator (27. 12. 2026)",
+   "https://unlocator.com/"
+  ],
+  [
+   "Objednávka a ceník (27. 12. 2026)",
+   "https://unlocator.com/pricing/"
+  ]
+ ],
+ "overeno": "2026-12-27"
 }

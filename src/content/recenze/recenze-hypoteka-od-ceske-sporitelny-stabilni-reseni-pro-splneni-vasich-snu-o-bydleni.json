@@ -1,100 +1,131 @@
 {
  "id": 3318,
  "path": "/recenze-hypoteka-od-ceske-sporitelny-stabilni-reseni-pro-splneni-vasich-snu-o-bydleni/",
- "title": "Recenze: Hypotéka od České spořitelny – stabilní řešení pro splnění vašich snů o bydlení",
+ "title": "Hypotéka České spořitelny recenze: za 5,49 % musíte splnit tři podmínky",
  "date": "2023-11-23T18:21:17Z",
- "modified": "2026-09-15T13:33:51Z",
+ "modified": "2026-12-27T14:58:14Z",
  "cover": {
-  "src": "/wp-content/uploads/2024/12/Snimek-obrazovky-2024-12-24-v-19.23.32.png",
-  "alt": "Hypotéka České spořitelny",
-  "w": 2880,
-  "h": 1504
+  "src": "/wp-content/uploads/2026/12/hypoteka-cs-web-2026-12.webp",
+  "alt": "Web České spořitelny: hypotéka s úrokem od 5,49 % ročně",
+  "w": 1100,
+  "h": 640
  },
  "nazev": "Hypotéka České spořitelny",
  "cats": [
   105
  ],
  "tags": [],
- "skore": 6,
- "shrnuti": "Financování až 90 % hodnoty nemovitosti, splatnost až 30 let a fixace na jeden až deset let jsou standardní parametry velké banky. Recenze ale neuvádí ani úrokovou sazbu, ani RPSN, a nezmiňuje vedlejší náklady jako odhad nemovitosti a pojištění.",
+ "skore": 6.5,
+ "shrnuti": "Sazba 5,49 % platí s účtem u banky, pojištěním splátek a vlastními 20 %. Bez slev zaplatíte od 6,09 %. Účet se vyplatí skoro vždy, u pojištění si to nejdřív spočítejte.",
  "klady": [
-  "Financování až 90 % hodnoty nemovitosti",
-  "Splatnost až 30 let",
-  "Fixace na jeden rok až deset let podle potřeby",
-  "Zázemí největší banky na trhu"
+  "Sazebník se všemi fixacemi je veřejný",
+  "Sleva 0,5 % za splácení z účtu, který je bez poplatku",
+  "Splatnost až 35 let",
+  "Splátky jde snížit, zvýšit i odložit",
+  "Většinu žádosti vyřídíte online"
  ],
  "zapory": [
-  "Úroková sazba ani RPSN nejsou v recenzi uvedené",
-  "Vedlejší náklady jako odhad nemovitosti a pojištění recenze nezmiňuje",
-  "U vyššího LTV bývá sazba horší, což recenze neuvádí"
+  "Sazba z reklamy platí jen se dvěma slevami a 20 % vlastních peněz",
+  "Pojištění splátek sníží sazbu jen o 0,1 %",
+  "Web slibuje odhad a katastr zdarma, vzorový příklad s nimi počítá",
+  "S 10 % vlastních peněz je sazba o 0,2 % vyšší"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 6,
-   "zduvodneni": "Sazby velké banky bývají o něco vyšší než u zprostředkovatele, zato jednáte přímo s tím, kdo úvěr poskytuje.",
-   "zdroj": "odhad redakce"
+   "hodnota": 7,
+   "zduvodneni": "Se slevou za účet a tříletou fixací vyjde úrok na 5,59 %.",
+   "zdroj": "sazebník banky, 27. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
    "hodnota": 7,
-   "zduvodneni": "Nabídka variant podle potřeby klienta je široká a proces je popsaný krok za krokem.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Většina kroků jde vyřídit online v Georgi, zbytek na pobočce.",
+   "zdroj": "csas.cz, 27. 12. 2026"
   },
   {
    "nazev": "Skryté podmínky",
-   "hodnota": 5,
-   "zduvodneni": "Konkrétní poplatky recenze neuvádí, banka je ale zveřejňuje v sazebníku.",
-   "zdroj": "odhad redakce"
+   "hodnota": 6,
+   "zduvodneni": "Sazebník je veřejný, reklamní sazba ale stojí na třech podmínkách.",
+   "zdroj": "sazebník banky, 27. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
-   "hodnota": 7,
-   "zduvodneni": "Zkušenosti klientů recenze uvádí jako dobré a zázemí velké banky je doložené.",
-   "zdroj": "text recenze"
+   "hodnota": 8,
+   "zduvodneni": "Velká banka s pobočkami a linkou pro hypotéky.",
+   "zdroj": "csas.cz, 27. 12. 2026"
   },
   {
    "nazev": "Pro koho to je",
    "hodnota": 7,
-   "zduvodneni": "Pro toho, kdo chce hypotéku u velké banky s pobočkovou sítí. Ne pro toho, kdo hledá nejnižší sazbu na trhu.",
-   "zdroj": "text recenze"
+   "zduvodneni": "Pro toho, kdo chce velkou banku a převede si k ní účet.",
+   "zdroj": "sazebník a podmínky banky"
   }
  ],
  "zdroj": "reserse",
  "odkaz": "https://uverko.cz/ceska-sporitelna-hypoteka/",
  "toc": [
   [
-   "zakladni-charakteristika-hypoteky-od-ceske-sporitelny",
-   "Základní charakteristika hypotéky od České spořitelny"
+   "kolik-je-opravdu-urok",
+   "Kolik je opravdu úrok"
   ],
   [
-   "vyhody-hypoteky-ceske-sporitelny",
-   "Výhody hypotéky České spořitelny"
+   "co-slevy-udelaji-se-splatkou",
+   "Co slevy udělají se splátkou"
   ],
   [
-   "na-co-se-predem-zeptat",
-   "Na co se předem zeptat"
+   "poplatky-nechte-si-potvrdit-odhad-a-katastr",
+   "Poplatky: nechte si potvrdit odhad a katastr"
   ],
   [
-   "komu-to-sedne-a-komu-ne",
-   "Komu to sedne a komu ne"
+   "predcasne-splaceni",
+   "Předčasné splacení"
   ],
   [
-   "zkusenosti-klientu",
-   "Zkušenosti klientů"
+   "na-co-se-zeptat-na-schuzce",
+   "Na co se zeptat na schůzce"
   ],
   [
-   "hlavni-prinosy-hypoteky-ceske-sporitelny",
-   "Hlavní přínosy hypotéky České spořitelny"
-  ],
-  [
-   "kolik-hypoteka-od-ceske-sporitelny-stoji-a-na-co-si-dat-pozo",
-   "Kolik hypotéka od České spořitelny stojí a na co si dát pozor"
-  ],
-  [
-   "secteno-a-podtrzeno",
-   "Sečteno a podtrženo"
+   "verdikt",
+   "Verdikt"
   ]
  ],
- "body": "<p>Hypotéka od České spořitelny patří mezi nejoblíbenější produkty na českém trhu. Díky široké nabídce možností financování bydlení, flexibilním podmínkám a silnému zázemí jedné z největších českých bank je tento hypoteční produkt často volbou číslo jedna pro jednotlivce i rodiny, které hledají financování svého nového domova, rekonstrukce nebo investice do nemovitosti. Jaké konkrétní výhody a nevýhody hypotéka České spořitelny přináší? A vyplatí se právě vám? Pojďme se podívat na všechny klíčové aspekty tohoto produktu.</p>\n<h2 id=\"zakladni-charakteristika-hypoteky-od-ceske-sporitelny\">Základní charakteristika hypotéky od České spořitelny</h2>\n<p>Česká spořitelna nabízí hypotéku, která je navržena tak, aby vyhovovala co nejširšímu spektru klientů. S možností financovat až 90 % hodnoty nemovitosti a dobou splatnosti až 30 let patří tato hypotéka mezi standardní produkty na trhu, avšak s několika zajímavými benefity, které ji odlišují od konkurence.</p>\n<p>Hypotéka je určena jak na koupi nového bydlení, tak na rekonstrukci, výstavbu nebo dokonce refinancování starších úvěrů. Díky široké škále fixací úrokových sazeb a možnosti individuálního nastavení podmínek nabízí Česká spořitelna flexibilní řešení pro různé životní situace.</p>\n<h2 id=\"vyhody-hypoteky-ceske-sporitelny\">Výhody hypotéky České spořitelny</h2>\n<ol>\n<li><strong>Výhodné úrokové sazby a možnost fixace</strong><br/>\nČeská spořitelna nabízí konkurenční úrokové sazby, které jsou ještě atraktivnější při delší fixaci. Klienti si mohou vybrat fixaci na 1 rok až 10 let, což umožňuje přizpůsobit hypotéku jejich finančním plánům. Pro ty, kteří preferují jistotu, je delší fixace výhodná v dobách ekonomické nejistoty, kdy je riziko zvýšení úrokových sazeb vyšší.</li>\n<li>Široká nabídka produktů<br/>\nHypotéka České spořitelny zahrnuje několik variant podle potřeb klienta:\n<ul>\n<li>Klasická hypotéka: Financování až 90 % hodnoty nemovitosti.</li>\n<li>Hypotéka na rekonstrukci nebo výstavbu: Flexibilní podmínky pro financování stavebních prací.</li>\n<li>Refinancování: Snížení měsíčních splátek u stávajících úvěrů.</li>\n</ul>\n</li>\n<li>Možnost sjednat hypotéku online<br/>\nČeská spořitelna se přizpůsobuje moderním trendům a umožňuje sjednat hypotéku částečně online, což šetří čas a usnadňuje celý proces. Díky jednoduchému online kalkulátoru si navíc můžete snadno spočítat předběžné podmínky a zjistit, jaký úvěr je pro vás dostupný.</li>\n<li>Flexibilita splácení\n<ul>\n<li>Klienti mohou využít mimořádné splátky zdarma až do výše 25 % ročně, což je ideální pro ty, kteří chtějí hypotéku splatit rychleji.</li>\n<li>Možnost odkladu splátek (například při finančních potížích) zvyšuje bezpečnost tohoto produktu.</li>\n</ul>\n</li>\n<li>Předhypoteční úvěr<br/>\nČeská spořitelna umožňuje čerpat hypotéku i na nemovitosti, které nejsou ihned k dispozici (například novostavby). Díky předhypotečnímu úvěru je možné získat finance dříve, než je nemovitost dokončena nebo zapsána do katastru.</li>\n<li>Profesionální poradenství<br/>\nJednou z největších výhod hypotéky České spořitelny je síť profesionálních hypotečních poradců, kteří klienty provází celým procesem sjednání hypotéky. Banka si zakládá na přístupu, který je nejen odborný, ale také srozumitelný, což ocení zejména lidé, kteří se v hypotékách příliš neorientují.</li>\n<li>Další benefity pro klienty\n<ul>\n<li>Výhodnější podmínky pro stávající klienty České spořitelny.</li>\n<li>Možnost sjednat výhodné pojištění nemovitosti nebo životní pojištění přímo s hypotékou.</li>\n</ul>\n</li>\n</ol>\n<h2 id=\"na-co-se-predem-zeptat\">Na co se předem zeptat</h2>\n<p>Vyšší nároky na bonitu klienta<br/>\nJako jedna z největších bank na trhu si Česká spořitelna zakládá na pečlivém posuzování bonity svých klientů. To může být nevýhodou pro osoby s nižšími příjmy, nepravidelnými příjmy (například OSVČ) nebo ty, kteří mají negativní záznamy v registrech dlužníků.</p>\n<p>Poplatky za některé služby<br/>\nAčkoli mimořádné splátky jsou zdarma, některé další služby, jako například zpracování odhadu nemovitosti, mohou být zpoplatněny. Je důležité se předem informovat o všech poplatcích spojených se sjednáním hypotéky.</p>\n<p>Fixní podmínky některých úvěrů<br/>\nPokud si klient zvolí delší dobu fixace úrokové sazby, může být komplikovanější přejít k jinému poskytovateli nebo provádět větší úpravy úvěru během doby fixace.</p>\n<h2 id=\"komu-to-sedne-a-komu-ne\">Komu to sedne a komu ne</h2>\n<p>Hypotéka od České spořitelny je ideální pro:</p>\n<ul>\n<li>Jednotlivce a rodiny, kteří hledají stabilní financování bydlení s přehlednými podmínkami.</li>\n<li>Klienty, kteří ocení profesionální poradenství a podporu při sjednávání úvěru.</li>\n<li>Osoby, které preferují delší fixaci úrokových sazeb, aby měli jistotu stabilní výše splátek.</li>\n<li>Ty, kteří plánují mimořádné splátky a chtějí mít možnost rychleji splatit část hypotéky bez sankcí.</li>\n</ul>\n<p>Naopak pro klienty s problematickou finanční historií nebo pro ty, kteří hledají extrémně nízké úrokové sazby za cenu méně přívětivých podmínek, nemusí být hypotéka České spořitelny nejvhodnější volbou.</p>\n<h2 id=\"zkusenosti-klientu\">Zkušenosti klientů</h2>\n<p>Zákazníci České spořitelny často oceňují:</p>\n<ul>\n<li>Stabilitu a bezpečnost – Hypotéka od České spořitelny je považována za spolehlivý produkt bez skrytých pastí.</li>\n<li>Odborné poradenství – Klienti si chválí ochotu a vstřícnost hypotečních specialistů, kteří pomáhají s každým krokem procesu.</li>\n<li>Flexibilitu mimořádných splátek – Možnost splatit část hypotéky bez poplatků je vnímána jako velká výhoda.</li>\n<li>Rychlé vyřízení hypotéky – Proces schválení je plynulý a obvykle trvá jen několik dní.</li>\n</ul>\n<p>Mezi negativními zkušenostmi se objevují například stížnosti na vyšší nároky při dokládání příjmů nebo delší čas potřebný na vyhotovení odhadu nemovitosti.</p>\n<h2 id=\"hlavni-prinosy-hypoteky-ceske-sporitelny\">Hlavní přínosy hypotéky České spořitelny</h2>\n<ol>\n<li>Stabilní úrokové sazby – Široké možnosti fixací od 1 roku až po 10 let.</li>\n<li>Flexibilní splácení – Mimořádné splátky zdarma až do 25 % ročně.</li>\n<li>Široká nabídka produktů – Hypotéka na koupi, rekonstrukci, refinancování i výstavbu.</li>\n<li>Online sjednání – Možnost získat hypotéku rychle a pohodlně přes internet.</li>\n<li>Bezpečí a podpora – Profesionální poradenství a přehledné podmínky.</li>\n</ol>\n<h2 id=\"kolik-hypoteka-od-ceske-sporitelny-stoji-a-na-co-si-dat-pozo\">Kolik hypotéka od České spořitelny stojí a na co si dát pozor</h2>\n<p>Ani úroková sazba, ani RPSN v recenzi nejsou. U hypotéky, kde se splácí třicet let, rozhoduje o celkové ceně desetina procenta, takže bez těchhle čísel se nabídka nedá s ničím porovnat.</p>\n<p>Financování až 90 % hodnoty nemovitosti znamená, že vlastních peněz potřebujete desetinu. Zní to vstřícně, ale u vyššího LTV banky obvykle nabízejí horší sazbu, takže se to promítne do splátky.</p>\n<p>Fixace od jednoho roku do deseti let je široký rozsah a je to dobře. Jen si uvědomte, že krátká fixace znamená za rok jednání o nové sazbě, dlouhá zase vyšší sazbu hned teď.</p>\n<p>Do celkových nákladů patří i odhad nemovitosti, pojištění nemovitosti a případné pojištění schopnosti splácet. Recenze je nezmiňuje, ale u hypotéky jdou dohromady do desítek tisíc.</p>\n<h2 id=\"secteno-a-podtrzeno\">Sečteno a podtrženo</h2>\n<p>Hypotéka od České spořitelny je robustní, bezpečný a flexibilní produkt, který splní požadavky většiny zájemců o financování bydlení. Banka nabízí výhodné úrokové sazby, řadu fixací a množství užitečných výhod, jako jsou mimořádné splátky zdarma nebo předhypoteční úvěr. Díky kvalitnímu poradenství a dlouholeté zkušenosti České spořitelny je tento produkt vhodnou volbou pro ty, kteří hledají stabilitu a jistotu.</p>\n<p>Ačkoliv se najdou menší nevýhody, jako vyšší požadavky na bonitu nebo poplatky za některé služby, ve srovnání s výhodami hypotéky jsou tyto mínusy minimální. Celkově jde o vynikající řešení pro většinu klientů, kteří si chtějí splnit svůj sen o vlastním bydlení.</p>"
+ "body": "<p>Česká spořitelna nabízí hypotéku od 5,49 % ročně. Dostanete ji, když máte 20 % vlastních peněz, splácíte z účtu u banky a sjednáte pojištění splátek. Bez slev začíná sazba na 6,09 %.</p>\n<p>Sazebník platný od 11. 9. 2026 a podmínky na webu banky jsme prošli 27. 12. 2026. O úvěr jsme nežádali.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co jsme zjistili</th></tr></thead><tbody><tr><td>Sazba se slevami</td><td>od 5,49 % s účtem a pojištěním</td></tr><tr><td>Sazba bez slev</td><td>6,09 až 7,29 % podle fixace a vlastních peněz</td></tr><tr><td>Kolik půjčí</td><td>až 90 % ceny nemovitosti</td></tr><tr><td>Splatnost</td><td>až 35 let</td></tr><tr><td>Fixace</td><td>1 až 20 let</td></tr><tr><td>Vzorové RPSN</td><td>6,17 % při sazbě 5,89 %</td></tr><tr><td>Vyřízení a vedení</td><td>zdarma</td></tr><tr><td>Telefon</td><td>277 207 207</td></tr></tbody></table><figcaption>Hypotéka České spořitelny, stav k 27. 12. 2026</figcaption></figure>\n<h2 id=\"kolik-je-opravdu-urok\">Kolik je opravdu úrok</h2>\n<p>Tohle jsou sazby z ceníku před slevami. Od nich si odečtete 0,5 % za účet a 0,1 % za pojištění.</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Fixace</th><th>Vlastních aspoň 20 %</th><th>Vlastních 10 až 20 %</th></tr></thead><tbody><tr><td>1 až 3 roky</td><td>6,09 %</td><td>6,29 %</td></tr><tr><td>5 let</td><td>6,29 %</td><td>6,49 %</td></tr><tr><td>8 let</td><td>6,49 %</td><td>6,69 %</td></tr><tr><td>10 let</td><td>6,69 %</td><td>6,89 %</td></tr><tr><td>20 let</td><td>7,09 %</td><td>7,29 %</td></tr></tbody></table><figcaption>Základní sazby České spořitelny, platné od 11. 9. 2026</figcaption></figure>\n<figure><img src=\"/wp-content/uploads/2026/12/hypoteka-cs-sazby-2026-12.webp\" alt=\"Sazebník hypoték České spořitelny podle fixace a slev\" loading=\"lazy\"><figcaption>Sazebník banky i s odečtenými slevami, stav k 27. 12. 2026.</figcaption></figure>\n<p>Další 0,1 % dostanete na úsporný dům třídy A či B nebo na rekonstrukci, která sníží spotřebu energie.</p>\n<h2 id=\"co-slevy-udelaji-se-splatkou\">Co slevy udělají se splátkou</h2>\n<p>Počítali jsme 3 miliony na 30 let, tříletou fixaci a 20 % vlastních peněz:</p>\n<figure class=\"tabulka\"><table><thead><tr><th>Varianta</th><th>Úrok</th><th>Splátka</th><th>Za 3 roky</th></tr></thead><tbody><tr><td>Bez slev</td><td>6,09 %</td><td>18 160 Kč</td><td>653 777 Kč</td></tr><tr><td>S účtem</td><td>5,59 %</td><td>17 203 Kč</td><td>619 324 Kč</td></tr><tr><td>S účtem a pojištěním</td><td>5,49 %</td><td>17 015 Kč</td><td>612 535 Kč</td></tr></tbody></table><figcaption>Náš výpočet bez ceny pojištění a dalších poplatků</figcaption></figure>\n<p>Účet ušetří 957 Kč měsíčně. Otevření ani vedení nic nestojí, stačí z něj splácet.</p>\n<p>Pojištění splátek sníží splátku jen o 188 Kč. Pokud stojí víc, kvůli slevě ho neberte. Smysl má tehdy, když byste bez příjmu neměli z čeho splácet.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/hypoteka-cs-poplatky-2026-12.webp\" alt=\"Výhody hypotéky na webu České spořitelny: až 90 % ceny, 35 let, bez poplatku za odhad a katastr\" loading=\"lazy\"><figcaption>Co banka slibuje na webu, stav k 27. 12. 2026.</figcaption></figure>\n<h2 id=\"poplatky-nechte-si-potvrdit-odhad-a-katastr\">Poplatky: nechte si potvrdit odhad a katastr</h2>\n<p>Web slibuje, že za vyřízení, vedení, odhad ani katastr neplatíte. Vzorový příklad v dokumentech banky přitom počítá 5 000 Kč za odhad a 4 000 Kč za katastr. Požádejte proto o potvrzení, co z toho platí pro vaši smlouvu.</p>\n<p>Vždycky k tomu přidejte pojištění nemovitosti. Banka ho do RPSN nezahrnuje, protože jeho cenu nezná.</p>\n<h2 id=\"predcasne-splaceni\">Předčasné splacení</h2>\n<p>Mimořádnou splátku oznamte aspoň 7 pracovních dní předem. Banka si může říct o náhradu nákladů, pokud to zákon dovoluje. Jednou ročně jde zdarma splatit až 25 % úvěru. Částku náhrady si nechte sdělit dřív, než peníze pošlete.</p>\n<h2 id=\"na-co-se-zeptat-na-schuzce\">Na co se zeptat na schůzce</h2>\n<ol><li>Jaká bude sazba bez pojištění splátek?</li><li>Kolik pojištění stojí měsíčně?</li><li>Zaplatím něco za odhad nebo katastr?</li><li>Co se stane se slevou, když přestanu platit z vašeho účtu?</li><li>Jakou nabídku dostanu po konci fixace?</li></ol>\n<p>S odpověďmi zajděte ještě do jedné banky. Nabídky víc bank najednou ukáže srovnávač, prošli jsme třeba <a href=\"/recenze-hyponamiru-cz-online-nastroj-pro-rychle-a-vyhodne-sjednani-hypoteky/\">Hyponamíru.cz</a>.</p>\n<h2 id=\"verdikt\">Verdikt</h2>\n<p>Dobrá volba pro člověka, který chce velkou banku a nevadí mu převést k ní splácení. Kdo účet měnit nechce, dostane sazbu nad 6 % a měl by hledat jinde.</p>",
+ "faq": [
+  [
+   "Jaký úrok má hypotéka České spořitelny?",
+   "Od 5,49 % s účtem, pojištěním splátek a 20 % vlastních peněz. Bez slev od 6,09 %."
+  ],
+  [
+   "Kolik procent ceny banka půjčí?",
+   "Až 90 %. Zbytek můžete doložit úsporami nebo zástavou další nemovitosti."
+  ],
+  [
+   "Vyplatí se pojištění splátek kvůli slevě?",
+   "Na úvěru 3 miliony sníží splátku asi o 188 Kč. Pokud stojí víc, sleva ho nezaplatí."
+  ],
+  [
+   "Na jak dlouho se dá hypotéka rozložit?",
+   "Až na 35 let."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Česká spořitelna: hypotéka (27. 12. 2026)",
+   "https://www.csas.cz/cs/osobni-finance/hypoteky/hypoteka"
+  ],
+  [
+   "Sazby hypotečních úvěrů (27. 12. 2026)",
+   "https://cdn.erstegroup.com/content/dam/cz/csas/www_csas_cz/dokumenty/produkty/osobni-finance/hypoteky/hypoteka/produktova-stranka/pomucka_sazby_hypotecnich_uveru.pdf"
+  ],
+  [
+   "Informace o úvěru a vzorový příklad (27. 12. 2026)",
+   "https://cdn.erstegroup.com/content/dam/cz/csas/www_csas_cz/dokumenty/produkty/osobni-finance/hypoteky/hypoteka/produktova-stranka/hypo-cs-produktove-informace.pdf"
+  ],
+  [
+   "Přehled služeb k hypotékám (27. 12. 2026)",
+   "https://cdn.erstegroup.com/content/dam/cz/csas/www_csas_cz/dokumenty/produkty/osobni-finance/hypoteky/hypoteka/produktova-stranka/prehled-sluzeb-k-hypo.pdf"
+  ]
+ ],
+ "overeno": "2026-12-27"
 }
