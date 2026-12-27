@@ -7486,5 +7486,56 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-srovnejto-cz/": {
+"status": 200,
+"title": "Srovnejto.cz recenze: vyplatí se a budou vám volat?",
+"desc": "Srovnejto ukáže 18 cestovních pojištění bez telefonu, u tarifů a elektřiny ho ale chce předem. Ceny, kdo za webem stojí a jak odmítnout volání.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-srovnejto-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/srovnejto-homepage-2026-12.webp",
+"h1": "Srovnejto.cz recenze: cestovní pojištění srovná bez kontaktu, u tarifů a energií chce telefon",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-poptavej-cz/": {
+"status": 200,
+"title": "Poptávej.cz recenze a zkušenosti: jak sehnat řemeslníka",
+"desc": "Poptávka na Poptávej.cz je zdarma a u řemesel se ozve nejvýš 10 firem. Kdo za kontakt platí, co napsat do zadání a kdy neposílat zálohu.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-poptavej-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/poptavej-homepage-2026-12.webp",
+"h1": "Poptávej.cz recenze: poptávka je zdarma, řemeslníka si ale prověřte sami",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-pujcka-cz/": {
+"status": 200,
+"title": "Půjčka.cz recenze: kdo dostane vaše údaje a má to smysl",
+"desc": "Půjčka.cz není věřitel. Chce rodné číslo hned v prvním kroku a žádost předá partnerům. Co si ověřit, co odškrtnout a kde začít levněji.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-pujcka-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/pujcka-cz-homepage-2026-12.webp",
+"h1": "Půjčka.cz recenze: nepůjčuje, rozešle vaši žádost dalším firmám",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }

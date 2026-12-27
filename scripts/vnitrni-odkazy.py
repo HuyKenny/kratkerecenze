@@ -3,7 +3,7 @@
 Dry run prints every suggestion with context; --apply writes them into src/content. Skip bad ones in SKIP (target name) or BLOK (page slug fragment, target name)."""
 import glob, json, re, sys
 MAX = 4
-SKIP = {'Apollo Games', 'Štěstí.cz', 'Vodafone', 'Wolt', 'Revolut', 'Chance', 'Od Karla', 'Samsung Galaxy A40', 'SpinyDnes.cz', 'Twisto', 'Kakapo.cz'}
+SKIP = {'Půjčka.cz', 'Apollo Games', 'Štěstí.cz', 'Vodafone', 'Wolt', 'Revolut', 'Chance', 'Od Karla', 'Samsung Galaxy A40', 'SpinyDnes.cz', 'Twisto', 'Kakapo.cz'}
 # mentioned only as a payment method, in a plain list or with another meaning
 BLOK = {('apollo', 'Pandora.cz'), ('bonami', 'Cofidis'), ('istyle', 'Cofidis'), ('istyle', 'Home Credit'), ('marimex', 'Home Credit'), ('mironet', 'Home Credit'), ('fortuna', 'Raiffeisenbank'), ('fortuna', 'Air Bank'), ('fortuna', 'mBank'),
         ('apple-music', 'PlayStation 5'), ('samsung-990', 'PlayStation 5'), ('zonky', 'Air Bank'), ('surfshark', 'HBO Max'), ('unlocator', 'HBO Max'), ('spinydnes', 'GrandWin'), ('spinydnes', 'Magic Planet'), ('spinydnes', 'MerkurXtip'), ('raiffeisenbank-ucet-bonus', 'Raiffeisenbank')}
