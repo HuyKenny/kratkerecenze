@@ -7673,5 +7673,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-bezvasport-cz/": {
+"status": 200,
+"title": "Bezvasport recenze: skutečné ceny, vrácení a zkušenosti",
+"desc": "Mikina za 559 Kč stála v košíku 699 Kč, dokud jsme nezadali kód. Prověřili jsme ceny 15 kusů, vrácení na Slovensko a hodnocení zákazníků.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-bezvasport-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/bezvasport-homepage-2026-12.webp",
+"h1": "Bezvasport recenze: cena v košíku vyskočila o 140 Kč, dokud jsme nezadali kód",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-iprice-cz/": {
+"status": 200,
+"title": "iPrice.cz recenze: stav zboží, záruka a sleva 20 %",
+"desc": "Robotický vysavač Ecovacs za 3 599 Kč s kódem MINUS20. Co znamená stav Použité, kde je záruka jen 12 měsíců a kolik stojí doprava.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-iprice-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/iprice-homepage-2026-12.webp",
+"h1": "iPrice recenze: robotický vysavač za 3 599 Kč, ale použitý a s poloviční zárukou",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-puella/": {
+"status": 200,
+"title": "Puella recenze: cena za praní, vůně a výhodné sety",
+"desc": "Parfém na praní Puella vyjde na 6,39 až 15 Kč za dávku. Které balení se vyplatí, jak začít za 49 Kč a proč set 4+9 zdarma není zdarma.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-puella/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/puella-homepage-2026-12.webp",
+"h1": "Puella recenze: parfém na praní od 6,39 Kč za dávku a gely „zdarma“ za tisícovku",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-vyprodejpovleceni-cz/": {
+"status": 200,
+"title": "VýprodejPovlečení recenze: materiály, doprava, vrácení",
+"desc": "Povlečení z mikrovlákna od 220 Kč, bavlněné za 439 Kč. Co znamená gramáž 90 g/m², kde ušetřit na dopravě a jak funguje vrácení do 30 dnů.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-vyprodejpovleceni-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/vyprodejpovleceni-homepage-2026-12.webp",
+"h1": "VýprodejPovlečení recenze: povlečení za 220 Kč a kdy si připlatit za bavlnu",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
