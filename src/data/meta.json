@@ -7809,5 +7809,22 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-lidl-shop/": {
+"status": 200,
+"title": "Lidl e-shop recenze: ceny, doprava a vrácení do 30 dnů",
+"desc": "Sedm výrobků jsme porovnali se Zboží.cz: čtyři stály stejně jako nejlevnější nabídka. Kde Lidl prodražuje, kolik stojí doprava a jak vrátit zboží.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-lidl-shop/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/lidl-homepage-2026-12.webp",
+"h1": "Lidl e-shop recenze: spotřebiče za nejnižší cenu, na vrácení ale máte 30 dnů, ne 90",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
