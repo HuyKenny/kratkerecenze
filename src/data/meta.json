@@ -7605,5 +7605,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-jabkolevne-cz/": {
+"status": 200,
+"title": "JabkoLevně recenze: baterie, eSIM a vrácení iPhonu",
+"desc": "Použitý iPhone 14 od 9 999 Kč se zárukou 12 měsíců. V čem je háček: jen eSIM, neznámá baterie, předvybrané sklo za 399 Kč a rezervace bez vrácení.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-jabkolevne-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/jabkolevne-homepage-2026-12.webp",
+"h1": "JabkoLevně recenze: iPhone 14 jen na eSIM a sklo za 399 Kč, které do košíku nedáváte vy",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-martinus-cz/": {
+"status": 200,
+"title": "Martinus recenze: ceny knih, doprava a výkup",
+"desc": "Pět bestsellerů vyšlo v Martinusu o 240 Kč levněji než v Kosmasu. Kolik stojí doprava, kdy je zdarma a jak funguje výkup přečtených knih.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-martinus-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/martinus-homepage-2026-12.webp",
+"h1": "Martinus recenze: levnější bestsellery a za přečtené knihy poukázka",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-patria-finance/": {
+"status": 200,
+"title": "Patria Finance recenze: poplatky a srovnání s XTB",
+"desc": "Patria láká na nákup amerických akcií za 0,21 %. S převodem korun vyjde na 1,7 %. Spočítali jsme ho proti XTB, DEGIRO a Trading 212.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-patria-finance/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/patria-finance-homepage-2026-12.webp",
+"h1": "Patria Finance recenze: americké akcie za 0,21 %? S převodem měny 1,7 %",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-poda/": {
+"status": 200,
+"title": "PODA recenze: internet za 300 Kč, ceny po roce",
+"desc": "PODA nabízí 2 Gb/s za 300 Kč, po roce za 560 Kč. V ceníku má i tarif za 390 Kč, který na webu neukazuje. Srovnání s O2, T-Mobile a Vodafone.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-poda/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/poda-homepage-2026-12.webp",
+"h1": "PODA recenze: internet za 300 Kč a jak po roce neplatit 560 Kč",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
