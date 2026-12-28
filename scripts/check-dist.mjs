@@ -6,6 +6,7 @@ const J = (f) => JSON.parse(readFileSync(f, 'utf8')), D = 'dist', B = 'https://k
 const err = (k, m) => (bad[k] ??= []).push(m);
 const cekaji = readdirSync('src/content/recenze').map((x) => J('src/content/recenze/' + x)).filter((r) => r.date > new Date().toISOString()).map((r) => r.path); // scheduled reviews must not be in the build yet
 const live = Object.fromEntries(Object.entries(J('src/data/meta.json')).filter(([p]) => !cekaji.includes(p))), over = J('src/data/seo-overrides.json'), KAT = new Set(J('src/data/kategorie.json').map((k) => k.path));
+const OV = new Map(readdirSync('src/content/recenze').map((x) => J('src/content/recenze/' + x)).map((r) => [r.path, r.overeno]));
 const files = readdirSync(D, { recursive: true, withFileTypes: true }).filter((f) => f.isFile()).map((f) => `${f.parentPath}/${f.name}`.slice(D.length));
 const F = new Set(files), red = new Map(), splat = [];
 for (const l of readFileSync('dist/_redirects', 'utf8').trim().split('\n')) { const [a, b, c] = l.split(' '); if (a.endsWith('*')) splat.push([a.slice(0, -1), b, +c]); else red.set(a, [b, +c]); }
@@ -20,13 +21,13 @@ for (const [p, v] of Object.entries(live)) {
 	if (v.status === 200) {
 		if (!je(p)) { if (pryc.test(p) && R(p)) continue; err('missing page', p); continue; }
 		if (R(p)) err('page shadowed by redirect', p);
-		const h = readFileSync(D + p + 'index.html', 'utf8'), m = seo(p, live, over, KAT.has(p)), g = (re) => un((h.match(re) || [])[1]); n++;
+		const h = readFileSync(D + p + 'index.html', 'utf8'), m = seo(p, live, over, KAT.has(p), OV.get(p)), g = (re) => un((h.match(re) || [])[1]); n++;
 		const cmp = (k, a, b) => { if (un(a) !== b) err('diff ' + k, `${p}\n     live ${un(a)}\n     new  ${b}`); };
 		cmp('title', m.title, g(/<title>([^]*?)<\/title>/)); cmp('desc', m.desc, g(/<meta name="description" content="([^"]*)"/)); cmp('canonical', m.canonical, g(/<link rel="canonical" href="([^"]*)"/));
 		if (/noindex/.test(m.robots) !== /noindex/.test(g(/<meta name="robots" content="([^"]*)"/))) err('diff robots', p);
 		if (!/noindex/.test(m.robots)) {
 			const t = un(m.title), d = un(m.desc);
-			if (t.length > 65) err('title over 65 characters', `${t.length} ${p}`);
+			if (t.length > 60) err('title over 60 characters', `${t.length} ${p}`);
 			if (d.length < 70 || d.length > 162 || !/[.!?…")]$/.test(d)) err('description short, long or cut off', `${d.length} ${p} …${d.slice(-40)}`);
 			(titulky.get(t) ? err('duplicate title', `${p} ${titulky.get(t)}`) : titulky.set(t, p)); const t0 = h.indexOf('<div class="text"'), fig = (h.match(/<figure class="recenze__foto">(?:<a [^>]*>)?<img[^>]*>/) || [''])[0] + (t0 < 0 ? '' : h.slice(t0, h.indexOf('id="zkusenosti"', t0) + 1 || undefined));
 			for (const x of fig.replace(/<section class="sedi"[^]*?<\/section>/, '').match(/<img [^>]*>/g) || []) if (!/alt="[^"]*[^"\s]/.test(x) && !/width="1"|imp\.php/.test(x) && /src="\//.test(x)) err('image without alt', `${p} ${(x.match(/src="([^"]+)/) || [])[1]}`);
@@ -52,7 +53,7 @@ for (const f of files.filter((x) => x.endsWith('.html'))) {
 }
 for (const f of files.filter((x) => /\/index\.html$/.test(x) && !/^\/(sprava|hledat)\//.test(x))) { const od = f.replace('index.html', ''); for (const [, u] of readFileSync(D + f, 'utf8').matchAll(/<a [^>]*href="(\/[^"#?]*)/g)) if (u !== od) (odkazovane.get(u) ?? odkazovane.set(u, new Set()).get(u)).add(od); }
 for (const p of cekaji) if (existsSync(D + p + 'index.html')) err('scheduled review already in the build', p);
-for (const r of readdirSync('src/content/recenze').map((x) => J('src/content/recenze/' + x))) if (!cekaji.includes(r.path) && !/noindex/.test(live[r.path]?.robots || '') && (odkazovane.get(r.path)?.size || 0) < 3) err('review with fewer than 3 linking pages', `${r.path} ${odkazovane.get(r.path)?.size || 0}`);
+for (const r of readdirSync('src/content/recenze').map((x) => J('src/content/recenze/' + x))) if (!cekaji.includes(r.path) && !/noindex/.test(live[r.path]?.robots || '') && (odkazovane.get(r.path)?.size || 0) < 4) err('review with fewer than 4 linking pages', `${r.path} ${odkazovane.get(r.path)?.size || 0}`);
 for (const [p, w] of dead) err('dead link or image', `${p} (${w.length}×, ${w[0]})`);
 const vSitemape = new Set();
 for (const s of files.filter((f) => /sitemap\d?\.xml$/.test(f))) {

@@ -1,6 +1,7 @@
 {
  "/": {
-  "ogimg": "https://kratkerecenze.cz/og.png"
+  "ogimg": "https://kratkerecenze.cz/og.png",
+  "title": "Recenze služeb, e-shopů a elektroniky | Krátké recenze"
  },
  "/elektronika/mobil/apple/": {
   "title": "iPhony v recenzích 2026: který model koupit | Krátké recenze",
@@ -256,7 +257,8 @@
   "title": "ASUS ROG Strix RTX 4060 OC recenze: karta na Full HD"
  },
  "/betano-recenze-komplexni-predstaveni-online-kasina-a-sazkove-kancelare-v-cr/": {
-  "desc": "Betano má povolení MF, živé přenosy i minutové sázky. Podmínky bonusů ale ukáže až po registraci. Co víme a co ověřit. 18+, hazard je rizikový."
+  "desc": "Betano má povolení MF, živé přenosy i minutové sázky. Podmínky bonusů ale ukáže až po registraci. Co víme a co ověřit. 18+, hazard je rizikový.",
+  "title": "Betano recenze: podmínky bonusu nezveřejňuje"
  },
  "/binance-recenze-jak-zacit-recenze-provize-a-poplatky/": {
   "desc": "Binance od 1. 7. 2026 nemá povolení podle MiCA a podle ČNB má služby v Česku ukončit. Poplatky, postup převodu a kdo licenci má.",
@@ -314,7 +316,7 @@
  "/na-takovy-model-jsem-cekal-dva-roky-samsung-galaxy-a40-recenze/": {
   "desc": "Samsung Galaxy A40 je malý a lehký, ale skončil na Androidu 11 a bezpečnostní opravy už nedostává. Parametry, výdrž a čím ho nahradit.",
   "h1": "Samsung Galaxy A40 recenze: vyplatí se ještě v roce 2027?",
-  "title": "Samsung Galaxy A40 recenze a parametry: má v roce 2027 smysl?"
+  "title": "Samsung Galaxy A40 recenze: má v roce 2027 ještě smysl?"
  },
  "/pixel-9-pro-xl-recenze-vlajkova-lod-ne-pro-kazdeho/": {
   "desc": "Pixel 9 Pro XL od 30 490 Kč: skvělý displej, čistý Android a 7 let aktualizací. Čip Tensor G4 ale na konkurenci nestačí."
@@ -415,7 +417,8 @@
   "h1": "Google Pixel Buds Pro 2 recenze: výdrž, cena a co neumí s iPhonem"
  },
  "/recenze-grandwin/": {
-  "desc": "GrandWin: 150 Kč ve free spinech dostanete až po protočení 1 500 Kč. Podmínky bonusů, vklady a výběry. 18+, hazard je rizikový."
+  "desc": "GrandWin: 150 Kč ve free spinech dostanete až po protočení 1 500 Kč. Podmínky bonusů, vklady a výběry. 18+, hazard je rizikový.",
+  "title": "GrandWin recenze: free spiny až po protočení 1 500 Kč"
  },
  "/recenze-hbo-max-vse-co-potrebujete-vedet-o-teto-streamovaci-sluzbe/": {
   "desc": "HBO Max stojí 259 Kč měsíčně, ve 4K 349 Kč. Kolik zařízení a stahování dostanete v každém tarifu a komu se služba vyplatí."
@@ -459,7 +462,8 @@
   "desc": "Lihovarek.cz nabízí destiláty malých českých palíren a většinou odesílá do 24 hodin. Ceny, výběr a komu se nákup vyplatí. 18+."
  },
  "/recenze-luckybet/": {
-  "desc": "LuckyBet: bonus 200 % musíte protočit 40× do 7 dnů. Kolik to je v korunách, kdo kasino provozuje a jak vybrat výhru. 18+, hazard je rizikový."
+  "desc": "LuckyBet: bonus 200 % musíte protočit 40× do 7 dnů. Kolik to je v korunách, kdo kasino provozuje a jak vybrat výhru. 18+, hazard je rizikový.",
+  "title": "LuckyBet recenze: na bonus vložíte 50 000 Kč vlastních"
  },
  "/recenze-macbook-air-m2/": {
   "desc": "MacBook Air M2 repasovaný stojí od 16 790 Kč, nový Air M5 od 30 529 Kč. Pozor na 8 GB paměti a pomalejší 256GB disk. Kterou verzi koupit.",
@@ -707,7 +711,8 @@
   "desc": "SpinyDnes.cz: přehled free spinů, licencovaných casin a výsledků loterií. Co web umí, kde má chyby a kdo ho provozuje. 18+."
  },
  "/recenze-star-casino/": {
-  "desc": "Star Casino: za registraci 100 Kč a 100 free spinů. Povolení má jen na technickou hru, ne na živou. 18+, hazard je rizikový."
+  "desc": "Star Casino: za registraci 100 Kč a 100 free spinů. Povolení má jen na technickou hru, ne na živou. 18+, hazard je rizikový.",
+  "title": "Star Casino recenze: povolení jen na automaty"
  },
  "/recenze-stesti/": {
   "desc": "Štěstí.cz: zdarma jeden nový kontakt denně, NAPLNO za 89 Kč na půl roku a bez automatické platby. Jak smazat profil a co chybí.",
@@ -788,7 +793,7 @@
  },
  "/rychle-a-levne-recenze-elektricke-kolobezky-acer-escooter-es-series-3/": {
   "desc": "Acer eScooter ES Series 3 za zhruba 8 000 Kč: na dojíždění po městě stačí. Váží přes 15 kg a unese nejvýš 100 kg. Klady a zápory.",
-  "title": "Acer eScooter ES Series 3 recenze: jednoduchá koloběžka do města",
+  "title": "Acer eScooter ES Series 3 recenze: koloběžka do města",
   "h1": "Acer eScooter ES Series 3 recenze: jednoduchá koloběžka do města"
  },
  "/samsung-galaxy-a53-5g-s-velkym-displejem-amoled-recenze/": {
@@ -1331,5 +1336,16 @@
  "/recenze-telly/": {},
  "/recenze-jabkolevne-cz/": {},
  "/recenze-dedra-cz/": {},
- "/recenze-4home-cz/": {}
+ "/recenze-4home-cz/": {},
+ "/aplikace-na-anglictinu-srovnani/": {
+  "title": "Aplikace na angličtinu 2026: Duolingo, Babbel a Memrise"
+ },
+ "/jak-cist-podminky-free-spinu/": {
+  "title": "Jak číst podmínky free spinů: protočení a strop výhry"
+ },
+ "/seo-nastroje-pro-male-weby-srovnani/": {
+  "title": "SEO nástroje pro malé weby 2026: srovnání cen a tarifů",
+  "desc": "Srovnání SEO nástrojů pro malé weby: co dá zdarma Search Console a Ahrefs, kolik stojí Marketing Miner, Collabim a Semrush a co si vybrat.",
+  "h1": "SEO nástroje pro malé weby: Marketing Miner, Collabim, Ahrefs a Semrush"
+ }
 }

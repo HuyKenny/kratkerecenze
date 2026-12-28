@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Radky from '../components/Radky.astro';
 import Karta from '../components/Karta.astro';
 import Postava from '../components/Postava.astro';
-import { blog, datum, head, hlavniKat, jeHazard, jePujcka, jeVyrobek, kategorie, logo, predci, recenze, vsechnyKomentare, zebricek } from '../lib/data';
+import { blog, datum, head, hlavniKat, jeHazard, jePujcka, jeVyrobek, kategorie, mimoIndex, logo, predci, recenze, vsechnyKomentare, zebricek } from '../lib/data';
 import { ldHome } from '../lib/schema';
 const m = head('/');
 const K = (p: string) => kategorie.find((k) => k.path === p)!;
@@ -12,8 +12,8 @@ const top = (p: string) => zebricek(K(p).id).filter((r) => r.skore && !jeHazard(
 const sekce = [
 	{ nazev: 'Peníze', vse: '/finance/', sloupce: [['Banky a účty', '/finance/banky/'], ['Nebankovní půjčky', '/finance/pujcky/nebankovni-pujcky/'], ['Investiční platformy', '/finance/investice/investicni-platformy/']], casto: [['Bankovní půjčky', '/finance/pujcky/bankovni-pujcky/'], ['Hypotéky', '/finance/hypoteky/'], ['Pojištění', '/finance/pojisteni/'], ['Brokeři', '/finance/investice/brokeri/'], ['Krypto a peněženky', '/finance/investice/krypto-a-penezenky/']] },
 	{ nazev: 'E-shopy', vse: '/e-shopy/', sloupce: [['Móda a obuv', '/e-shopy/moda-a-obuv/'], ['Dům a zahrada', '/e-shopy/dum-a-zahrada/'], ['Tržiště', '/e-shopy/trziste/']], casto: [['Drogerie a kosmetika', '/e-shopy/drogerie-a-kosmetika/'], ['Sport, hudba a knihy', '/e-shopy/sport-a-hobby/'], ['Potraviny a rozvoz', '/e-shopy/potraviny-a-rozvoz/'], ['Elektro a gadgety', '/e-shopy/elektro-a-gadgety/'], ['Bazar a renovované', '/e-shopy/bazar-a-renovovane/']] },
-	{ nazev: 'Elektronika', vse: '/elektronika/', sloupce: [['Mobily a tablety', '/elektronika/mobil/'], ['Robotické vysavače', '/elektronika/roboticke-vysavace/'], ['Domácí spotřebiče', '/elektronika/domaci-spotrebice/']], casto: [['Audio a video', '/elektronika/audio-a-video/'], ['Chytré hodinky', '/elektronika/chytre-hodinky/'], ['Počítače', '/elektronika/pocitace/'], ['Foto a drony', '/elektronika/foto-a-drony/'], ['Herní hardware', '/elektronika/herni-hardware/']] },
-	{ nazev: 'Služby a volný čas', vse: '/sluzby/', sloupce: [['Streamování', '/sluzby/streamovani/'], ['Seznamky', '/sluzby/seznamky/'], ['Hry', '/zabava/hry/']], casto: [['VPN', '/sluzby/vpn/'], ['Bydlení a reality', '/sluzby/reality/'], ['Audioknihy', '/zabava/audioknihy/'], ['Cestování', '/cestovani/'], ['Zdraví', '/zdravi/']] },
+	{ nazev: 'Elektronika', vse: '/elektronika/', sloupce: [['Mobily a tablety', '/elektronika/mobil/'], ['Robotické vysavače', '/elektronika/roboticke-vysavace/'], ['Domácí spotřebiče', '/elektronika/domaci-spotrebice/']], casto: [['Audio a video', '/elektronika/audio-a-video/'], ['Chytré hodinky', '/elektronika/chytre-hodinky/'], ['Počítače', '/elektronika/pocitace/'], ['Foto a drony', '/elektronika/foto-a-drony/'], ['Herní hardware', '/elektronika/herni-hardware/'], ['Telefony Apple', '/elektronika/mobil/apple/'], ['Telefony Samsung', '/elektronika/mobil/samsung/']] },
+	{ nazev: 'Služby a volný čas', vse: '/sluzby/', sloupce: [['Streamování', '/sluzby/streamovani/'], ['Seznamky', '/sluzby/seznamky/'], ['Hry', '/zabava/hry/']], casto: [['VPN', '/sluzby/vpn/'], ['Bydlení a reality', '/sluzby/reality/'], ['Audioknihy', '/zabava/audioknihy/'], ['Cestování', '/cestovani/'], ['Válečné hry', '/zabava/hry/valecne-hry/'], ['Zdraví', '/zdravi/']] },
 ] as { nazev: string; vse: string; sloupce: [string, string][]; casto: [string, string][] }[];
 // Six newest reviews, each from a different main field.
 const obor = (r: any) => { const k = hlavniKat(r)!; return (predci(k)[0] ?? k).id; };
@@ -26,8 +26,8 @@ const vKat = new Set<number>();
 const dalsi = recenze.filter((r) => { const z = r.zapory[0], k = r.cats[0]; if (!r.skore || !z || z.length < 24 || z.length > 66 || !logo(r) || jeHazard(r) || jePujcka(r) || citace.includes(r) || vKat.has(k)) return false; vKat.add(k); return true; }).slice(0, 14).map((r) => [r.path, r.nazev, r.zapory[0].replace(/(\d) (?=\d|Kč|%|€)/g, '$1\u00a0')]);
 const obory = [['finance', 'Finance'], ['e-shopy', 'E-shopy'], ['elektronika', 'Elektronika'], ['sluzby', 'Služby'], ['cestovani', 'Cestování'], ['zabava', 'Zábava'], ['zdravi', 'Zdraví'], ['nastroje', 'Podnikání a web']].map(([s, n]) => [s, n, kategorie.find((k) => k.slug === s && !k.parent)!.path]);
 const nejhur = recenze.filter((r) => r.skore && !jeHazard(r)).sort((a, b) => a.skore! - b.skore!).slice(0, 6);
-// Recently re-checked reviews: strong links from the homepage help Google come back to them.
-const overene = recenze.filter((r) => !jeHazard(r) && r.modified.slice(0, 10) > r.date.slice(0, 10) && !sest.includes(r) && !/noindex/.test(head(r.path).robots || '')).sort((a, b) => (a.modified < b.modified ? 1 : -1)).slice(0, 24);
+// Re-checked reviews. Those Google has not indexed yet go first: a homepage link is the strongest hint we can give.
+const overene = recenze.filter((r) => !jeHazard(r) && !jePujcka(r) && !!r.overeno && !sest.includes(r) && !/noindex/.test(head(r.path).robots || '')).sort((a, b) => +mimoIndex(b) - +mimoIndex(a) || (a.modified < b.modified ? 1 : -1)).slice(0, 32);
 const nazor = vsechnyKomentare.filter((k) => !k.parent && !k.redakce).sort((a, b) => (a.datum < b.datum ? 1 : -1)).map((k) => ({ k, r: recenze.find((r) => r.id === k.post)! })).filter((x, i, a) => x.r && !jeHazard(x.r) && a.findIndex((y) => y.k.post === x.k.post) === i).slice(0, 4);
 ---
 <Base m={m} path="/" ld={ldHome(m.title)}>
@@ -39,7 +39,7 @@ const nazor = vsechnyKomentare.filter((k) => !k.parent && !k.redakce).sort((a, b
 	</div></div>
 	<nav class="obal obory" aria-label="Obory"><ul>{obory.map(([s, n, p], i) => <li data-b={i % 6}><a href={p}><Postava n={s} v={84} hned /><span>{n}</span></a></li>)}</ul></nav>
 	<section class="obal sest"><h2>Čerstvě z redakce</h2><ul class="karty">{sest.map((r, i) => <Karta r={r} barva={i} />)}</ul></section>
-	<section class="obal obor prehled"><div class="obor__hlava"><h2>Nedávno aktualizované recenze</h2><a href="/kategorie/">Přehled všech recenzí</a></div>
+	<section class="obal obor prehled"><div class="obor__hlava"><h2>Recenze s nově ověřenými údaji</h2><a href="/kategorie/">Přehled všech recenzí</a></div>
 		<ul class="sloupce">{overene.map((r) => <li><a href={r.path}>{r.nazev}</a></li>)}</ul></section>
 	{sekce.map((s, i) => (
 		<section class="obal obor" data-b={i}>

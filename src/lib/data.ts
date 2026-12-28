@@ -1,6 +1,7 @@
 import kategorieRaw from '../data/kategorie.json';
 import stitkyRaw from '../data/stitky.json';
 import metaRaw from '../data/meta.json';
+import priorita from '../data/priorita.json';
 import over from '../data/seo-overrides.json';
 import obrazky from '../data/obrazky.json';
 import loga from '../data/loga.json';
@@ -67,7 +68,31 @@ export function souper(r: Recenze): Recenze | undefined {
 	return nej((r.porovnani ?? []).map((s) => recenze.find((x) => x.slug === s))) ?? nej(r.cats[0] ? zebricek(r.cats[0]) : []);
 }
 
-export const head = (path: string) => seo(path, metaRaw as any, over as any, JE_KAT.has(path));
+const OVERENO = new Map(recenze.map((r) => [r.path, r.overeno]));
+export const head = (path: string) => seo(path, metaRaw as any, over as any, JE_KAT.has(path), OVERENO.get(path));
+
+/** Pages Google has not indexed yet (written by ~/ai/scripts/kratkerecenze/index_stav.py). They get links first. */
+const MIMO = new Set(priorita as string[]);
+export const mimoIndex = (r: Recenze) => MIMO.has(r.path);
+/** "Podobné recenze" under a review: who compares with it, then its own category (a parent one only when that is empty). Unindexed and least linked reviews first; the counter spreads links evenly. */
+const PODOBNE = (() => {
+	const vText = new Map<string, number>();
+	for (const c of [...recenze, ...blog]) for (const p of new Set([...c.body.matchAll(/href="(\/[^"#?]+)/g)].map((x) => x[1]))) vText.set(p, (vText.get(p) ?? 0) + 1);
+	const jde = (r: Recenze) => !jeHazard(r) && !!r.skore && !/noindex/.test(head(r.path).robots || ''), vaha = (r: Recenze) => (vText.get(r.path) ?? 0) - (mimoIndex(r) ? 3 : 0);
+	const out = new Map<number, Recenze[]>();
+	for (const r of [...recenze].sort((a, b) => a.id - b.id)) {
+		if (jeHazard(r)) continue;
+		const uz = (x: Recenze) => x.id === r.id || r.porovnani?.includes(x.slug) || r.body.includes(`href="${x.path}`) || jePujcka(x) !== jePujcka(r) || !jde(x);
+		const berou = (a: Recenze[], n: number) => a.filter((x) => !uz(x)).sort((a, b) => vaha(a) - vaha(b) || a.id - b.id).slice(0, n);
+		const zpet = berou(recenze.filter((x) => x.porovnani?.includes(r.slug)), 2), k = byId.get(r.cats[0]);
+		const vse = k ? [zebricek(k.id), ...predci(k).reverse().map((p) => zebricek(p.id))] : [];
+		const v = [...zpet];
+		for (const [i, z] of vse.entries()) if (v.length < 4 && (!i || !v.length)) v.push(...berou(z.filter((x) => !v.includes(x)), 4 - v.length));
+		v.forEach((x) => vText.set(x.path, (vText.get(x.path) ?? 0) + 1)); out.set(r.id, v);
+	}
+	return out;
+})();
+export const podobne = (r: Recenze) => PODOBNE.get(r.id) ?? [];
 
 type V = { w: number; h: number; v: number[] };
 /** Responsive sources of an upload; the original keeps its WordPress URL. */
