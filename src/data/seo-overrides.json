@@ -868,8 +868,9 @@
   "desc": "Jaké osobní údaje KrátkéRecenze.cz zpracovávají, proč a jak dlouho. Vaše práva, cookies a kontakt na správce."
  },
  "/oneplay-cena-a-recenze/": {
-  "title": "Oneplay 2026: cena, tarify, zařízení a konec Voya",
-  "desc": "Oneplay stojí 199 až 799 Kč měsíčně, 7 dní je zdarma. Srovnání tarifů, na kolika zařízeních funguje a co se stalo s Voyem. Ověřeno 12/2026."
+  "title": "Oneplay: cena a tarify, od února 2027 zdraží na 249 Kč",
+  "desc": "Oneplay stojí 199 až 799 Kč, od 1. 2. 2027 zdraží na 249 až 879 Kč. Nový tarif s reklamou za 159 Kč, jak si udržet starou cenu a jak Oneplay zrušit.",
+  "h1": "Oneplay: cena, tarify a zdražení od 1. února 2027"
  },
  "/nejvetsi-a-nejsilnejsi-iphone-15-pro-a-15-pro-max-se-predstavuji-na-trhu/": {
   "desc": "iPhone 15 Pro Max vydržel v testu 33 hodin videa, menší 15 Pro 25 hodin. Repasované stojí od 13 190 Kč a dělí je jen 800 Kč. Který vybrat.",
@@ -1347,5 +1348,6 @@
   "title": "SEO nástroje pro malé weby 2026: srovnání cen a tarifů",
   "desc": "Srovnání SEO nástrojů pro malé weby: co dá zdarma Search Console a Ahrefs, kolik stojí Marketing Miner, Collabim a Semrush a co si vybrat.",
   "h1": "SEO nástroje pro malé weby: Marketing Miner, Collabim, Ahrefs a Semrush"
- }
+ },
+ "/recenze-lepsi-tv/": {}
 }

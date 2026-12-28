@@ -1,9 +1,9 @@
 {
  "id": 2489,
  "path": "/oneplay-cena-a-recenze/",
- "title": "Oneplay (dříve Voyo): cena, plány a co dostanete za 199 Kč",
+ "title": "Oneplay: cena, tarify a zdražení od 1. února 2027",
  "date": "2023-10-09T07:31:59Z",
- "modified": "2026-12-23T13:44:43Z",
+ "modified": "2026-12-28T18:45:10Z",
  "cover": {
   "src": "/wp-content/uploads/2026/10/oneplay-homepage.webp",
   "alt": "Úvodní strana služby Oneplay s nabídkou 7 dní zdarma",
@@ -15,29 +15,29 @@
   116
  ],
  "tags": [],
- "skore": 6,
- "shrnuti": "Oneplay nahradil Voyo a O2 TV a za 199 Kč měsíčně dává Komfort na jedno zařízení. Sedm dní zdarma se po týdnu samo změní v placené předplatné a zrušit ho jde jen na webu.",
+ "skore": 5.0,
+ "shrnuti": "Oneplay spojilo Voyo a O2 TV, má nejvíc české tvorby a sport. Od 1. února 2027 ale Komfort zdraží ze 199 na 249 Kč a tři zařízení vyjdou na 398 Kč. Levnější tarif s reklamou bude za 159 Kč.",
  "klady": [
   "Velká knihovna české tvorby a přes 2 000 filmů a pořadů",
-  "Sedm dní na vyzkoušení",
-  "Sport jde přidat dražšími plány (ELH, Liga mistrů, Premier League)",
-  "Stahování originální tvorby v mobilní aplikaci",
-  "Předplatné se po zrušení nepřerušuje, běží do konce zaplaceného období"
+  "Extraliga, Chance liga, Liga mistrů i Premier League v jedné aplikaci",
+  "Kupón uplatněný do 31. ledna drží starou cenu",
+  "Od února tarif s reklamou za 159 Kč",
+  "Po zrušení jde sledovat do konce zaplaceného období"
  ],
  "zapory": [
-  "Komfort stojí 199 Kč, o 40 Kč víc než dřív Voyo",
-  "V základní ceně jen jedno zařízení, tři jsou za příplatek 99 Kč",
-  "Po zkušebním týdnu se automaticky stahuje 199 Kč",
-  "Zrušit jde jen na webu, ne v aplikaci ani v televizi",
-  "Full HD vyžaduje alespoň 7 Mbit/s",
-  "Sport je až v plánech za 399 až 799 Kč"
+  "Od února 2027 zdraží o 50 až 80 Kč",
+  "V základu jen jedno zařízení, tři od února za příplatek 149 Kč",
+  "Zkušební týden je bez Originálů a sportu",
+  "Po týdnu zdarma se samo strhne placené předplatné",
+  "Zrušit jde jen na webu, ne v aplikaci",
+  "Celá liga je až v tarifu od 599 Kč, od února od 649 Kč"
  ],
  "kriteria": [
   {
    "nazev": "Užitek za peníze",
-   "hodnota": 6,
-   "zduvodneni": "Komfort za 199 Kč dává velkou knihovnu české tvorby, ale na jednom zařízení; za tři zaplatíte 298 Kč. Dříve stejná služba stála 159 Kč.",
-   "zdroj": "ceník oneplay.cz ověřený 13. 10. 2026"
+   "hodnota": 5,
+   "zduvodneni": "Komfort od února za 249 Kč na jednom zařízení, pro tři 398 Kč. Prima+ Premium stojí 199 Kč a má dvě.",
+   "zdroj": "ceník a nápověda oneplay.cz ověřené 28. 12. 2026"
   },
   {
    "nazev": "Jak to funguje v praxi",
@@ -48,8 +48,8 @@
   {
    "nazev": "Skryté podmínky",
    "hodnota": 5,
-   "zduvodneni": "Po sedmi dnech zdarma se automaticky stahuje 199 Kč a zrušit jde jen přes web. Limit jednoho zařízení je v ceně uvedený, ale snadno ho přehlédnete.",
-   "zdroj": "nápověda oneplay.cz"
+   "zduvodneni": "Zdražení je popsané jasně a předem. Zkušební týden ale neobsahuje Originály ani sport a po něm se strhne plná cena.",
+   "zdroj": "nápověda oneplay.cz, 28. 12. 2026"
   },
   {
    "nazev": "Podpora a spolehlivost",
@@ -69,23 +69,39 @@
  "toc": [
   [
    "kolik-oneplay-stoji",
-   "Kolik Oneplay stojí"
+   "Kolik Oneplay stojí teď a od 1. února 2027"
   ],
   [
-   "voyo-za-159-kc-uz-neni",
-   "Voyo za 159 Kč už není"
+   "koho-se-zdrazeni-tyka",
+   "Kdy začnete platit víc"
+  ],
+  [
+   "jak-mit-oneplay-levneji",
+   "Jak mít Oneplay levněji i po zdražení"
+  ],
+  [
+   "tarify-a-balicky",
+   "Tarify Oneplay: co v kterém je"
   ],
   [
    "zkusebni-tyden-a-automaticke-strhavani",
-   "Zkušební týden a automatické strhávání"
+   "Zkušební týden: co v něm není"
+  ],
+  [
+   "jak-oneplay-zrusit",
+   "Jak Oneplay zrušit"
+  ],
+  [
+   "voyo-za-159-kc-uz-neni",
+   "Voyo a Oneplay: co se změnilo"
+  ],
+  [
+   "reklamy-na-oneplay",
+   "Jde na Oneplay přeskočit reklama?"
   ],
   [
    "na-jakych-zarizenich-oneplay-funguje",
    "Na jakých zařízeních Oneplay funguje"
-  ],
-  [
-   "jak-mit-oneplay-levneji",
-   "Jak mít Oneplay levněji"
   ],
   [
    "kvalita-obrazu-a-sledovani-offline",
@@ -93,30 +109,38 @@
   ],
   [
    "pro-koho-je-oneplay-a-pro-koho-ne",
-   "Pro koho je Oneplay a pro koho ne"
+   "Komu se Oneplay po zdražení vyplatí"
   ],
   [
    "secteno-a-podtrzeno",
    "Sečteno a podtrženo"
   ]
  ],
- "body": "<p><strong>Oneplay stojí 199 až 799 Kč na 30 dní a prvních sedm dní je zdarma.</strong> Nejlevnější plán Komfort platí pro jedno zařízení, za tři zaplatíte o 99 Kč víc. Služba běží od 10. března 2025, kdy nahradila Voyo a O2 TV. Zákazníci Voya přešli automaticky i se zaplacenými dny.</p>\n<p>Ceny jsme znovu ověřili na oneplay.cz 23. 12. 2026, od října se nezměnily. Starší články často pořád mluví o Voyu za 159 Kč.</p>\n<h2 id=\"kolik-oneplay-stoji\">Kolik Oneplay stojí</h2>\n<p>Plány se liší hlavně sportem, počtem televizních kanálů a tím, na kolika zařízeních se smí sledovat současně. Všechna období jsou 30denní, ne kalendářní měsíc.</p>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Plán</th>\n<th>Cena / 30 dní</th>\n<th>Zařízení současně</th>\n<th>Sport</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Komfort</td>\n<td>199 Kč</td>\n<td>1</td>\n<td>základní sportovní kanály</td>\n</tr>\n<tr>\n<td>Extra Zábava</td>\n<td>399 Kč</td>\n<td>1</td>\n<td>domácí ELH a Chance liga (dva vybrané zápasy týdně)</td>\n</tr>\n<tr>\n<td>Extra Sport</td>\n<td>599 Kč</td>\n<td>1</td>\n<td>ELH, Chance liga, Liga mistrů, Evropská liga, F1, dva zápasy Premier League za kolo</td>\n</tr>\n<tr>\n<td>Maximum</td>\n<td>799 Kč</td>\n<td>3</td>\n<td>ELH, Chance liga, Liga mistrů, F1, UFC, všechny zápasy Premier League</td>\n</tr>\n</tbody>\n</table></div>\n<p>Zdroj: ceník na oneplay.cz. Služba uvádí ke každému plánu i počet televizních kanálů, na stránce se ale čísla rozcházejí (u Komfortu 55 a 68), proto je neuvádíme. Všechny plány mají přes 2 000 filmů a pořadů.</p>\n<h2 id=\"voyo-za-159-kc-uz-neni\">Voyo za 159 Kč už není</h2>\n<p>Voyo jako samostatná služba skončilo. Když dnes zadáte voyo.cz, web vás přesměruje na Oneplay. Pořady, které jste na Voyu sledovali, hledejte tam.</p>\n<p>Kdo si pamatuje Voyo za 159 Kč měsíčně, narazí na zdražení: nejlevnější vstup do Oneplay, plán Komfort, stojí 199 Kč. Zákazníci, kteří měli Voyo aktivní před 10. 3. 2025, mohli první měsíc Oneplay vyzkoušet ještě za 159 Kč na dvou zařízeních. Pak se platí standardní cena.</p>\n<p>Hlavní rozdíl proti Voyu je ale jinde: v základní ceně smíte sledovat jen na <strong>jednom zařízení</strong>. Kdo chce tři najednou, připlatí si balíček Rodinné sledování za 99 Kč na 30 dní, takže Komfort pro rodinu vyjde na 298 Kč.</p>\n<h2 id=\"zkusebni-tyden-a-automaticke-strhavani\">Zkušební týden a automatické strhávání</h2>\n<p>Oneplay nabízí sedm dní na zkoušku. Pozor na pasti: pokud plánovanou platbu nezrušíte, po sedmi dnech se automaticky aktivuje plán Komfort na 30 dní a stáhne se 199 Kč. Potom se platba opakuje každých 30 dní. Rodinné sledování se obnovuje také automaticky.</p>\n<p>Předplatné jde zrušit <strong>jen na webu</strong> po přihlášení do profilu, v sekci Správa služeb a platby. V mobilní aplikaci ani v televizi to nejde. Zrušení zastaví další platby a služba běží do konce zaplaceného období. Nastavte si proto připomínku hned první den zkušebního týdne.</p>\n<h2 id=\"na-jakych-zarizenich-oneplay-funguje\">Na jakých zařízeních Oneplay funguje</h2>\n<p>Aplikace je pro chytré televize, mobily i tablety a sledovat jde i v prohlížeči. Starší televize ale nemusí stačit, proto si model ověřte ještě před koncem zkušebního týdne.</p>\n<div class=\"tabulka\"><table>\n<thead>\n<tr>\n<th>Zařízení</th>\n<th>Co potřebuje</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Mobil a tablet</td>\n<td>Android 8 nebo iOS a iPadOS 16 a novější</td>\n</tr>\n<tr>\n<td>Samsung</td>\n<td>televize od roku 2015 (Tizen)</td>\n</tr>\n<tr>\n<td>LG</td>\n<td>webOS 3.0 a novější</td>\n</tr>\n<tr>\n<td>Android TV a Google TV</td>\n<td>verze 5 a novější</td>\n</tr>\n<tr>\n<td>Hisense, Philips</td>\n<td>modely od roku 2020</td>\n</tr>\n<tr>\n<td>Apple TV</td>\n<td>tvOS 18 a novější</td>\n</tr>\n<tr>\n<td>Počítač</td>\n<td>Chrome, Firefox, na Macu i Safari</td>\n</tr>\n</tbody>\n</table></div>\n<p>Zdroj: podpora Oneplay, stav k 8. 12. 2026.</p>\n<h2 id=\"jak-mit-oneplay-levneji\">Jak mít Oneplay levněji</h2>\n<p>Kdo má internet od O2, dostane k němu <strong>Oneplay Mini bez příplatku</strong>. Je v něm 53 televizních programů, pět titulů z videotéky měsíčně a jedno zařízení. Na běžnou televizi to může stačit, na seriály a filmy ne. Kdo chce víc stanic bez sportu, zaplatí méně u <a href=\"/recenze-lepsi-tv/\">Lepší.TV</a>, má jich 96 za 149 Kč.</p>\n<p>Zákazníci s mobilním tarifem O2 Spolu mají zlevněné vyšší plány: Extra Zábava vyjde na 349 Kč, Extra Sport na 499 Kč a Maximum na 699 Kč. Ostatním zbývá sedm dní na zkoušku. Kdo chce jen jeden seriál, zaplatí jeden měsíc Komfortu a hned po aktivaci zruší další platby.</p>\n<h2 id=\"kvalita-obrazu-a-sledovani-offline\">Kvalita obrazu a sledování offline</h2>\n<p>Obraz se podle výchozího nastavení přizpůsobuje rychlosti připojení. Pro Full HD (1080p) potřebujete podle nápovědy stahování alespoň 7 Mbit/s. Víc než 1080p Oneplay u vlastní tvorby ani televizního vysílání zatím nenabízí.</p>\n<p>Stahování pro sledování bez internetu funguje jen v mobilní aplikaci a jen u originální tvorby Oneplay. Televizní vysílání ani obsah třetích stran se z licenčních důvodů stáhnout nedá.</p>\n<h2 id=\"pro-koho-je-oneplay-a-pro-koho-ne\">Pro koho je Oneplay a pro koho ne</h2>\n<p>Sedí divákovi, který chce českou televizní tvorbu, pořady televize Nova a sport v jedné službě, a vystačí si s jedním zařízením. Komfort za 199 Kč je přitom stejně drahý jako Prima+ Premium, takže rozhoduje, který katalog vás víc zajímá.</p>\n<p>Nesedí rodině, kde se sleduje na víc obrazovkách najednou – tam se cena po příplatku za zařízení blíží dražším plánům. A nesedí tomu, kdo hledá hlavně zahraniční seriály: těm se víc vyplatí srovnat s Netflixem, <a href=\"/recenze-hbo-max-vse-co-potrebujete-vedet-o-teto-streamovaci-sluzbe/\">HBO Max</a> nebo Disney+. Pozor na <a href=\"/recenze-skyshowtime/\">SkyShowtime</a>, ta koncem roku 2027 končí. Z českých služeb máme srovnatelnou recenzi <a href=\"/prima-plus-cena/\">Prima+</a>.</p>\n<p>Klasickou internetovou televizi bez závazku rozebírá <a href=\"/recenze-telly/\">recenze Telly</a>.</p><h2 id=\"secteno-a-podtrzeno\">Sečteno a podtrženo</h2>\n<p>Oneplay je pro českého diváka silná, ale dražší služba než Voyo a hlídat je potřeba tři věci: jedno zařízení v základní ceně, automatické strhnutí po zkušebním týdnu a zrušení jen přes web. Kdo si to ohlídá, dostane jednu z největších knihoven české tvorby a v dražších plánech i hodně sportu.</p>",
+ "body": "<p><strong>Oneplay stojí do konce ledna 2027 od 199 do 799 Kč na 30 dní. Od 1. února 2027 zdraží na 249 až 879 Kč</strong> a přibude levnější tarif Komfort s reklamou za 159 Kč. Prvních sedm dní je zdarma.</p>\n<p>Oneplay je česká streamovací služba a internetová televize v jednom. Vznikla 10. března 2025 spojením Voya a O2 TV. Současný i nový ceník jsme ověřili přímo v nápovědě oneplay.cz 28. 12. 2026. Službu jsme si nepředplatili, vycházíme z podmínek.</p>\n<h2 id=\"kolik-oneplay-stoji\">Kolik Oneplay stojí teď a od 1. února 2027</h2>\n<table><thead><tr><th>Tarif</th><th>Do 31. 1. 2027</th><th>Od 1. 2. 2027</th><th>Za rok po zdražení</th></tr></thead><tbody><tr><td>Komfort s reklamou</td><td>není v nabídce</td><td>159 Kč</td><td>1 934 Kč</td></tr><tr><td>Komfort</td><td>199 Kč</td><td>249 Kč</td><td>3 030 Kč (o 608 Kč víc)</td></tr><tr><td>Extra Zábava</td><td>399 Kč</td><td>449 Kč</td><td>5 463 Kč (o 608 Kč víc)</td></tr><tr><td>Extra Sport</td><td>599 Kč</td><td>649 Kč</td><td>7 896 Kč (o 608 Kč víc)</td></tr><tr><td>Maximum</td><td>799 Kč</td><td>879 Kč</td><td>10 694 Kč (o 973 Kč víc)</td></tr><tr><td>Rodinné sledování (příplatek)</td><td>99 Kč</td><td>149 Kč</td><td>1 813 Kč (o 608 Kč víc)</td></tr><tr><td>Komfort + Rodinné sledování</td><td>298 Kč</td><td>398 Kč</td><td>4 842 Kč (o 1 217 Kč víc)</td></tr></tbody></table><p>Ceník z nápovědy oneplay.cz, roční součet je náš výpočet. Tarif platí 30 dní, ne kalendářní měsíc, proto se za rok platí 12,2krát.</p>\n<figure><img src=\"/wp-content/uploads/2026/12/oneplay-nove-ceny-2027-2026-12.webp\" alt=\"Nové ceny Oneplay od 1. 2. 2027 v oficiální nápovědě: Komfort 249 Kč, Maximum 879 Kč, stav k 28. 12. 2026\" loading=\"lazy\" decoding=\"async\"></figure>\n<p>Nejvíc zdražení pocítí rodina, která sleduje na víc obrazovkách. Komfort pro tři zařízení podraží o třetinu.</p>\n<h2 id=\"koho-se-zdrazeni-tyka\">Kdy začnete platit víc</h2>\n<p>Vyšší částka se strhne při první platbě po 1. únoru. Oneplay to ukazuje na příkladu: kdo zaplatí 15. ledna, má do 14. února ještě starou cenu a teprve pak mu odejde 249 Kč. Nic potvrzovat nemusíte, změna proběhne sama.</p>\n<p>Kdo má Oneplay od O2, zaplatí víc od začátku svého zúčtovacího období. Jestli se zdražení dotkne i zvýhodněných cen k tarifu O2 Spolu, nápověda neříká, zeptejte se operátora.</p>\n<h2 id=\"jak-mit-oneplay-levneji\">Jak mít Oneplay levněji i po zdražení</h2>\n<h3>Uplatnit kupón do konce ledna</h3>\n<p>Předplatné z kupónu běží za původní cenu až do konce zaplaceného období. Rozhoduje den, kdy kupón uplatníte, ne kdy ho koupíte.</p>\n<table><thead><tr><th>Kupón na tarif Komfort</th><th>Uplatněný do 31. 1.</th><th>Uplatněný od 1. 2.</th><th>Rozdíl</th></tr></thead><tbody><tr><td>300 Kč</td><td>45 dní</td><td>36 dní</td><td>9 dní</td></tr><tr><td>600 Kč</td><td>90 dní</td><td>72 dní</td><td>18 dní</td></tr><tr><td>1 000 Kč</td><td>150 dní</td><td>120 dní</td><td>30 dní</td></tr></tbody></table><p>Náš výpočet podle pravidla Oneplay: hodnota kupónu se vydělí cenou tarifu. Má to dvě podmínky. Když po 1. únoru změníte tarif nebo Rodinné sledování, zbytek se přepočítá novou cenou. A na účtech od O2 kupóny nefungují. Starý kupón na Voyo uplatnit jde.</p>\n<h3>Přejít na Komfort s reklamou</h3>\n<p>Za 159 Kč zůstane většina filmů, seriálů i Oneplay Originály. Reklamy ale přeskočit nejde, chybí BBC Player, stahování do mobilu a posílání obrazu přes Chromecast nebo AirPlay. Sedm dní zdarma se na něj nevztahuje a přepnout se dá až od 1. února.</p>\n<h3>Mít internet nebo tarif od O2</h3>\n<p>Kdo má internet od O2, dostane k němu <strong>Oneplay Mini bez příplatku</strong>: 53 televizních programů, pět titulů z videotéky měsíčně a jedno zařízení. S mobilním tarifem O2 Spolu vyšla při kontrole 23. 12. Extra Zábava na 349 Kč, Extra Sport na 499 Kč a Maximum na 699 Kč.</p>\n<p>Stačí vám běžné stanice bez seriálů? <a href=\"/recenze-lepsi-tv/\">Lepší.TV</a> jich má 96 za 149 Kč.</p>\n<h2 id=\"tarify-a-balicky\">Tarify Oneplay: co v kterém je</h2>\n<table><thead><tr><th>Tarif</th><th>Zařízení současně</th><th>Televizní kanály</th><th>Sport</th></tr></thead><tbody><tr><td>Komfort s reklamou (od 1. 2.)</td><td>1</td><td>jen část nabídky</td><td>podle nápovědy až ve vyšších tarifech</td></tr><tr><td>Komfort</td><td>1</td><td>přes 65</td><td>základní sportovní kanály</td></tr><tr><td>Extra Zábava</td><td>1</td><td>přes 105</td><td>dva vybrané zápasy ELH a Chance ligy týdně</td></tr><tr><td>Extra Sport</td><td>1</td><td>106</td><td>ELH, Chance liga, Liga mistrů, Evropská liga, F1, dva zápasy Premier League týdně</td></tr><tr><td>Maximum</td><td>3</td><td>přes 150</td><td>vše z Extra Sportu, UFC a všechny zápasy Premier League</td></tr></tbody></table><figure><img src=\"/wp-content/uploads/2026/12/oneplay-plany-2026-12.webp\" alt=\"Tarify Komfort a Extra Zábava s cenou a počtem kanálů na oneplay.cz, stav k 28. 12. 2026\" loading=\"lazy\" decoding=\"async\"></figure>\n<p>Všechny tarify mají přes 2 000 filmů a pořadů. Na třech obrazovkách najednou pustíte jen Maximum, k ostatním se kupuje Rodinné sledování. Fanoušek, který chce ligu celou, potřebuje aspoň Extra Sport, dva zápasy týdně v Extra Zábavě vybírá Oneplay.</p>\n<h2 id=\"zkusebni-tyden-a-automaticke-strhavani\">Zkušební týden: co v něm není</h2>\n<p>Sedm dní zdarma má háček. Podle nápovědy v nich nejsou Oneplay Originály ani sport, tedy zrovna to, kvůli čemu si lidé službu pořizují. U televizních kanálů si web protiřečí: jednou jich slibuje přes 55, o pár řádků níž píše, že vysílání ve zkoušce není.</p>\n<p>Když platbu nezrušíte, po týdnu se strhne plná cena tarifu Komfort a pak znovu každých 30 dní. Jednu kartu jde na zkoušku použít jen jednou, ani nový účet nepomůže.</p>\n<h2 id=\"jak-oneplay-zrusit\">Jak Oneplay zrušit</h2>\n<p>Přihlaste se na webu a otevřete <strong>Správa služeb a platby</strong>. V mobilní aplikaci ani v televizi to nejde. Zrušení zastaví další platbu a sledovat můžete do konce zaplaceného období. Kdo nesouhlasí se zdražením, má to stihnout před první platbou po 1. únoru.</p>\n<h2 id=\"voyo-za-159-kc-uz-neni\">Voyo a Oneplay: co se změnilo</h2>\n<p>Voyo jako samostatná služba skončilo a adresa voyo.cz vede na Oneplay. Přihlašovací údaje z Voya platí dál a původní pořady najdete v knihovně.</p>\n<p>Voyo stálo naposledy 159 Kč a dalo se sledovat na dvou zařízeních. Za stejné peníze teď od února dostanete jen variantu s reklamou a jednou obrazovkou. Bez reklam zaplatíte 249 Kč.</p>\n<h2 id=\"reklamy-na-oneplay\">Jde na Oneplay přeskočit reklama?</h2>\n<p>Knihovna filmů a seriálů je od Komfortu výš bez reklam. U televizního vysílání ne. Od 18. listopadu 2026 omezily volné přetáčení reklam stanice skupiny Nova u všech operátorů. Na televizi jde do tří dnů od odvysílání blok po třech minutách přeskočit, později a na webu se pouští zhruba tříminutová reklama, kterou přeskočit nejde.</p>\n<h2 id=\"na-jakych-zarizenich-oneplay-funguje\">Na jakých zařízeních Oneplay funguje</h2>\n<table><thead><tr><th>Zařízení</th><th>Co potřebuje</th></tr></thead><tbody><tr><td>Mobil a tablet</td><td>Android 8, iOS nebo iPadOS 16 a novější</td></tr><tr><td>Samsung</td><td>televize od roku 2015</td></tr><tr><td>LG</td><td>přibližně od roku 2016 (webOS 3.0)</td></tr><tr><td>Android TV a Google TV</td><td>verze 5 a novější</td></tr><tr><td>Hisense, Philips (Titan OS)</td><td>od roku 2020</td></tr><tr><td>Toshiba, Hyundai, Gogen, JVC s vlastním systémem</td><td>od roku 2021</td></tr><tr><td>Apple TV</td><td>tvOS 18, modely 4K od třetí generace</td></tr><tr><td>Počítač</td><td>Windows: Chrome, Firefox, Opera; Mac: Safari, Chrome, Firefox</td></tr><tr><td>Set-top box O2</td><td>modely 2022 a 2023</td></tr></tbody></table><p>Oneplay Box je nové jméno pro set-top box O2 z roku 2023. S chytrou televizí ze seznamu ho nepotřebujete, aplikaci do ní nainstalujete sami. Televizi si ověřte ještě během zkušebního týdne.</p>\n<h2 id=\"kvalita-obrazu-a-sledovani-offline\">Kvalita obrazu a sledování offline</h2>\n<p>Pro Full HD potřebujete podle nápovědy stahování aspoň 7 Mbit/s. Vyšší rozlišení Oneplay u vlastní tvorby ani televize nenabízí. Do mobilu jde stáhnout jen originální tvorba.</p>\n<h2 id=\"pro-koho-je-oneplay-a-pro-koho-ne\">Komu se Oneplay po zdražení vyplatí</h2>\n<p>Vyplatí se tomu, kdo chce seriály a reality show Novy nebo ligu a hokej na jednom místě. Jedné domácnosti s jednou televizí stačí Komfort.</p>\n<p>Nevyplatí se rodině, která kouká na víc obrazovkách kvůli filmům. Za 398 Kč už pořídí dvě služby najednou. <a href=\"/prima-plus-cena/\">Prima+ Premium</a> stojí 199 Kč a dovolí dvě zařízení, takže po únoru bude o 50 Kč levnější než Komfort. Zahraniční seriály hledejte spíš na <a href=\"/recenze-hbo-max-vse-co-potrebujete-vedet-o-teto-streamovaci-sluzbe/\">HBO Max</a>, naopak <a href=\"/recenze-skyshowtime/\">SkyShowtime</a> koncem roku 2027 končí. Televizi bez závazku rozebírá <a href=\"/recenze-telly/\">recenze Telly</a>.</p>\n<h2 id=\"secteno-a-podtrzeno\">Sečteno a podtrženo</h2>\n<p>Oneplay má nejsilnější nabídku české tvorby a sportu, jenže základ zdraží o čtvrtinu a příplatek pro rodinu o polovinu. Kdo ji používá celoročně, ať uplatní kupón do 31. ledna. Kdo kouká občas, ať počká na tarif s reklamou, nebo si zaplatí jeden měsíc a hned vypne obnovu.</p>\n",
  "faq": [
+  [
+   "Kolik stojí Oneplay?",
+   "Do 31. ledna 2027 stojí Komfort 199 Kč, Extra Zábava 399 Kč, Extra Sport 599 Kč a Maximum 799 Kč na 30 dní. Od 1. února to bude 249, 449, 649 a 879 Kč."
+  ],
+  [
+   "Kdy Oneplay zdraží?",
+   "1. února 2027. Stávající zákazník zaplatí víc až při první platbě po tomto datu, předplatné z kupónu doběhne za původní cenu."
+  ],
+  [
+   "Co je Oneplay Komfort s reklamou?",
+   "Nový tarif za 159 Kč na 30 dní, dostupný od 1. února 2027. Má většinu titulů z Komfortu, reklamy ale nejde přeskočit a chybí stahování, Chromecast i AirPlay."
+  ],
   [
    "Od kdy funguje Oneplay?",
    "Od 10. března 2025. Nahradil Voyo a O2 TV, zákazníci Voya přešli automaticky i se zaplacenými dny."
   ],
   [
-   "Kolik stojí Oneplay?",
-   "199 Kč za Komfort, 399 Kč za Extra Zábavu, 599 Kč za Extra Sport a 799 Kč za Maximum, vždy na 30 dní. Prvních 7 dní je zdarma."
+   "Na kolika zařízeních jde Oneplay sledovat?",
+   "Na jednom, v tarifu Maximum na třech. K ostatním tarifům jde dokoupit Rodinné sledování pro tři zařízení za 99 Kč, od února za 149 Kč."
   ],
   [
-   "Na kolika zařízeních jde sledovat?",
-   "V plánech Komfort a Extra na jednom, v plánu Maximum na třech. Ke Komfortu si další dvě zařízení přikoupíte za 99 Kč na 30 dní."
-  ],
-  [
-   "Kde najdu pořady z voyo.cz?",
-   "V Oneplay. Adresa voyo.cz vás tam přesměruje."
+   "Co je Oneplay Box?",
+   "Set-top box od O2, na štítku má model ZXV10 B866V2. S chytrou televizí, která aplikaci Oneplay podporuje, ho nepotřebujete."
   ],
   [
    "Jak Oneplay zrušit?",
@@ -125,15 +149,27 @@
  ],
  "zdroje": [
   [
-   "Ceník a plány na oneplay.cz (23. 12. 2026)",
-   "https://www.oneplay.cz/"
+   "Nové ceny Oneplay od 1. 2. 2027 (28. 12. 2026)",
+   "https://www.oneplay.cz/faq/65-nove-ceny-oneplay-od-1-2-2027"
   ],
   [
-   "Podporovaná zařízení (23. 12. 2026)",
+   "Tarify Oneplay (28. 12. 2026)",
+   "https://www.oneplay.cz/faq/59-plany-predplatneho/209-jake-plany-predplatneho-oneplay-nabizi"
+  ],
+  [
+   "Jak fungují kupóny (28. 12. 2026)",
+   "https://www.oneplay.cz/faq/60-kupony/103-jak-pouzit-oneplay-kupon"
+  ],
+  [
+   "Přetáčení reklam (28. 12. 2026)",
+   "https://www.oneplay.cz/faq/64-pretaceni-reklam-na-kanalech-tv-nova/289-jak-je-to-s-pretacenim-reklamy-na-oneplay"
+  ],
+  [
+   "Podporovaná zařízení (28. 12. 2026)",
    "https://www.oneplay.cz/faq/21-podporovana-zarizeni/133-podporovana-zarizeni-pro-oneplay"
   ],
   [
-   "Rodinné sledování (23. 12. 2026)",
+   "Rodinné sledování (28. 12. 2026)",
    "https://www.oneplay.cz/faq/25-doplnkove-sluzby/85-rodinne-sledovani"
   ]
  ],
@@ -141,5 +177,5 @@
   "prima-plus-cena",
   "recenze-hbo-max-vse-co-potrebujete-vedet-o-teto-streamovaci-sluzbe"
  ],
- "overeno": "2026-12-23"
+ "overeno": "2026-12-28"
 }
