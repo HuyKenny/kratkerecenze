@@ -118,6 +118,23 @@ img{max-width:100%;height:auto;display:block}ul,ol{margin:0;padding:0}button,inp
 @media(max-width:1000px){.uvod__in{grid-template-columns:1fr}.obory ul{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:640px){.uvod__scena{grid-template-columns:104px 1fr;gap:12px}.bubliny{gap:18px}.bubliny a{padding:12px 14px;font-size:.95rem}.uvod__in{padding-bottom:46px}.zastavit{bottom:8px}.obory{padding-top:16px}.obory ul{gap:8px}.obory a{font-size:.78rem;padding:8px 2px;border-radius:14px}.obory .postava{width:58px;height:58px}.obor__hlava .postava{width:52px;height:52px}.kat__hlava .postava{width:64px;height:64px}.verdikt__hlava{position:relative}.verdikt__hlava:has(.postava){grid-template-columns:1fr}.verdikt__hlava .postava{position:absolute;right:16px;top:14px;margin:0;width:88px;height:88px}body:not([data-klid]) .zebricek>li:nth-child(-n+3) .zebricek__n{width:28px;height:28px;margin-left:-5px;font-size:1rem;border-width:2px}}
 
+/* Ways to the partner: decision box, side card, phone bar, links in tables and rankings. */
+.recenze__foto a{position:relative;display:block}.recenze__otevrit{position:absolute;right:14px;bottom:14px;background:#fff;color:var(--i);font-weight:700;font-size:.92rem;padding:7px 13px;border-radius:10px;box-shadow:0 2px 10px rgb(20 32 27/.22)}.recenze__foto a:hover .recenze__otevrit{background:var(--z);color:#fff}
+.konec{margin:28px 0 0}.sedi+.text,.sedi+.faq,.konec+.text,.konec+.faq{margin-top:2.6rem}
+.sedi{margin-top:2.6rem;border-radius:20px;background:var(--b3);padding:24px}.sedi h2{font-size:1.45rem;font-weight:800}.sedi__hlava{display:flex;align-items:center;gap:16px}.sedi__hlava p{margin:4px 0 0;color:var(--i)}.sedi__tvar{flex:none;width:92px;height:92px;margin:-6px 0 -6px -6px}.sedi__tvar .postava+.postava{display:none}
+.sedi__volby{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.sedi__volby button{border:1.5px solid #9dbfd4;background:#fff;color:var(--i);font:inherit;font-size:.95rem;line-height:1.35;text-align:left;border-radius:12px;padding:9px 14px;cursor:pointer}.sedi__volby button:hover{border-color:var(--i)}.sedi__volby button[aria-pressed=true]{background:var(--i);border-color:var(--i);color:#fff}
+.sedi:not([data-stav]) .sedi__volby,.sedi:not([data-stav]) .sedi__hlava p{display:none}.sedi__cesty{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}.sedi__cesty>div{background:#fff;border-radius:14px;padding:18px 20px}.sedi__cesty--obracene .sedi__ne{order:-1}.sedi__cesty h3{font-size:1.12rem}.sedi__cesty p{margin:6px 0 14px;font-size:.97rem}.sedi__cesty p:last-child{margin-bottom:0}
+.sedi[data-stav] .sedi__cesty{grid-template-columns:1fr;margin-top:0}.sedi[data-stav=ano] .sedi__ne,.sedi[data-stav=ne] .sedi__ano{display:none}.sedi>.male{margin:12px 0 0;color:#3f5360}
+.sedi__cesty .sedi__souper{display:flex;align-items:center;gap:12px;margin:12px 0 10px;font-weight:700;font-size:1.1rem}.sedi__cesty .sedi__akce{display:flex;flex-wrap:wrap;gap:10px}
+.sedi[data-nalada] .postava{display:none}.sedi[data-nalada=spokojena] .postava--spokojena,.sedi[data-nalada=vahava] .postava--vahava,.sedi[data-nalada=zklamana] .postava--zklamana{display:block}
+.bok__nabidka{position:sticky;top:20px;margin-top:28px;background:var(--b0);border-radius:18px;padding:18px}.bok__nabidka p{margin:0 0 10px}.bok__nabidka p:first-child{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:1.1rem;color:var(--i)}.bok__nabidka .tlacitko{display:block}.bok__nabidka .male{margin:8px 0 0}
+.lista{position:fixed;inset:auto 0 0;z-index:20;display:flex;align-items:center;gap:10px;background:#fff;border-top:1px solid var(--l);box-shadow:0 -6px 20px rgb(20 32 27/.12);padding:9px 6px calc(9px + env(safe-area-inset-bottom)) 16px}.lista[hidden]{display:none}.lista__co{flex:1;min-width:0;display:flex;align-items:center;gap:10px;color:var(--i)}.lista__co b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.lista .tlacitko{padding:11px 16px;white-space:nowrap}.lista .skore::after{display:none}.lista__zavrit{border:0;background:none;color:var(--s);font-size:1.5rem;line-height:1;width:44px;height:44px;cursor:pointer}
+.ven{display:block;margin-top:8px}.ven .tlacitko,.text .ven .tlacitko{color:var(--z);font-size:.86rem;padding:6px 11px;border-radius:9px;white-space:nowrap}
+.zebricek__akce{display:grid;gap:7px}.zebricek__akce .tlacitko{padding:9px 16px}
+@media(min-width:1001px){.lista{display:none}}@media(max-width:1000px){.bok__nabidka{display:none}}
+@media(max-width:640px){.sedi{padding:18px 16px}.sedi__cesty{grid-template-columns:1fr}.sedi__cesty .tlacitko{width:100%}.sedi__tvar,.sedi__tvar .postava{width:72px;height:72px}.sedi h2{font-size:1.25rem}.lista .znak{display:none}.zebricek .zebricek__akce{grid-column:3/-1;display:flex;margin-top:6px}.zebricek__akce .tlacitko{display:block;font-size:.92rem;padding:8px 14px}}
+@media print{.lista,.sedi{display:none}}
+
 @keyframes houpe{0%,100%{transform:translateY(0) rotate(-2.5deg)}50%{transform:translateY(-10px) rotate(3deg)}}
 @keyframes vyskoci{0%{opacity:0;scale:.6}60%{opacity:1;scale:1.05}100%{scale:1}}
 @keyframes prijede{from{opacity:0;translate:0 34px}}
@@ -140,6 +157,7 @@ html:not(.klid) body:not([data-klid]){
 .karta a{transition:transform .22s}.karta a:hover{transform:translateY(-7px) rotate(-.6deg)}.radky a .znak{transition:transform .2s}.radky a:hover .znak{transform:rotate(-7deg) scale(1.1)}
 .kat__hlava:not(.kat__hlava--klid) .postava{animation:poskoci .8s .25s}.zebricek>li:first-child{overflow:hidden}.zebricek>li:first-child::after{content:"";position:absolute;inset:0 auto 0 0;width:12%;background:#fff;opacity:.45;pointer-events:none;transform:translateX(-120%) skewX(-18deg);animation:leskne 1.1s .7s}
 .verdikt:not(.verdikt--klid) .postava{animation:poskoci .8s .7s}.verdikt:not(.verdikt--klid) .skore--velke{animation:vyskoci .5s backwards}
+.sedi[data-nalada] .postava{animation:poskoci .6s}.lista:not([hidden]){animation:prijede .25s}
 .kriteria[open] .pruh i{transform-origin:0 50%;animation:plni .7s cubic-bezier(.2,.8,.3,1)}.zk-hvezdy input:checked+label{animation:poskoci .5s}
 .postava--ztracena{animation:rozhlizi 4s ease-in-out 3}.logo:hover svg{animation:kyvne .6s}.logo:hover path:last-child{stroke-dasharray:24;animation:kresli .5s}
 .menu .pod{animation:prijede .22s}.pod__postava .postava{animation:poskoci .6s .1s}

@@ -28,8 +28,8 @@ for (const [p, v] of Object.entries(live)) {
 			const t = un(m.title), d = un(m.desc);
 			if (t.length > 65) err('title over 65 characters', `${t.length} ${p}`);
 			if (d.length < 70 || d.length > 162 || !/[.!?…")]$/.test(d)) err('description short, long or cut off', `${d.length} ${p} …${d.slice(-40)}`);
-			(titulky.get(t) ? err('duplicate title', `${p} ${titulky.get(t)}`) : titulky.set(t, p)); const t0 = h.indexOf('<div class="text"'), fig = (h.match(/<figure class="recenze__foto"><img[^>]*>/) || [''])[0] + (t0 < 0 ? '' : h.slice(t0, h.indexOf('id="zkusenosti"', t0) + 1 || undefined));
-			for (const x of fig.match(/<img [^>]*>/g) || []) if (!/alt="[^"]*[^"\s]/.test(x) && !/width="1"|imp\.php/.test(x) && /src="\//.test(x)) err('image without alt', `${p} ${(x.match(/src="([^"]+)/) || [])[1]}`);
+			(titulky.get(t) ? err('duplicate title', `${p} ${titulky.get(t)}`) : titulky.set(t, p)); const t0 = h.indexOf('<div class="text"'), fig = (h.match(/<figure class="recenze__foto">(?:<a [^>]*>)?<img[^>]*>/) || [''])[0] + (t0 < 0 ? '' : h.slice(t0, h.indexOf('id="zkusenosti"', t0) + 1 || undefined));
+			for (const x of fig.replace(/<section class="sedi"[^]*?<\/section>/, '').match(/<img [^>]*>/g) || []) if (!/alt="[^"]*[^"\s]/.test(x) && !/width="1"|imp\.php/.test(x) && /src="\//.test(x)) err('image without alt', `${p} ${(x.match(/src="([^"]+)/) || [])[1]}`);
 		}
 		if (m.h1) cmp('h1', m.h1, g(/<h1[^>]*>([^]*?)<\/h1>/)); if ((h.match(/<h1[ >]/g) || []).length !== 1) err('h1 count', p);
 		const t = new Set([...h.matchAll(/"@type":"(\w+)"/g)].map((x) => x[1]));

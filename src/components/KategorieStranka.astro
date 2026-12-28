@@ -3,8 +3,9 @@ import Base from '../layouts/Base.astro';
 import Drobecky from './Drobecky.astro';
 import Postava from './Postava.astro';
 import Skore from './Skore.astro';
+import Tlacitko from './Tlacitko.astro';
 import Znak from './Znak.astro';
-import { type Kat, ROK, cislo, datum, deti, head, maly, oborKat, odstavce, pocet, pocetV, predci, zebricek } from '../lib/data';
+import { type Kat, ROK, cislo, datum, deti, head, jeHazard, maly, oborKat, odstavce, pocet, pocetV, predci, zebricek } from '../lib/data';
 import { ldKategorie } from '../lib/schema';
 const { k } = Astro.props as { k: Kat };
 const o = oborKat(k), m = head(k.path), D = deti(k.id), vse = zebricek(k.id);
@@ -25,7 +26,7 @@ const n = maly(k.name);
 				<span class="zebricek__n">{i + 1}</span><Znak r={r} />
 				<div class="zebricek__co"><h2><a href={r.path}>{r.nazev}</a></h2>
 					{r.klady[0] && <p class="plus">{r.klady[0]}</p>}{r.zapory[0] && <p class="minus">{r.zapory[0]}</p>}</div>
-				<Skore n={r.skore} /><a class="tlacitko tlacitko--druhe" href={r.path} aria-label={`Recenze ${r.nazev}`}>Recenze</a>
+				<Skore n={r.skore} /><span class="zebricek__akce"><a class="tlacitko tlacitko--druhe" href={r.path} aria-label={`Recenze ${r.nazev}`}>Recenze</a>{!jeHazard(r) && <Tlacitko r={r} m="zebricek" kratky />}</span>
 			</li>))}</ol>}
 		<p class="male provize">Pořadí určuje skóre redakce. Část odkazů v recenzích je partnerská, na pořadí to nemá vliv.</p>
 		{hodn.length >= 3 && <section class="text sirsi"><h2>Srovnání: {n} {ROK}</h2><div class="tabulka"><table><thead><tr><th>Název</th><th>Skóre</th>{hodn[0].kriteria.slice(0, 4).map((x) => <th>{x.nazev}</th>)}</tr></thead><tbody>{hodn.slice(0, 15).map((r) => <tr><td><a href={r.path}>{r.nazev}</a></td><td><b>{r.skore ? cislo(r.skore) : '–'}</b></td>{hodn[0].kriteria.slice(0, 4).map((x) => { const v = r.kriteria.find((y) => y.nazev === x.nazev)?.hodnota; return <td>{v == null ? '–' : cislo(v)}</td>; })}</tr>)}</tbody></table></div></section>}

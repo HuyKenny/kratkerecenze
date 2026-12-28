@@ -1,0 +1,20 @@
+---
+/** "Sedí vám to?": the reader taps the cons that would bother them; few → the reviewed shop, more → the best rival. Both ways are in the HTML, so it works without JS. */
+import Postava from './Postava.astro';
+import Skore from './Skore.astro';
+import Tlacitko from './Tlacitko.astro';
+import Znak from './Znak.astro';
+import { type Recenze, hlavniKat, souper } from '../lib/data';
+const { r } = Astro.props as { r: Recenze };
+const s = souper(r), k = hlavniKat(r), prah = (r.skore ?? 0) < 5 ? 1 : 2;
+---
+<section class="sedi" data-prah={prah} aria-labelledby="sedi" data-pagefind-ignore>
+	<div class="sedi__hlava"><div class="sedi__tvar"><Postava n="spokojena" v={92} /><Postava n="vahava" v={92} /><Postava n="zklamana" v={92} /></div><div><h2 id="sedi">Sedí vám {r.nazev}?</h2><p>Klepněte na to, co by vám vadilo.</p></div></div>
+	<ul class="sedi__volby">{r.zapory.slice(0, 6).map((z) => <li><button type="button" aria-pressed="false">{z}</button></li>)}</ul>
+	<div class:list={['sedi__cesty', prah === 1 && 'sedi__cesty--obracene']} aria-live="polite">
+		<div class="sedi__ano"><h3 data-0="Nic z toho nevadí? Pak není co řešit" data-1="S jedním záporem se dá žít">Nevadí vám skoro nic</h3><p>{r.klady[0]}{r.klady[1] && <>. {r.klady[1]}</>}.</p><Tlacitko r={r} m="box" /></div>
+		<div class="sedi__ne"><h3>{prah === 1 ? 'Něco vám vadí' : 'Vadí vám víc věcí'}? {s ? 'Zkuste radši' : 'Podívejte se jinam'}</h3>
+			{s ? <><p class="sedi__souper"><Znak r={s} /><a href={s.path}>{s.nazev}</a><Skore n={s.skore} /></p><p>{s.klady[0]}.</p><p class="sedi__akce"><Tlacitko r={s} m="box-souper" /><a class="tlacitko tlacitko--druhe" href={s.path}>Přečíst recenzi</a></p></> : k && <p><a class="tlacitko" href={k.path}>Žebříček: {k.name}</a></p>}</div>
+	</div>
+	<p class="male">Část odkazů je partnerská.</p>
+</section>

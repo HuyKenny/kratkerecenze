@@ -10,7 +10,7 @@ import { odkazyVTextu } from './affil.mjs';
 export type Obr = { src: string; alt: string; w: number; h: number };
 export type Kriterium = { nazev: string; hodnota: number | null; zduvodneni?: string; zdroj?: string };
 export type Clanek = { id: number; path: string; title: string; date: string; modified: string; cover: Obr | null; toc: [string, string][]; body: string };
-export type Recenze = Clanek & { slug: string; nazev: string; cats: number[]; tags: number[]; skore: number | null; shrnuti: string; klady: string[]; zapory: string[]; kriteria: Kriterium[]; zdroj: string; odkaz: string; faq?: [string, string][]; zdroje?: [string, string][]; overeno?: string; porovnani?: string[] };
+export type Recenze = Clanek & { slug: string; nazev: string; cats: number[]; tags: number[]; skore: number | null; shrnuti: string; klady: string[]; zapory: string[]; kriteria: Kriterium[]; zdroj: string; odkaz: string; faq?: [string, string][]; zdroje?: [string, string][]; overeno?: string; porovnani?: string[]; cta?: string };
 export type Kat = (typeof kategorieRaw)[number];
 export type Komentar = { id: number; post: number; parent: number; jmeno: string; text: string; hvezdy: number | null; ano: number; ne: number; datum: string; redakce?: number };
 
@@ -50,6 +50,23 @@ export const oborKat = (k?: Kat) => (!k || /\/finance\/(online-kasina|sazkova-ka
 export const jePujcka = (r: Recenze) => /\/finance\/pujcky\//.test(cesta(r));
 
 const JE_KAT = new Set(kategorie.map((k) => k.path));
+
+/** Button wording: says what waits on the other side. `cta` in a review wins. Gambling keeps the neutral text. */
+const CTA: [RegExp, string][] = [[/\/pujcky\//, 'Zobrazit podmínky půjčky'], [/\/(online-kasina|sazkova-kancelar|bonusove-portaly)\//, 'Zobrazit aktuální nabídku'], [/\/pojisteni\//, 'Spočítat cenu na webu'], [/\/finance\//, 'Podmínky a poplatky na webu'], [/\/e-shopy\//, 'Přejít do obchodu'], [/\/cestovani\//, 'Nabídka a ceny na webu'], [/\/(vpn|streamovani|tarify)\/|^\/nastroje\//, 'Aktuální ceny na webu'], [/\/seznamky\//, 'Přejít na seznamku'], [/\/hry\//, 'Přejít na hru'], [/\/audioknihy\//, 'Zobrazit audioknihu'], [/\/elektronika\/|\/zdravi\//, 'Zobrazit cenu v obchodě']];
+export const cta = (r: Recenze) => {
+	if (r.cta) return r.cta;
+	if (/heureka\.cz/.test(r.odkaz)) return 'Porovnat ceny na Heurece';
+	const t = CTA.find(([re]) => re.test(cesta(r)))?.[1] ?? 'Přejít na web';
+	return /( webu?| obchodu| seznamku| hru)$/.test(t) ? (r.nazev.length <= 24 ? `${t} ${r.nazev}` : t) : t;
+};
+export const ctaKratce = (r: Recenze) => (/heureka\.cz/.test(r.odkaz) ? 'Porovnat ceny' : jePujcka(r) ? 'Podmínky' : /\/e-shopy\/|\/elektronika\/|\/zdravi\/|\/audioknihy\//.test(cesta(r)) ? 'Do obchodu' : 'Na web');
+/** Where to send a reader the review talked out of the shop: best scored rival with a link, own comparison first, then the category. */
+export function souper(r: Recenze): Recenze | undefined {
+	const ok = (x?: Recenze): x is Recenze => !!x && x.id !== r.id && !!x.odkaz && (x.skore ?? 0) >= 6 && x.klady.length > 0 && !jeHazard(x) && !jePujcka(x);
+	const nej = (a: (Recenze | undefined)[]) => a.filter(ok).sort((a, b) => b.skore! - a.skore!)[0];
+	return nej((r.porovnani ?? []).map((s) => recenze.find((x) => x.slug === s))) ?? nej(r.cats[0] ? zebricek(r.cats[0]) : []);
+}
+
 export const head = (path: string) => seo(path, metaRaw as any, over as any, JE_KAT.has(path));
 
 type V = { w: number; h: number; v: number[] };

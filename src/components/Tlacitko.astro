@@ -1,0 +1,8 @@
+---
+/** Button to the shop or service of a review. m = place on the page for click measuring (GA4 link_id), kratky = short label for lists. */
+import { type Recenze, cta, ctaKratce } from '../lib/data';
+import { go, rel } from '../lib/affil.mjs';
+const { r, m, kratky = false, druhe = false } = Astro.props as { r: Recenze; m: string; kratky?: boolean; druhe?: boolean };
+const u = r.odkaz && go(r.odkaz);
+---
+{u && <a class:list={['tlacitko', druhe && 'tlacitko--druhe']} href={u} target="_blank" rel={rel(u)} data-m={m} aria-label={kratky ? `${r.nazev}: ${ctaKratce(r)}` : undefined}>{kratky ? ctaKratce(r) : cta(r)}</a>}

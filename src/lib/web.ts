@@ -27,5 +27,5 @@ if (location.hostname === 'kratkerecenze.cz') {
 document.addEventListener('click', (e) => {
 	const a = (e.target as Element).closest('a');
 	if (!a?.href || !/sponsored|nofollow/.test(a.rel)) return;
-	gtag('event', 'affiliate_click', { link_url: a.href, link_domain: a.hostname, link_text: (a.innerText || '').trim().slice(0, 80), page_path: location.pathname });
+	gtag('event', 'affiliate_click', { link_url: a.href, link_domain: a.pathname.startsWith('/go/') ? a.pathname.slice(4) : a.hostname, link_id: a.dataset.m || 'text', link_text: (a.innerText || '').trim().slice(0, 80), page_path: location.pathname });
 }, true);

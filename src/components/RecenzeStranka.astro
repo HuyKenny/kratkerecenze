@@ -3,10 +3,15 @@ import Base from '../layouts/Base.astro';
 import Drobecky from './Drobecky.astro';
 import Doplnky from './Doplnky.astro';
 import Radky from './Radky.astro';
+import Lista from './Lista.astro';
+import Sedi from './Sedi.astro';
+import Skore from './Skore.astro';
+import Tlacitko from './Tlacitko.astro';
 import Verdikt from './Verdikt.astro';
 import Zkusenosti from './Zkusenosti.astro';
 import Znak from './Znak.astro';
-import { type Recenze, cislo, datum, head, hlavniKat, jeHazard, obr, pocet, predci, souhrn, telo, zebricek } from '../lib/data';
+import { type Recenze, cislo, datum, head, hlavniKat, cta, jeHazard, jePujcka, obr, pocet, predci, souhrn, telo, zebricek } from '../lib/data';
+import { go, rel } from '../lib/affil.mjs';
 import { ldRecenze } from '../lib/schema';
 const { r } = Astro.props as { r: Recenze };
 const m = head(r.path), k = hlavniKat(r), s = souhrn(r.id), c = r.cover && obr(r.cover.src);
@@ -15,6 +20,9 @@ const cesta = k ? [...predci(k), k].map((x) => [x.name, x.path] as [string, stri
 const z = k ? zebricek(k.id) : [], i = z.findIndex((x) => x.id === r.id);
 const dalsi = [...new Set([...z.slice(0, 2), ...[1, -1, 2, -2, 3, -3, 4, -4].map((d) => z[(i + d + z.length * 4) % z.length])])].filter((x) => x && x.id !== r.id).slice(0, 6);
 const obsah = [...r.toc, ...(r.porovnani?.length ? [['srovnani', 'Srovnání s konkurencí']] : []), ...(r.faq?.length ? [['caste-otazky', 'Časté otázky']] : []), ...(r.zdroje?.length ? [['zdroje', 'Z čeho jsme vycházeli']] : [])];
+// Gambling gets no extra buttons at all, loans only one neutral button at the end.
+const hazard = jeHazard(r), odkaz = !hazard && r.odkaz ? go(r.odkaz) : '', plne = !!odkaz && !jePujcka(r), sedi = plne && !!r.skore && r.zapory.length >= 3 && r.klady.length > 0;
+const foto = r.cover && c && { src: r.cover.src, srcset: c.srcset, sizes: '(max-width: 800px) 100vw, 760px', width: c.w, height: c.h, alt: r.cover.alt, fetchpriority: 'high' as const };
 const zmena = datum(r.modified) !== datum(r.date);
 ---
 <Base m={m} path={r.path} ld={ldRecenze(r, m)} typ="article" clanek={r} bezPohybu={jeHazard(r)}>
@@ -25,16 +33,19 @@ const zmena = datum(r.modified) !== datum(r.date);
 		<div class="recenze__sloupce">
 			<div class="recenze__hlavni">
 				<Verdikt r={r} />
-				{r.cover && c && <figure class="recenze__foto"><img src={r.cover.src} srcset={c.srcset} sizes="(max-width: 800px) 100vw, 760px" width={c.w} height={c.h} alt={r.cover.alt} fetchpriority="high" /></figure>}
+				{foto && <figure class="recenze__foto">{plne ? <a href={odkaz} target="_blank" rel={rel(odkaz)} data-m="snimek"><img {...foto} /><span class="recenze__otevrit">{/heureka\.cz/.test(r.odkaz) ? cta(r) : 'Otevřít web'} ↗</span></a> : <img {...foto} />}</figure>}
 				<div class="text" set:html={telo(r.body)} />
+				{sedi ? <Sedi r={r} /> : odkaz && <p class="konec"><Tlacitko r={r} m="konec" /></p>}
 				<Doplnky r={r} />
 				<Zkusenosti r={r} />
 			</div>
 			<aside class="bok" data-pagefind-ignore>
 				{obsah.length > 2 && <nav class="obsah" aria-label="Obsah recenze"><h2>Obsah</h2><ul>{obsah.map(([i, t]) => <li><a href={`#${i}`}>{t}</a></li>)}<li><a href="#zkusenosti">Zkušenosti čtenářů</a></li></ul></nav>}
 				{dalsi.length > 0 && k && <div class="bok__dalsi"><h2><a href={k.path}>{k.name}</a></h2><Radky polozky={dalsi} cislovat={false} /></div>}
+				{plne && <div class="bok__nabidka"><p><b>{r.nazev}</b><Skore n={r.skore} /></p>{r.klady[0] && <p class="plus">{r.klady[0]}</p>}<Tlacitko r={r} m="panel" /><p class="male">{rel(odkaz).startsWith('sponsored') ? 'Partnerský odkaz' : 'Odkaz na web'}</p></div>}
 			</aside>
 		</div>
 	</article>
+	{plne && <><Lista r={r} /><script src="../lib/nabidka.ts"></script></>}
 	{r.body.includes('class="heureka"') && <script src="../lib/heureka.ts"></script>}
 </Base>

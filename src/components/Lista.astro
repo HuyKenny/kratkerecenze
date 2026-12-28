@@ -1,0 +1,9 @@
+---
+/** Phone bar with the button: hidden until the button in the verdict scrolls away (src/lib/nabidka.ts). */
+import Skore from './Skore.astro';
+import Tlacitko from './Tlacitko.astro';
+import Znak from './Znak.astro';
+import type { Recenze } from '../lib/data';
+const { r } = Astro.props as { r: Recenze };
+---
+<div class="lista" hidden data-pagefind-ignore><Znak r={r} /><span class="lista__co"><b>{r.nazev}</b><Skore n={r.skore} /></span><Tlacitko r={r} m="lista" kratky /><button type="button" class="lista__zavrit" aria-label="Zavřít lištu">×</button></div>

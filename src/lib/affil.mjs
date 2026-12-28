@@ -23,7 +23,7 @@ const PL = new Map(zkratky.map((l) => [l.slug.replace(/^\/|\/$/g, ''), l.url]));
 export function cilPartnera(url) {
 	const u = un(url).replace('https://kratkerecenze.cz/', '/'), p = u.startsWith('/') ? PL.get(u.replace(/^\/|\/$/g, '')) : u;
 	if (!p) return '';
-	const c = affiliate(p);
+	const c = affiliate(p).replace(/^(https?:\/\/[^/?#]+)\?/, '$1/?'); // Cloudflare drops redirect rules whose target has no path
 	return NASE.test(host(c)) || !(u.startsWith('/') || TRACK.test(c)) ? '' : c;
 }
 const jmena = new Map();
