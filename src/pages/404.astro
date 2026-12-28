@@ -3,7 +3,12 @@ import Base from '../layouts/Base.astro';
 import Postava from '../components/Postava.astro';
 import Radky from '../components/Radky.astro';
 import { jeHazard, recenze } from '../lib/data';
+import { nejblizsi } from '../lib/nejblizsi.mjs';
+const index = JSON.stringify(recenze.map((r) => [r.path, r.nazev || r.title, jeHazard(r) ? 1 : 0])).replace(/</g, '\\u003c');
+const kod = `const {jdi,tipy}=(${nejblizsi.toString()})(location.pathname,${index});
+if(jdi&&jdi!==location.pathname)location.replace(jdi);else if(tipy.length){const u=document.getElementById('tipy');u.querySelector('ul').replaceChildren(...tipy.map(([h,t])=>{const l=document.createElement('li'),a=document.createElement('a');a.href=h;a.textContent=t;l.append(a);return l}));u.hidden=false}`;
 ---
 <Base m={{ title: 'Stránka nenalezena - Krátké recenze', desc: '', robots: 'noindex, follow', canonical: '' }} path="/404/">
-	<div class="obal kat"><Postava n="ztracena" v={170} hned /><h1>Tuhle stránku jsme nenašli</h1><p>Možná se přestěhovala. Zkuste ji najít přes hledání nahoře, nebo se podívejte do <a href="/kategorie/">přehledu kategorií</a>.</p><div class="siroky"><h2>Nejnovější recenze</h2><Radky polozky={recenze.filter((r) => r.skore && !jeHazard(r)).slice(0, 6)} cislovat={false} /></div></div>
+	<div class="obal kat"><Postava n="ztracena" v={170} hned /><h1>Tuhle stránku jsme nenašli</h1><p>Možná se přestěhovala. Zkuste ji najít přes hledání nahoře, nebo se podívejte do <a href="/kategorie/">přehledu kategorií</a>.</p><div id="tipy" hidden><h2>Nehledáte jednu z těchto recenzí?</h2><ul class="vysledky"></ul></div><div class="siroky"><h2>Nejnovější recenze</h2><Radky polozky={recenze.filter((r) => r.skore && !jeHazard(r)).slice(0, 6)} cislovat={false} /></div></div>
+	<script is:inline type="module" set:html={kod} />
 </Base>

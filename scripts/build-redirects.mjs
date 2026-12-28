@@ -9,7 +9,7 @@ for (const [a, b] of Object.entries(J('src/data/redirects.json'))) { const c = b
 for (const [n, { u }] of Object.entries(J('src/data/go.json'))) { const c = cilPartnera(u); if (!c) throw new Error('go link without target: ' + n); add('/go/' + n, c, 302); add(`/go/${n}/`, c, 302); }
 for (const [p, v] of Object.entries(J('seed/live-meta.json'))) if (v.status === 301) add(p, v.to.replace('https://kratkerecenze.cz', ''), 301);
 // splats last
-for (const [a, b] of [['/testy/page/*', '/testy/'], ['/blog_category/*', '/blog/'], ['/blog/page/*', '/blog/'], ['/category/*', '/:splat'], ['/author/*', '/o-nas/'], ['/uncategorized/*', '/kategorie/'], ['/comments/feed/*', '/feed/'], ['/sitemap.xml', '/sitemap_index.xml'], ['/wp-sitemap.xml', '/sitemap_index.xml'], ['/post-sitemap.xml', '/post-sitemap1.xml'], ['/wp-login.php', '/'], ['/wp-admin/*', '/'], ['/add-review/*', '/']]) add(a, b, 301);
+for (const [a, b] of [['/testy/page/*', '/testy/'], ['/blog_category/*', '/blog/'], ['/blog/page/*', '/blog/'], ['/page/*', '/kategorie/'], ['/:a/page/*', '/:a/'], ['/:a/:b/page/*', '/:a/:b/'], ['/:a/:b/:c/page/*', '/:a/:b/:c/'], ['/category/*', '/:splat'], ['/author/*', '/o-nas/'], ['/uncategorized/*', '/kategorie/'], ['/comments/feed/*', '/feed/'], ['/sitemap.xml', '/sitemap_index.xml'], ['/wp-sitemap.xml', '/sitemap_index.xml'], ['/post-sitemap.xml', '/post-sitemap1.xml'], ['/wp-login.php', '/'], ['/wp-admin/*', '/'], ['/add-review/*', '/']]) add(a, b, 301);
 add('/feed/', '/feed.xml', 200); add('/feed', '/feed.xml', 200);
 const bad = R.filter((r) => r.length > 1000); if (bad.length || R.length > 1900) throw new Error('redirect limits: ' + R.length + ' ' + bad);
 writeFileSync('public/_redirects', R.join('\n') + '\n');
