@@ -7741,5 +7741,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-lelosi/": {
+"status": 200,
+"title": "Lelosi recenze: ceny legín, akce 4 za cenu 2 a vrácení",
+"desc": "Legíny Lelosi stojí od 900 Kč, v akci skoro polovinu. Spočítali jsme, co dostanete zpět při vrácení, a kdy v roce slevy bývají.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-lelosi/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/lelosi-homepage-2026-12.webp",
+"h1": "Lelosi recenze: u akce 4 za cenu 2 vám za jeden vrácený kus nevrátí nic",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-vivaco-cz/": {
+"status": 200,
+"title": "Vivaco recenze: ceny kosmetiky, dárkové sady a doprava",
+"desc": "Sprchový gel od 22 Kč za 100 ml a sady od 149 Kč. Porovnali jsme tři dárková balení s cenou jednotlivých kusů a spočítali dopravu.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-vivaco-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/vivaco-homepage-2026-12.webp",
+"h1": "Vivaco recenze: česká kosmetika, u které se vyplatí velké balení, ne každá dárková taška",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-sanitino-cz/": {
+"status": 200,
+"title": "Sanitino recenze: ceny, doprava a zkušenosti zákazníků",
+"desc": "Tři výrobky jsme porovnali se Zboží.cz: dvakrát rozdíl do 4 %, jednou o 2 611 Kč víc. Co zdrží zásilku a kdy sprchu nevrátíte.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-sanitino-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/sanitino-homepage-2026-12.webp",
+"h1": "Sanitino recenze: koupelna z jednoho skladu, u které si pohlídejte cenu i nejpomalejší kus",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-manufaktura-cz/": {
+"status": 200,
+"title": "Manufaktura recenze: vyplatí se dárkové sady a klub?",
+"desc": "Čtyři sady jsme rozpočítali na kusy: jedna ušetří 252 Kč, jiná vyjde o 59 Kč dráž. K tomu doprava, klub a akce 2+1 na parfémy.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-manufaktura-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/manufaktura-homepage-2026-12.webp",
+"h1": "Manufaktura recenze: která dárková sada šetří a u které platíte za tašku",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
