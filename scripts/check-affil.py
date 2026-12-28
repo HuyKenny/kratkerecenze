@@ -10,11 +10,16 @@ NAH = json.load(open('src/data/affil.json'))['nahrady']  # ended campaigns, repl
 PL = {k: NAH.get(u, u) for k, u in PL.items()}
 H = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/142.0 Safari/537.36', 'Accept-Language': 'cs'}
 NET = re.compile(r'(^|\.)(ehub\.cz|go2cloud\.org|affilmaster\.com|affiliateport\.eu|scaletrk\.com|dognet\.(com|sk)|awin1\.com|kqzyfj\.com|tkqlhce\.com|jdoqocy\.com|dpbolvw\.net|anrdoezrs\.net)$')
+GO = {}  # /go/<name> → target, as deployed
+for l in open('dist/_redirects'):
+    a, b, _ = l.split(' ')
+    if a.startswith('/go/'): GO[a] = b.strip()
 L = {}
 for f in glob.glob('dist/**/index.html', recursive=True):
     for t in re.findall(r'<a [^>]*rel="[^"]*sponsored[^>]*>', open(f).read()):
         u = html.unescape(re.search(r'href="([^"]+)"', t)[1])
-        if u.startswith('/'): u = PL.get(u.strip('/'), '')
+        if u.startswith('/go/'): u = GO[u]
+        elif u.startswith('/'): u = PL.get(u.strip('/'), '')
         if u.startswith('http') and 'heureka.cz' not in u: L.setdefault(u, f[5:-11])
 def go(i):
     u, p = i

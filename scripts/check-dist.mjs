@@ -1,7 +1,7 @@
 /** Post-build guard: every WordPress URL still answers, head parity (title/desc/robots/canonical/H1/JSON-LD), links, images, sitemaps, limits. --soft = report only. */
 import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { seo } from '../src/lib/meta.mjs';
-import { affiliate, jePartner } from '../src/lib/affil.mjs';
+import { affiliate, cilPartnera, jePartner } from '../src/lib/affil.mjs';
 const J = (f) => JSON.parse(readFileSync(f, 'utf8')), D = 'dist', B = 'https://kratkerecenze.cz', bad = {};
 const err = (k, m) => (bad[k] ??= []).push(m);
 const cekaji = readdirSync('src/content/recenze').map((x) => J('src/content/recenze/' + x)).filter((r) => r.date > new Date().toISOString()).map((r) => r.path); // scheduled reviews must not be in the build yet
@@ -39,12 +39,14 @@ for (const [p, v] of Object.entries(live)) {
 	}
 }
 for (const [a, [b, c]] of red) if (b.startsWith('/') && c !== 200 && !je(b) ) err('redirect to nowhere or chain', `${a} → ${b}`);
+for (const [n, { u }] of Object.entries(J('src/data/go.json'))) for (const s of ['', '/']) { const r = R(`/go/${n}${s}`); if (!r || r[1] !== 302 || r[0] !== cilPartnera(u)) err('/go/ target differs from the registry', n); }
 const dead = new Map();
 for (const f of files.filter((x) => x.endsWith('.html'))) {
 	const h = readFileSync(D + f, 'utf8');
 	for (const [, u] of h.matchAll(/(?:href|src|content)="((?:https:\/\/kratkerecenze\.cz)?\/(?!\/)[^"#?]*)/g)) { const p = decodeURI(u.replace(B, '') || '/'); if (!je(p) && !R(p) && !p.startsWith('/_pagefind') && p !== '/404/') (dead.get(p) ?? dead.set(p, []).get(p)).push(f); else if (R(p)?.[1] === 301 && !p.endsWith('/feed/') && !/^\/(add-review)/.test(p)) err('internal link through 301', `${p} in ${f}`); }
 	const hz = h.replace(/<h2 id="zdroje">[\s\S]*?<\/section>/, ''); // sources link to the official pages directly
 	for (const [t, u] of hz.matchAll(/<a [^>]*href="(https?:\/\/[^"]+)"[^>]*>/g)) { const v = un(u); if (affiliate(v) !== v) err('plain link, we have a partner link', `${v} in ${f}`); if (/ class="tlacitko"/.test(t) && jePartner(v) !== /rel="[^"]*sponsored/.test(t)) err('rel of button', `${v} in ${f}`); }
+	for (const [t, u] of hz.matchAll(/<a [^>]*href="([^"]+)"[^>]*>/g)) { if (cilPartnera(un(u))) err('tracking address in page, use go()', `${u} in ${f}`); if (u.startsWith('/go/') && !/rel="sponsored nofollow/.test(t)) err('/go/ link without rel=sponsored', `${u} in ${f}`); }
 	if (/<\/(aside|div|section|p|header)>\s*(0|undefined|null|NaN|false)\s*</.test(h)) err('stray value in page', f);
 	if (/<(iframe|img)[^>]*src=""/.test(h)) err('empty src', f); if (/\[\/?(wpsm|rehub|vc_|su_|content-egg)/.test(h)) err('shortcode left', f);
 }

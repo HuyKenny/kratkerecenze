@@ -9,7 +9,7 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "redirects": "node scripts/build-redirects.mjs",
+    "redirects": "node scripts/build-go.mjs && node scripts/build-redirects.mjs",
     "build": "npm run redirects && astro build && pagefind --site dist --output-subdir _pagefind",
     "check": "node scripts/check-dist.mjs",
     "test:api": "python3 scripts/test-api.py",
