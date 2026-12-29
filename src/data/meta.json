@@ -7962,5 +7962,39 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-booking-com/": {
+"status": 200,
+"title": "Booking.com recenze 2026: ceny, storno a podvody",
+"desc": "Jak na Bookingu ušetřit, co opravdu znamená sleva Genius, kdy vám dorovnají cenu a jak poznat podvodnou zprávu od hotelu. Podmínky jsme přečetli za vás.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-booking-com/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/booking-homepage-2026-12.webp",
+"h1": "Booking.com recenze: obrovský výběr a slušné storno, platit ale nikdy nechoďte přes odkaz ve zprávě",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-nazuby-cz/": {
+"status": 200,
+"title": "Nazuby.cz recenze: ceny kartáčků a slevové kódy",
+"desc": "Šest kartáčků a ústních sprch jsme porovnali s nejnižší cenou na trhu. Kód u výrobku ušetřil 2 885 Kč. Kdy je Nazuby nejlevnější a co nejde vrátit.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-nazuby-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/nazuby-homepage-2026-12.webp",
+"h1": "Nazuby.cz recenze: dobrý specialista na zubní péči, jen nezapomeňte na slevový kód u výrobku",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
