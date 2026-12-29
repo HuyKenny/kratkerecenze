@@ -7996,5 +7996,56 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-bestdrive/": {
+"status": 200,
+"title": "BestDrive recenze: ceny pneumatik a pravda o garanci",
+"desc": "Stejná pneumatika stála ve dvou pobočkách BestDrive jinak, na sadě až o 910 Kč. Porovnali jsme ceny s trhem a rozebrali Garanci za 49 Kč.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-bestdrive/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/bestdrive-homepage-2026-12.webp",
+"h1": "BestDrive recenze: pohodlné přezutí na jednom místě, ceny pneumatik se ale liší podle pobočky",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-elisdesign/": {
+"status": 200,
+"title": "Elisdesign recenze: ceny, slevy a dodání hraček",
+"desc": "Prošli jsme 200 nejnovějších hodnocení, slevu FICAK i podmínky vrácení. Co má Elisdesign opravdu skladem a kdy se tu nákup vyplatí?",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-elisdesign/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/elisdesign-homepage-2026-12.webp",
+"h1": "Elisdesign recenze: hezké dřevěné hračky, před objednávkou ale zkontrolujte dostupnost",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-supraphonline/": {
+"status": 200,
+"title": "Supraphonline recenze: ceny MP3, FLAC i CD",
+"desc": "Kdy koupit MP3, kdy FLAC a kdy radši cédéčko? Porovnali jsme formáty i šest CD s trhem a našli háček u nepoužívaného účtu.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-supraphonline/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/supraphonline-homepage-2026-12.webp",
+"h1": "Supraphonline recenze: hudba, kterou si stáhnete a nikdo vám ji nevypne, cédéčka ale najdete levněji",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
