@@ -1,62 +1,103 @@
 #!/usr/bin/env python3
-"""Brand logos for the rankings → public/img/loga/<slug>.webp + src/data/loga.json {review slug: [file, w, h]}.
-1) kuponmat.cz store library by brand name, 2) the brand's own site icon (apple-touch-icon / 192px icon). No logo → text tag in the template.
-Existing files are kept (use --force). Products (electronics) show their photo instead."""
-import glob, importlib.util, io, json, os, re, sys, unicodedata, urllib.parse
+"""Brand logos → public/img/loga/<slug>.webp + src/data/loga.json {review slug: [file, w, h]}.
+A logo is drawn up to 54 CSS px wide, so a 3x phone needs 162 px: every source is collected and the sharpest one wins (never enlarged):
+SVG icon → manifest icon → apple-touch-icon → larger favicons → kuponmat.cz library → Google favicon (128 px and more only).
+Existing files stay when they are sharp (MIN) – `--force` retries all, `--jen slug,slug` only some, `--sucho DIR` writes to DIR instead of the site.
+A hand-picked source goes to RUCNE. Below LIMIT no logo is saved: the template shows the first letter. check-dist guards the size."""
+import glob, importlib.util, io, json, os, re, subprocess, sys, unicodedata, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 import requests
 from PIL import Image
 import socket; _dns = socket.getaddrinfo
 s = importlib.util.spec_from_file_location('sl', '/home/kenny/ai/scripts/portfolio/shop-logos.py'); sl = importlib.util.module_from_spec(s); s.loader.exec_module(sl)
 socket.getaddrinfo = _dns  # sl pins kuponmat.cz to the origin server (expired certificate there) — go through Cloudflare as everyone else
-H = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/142.0 Safari/537.36'}
+H = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/142.0 Safari/537.36', 'Accept-Language': 'cs'}
+BOX, MIN, LIMIT = (320, 192), 162, 108
 DOM = {'Lidl e-shop': 'lidl.cz', 'Lelosi': 'lelosi.cz', 'Vivaco': 'vivaco.cz', 'Sanitino': 'sanitino.cz', 'Manufaktura': 'manufaktura.cz', 'Bezvasport': 'bezvasport.cz', 'iPrice': 'iprice.cz', 'Puella': 'puellavune.cz', 'VýprodejPovlečení': 'vyprodejpovleceni.cz', 'JabkoLevně': 'jabkolevne.cz', 'Martinus': 'martinus.cz', 'Patria Finance': 'finance.patria.cz', 'PODA': 'poda.cz', 'Slavia pojišťovna': 'slavia-pojistovna.cz', 'Mobilegear': 'mobilegear.cz', 'Honzovy longboardy': 'honzovy-longboardy.cz', 'Zlatoproradost': 'zlatoproradost.cz', 'TUI': 'tui.cz', 'Lepší.TV': 'xn--lep-tma39c.tv', 'Čedok': 'cedok.cz', 'Direct pojišťovna': 'direct.cz', 'Breuninger': 'breuninger.com', 'Brasty': 'brasty.cz', 'AXA Assistance': 'axa-assistance.cz', 'Fielmann': 'fielmann.cz', 'Atis': 'atis.cz', 'Sparkys': 'sparkys.cz', 'PuzzleYou': 'puzzleyou.cz', 'AliExpress': 'aliexpress.com', 'Pompo': 'pompo.cz', 'Glami': 'glami.cz', 'Lentiamo': 'lentiamo.cz', 'Apple Music':'music.apple.com','Panda Dome VPN':'pandasecurity.com','Tinder':'tinder.com','GamsGo':'gamsgo.com','NordVPN':'nordvpn.com','Stálý nájem':'stalynajem.cz','Rich Meet Beautiful':'richmeetbeautiful.com','eDarling':'edarling.cz','Oneplay':'oneplay.cz','HBO Max':'hbomax.com','Be2':'be2.cz','Proton VPN':'protonvpn.com','PrivateVPN':'privatevpn.com','Unlocator':'unlocator.com','Badoo':'badoo.com','Surfshark':'surfshark.com','Carvago':'carvago.com','WiTopia':'witopia.com','Prima+':'iprima.cz','Academic Singles':'academicsingles.cz','Ideální nájemce':'idealninajemce.cz','Victoria Milan':'victoriamilan.com','Elite Date':'elitedate.cz','VeePN':'veepn.com','Vodafone':'vodafone.cz','Yellobar':'yellobar.cz',
 'HypoSpace':'hypospace.cz','Portu':'portu.cz','Raiffeisenbank':'rb.cz','XTB':'xtb.com','RazDvaPůjčka':'razdvapujcka.cz','Hyponamíru':'hyponamiru.cz','Cofidis':'cofidis.cz','Via SMS':'viasms.cz','Hypotéka České spořitelny':'csas.cz','mBank':'mbank.cz','Ferratum Credit':'ferratum.cz','ExpressCash':'expresscash.cz','Air Bank':'airbank.cz','Movinero':'movinero.cz','Fondee':'fondee.cz','Mutumutu':'mutumutu.cz','Home Credit':'homecredit.cz','Creditea':'creditea.cz','Tipsport':'tipsport.cz','Apollo Games':'apollogames.cz','Investown':'investown.cz','VistaCredit':'vistacredit.cz','Degiro':'degiro.cz','Portu Gallery':'portugallery.cz','Zonky':'zonky.cz','Sazka (Allwyn)':'sazka.cz','Půjčka Plus':'pujckaplus.cz','Flexifin':'flexifin.cz','Binance':'binance.com','MerkurXtip':'merkurxtip.cz','Betano':'betano.cz','ZaploNaSplátky':'zaplo.cz','Česká spořitelna':'csas.cz','Plná peněženka':'plnapenezenka.cz','CoolCredit':'coolcredit.cz','SOSCredit':'soscredit.cz','Star Casino':'starcasino.cz','GrandWin':'grandwin.cz','Revolut':'revolut.com','ProfiCredit':'proficredit.cz','CreditOn':'crediton.cz','Fingood':'fingood.cz','Zaplo':'zaplo.cz','Provident':'provident.cz','Fortuna':'ifortuna.cz','Twisto':'twisto.cz','Tokyo Casino':'tokyo.cz','LuckyBet':'luckybet.cz','Bit.plus':'bit.plus','Trading 212':'trading212.com','CreditGo':'creditgo.cz',
 'Sellpy':'sellpy.cz','vidaXL':'vidaxl.cz','Temu':'temu.com','Joom':'joom.com','Od Karla':'odkarla.cz','Sinsay':'sinsay.com','Alori':'alori.cz','Zalando':'zalando.cz','JYSK':'jysk.cz','About You':'aboutyou.cz','Krytoland':'krytoland.cz','Libristo':'libristo.cz','Wolt':'wolt.com','Swappie':'swappie.com','Easylingo':'easylingo.com','Raid: Shadow Legends':'raidshadowlegends.com','Travian Legends':'travian.com','Elvenar':'elvenar.com','World of Tanks':'worldoftanks.eu','Farmerama':'farmerama.com','Enlisted':'enlisted.net','War Thunder':'warthunder.com','World of Warships':'worldofwarships.eu','Star Conflict':'star-conflict.com','Divoké kmeny':'divokekmeny.cz','Grepolis':'grepolis.com','Forge of Empires':'forgeofempires.com','Crossout':'crossout.net','CRSED: F.O.A.D.':'crsed.net','War Robots':'warrobots.com','Upgates':'upgates.cz','Happy Caps':'happycaps.cz',
-'Aukro':'aukro.cz','Knihy Dobrovský':'knihydobrovsky.cz','Kamali':'kamali.cz','Openfactor':'openfactor.cz','CreditPortal':'creditportal.cz','ACEMA':'acema.cz','eToro':'etoro.com','Chance':'chance.cz'}
+'Aukro':'aukro.cz','Knihy Dobrovský':'knihydobrovsky.cz','Kamali':'kamali.cz','Openfactor':'openfactor.cz','CreditPortal':'creditportal.cz','ACEMA':'acema.cz','eToro':'etoro.com','Chance':'chance.cz',
+'Sephora':'sephora.cz','viagogo':'viagogo.com','Slevomat':'slevomat.cz','Cebia':'cebia.com','4Home':'4home.cz','Asko nábytek':'asko-nabytek.cz','Humanic.net':'humanic.net'}
+RUCNE = {}  # slug: image address or local file, when the automatic choice is wrong
 fold = lambda x: re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFKD', re.sub(r'\.(cz|com|net|eu|sk|to|plus)$', '', x.strip().lower())).encode('ascii', 'ignore').decode())
+arg = lambda n: sys.argv[sys.argv.index(n) + 1] if n in sys.argv else None
+OUT, JEN = arg('--sucho') or 'public/img/loga', set((arg('--jen') or '').split(',')) - {''}
 STORES = {}
 for x in sl.stores(): STORES.setdefault(fold(x['name']), x)
-def save(im, slug):
-    im = im.convert('RGBA'); bb = im.getchannel('A').getbbox(); im = im.crop(bb) if bb else im
-    im.thumbnail((200, 96), Image.LANCZOS); os.makedirs('public/img/loga', exist_ok=True); f = f'public/img/loga/{slug}.webp'; im.save(f, 'WEBP', quality=88); return [f[6:], *im.size]
-def icon(d):
-    best = None
-    try:
-        r = requests.get('https://' + d, headers=H, timeout=12); h = r.text; c = []
-        for t in re.findall(r'<link[^>]+>', h):
-            if not re.search(r'rel=["\'][^"\']*icon', t): continue
-            u = re.search(r'href=["\']([^"\']+)', t); z = re.search(r'sizes=["\'](\d+)', t)
-            if u: c.append((180 if 'apple' in t else int(z.group(1)) if z else 16, urllib.parse.urljoin(r.url, u.group(1).replace('&amp;', '&'))))
-        c += [(100, urllib.parse.urljoin(r.url, '/apple-touch-icon.png'))]
-        for _, u in sorted(c, reverse=True)[:4]:
-            if u.endswith('.svg'): continue
-            try:
-                im = Image.open(io.BytesIO(requests.get(u, headers=H, timeout=10).content))
-                if im.width >= 64: return im
-            except Exception: pass
-    except Exception: pass
-    try:
-        im = Image.open(io.BytesIO(requests.get(f'https://www.google.com/s2/favicons?domain={d}&sz=128', headers=H, timeout=10).content))
-        return im if im.width >= 48 else None
-    except Exception: return None
-def one(f):
-    r = json.load(open(f)); slug = os.path.basename(f)[:-5]; n = r['nazev']; o = f'public/img/loga/{slug}.webp'
-    if os.path.exists(o) and '--force' not in sys.argv: return slug, ['/img/loga/%s.webp' % slug, *Image.open(o).size], 'mam'
-    if set(r['cats']) & EL or 'audiokniha' in n: return slug, None, 'produkt'
-    st = STORES.get(fold(n)); lid = ((st or {}).get('meta') or {}).get('store_image')
+def svg(data):
+    """SVG → 512 px PNG through sharp (already a dependency of the build)."""
+    js = "const s=require('sharp');const c=[];process.stdin.on('data',d=>c.push(d)).on('end',async()=>{const b=Buffer.concat(c);const m=await s(b).metadata();const d=Math.min(2400,Math.max(72,72*512/Math.max(m.width,m.height)));process.stdout.write(await s(b,{density:d}).resize(512,512,{fit:'inside'}).png().toBuffer())})"
+    p = subprocess.run(['node', '-e', js], input=data, capture_output=True, timeout=30); return Image.open(io.BytesIO(p.stdout)) if p.returncode == 0 and p.stdout else None
+def otevri(u):
+    b = open(u, 'rb').read() if os.path.exists(u) else requests.get(u, headers=H, timeout=10).content
+    if b[:300].lstrip()[:1] == b'<': return svg(b) if b'<svg' in b[:3000] else None
+    im = Image.open(io.BytesIO(b))
+    if im.format == 'ICO': im = im.ico.getimage(max(im.ico.sizes()))
+    im.load(); return im
+def orez(im):
+    im = im.convert('RGBA'); bb = im.getchannel('A').point(lambda a: 255 if a > 8 else 0).getbbox(); im = im.crop(bb) if bb else im
+    im.thumbnail(BOX, Image.LANCZOS); return im
+def prazdne(im):
+    """Fully transparent or one flat colour (a white logo on our white tile included)."""
+    w = Image.new('RGB', im.size, 'white'); w.paste(im, (0, 0), im); lo_hi = w.convert('L').getextrema(); return lo_hi[1] - lo_hi[0] < 40
+def zdroje(d):
+    """Icon addresses of a site as (priority, address)."""
+    c = []
+    for h in dict.fromkeys(('www.' + d if d.count('.') == 1 else d, d)):
+        try: r = requests.get('https://' + h, headers=H, timeout=12)
+        except Exception: continue
+        if r.status_code >= 400: continue
+        for t in re.findall(r'<link[^>]+>', r.text):
+            rel = (re.search(r'rel=["\']?([^"\'>]+)', t) or ['', ''])[1].lower(); u = re.search(r'href=["\']?([^"\' >]+)', t)
+            if not u: continue
+            u = urllib.parse.urljoin(r.url, u[1].replace('&amp;', '&')); z = int((re.search(r'sizes=["\']?(\d+)', t) or [0, 0])[1])
+            if rel == 'manifest':
+                try: c += [(300 if 'svg' in i.get('type', '') + i['src'] else int(re.match(r'\d+', i.get('sizes', '0'))[0]), urllib.parse.urljoin(u, i['src'])) for i in requests.get(u, headers=H, timeout=8).json().get('icons', []) if i.get('purpose', 'any') != 'monochrome']
+                except Exception: pass
+            elif 'mask-icon' in rel: continue
+            elif 'icon' in rel: c.append((300 if '.svg' in u else z or (180 if 'apple' in rel else 16), u))
+        c.append((100, urllib.parse.urljoin(r.url, '/apple-touch-icon.png'))); break
+    return list(dict.fromkeys(sorted(c, reverse=True)))[:7]
+def nej(slug, n, d):
+    """(sharpest image, source) or (None, None). An icon beats a wide wordmark: it stays readable in a 54 px tile."""
+    if slug in RUCNE: return orez(otevri(RUCNE[slug])), 'rucne'
+    best, kde = None, None; mira = lambda im: min(max(im.size), 192)
+    def zkus(u, k):
+        nonlocal best, kde
+        try: im = otevri(u); im = orez(im) if im else None
+        except Exception: return
+        if im and not prazdne(im) and max(im.size) < 6 * min(im.size) and (not best or mira(im) > mira(best)): best, kde = im, k
+    for _, u in zdroje(d) if d else []:
+        zkus(u, 'web')
+        if best and mira(best) >= 180: return best, kde
+    if best and mira(best) >= MIN: return best, kde
+    lid = ((STORES.get(fold(n)) or {}).get('meta') or {}).get('store_image')
     if lid:
-        try:
-            m = requests.get(f'{sl.BASE}/media/{lid}', headers=H, timeout=30).json(); return slug, save(Image.open(io.BytesIO(requests.get(m['source_url'], headers=H, timeout=30).content)), slug), 'kuponmat'
-        except Exception as ex: print('kuponmat', n, repr(ex)[:120])
-    d = DOM.get(n) or (unicodedata.normalize('NFKD', n).encode('ascii', 'ignore').decode().lower() if re.fullmatch(r'\S+\.(cz|com|net|to)', n) else None)
-    im = icon(d) if d else None
-    return slug, save(im, slug) if im else None, 'ikona' if im else 'NIC ' + n
+        try: zkus(requests.get(f'{sl.BASE}/media/{lid}', headers=H, timeout=20).json()['source_url'], 'kuponmat')
+        except Exception: pass
+    if d and (not best or mira(best) < 128): zkus(f'https://www.google.com/s2/favicons?domain={d}&sz=256', 'google')
+    return best, kde
+def domena(r):
+    n = r['nazev']
+    if n in DOM: return DOM[n]
+    if re.fullmatch(r'\S+\.(cz|com|net|to|tv)', n): return unicodedata.normalize('NFKD', n).encode('ascii', 'ignore').decode().lower()
+    for z in r.get('zdroje') or []:
+        h = urllib.parse.urlparse(z[1] if isinstance(z, list) else z.get('url', '')).netloc.replace('www.', '')
+        if fold(h.rsplit('.', 1)[0])[:5] == fold(n)[:5]: return h
+def one(f):
+    r = json.load(open(f)); slug = os.path.basename(f)[:-5]; o = f'public/img/loga/{slug}.webp'
+    if set(r['cats']) & EL or 'audiokniha' in r['nazev']: return slug, None, 'produkt'
+    old = Image.open(o).size if os.path.exists(o) else None; mam = lambda k: (slug, ['/img/loga/%s.webp' % slug, *old] if old and max(old) >= LIMIT else None, k)
+    if JEN and slug not in JEN or old and max(old) >= MIN and '--force' not in sys.argv and slug not in JEN: return mam('mam')
+    im, k = nej(slug, r['nazev'], domena(r))
+    if not im or max(im.size) < LIMIT and (not old or max(im.size) <= max(old)) or old and k != 'rucne' and max(im.size) <= max(old): return mam('mam' if old and max(old) >= LIMIT else f'NIC {slug} {domena(r)} {im and im.size}')
+    os.makedirs(OUT, exist_ok=True)
+    for q in (90, 82, 72, 60):
+        im.save(f'{OUT}/{slug}.webp', 'WEBP', quality=q, method=6)
+        if os.path.getsize(f'{OUT}/{slug}.webp') < 24000: break
+    return slug, [f'/img/loga/{slug}.webp', *im.size] if max(im.size) >= LIMIT else None, k if max(im.size) >= LIMIT else f'NIC {slug} {domena(r)} {im.size}'
 C = json.load(open('src/data/kategorie.json')); EL = {c['id'] for c in C if c['path'].startswith('/elektronika/')}
-with ThreadPoolExecutor(8) as ex: R = list(ex.map(one, sorted(glob.glob('src/content/recenze/*.json'))))
-json.dump({a: b for a, b, _ in R if b}, open('src/data/loga.json', 'w'), indent=0)
-import collections; print(collections.Counter(x[2].split(' ')[0] for x in R)); print([x[2][4:] for x in R if x[2].startswith('NIC')])
-F = [(a, b) for a, b, _ in R if b]; W = 10; S = Image.new('RGB', (W * 130, (len(F) // W + 1) * 70), 'white')
-for i, (a, b) in enumerate(F):
-    im = Image.open('public' + b[0]).convert('RGBA'); im.thumbnail((110, 56)); S.paste(im, (i % W * 130 + 8, i // W * 70 + 6), im)
-S.save('/tmp/claude-1000/s/346050046219/scratchpad/loga.png')
+with ThreadPoolExecutor(12) as ex: R = list(ex.map(one, sorted(glob.glob('src/content/recenze/*.json'))))
+if not arg('--sucho'): json.dump({a: b for a, b, _ in R if b}, open('src/data/loga.json', 'w'), indent=0)
+import collections; print(collections.Counter(x[2].split(' ')[0] for x in R)); print('\n'.join(x[2] for x in R if x[2].startswith('NIC')))
+json.dump({a: [b, k] for a, b, k in R}, open(os.path.expanduser('~/.cache/loga-stav.json'), 'w'))
