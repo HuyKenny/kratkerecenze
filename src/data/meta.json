@@ -7894,5 +7894,22 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-legenio/": {
+"status": 200,
+"title": "Legenio recenze: ceny LEGO, minifigurky a doprava",
+"desc": "Čtrnáct stavebnic LEGO jsme porovnali s nejnižší cenou jinde. Legenio vyšlo o 15 % dráž. Kdy se přesto vyplatí a jak ušetřit na minifigurkách.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-legenio/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/legenio-homepage-2026-12.webp",
+"h1": "Legenio recenze: vyberete si konkrétní LEGO minifigurku, velké stavebnice ale najdete levněji",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
