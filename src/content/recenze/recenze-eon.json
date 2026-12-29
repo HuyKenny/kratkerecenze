@@ -1,0 +1,164 @@
+{
+ "id": 5605,
+ "path": "/recenze-eon/",
+ "title": "E.ON recenze: tříletá fixace je férová, ale srovnání s ČEZem neukazuje celý obrázek",
+ "date": "2026-12-29T18:07:20Z",
+ "modified": "2026-12-29T18:07:20Z",
+ "cover": {
+  "src": "/wp-content/uploads/2026/12/eon-homepage-2026-12.webp",
+  "alt": "E.ON: úvodní stránka webu, stav k 29. 12. 2026",
+  "w": 1100,
+  "h": 639
+ },
+ "nazev": "E.ON",
+ "cats": [
+  48
+ ],
+ "tags": [],
+ "skore": 7.0,
+ "shrnuti": "Rozumná tříletá fixace, za kterou byt se 2 MWh zaplatí o 3 271 Kč méně než u ČEZ bez fixace. Tříletá fixace ČEZ je ale ještě levnější. Nejsilnější nabídka je Komplet s příspěvkem až 5 000 Kč ročně na řemeslníka.",
+ "klady": [
+  "Cena elektřiny pevná na tři roky",
+  "Komplet přispěje až 5 000 Kč ročně na řemeslníka",
+  "Řemeslník v bytě se 2 MWh vyjde jen na 678 Kč navíc za tři roky",
+  "Při havárii řemeslník do 24 hodin",
+  "Portál, aplikace i samoodečet zdarma"
+ ],
+ "zapory": [
+  "ČEZ Fix na 3 roky vychází levněji",
+  "Reklamní srovnání staví fixaci proti tarifu bez fixace",
+  "Pokuta 40 % z neodebrané elektřiny při předčasném odchodu",
+  "Cena v Kompletu klesá až od roku 2028"
+ ],
+ "kriteria": [
+  {
+   "nazev": "Užitek za peníze",
+   "hodnota": 7,
+   "zduvodneni": "Levnější než smlouvy bez fixace, dražší než tříletá fixace ČEZ.",
+   "zdroj": "ceníky tří dodavatelů, 29. 12. 2026"
+  },
+  {
+   "nazev": "Jak to funguje v praxi",
+   "hodnota": 8,
+   "zduvodneni": "Sjednání online, portál a aplikace, řemeslník na zavolání.",
+   "zdroj": "web a podmínky služby, 29. 12. 2026"
+  },
+  {
+   "nazev": "Skryté podmínky",
+   "hodnota": 6,
+   "zduvodneni": "Ceník i vzor smlouvy veřejné, srovnání úspor je ale zavádějící a pokuta vysoká.",
+   "zdroj": "vzor smlouvy, 29. 12. 2026"
+  },
+  {
+   "nazev": "Podpora a spolehlivost",
+   "hodnota": 8,
+   "zduvodneni": "Velký dodavatel, linka zdarma a nonstop asistence. Péči jsme sami nezkoušeli.",
+   "zdroj": "kontakty, 29. 12. 2026"
+  },
+  {
+   "nazev": "Pro koho to je",
+   "hodnota": 8,
+   "zduvodneni": "Výborný Komplet pro domácnost, která řemeslníka opravdu využije.",
+   "zdroj": "vlastní výpočet, 29. 12. 2026"
+  }
+ ],
+ "zdroj": "reserse",
+ "odkaz": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=87497054&data1=kratkerecenze",
+ "toc": [
+  [
+   "kolik-zaplatite-za-tri-roky",
+   "Kolik zaplatíte za tři roky"
+  ],
+  [
+   "pozor-na-srovnani-kolik-usetrite",
+   "Pozor na srovnání „kolik ušetříte“"
+  ],
+  [
+   "komplet-kdy-se-vyplati-remeslnik-v-cene",
+   "Komplet: kdy se vyplatí řemeslník v ceně"
+  ],
+  [
+   "klesajici-cena-klesa-az-od-roku-2028",
+   "Klesající cena klesá až od roku 2028"
+  ],
+  [
+   "co-hlidat-ve-smlouve",
+   "Co hlídat ve smlouvě"
+  ],
+  [
+   "pro-koho-je-e-on",
+   "Pro koho je E.ON"
+  ]
+ ],
+ "body": "<p>E.ON je velký dodavatel energií, který vám dnes zafixuje cenu elektřiny na tři roky. Kdo platí tarif na dobu neurčitou, ušetří. U bytu se spotřebou 2 MWh nám vyšel rozdíl proti takové smlouvě u ČEZ na 3 271 Kč za tři roky. Když ale porovnáte fixaci s fixací, je ČEZ levnější. Za E.ONem byste tedy měli jít hlavně kvůli službě řemeslníka, která je v dražším z tarifů zahrnutá.</p><p>Ceníky, vzor smlouvy a podmínky služeb jsme prošli 29. 12. 2026. Smlouvu jsme neuzavírali, kvalitu zákaznické péče proto posoudit nemůžeme.</p><div class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Dodavatel</td><td>E.ON Energie, a.s., IČO 26078201, České Budějovice</td></tr><tr><td>Zákazníků v Česku</td><td>1,5 milionu podle firmy</td></tr><tr><td>Variant PRO na 3 roky, byt D02d</td><td>3 617 Kč/MWh a 168 Kč měsíčně</td></tr><tr><td>Komplet MAX PRO s úsporou, byt D02d</td><td>3 677 Kč/MWh v letech 2026 a 2027, 3 556 Kč v roce 2028, 3 435 Kč od roku 2029, k tomu 197 Kč měsíčně</td></tr><tr><td>Platnost ceníků</td><td>od 27. 11. 2026, s DPH, bez distribuce</td></tr><tr><td>Zákaznická linka</td><td>800 77 33 22, pracovní dny 8 až 18 hodin</td></tr><tr><td>Správa smlouvy</td><td>portál a aplikace Energie24</td></tr></tbody></table></div><h2 id=\"kolik-zaplatite-za-tri-roky\">Kolik zaplatíte za tři roky</h2><p>Na faktuře jsou dvě části. Distribuci a poplatky určuje stát a u stejného odběrného místa je platíte stejné u každého dodavatele. Lišit se může jen obchodní část, tedy cena za megawatthodinu a stálý měsíční plat. Tu jsme spočítali na celých 36 měsíců.</p><div class=\"tabulka\"><table><thead><tr><th>Obchodní část za 3 roky, Kč s DPH</th><th>E.ON Variant PRO</th><th>E.ON Komplet MAX PRO</th><th>ČEZ Fix na 3 roky</th><th>PRE Proud Favorit 3</th><th>ČEZ na dobu neurčitou</th></tr></thead><tbody><tr><td>Byt, 2 MWh, sazba D02d</td><td>27 750</td><td>28 428</td><td>25 381</td><td>28 053</td><td>31 021</td></tr><tr><td>Byt s bojlerem, 4 MWh, D25d</td><td>48 241</td><td>48 563</td><td>44 305</td><td>47 001</td><td>54 603</td></tr><tr><td>Dům s elektrickým topením, 8,7 MWh, D45d</td><td>100 533</td><td>99 951</td><td>95 090</td><td>100 994</td><td>119 145</td></tr></tbody></table></div><p>U bojleru počítáme 70 % spotřeby v nízkém tarifu, u topení 90 %. Dodávka v modelu začíná v lednu 2027. PRE drží cenu do 30. 9. 2029, poslední tři měsíce jsme jí proto započetli za stejnou sazbu. ČEZ Fix je podle ceníku určený novým zákazníkům a web k němu navíc nabízel online bonus 2 222 Kč, ten v tabulce není.</p><p><strong>Co z toho plyne:</strong> u bytu je Variant PRO o 2 369 Kč dražší než tříletá fixace ČEZ. Proti PRE vychází o něco lépe. A smlouva bez fixace je ze všech možností nejdražší, takže ji nenechávejte běžet jen ze setrvačnosti.</p><h2 id=\"pozor-na-srovnani-kolik-usetrite\">Pozor na srovnání „kolik ušetříte“</h2><p>E.ON na webu ukazuje, že domácnost s 1,52 MWh ušetří proti ČEZ 813 Kč ročně. Výpočet je v pořádku, jen si přečtěte malé písmo pod ním. Tříletá fixace E.ONu se tam porovnává s tarifem ČEZ <em>na dobu neurčitou</em>, tedy s jeho nejdražší běžnou nabídkou.</p><figure><img alt=\"E.ON: modelové srovnání nákladů na elektřinu s ČEZ pro byt se spotřebou 1,52 MWh, stav k 29. 12. 2026\" decoding=\"async\" height=\"773\" loading=\"lazy\" src=\"/wp-content/uploads/2026/12/eon-srovnani-2026-12.webp\" width=\"1100\"/></figure><p>Se stejně dlouhou fixací se výsledek otočí. Stejný byt zaplatí u ČEZ za tři roky o 1 841 Kč méně než u E.ONu. Podobně je na tom plyn, tam E.ON srovnává svůj tarif s produktem innogy Standard. Ať si vybíráte kohokoli, porovnávejte vždy smlouvy se stejnou délkou.</p><h2 id=\"komplet-kdy-se-vyplati-remeslnik-v-cene\">Komplet: kdy se vyplatí řemeslník v ceně</h2><figure><img alt=\"E.ON: ceny tarifu Komplet elektřina po letech a příspěvek na elektrikáře, stav k 29. 12. 2026\" decoding=\"async\" height=\"773\" loading=\"lazy\" src=\"/wp-content/uploads/2026/12/eon-tarif-2026-12.webp\" width=\"1100\"/></figure><p>Dražší tarif Komplet MAX PRO v sobě má službu Elektrikář MAX. Každých 12 měsíců z ní můžete čerpat až 5 000 Kč na elektrikáře nebo hodinového manžela, a to i několikrát. V bytě se 2 MWh za ni proti Variantu zaplatíte jen o 678 Kč víc za celé tři roky. Stačí jediná využitá návštěva a jste v plusu. U elektricky vytápěného domu vyjde Komplet dokonce levněji než Variant.</p><p>Má to pár hranic, které je dobré znát dopředu:</p><div class=\"tabulka\"><table><thead><tr><th>Co chcete</th><th>Je v ceně?</th></tr></thead><tbody><tr><td>Práce a doprava řemeslníka</td><td>ano, do 5 000 Kč za 12 měsíců</td></tr><tr><td>Havárie</td><td>řemeslník do 24 hodin, linka 800 77 33 44 nonstop</td></tr><tr><td>Drobný materiál</td><td>ano</td></tr><tr><td>Nová baterie, zámek nebo jiný celý díl</td><td>ne, zaplatíte ho sami</td></tr><tr><td>Oprava televize či kávovaru</td><td>jen když stál aspoň 5 000 Kč a není starší 5 let</td></tr><tr><td>Rekonstrukce</td><td>ne</td></tr></tbody></table></div><p>Typické využití je porucha elektroinstalace, ucpaný sifon, prasklý ventil nebo montáž police. Kdo si drobné opravy dělá sám, ať zůstane u Variantu.</p><h2 id=\"klesajici-cena-klesa-az-od-roku-2028\">Klesající cena klesá až od roku 2028</h2><p>Název „s úsporou“ zní, jako by každý rok přinesl slevu. Podle ceníku je ale cena v letech 2026 a 2027 stejná, první pokles přijde v lednu 2028 a druhý v roce 2029. Celkem jde o 242 Kč na megawatthodině. Je to příjemné, u bytu to ale dělá pár stokorun ročně.</p><h2 id=\"co-hlidat-ve-smlouve\">Co hlídat ve smlouvě</h2><p><strong>Předčasný odchod.</strong> Vzor smlouvy ke Kompletu počítá pokutu 40 % z ceny elektřiny, kterou byste do konce fixace ještě odebrali. Byt se 2 MWh, který uteče dva roky před koncem, by zaplatil asi 5 600 Kč. Tříletou smlouvu si proto berte, jen když víte, že v bytě zůstanete.</p><p><strong>Konec fixace.</strong> Smlouva se sama prodlouží na dobu neurčitou a cenu pak určuje běžný ceník. U Kompletu musíte dát vědět nejpozději 20. den před koncem. Zapište si do kalendáře připomínku na dva měsíce dopředu a mezitím srovnejte nabídky.</p><p><strong>Rozmyšlení.</strong> Od smlouvy uzavřené na dálku můžete odstoupit do 14 dnů od podpisu. Při změně dodavatele ji navíc smíte vypovědět do 15 dnů od začátku dodávky.</p><p><strong>Drobné poplatky.</strong> Opis faktury stojí 121 Kč, platba složenkou 20 Kč a nahlášení samoodečtu po telefonu 25 Kč. Přes Energii24 je odečet zdarma. Upomínka neplacené faktury může stát 200 Kč.</p><p>Pokud v diskusích narazíte na tip na nejlevnější tarif Online elektřina PRO, je zastaralý. Jeho stránka na webu E.ONu zůstala, nahoře má ale poznámku, že se už nenabízí.</p><h2 id=\"pro-koho-je-e-on\">Pro koho je E.ON</h2><div class=\"tabulka\"><table><thead><tr><th>Situace</th><th>Naše doporučení</th></tr></thead><tbody><tr><td>Máte smlouvu bez fixace</td><td>ano, skoro každá fixace vás vyjde levněji</td></tr><tr><td>Chcete řemeslníka na zavolání</td><td>ano, Komplet MAX PRO</td></tr><tr><td>Topíte elektřinou</td><td>porovnejte Komplet s ČEZ, rozdíl jde do tisíců</td></tr><tr><td>Hledáte nejnižší cenu a jste noví</td><td>začněte u ČEZ Fix na 3 roky</td></tr><tr><td>Budete se brzy stěhovat</td><td>tříletou fixaci nepodepisujte bez kontroly pokuty</td></tr></tbody></table></div><p>Než podepíšete, vezměte si poslední vyúčtování a opište roční spotřebu a sazbu. S těmi dvěma údaji zvládnete porovnání za pět minut. Pomůžou i srovnávače, jen u nich počítejte s telefonátem. Jak to u nich chodí, popisujeme v recenzích <a href=\"/recenze-srovnejto-cz/\">Srovnejto.cz</a> a <a href=\"/recenze-usetreno-cz-propocitejte-a-srovnejte-pojisteni/\">Ušetřeno.cz</a>.</p>",
+ "faq": [
+  [
+   "Je E.ON levnější než ČEZ?",
+   "Záleží na smlouvě. Tříletá fixace E.ONu je levnější než ČEZ na dobu neurčitou. Proti tříleté fixaci ČEZ vyšel byt se 2 MWh u E.ONu o 2 369 Kč za tři roky dráž."
+  ],
+  [
+   "Kolik stojí elektřina u E.ONu?",
+   "Tarif Variant PRO na 3 roky stál pro byt se sazbou D02d 3 617 Kč za MWh a 168 Kč měsíčně s DPH. K tomu se připočítá distribuce a státem dané poplatky."
+  ],
+  [
+   "Co je E.ON Elektrikář MAX?",
+   "Služba v tarifu Komplet MAX. Hradí práci a dopravu elektrikáře nebo hodinového manžela až do 5 000 Kč každých 12 měsíců. Větší díly a rekonstrukce nezahrnuje."
+  ],
+  [
+   "Jaká je pokuta za předčasné ukončení smlouvy s E.ONem?",
+   "Vzor smlouvy ke Kompletu uvádí 40 % ceny elektřiny za průměrnou spotřebu po dobu, která zbývá do konce fixace. Přesné znění si ověřte ve své smlouvě."
+  ],
+  [
+   "Co se stane po skončení fixace?",
+   "Smlouva se prodlouží na dobu neurčitou a cena se řídí běžným ceníkem. Pak ji můžete vypovědět s výpovědní dobou tři měsíce."
+  ],
+  [
+   "Nabízí E.ON ještě levný online tarif?",
+   "Tarif Online elektřina PRO na 3 roky byl 29. 12. 2026 na webu označený jako ukončený."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Tarify elektřiny (29. 12. 2026)",
+   "https://www.eon.cz/domacnosti/elektrina/"
+  ],
+  [
+   "Srovnání úspor (29. 12. 2026)",
+   "https://www.eon.cz/domacnosti/chci-eon/"
+  ],
+  [
+   "Komplet MAX PRO s úsporou (29. 12. 2026)",
+   "https://www.eon.cz/domacnosti/elektrina/komplet-elektrina-max-pro-s-usporou-3-roky/"
+  ],
+  [
+   "Ceníky E.ON (29. 12. 2026)",
+   "https://www.eon.cz/domacnosti/zakaznicka-pece/ceniky/?commodity=elektrina"
+  ],
+  [
+   "Vzory smluv a ceník služeb (29. 12. 2026)",
+   "https://www.eon.cz/domacnosti/zakaznicka-pece/formulare-a-dokumenty/"
+  ],
+  [
+   "Ukončený online tarif (29. 12. 2026)",
+   "https://www.eon.cz/domacnosti/elektrina/online-elektrina-pro-na-3-roky/"
+  ],
+  [
+   "ČEZ, ceník Fix na 3 roky (29. 12. 2026)",
+   "https://www.cez.cz/webpublic/file/edee/ceniky/moo_ele_cez_fix_na_3_roky_30012026_012026.pdf"
+  ],
+  [
+   "ČEZ, ceník na dobu neurčitou od 1. 1. 2027 (29. 12. 2026)",
+   "https://www.cez.cz/webpublic/file/edee/2026/10/ceniky_noveceny_domacnosti/elektrina_doba_neurcita_domacnost.pdf"
+  ],
+  [
+   "PRE, ceník Proud Favorit 3 (29. 12. 2026)",
+   "https://www.pre.cz/cs/linky/dokumenty-ke-stazeni/cenik/elektrina/egd/moo/pre-proud-favorit-3/"
+  ]
+ ],
+ "porovnani": [
+  "recenze-srovnejto-cz",
+  "recenze-usetreno-cz-propocitejte-a-srovnejte-pojisteni",
+  "recenze-epojisteni-cz-kompletni-srovnavac-pojisteni-pro-kazdeho"
+ ],
+ "overeno": "2026-12-29"
+}

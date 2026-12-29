@@ -7911,5 +7911,56 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-eon/": {
+"status": 200,
+"title": "E.ON recenze: ceny elektřiny a srovnání s ČEZ a PRE",
+"desc": "Tříletou elektřinu E.ON jsme spočítali proti ČEZ a PRE. Kdy se vyplatí tarif s řemeslníkem v ceně, kolik stojí předčasný odchod a co srovnání neříká.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-eon/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/eon-homepage-2026-12.webp",
+"h1": "E.ON recenze: tříletá fixace je férová, ale srovnání s ČEZem neukazuje celý obrázek",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-palmknihy/": {
+"status": 200,
+"title": "Palmknihy recenze: ceny e-knih, klub a eVýpůjčky",
+"desc": "Šest e-knih jsme porovnali s Martinusem. S klubovým kódem vyšly Palmknihy o 232 Kč levněji. Jak si půjčovat zdarma a proč soubory hned stáhnout.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-palmknihy/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/palmknihy-homepage-2026-12.webp",
+"h1": "Palmknihy recenze: s klubem nejlevnější e-knihy, koupené soubory si ale hned stáhněte",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-fotbal-tour/": {
+"status": 200,
+"title": "Fotbal Tour recenze: ceny zájezdů, vstupenky a storno",
+"desc": "Zájezd na derby Inter – AC Milán jsme porovnali se dvěma zahraničními prodejci. Co je v ceně, kdy platíte 90 % storno a jak funguje pojištění vstupenek.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-fotbal-tour/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/fotbaltour-homepage-2026-12.webp",
+"h1": "Fotbal Tour recenze: zájezd na zápas má dobrou cenu, zrušit ho ale skoro nejde",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
