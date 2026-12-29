@@ -7826,5 +7826,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-lipoo/": {
+"status": 200,
+"title": "Lipoo recenze: čajoví medvídci, ceny, složení a doprava",
+"desc": "Kolik stojí hrnek z čajových medvídků Lipoo, co je v nich opravdu za čaj, proč akční box ušetří jen 15 Kč a co hlídat u dopravy a dobírky.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-lipoo/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/lipoo-homepage-2026-12.webp",
+"h1": "Lipoo recenze: čajoví medvídci jsou hlavně cukroví a v malém sáčku stojí 2,5krát víc",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-teta-drogerie/": {
+"status": 200,
+"title": "Teta drogerie recenze: ceny proti dm, Teta klub a doprava",
+"desc": "Deset stejných výrobků v Tetě a v dm: rozdíl 246 Kč. Kolik opravdu vrátí Teta klub, kdy se vyplatí velké balení a jak nakoupit bez poštovného.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-teta-drogerie/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/teta-homepage-2026-12.webp",
+"h1": "Teta drogerie recenze: na velká balení výhodná, běžný košík byl o 12 % dražší než v dm",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-idea-nabytek/": {
+"status": 200,
+"title": "IDEA nábytek recenze: slevy, kvalita a skutečné ceny",
+"desc": "Slevy jsme ověřili v archivu od roku 2023: cena postele se nezměnila, jen ta přeškrtnutá rostla. Kolik stojí doprava, výnos a vrácení nábytku.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-idea-nabytek/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/idea-homepage-2026-12.webp",
+"h1": "IDEA nábytek recenze: postel „ve slevě 49 %“ stála stejně už v únoru 2023",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-loberon/": {
+"status": 200,
+"title": "Loberon recenze: ceny proti Německu, doprava a vrácení",
+"desc": "Šest kusů jsme porovnali s německým webem Loberonu: u nás stojí o 2 až 6 % víc. Kolik dáte za dopravu skříně a jak funguje vrácení do 21 dnů.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-loberon/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/loberon-homepage-2026-12.webp",
+"h1": "Loberon recenze: drahý nábytek z Německa, který vrátíte zdarma i ve stokilovém kuse",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
