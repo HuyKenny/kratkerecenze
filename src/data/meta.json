@@ -8200,5 +8200,56 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-sperky-cz/": {
+"status": 200,
+"title": "Šperky.cz recenze: ceny, doprava a vrácení šperků",
+"desc": "Porovnali jsme 80 šperků na Šperky.cz a Vivantisu. Ceny jsou stejné, liší se doprava zdarma. Kdy použít kód a jak vrátit náušnice.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-sperky-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/sperky-homepage-2026-12.webp",
+"h1": "Šperky.cz recenze: stejná cena jako na Vivantisu, ale doprava zdarma o 500 Kč dřív",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-zaminutu-cz/": {
+"status": 200,
+"title": "Zaminutu.cz recenze: ceny hodinek, záruka a vrácení",
+"desc": "Porovnali jsme 146 hodinek Citizen a Festina se Zaminutu.cz a Hodinky.cz. Kolik ušetříte, jak funguje záruka 5 let a kam nic neposílat.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-zaminutu-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/zaminutu-homepage-2026-12.webp",
+"h1": "Zaminutu.cz recenze: 146 stejných hodinek a průměrně o 17 % nižší cena",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-4kids-cz/": {
+"status": 200,
+"title": "4kids.cz recenze: ceny LEGO, výprodej a 120 dnů",
+"desc": "Porovnali jsme 312 stavebnic LEGO na 4kids.cz a Sparkys a prošli 238 hraček z výprodeje. Kde ušetříte a jak velké slevy opravdu jsou.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-4kids-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/4kids-homepage-2026-12.webp",
+"h1": "4kids.cz recenze: LEGO levnější než u Sparkys, ale „výprodej až 50 %“ jsme nenašli",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
