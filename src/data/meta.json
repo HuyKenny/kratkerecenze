@@ -8302,5 +8302,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-rossmann/": {
+"status": 200,
+"title": "Rossmann recenze: ceny proti Tetě a co přinese klub",
+"desc": "Rossmann ve srovnání: 20 stejných výrobků vyšlo o 412 Kč dráž než v Tetě. Klubová cena rozdíl zmenší. Kde nakoupit levněji.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-rossmann/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/rossmann-homepage-2026-12.webp",
+"h1": "Rossmann recenze: 20 stejných výrobků jako v Tetě a kdy pomůže klub",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-bambule-cz/": {
+"status": 200,
+"title": "Bambule recenze: ceny LEGO, doprava a prodejny",
+"desc": "Bambule recenze: 92 stavebnic LEGO proti Pompu, doprava od 69 Kč a zdarma od 1 500 Kč. Většinu sad si jen zarezervujete na prodejně.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-bambule-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/bambule-homepage-2026-12.webp",
+"h1": "Bambule recenze: LEGO porovnané s Pompem a háček u „skladem“",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-bushman/": {
+"status": 200,
+"title": "Bushman recenze: jsou slevy skutečné? Historie cen",
+"desc": "Bushman recenze: u 96 zlevněných kousků jsme prošli historii ceny za 30 dnů. Kolik opravdu ušetříte, co stojí doprava a jak na klub.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-bushman/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/bushman-homepage-2026-12.webp",
+"h1": "Bushman recenze: prověřili jsme slevy podle historie cen",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-4camping/": {
+"status": 200,
+"title": "4camping recenze: ceny proti Hudymu, doprava, vrácení",
+"desc": "4camping recenze: 13 stejných stanů a spacáků porovnaných s Hudy, doprava zdarma od 1 600 Kč a kolik stojí lehčí stan za kilogram.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-4camping/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/4camping-homepage-2026-12.webp",
+"h1": "4camping recenze: ceny stanů a spacáků proti Hudymu",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
