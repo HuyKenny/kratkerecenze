@@ -8081,5 +8081,39 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-slippsy-cz/": {
+"status": 200,
+"title": "Slippsy.cz recenze: trenýrky, velikosti a cena sad",
+"desc": "Rozebrali jsme cenu dárkových sad Slippsy a tabulku velikostí. Zjistíte, kdy sada nic neušetří, jak vybrat trenýrky a na co myslet u vrácení.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-slippsy-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/slippsy-homepage-2026-12.webp",
+"h1": "Slippsy.cz recenze: originální trenýrky a pantofle, dárková sada ale nešetří",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-movavi/": {
+"status": 200,
+"title": "Movavi recenze: cena, zkušební verze a předplatné",
+"desc": "Spočítali jsme, od kterého měsíce se u Movavi vyplatí roční platba, co dovolí zkušební verze a kdy vám firma peníze po nákupu nevrátí.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-movavi/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/movavi-homepage-2026-12.webp",
+"h1": "Movavi recenze: snadný střih videa, před nákupem si ale spočítejte předplatné",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
