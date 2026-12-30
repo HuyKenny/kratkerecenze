@@ -8047,5 +8047,39 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-uni-max/": {
+"status": 200,
+"title": "uni-max recenze: kde se nákup nářadí vyplatí",
+"desc": "Deset strojů a nástrojů jsme porovnali s trhem. Tři brusky byly na uni-max celkem o 8 493 Kč dražší, Heron a Extol za běžnou cenu.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-uni-max/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/uni-max-homepage-2026-12.webp",
+"h1": "uni-max recenze: výborný na dílenské vybavení, u značkových strojů si cenu ověřte",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-parys-cz/": {
+"status": 200,
+"title": "Parys.cz recenze: ceny, sleva 5 % a sady 1+1",
+"desc": "Porovnali jsme 12 rybářských potřeb s trhem a spočítali, kolik na Parys.cz opravdu ušetří registrace a sada 1+1. Výsledek možná překvapí.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-parys-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/parys-homepage-2026-12.webp",
+"h1": "Parys.cz recenze: rybářské potřeby za dobré ceny, registrace ale nezlevní všechno",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
