@@ -8166,5 +8166,39 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-dermacol/": {
+"status": 200,
+"title": "Dermacol recenze: slevy, balíčky a vrácení kosmetiky",
+"desc": "Prošli jsme 102 zlevněných výrobků Dermacol. Některé výhodné balíčky stojí víc než kusy zvlášť, u jednoho přeplatíte 251 Kč.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-dermacol/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/dermacol-homepage-2026-12.webp",
+"h1": "Dermacol recenze: sleva 70 %, a přesto zaplatíte víc? Spočítali jsme balíčky",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-soaphoria/": {
+"status": 200,
+"title": "Soaphoria recenze: ceny, doprava a věrnostní sleva 5 %",
+"desc": "Porovnali jsme 15 cen na české a slovenské Soaphorii, spočítali věrnostní slevu a zjistili, komu se vyplatí vracet prázdné obaly.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-soaphoria/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/soaphoria-homepage-2026-12.webp",
+"h1": "Soaphoria recenze: voňavá přírodní kosmetika, kde vratné obaly Čechům moc nepomůžou",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
