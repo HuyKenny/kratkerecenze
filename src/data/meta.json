@@ -8115,5 +8115,56 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-emp-shop/": {
+"status": 200,
+"title": "EMP Shop recenze: trička kapel, doprava a vrácení",
+"desc": "Kdy se v EMP Shopu vyplatí Backstage Club, proč se trička za 489 a 819 Kč liší a co s velikostí, která nesedne. Srovnali jsme i Metalshop.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-emp-shop/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/emp-homepage-2026-12.webp",
+"h1": "EMP Shop recenze: obří výběr merche kapel, poštovné ale zaplatíte vždy",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-freshlabels/": {
+"status": 200,
+"title": "Freshlabels recenze: slevy, vrácení a prodejny v Praze",
+"desc": "Prošli jsme 497 zlevněných kusů na Freshlabels. Kde sleva není sleva, proč neotálet s vrácením a jak si velikost vyzkoušet bez rizika.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-freshlabels/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/freshlabels-homepage-2026-12.webp",
+"h1": "Freshlabels recenze: poctivé slevy a zkoušení na prodejně, po 14 dnech už jen kredit",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-factcool/": {
+"status": 200,
+"title": "Factcool recenze: skutečné ceny, vrácení a zkušenosti",
+"desc": "Stejná mikina stojí na Factcoolu 350 Kč ve velikosti M a 559 Kč v XXL. Ukážeme, jak číst ceny, co nejde vrátit a proč nebrat kredit.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-factcool/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/factcool-homepage-2026-12.webp",
+"h1": "Factcool recenze: cena „od 350 Kč“ platí jen pro některé velikosti a jen s kódem",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
