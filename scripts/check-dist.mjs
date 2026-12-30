@@ -60,7 +60,7 @@ const zTextu = new Set(['recenze', 'blog'].flatMap((d) => readdirSync('src/conte
 for (const r of readdirSync('src/content/recenze').map((x) => J('src/content/recenze/' + x))) if (!cekaji.includes(r.path) && !/noindex/.test(live[r.path]?.robots || '') && !zTextu.has(r.path)) err('review without a link from any text, add one', r.path);
 // Logos are drawn up to 54 CSS px, so anything under 108 px is blurry on a phone. Exceptions: the brand itself publishes nothing sharper.
 const MALA_LOGA = new Set(['recenze-brumla-cz', 'recenze-vivaco-cz', 'recenze-enlisted-realisticka-valecna-strilecka-s-taktickym-pristupem', 'recenze-hyponamiru-cz-online-nastroj-pro-rychle-a-vyhodne-sjednani-hypoteky', 'recenze-portu-gallery-investice-do-unikatnich-sberatelskych-predmetu-jednoduse-a-online']);
-for (const [s, [f, w, h]] of Object.entries(J('src/data/loga.json'))) { if (Math.max(w, h) < 108 && !MALA_LOGA.has(s)) err('blurry logo, use a sharper source', `${s} ${w}×${h}`); if (!F.has(f)) err('logo file missing', f); else if (statSync(D + f).size > 25600) err('logo over 25 kB', f); }
+for (const [s, [f, w, h]] of [...Object.entries(J('src/data/loga.json')), ...Object.entries(J('src/data/znacky.json'))]) { if (Math.max(w, h) < 108 && !MALA_LOGA.has(s)) err('blurry logo, use a sharper source', `${s} ${w}×${h}`); if (!F.has(f)) err('logo file missing', f); else if (statSync(D + f).size > 25600) err('logo over 25 kB', f); }
 const vSitemape = new Set();
 for (const s of files.filter((f) => /sitemap\d?\.xml$/.test(f))) {
 	const now = new Set([...readFileSync(D + s, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((x) => x[1].replace(B, '')));

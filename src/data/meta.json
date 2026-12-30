@@ -8251,5 +8251,56 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-lekarna-cz/": {
+"status": 200,
+"title": "Lékárna.cz recenze: ceny kosmetiky, doprava a program",
+"desc": "Porovnali jsme 13 stejných výrobků s Pilulkou, spočítali dopravu a věrnostní program Lékárna.cz PLUS. Kdy se nákup vyplatí a kdy ne.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-lekarna-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/lekarna-homepage-2026-12.webp",
+"h1": "Lékárna.cz recenze: 13 kosmetických výrobků proti Pilulce a past u benefitních karet",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-decodoma-cz/": {
+"status": 200,
+"title": "decoDoma recenze: potahy na sedačku, ceny a vrácení",
+"desc": "Potahy na sedačku od decoDoma stojí 3,7× víc než u 4Home. Spočítali jsme celou soupravu, vrácení do 90 dnů a kdy balíček dorazí.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-decodoma-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/decodoma-homepage-2026-12.webp",
+"h1": "decoDoma recenze: potah na sedačku třikrát dražší než u 4Home. Kdy si připlatit",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-eppi-cz/": {
+"status": 200,
+"title": "Eppi recenze: zásnubní prsteny, diamanty a vrácení",
+"desc": "Laboratorní karát stojí v Eppi 9× méně než přírodní. Porovnali jsme i ceny kovů u 320 prstenů, zálohu, úpravu velikosti a vrácení.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-eppi-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/eppi-homepage-2026-12.webp",
+"h1": "Eppi recenze: karátový diamant za 10 290, nebo 96 090 Kč? Co opravdu zdraží prsten",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }

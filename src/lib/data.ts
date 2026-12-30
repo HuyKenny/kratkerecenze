@@ -5,6 +5,7 @@ import priorita from '../data/priorita.json';
 import over from '../data/seo-overrides.json';
 import obrazky from '../data/obrazky.json';
 import loga from '../data/loga.json';
+import znacky from '../data/znacky.json';
 import { seo, ROK } from './meta.mjs';
 import { odkazyVTextu } from './affil.mjs';
 
@@ -102,7 +103,10 @@ export function obr(src: string) {
 	const v = (o?.v ?? []).map((w) => `${zaklad}-${w}.webp ${Math.min(w, o.w)}w`);
 	return { w: o?.w, h: o?.h, srcset: v.length ? v.join(', ') : undefined, maly: v.length ? `${zaklad}-${o.v[0]}.webp` : src };
 }
-export const logo = (r: Recenze) => (loga as unknown as Record<string, [string, number, number]>)[r.slug];
+type Znacka = Record<string, [string, number, number]>;
+export const logo = (r: Recenze) => (loga as unknown as Znacka)[r.slug];
+/** Manufacturer's logo of a reviewed product; one file per brand, map in znacky.json. */
+export const znacka = (r: Recenze) => logo(r) ?? (znacky as unknown as Znacka)[r.slug];
 
 /** Body HTML: partner links and responsive images. */
 export const telo = (html: string) => odkazyVTextu(html).replace(/<img ([^>]*?)src="([^"]+)"([^>]*?)\/?>/g, (m, a, src, b) => {
