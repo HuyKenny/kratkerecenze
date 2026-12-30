@@ -1,0 +1,171 @@
+{
+ "id": 5634,
+ "path": "/recenze-dratek-cz/",
+ "title": "Drátek.cz recenze: 15 součástek proti LaskaKitu a cena první meteostanice",
+ "date": "2026-12-30T21:55:01Z",
+ "modified": "2026-12-30T21:55:01Z",
+ "cover": {
+  "src": "/wp-content/uploads/2026/12/dratek-homepage-2026-12.webp",
+  "alt": "Drátek.cz: úvodní stránka webu, stav k 30. 12. 2026",
+  "w": 1100,
+  "h": 639
+ },
+ "nazev": "Drátek.cz",
+ "cats": [
+  125
+ ],
+ "tags": [],
+ "skore": 8.0,
+ "shrnuti": "Široká nabídka pro Arduino a ESP32 s přesným stavem skladu. 15 součástek stálo 1 768 Kč, v LaskaKitu 1 841 Kč, bez dvou odlišných desek jsou ceny stejné. Originální Uno je tu o 351 Kč dražší.",
+ "klady": [
+  "Přesný počet kusů skladem",
+  "Startovací sada vyjde levněji než díly zvlášť",
+  "Návody k výrobkům v češtině",
+  "Sedm z patnácti součástek levnějších než v LaskaKitu"
+ ],
+ "zapory": [
+  "Originální Arduino Uno za 999 Kč, jinde 648 Kč",
+  "Hranice dopravy zdarma není na stránce o dopravě",
+  "Doprava od 74 Kč je u drobností znát",
+  "Vrácení jen 14 dnů a na vlastní náklady"
+ ],
+ "kriteria": [
+  {
+   "nazev": "Užitek za peníze",
+   "hodnota": 7.5,
+   "zduvodneni": "15 součástek za 1 768 Kč, v LaskaKitu 1 841 Kč.",
+   "zdroj": "porovnání v obou e-shopech, 30. 12. 2026"
+  },
+  {
+   "nazev": "Jak to funguje v praxi",
+   "hodnota": 8.5,
+   "zduvodneni": "Desky, senzory, displeje i sady na jednom místě.",
+   "zdroj": "výpisy a stavy skladu, 30. 12. 2026"
+  },
+  {
+   "nazev": "Skryté podmínky",
+   "hodnota": 7,
+   "zduvodneni": "Ceny dopravců jsou jasné, hranice dopravy zdarma ne.",
+   "zdroj": "doprava zboží, 30. 12. 2026"
+  },
+  {
+   "nazev": "Podpora a spolehlivost",
+   "hodnota": 7.5,
+   "zduvodneni": "Návody a odběr v Havlíčkově Brodě, vrácení 14 dnů.",
+   "zdroj": "obchodní podmínky, 30. 12. 2026"
+  },
+  {
+   "nazev": "Pro koho to je",
+   "hodnota": 8.5,
+   "zduvodneni": "Pro kutily, školy a začátečníky.",
+   "zdroj": "nabídka webu, 30. 12. 2026"
+  }
+ ],
+ "zdroj": "reserse",
+ "odkaz": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=beb6f6e3",
+ "toc": [
+  [
+   "dratek-cz-nebo-laskakit",
+   "Drátek.cz, nebo LaskaKit?"
+  ],
+  [
+   "original-nebo-klon-arduina",
+   "Originál, nebo klon Arduina?"
+  ],
+  [
+   "priklad-domaci-meteostanice",
+   "Příklad: domácí meteostanice"
+  ],
+  [
+   "startovaci-sada-za-749-kc",
+   "Startovací sada za 749 Kč"
+  ],
+  [
+   "podle-ceho-poznate-dobrou-nabidku",
+   "Podle čeho poznáte dobrou nabídku"
+  ],
+  [
+   "na-co-pri-prvni-objednavce-nezapomenout",
+   "Na co při první objednávce nezapomenout"
+  ],
+  [
+   "kde-dratek-cz-ztraci",
+   "Kde Drátek.cz ztrácí"
+  ],
+  [
+   "pro-koho-je-dratek-cz",
+   "Pro koho je Drátek.cz"
+  ]
+ ],
+ "body": "<p>Drátek.cz prodává desky Arduino a ESP32, senzory a součástky pro domácí elektroniku. <strong>Patnáct srovnatelných součástek tu stálo 1 768 Kč, v obchodě LaskaKit 1 841 Kč.</strong> Celý rozdíl ale dělají dvě desky v jiném provedení, jinak jsou ceny prakticky stejné. Víc než výběr obchodu proto ušetří, když objednáte všechno najednou.</p><p>Ceny a podmínky jsme prošli 30. 12. 2026. Součástky jsme neobjednali ani nezapojovali.</p><div class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Prodávající</td><td>ECLIPSERA s.r.o., Havlíčkův Brod, IČO 28812662</td></tr><tr><td>GLS výdejní místo nebo box</td><td>74 Kč</td></tr><tr><td>Zásilkovna a Z-BOX</td><td>79 Kč</td></tr><tr><td>Balíkovna</td><td>84 Kč</td></tr><tr><td>Domů</td><td>109 Kč Balíkovna, 114 Kč GLS</td></tr><tr><td>Dobírka</td><td>+ 39 Kč</td></tr><tr><td>Osobní odběr</td><td>Havlíčkův Brod, po–pá 7–15 hodin</td></tr><tr><td>Vrácení</td><td>14 dnů, poštu platíte vy</td></tr></tbody></table></div><h2 id=\"dratek-cz-nebo-laskakit\">Drátek.cz, nebo LaskaKit?</h2><div class=\"tabulka\"><table><thead><tr><th>Součástka</th><th>Drátek.cz</th><th>LaskaKit</th></tr></thead><tbody><tr><td>Klon Arduino UNO R3</td><td>177 Kč</td><td>178 Kč</td></tr><tr><td>Klon Arduino Nano CH340</td><td>151 Kč</td><td>128 Kč</td></tr><tr><td>Mini MEGA 2560 PRO</td><td>487 Kč</td><td>488 Kč</td></tr><tr><td>NodeMCU ESP8266 V3 s Wi-Fi</td><td>89 Kč</td><td>98 Kč</td></tr><tr><td>Teploměr a vlhkoměr DHT22</td><td>167 Kč</td><td>167 Kč</td></tr><tr><td>Modul DHT11</td><td>50 Kč</td><td>50 Kč</td></tr><tr><td>Měřič vzdálenosti HC-SR04</td><td>38 Kč</td><td>38 Kč</td></tr><tr><td>Čidlo pohybu HC-SR501</td><td>36 Kč</td><td>36 Kč</td></tr><tr><td>Displej LCD 1602 s I2C</td><td>97 Kč</td><td>96 Kč</td></tr><tr><td>Displej OLED 0,96\"</td><td>93 Kč</td><td>128 Kč</td></tr><tr><td>Senzor BME280</td><td>199 Kč</td><td>248 Kč</td></tr><tr><td>Čtečka RFID RC522</td><td>47 Kč</td><td>58 Kč</td></tr><tr><td>Měnič napětí LM2596</td><td>31 Kč</td><td>36 Kč</td></tr><tr><td>Měnič LM2596 CC/CV</td><td>79 Kč</td><td>68 Kč</td></tr><tr><td>Převodník k váze HX711</td><td>27 Kč</td><td>24 Kč</td></tr><tr><td><strong>Součet</strong></td><td><strong>1 768 Kč</strong></td><td><strong>1 841 Kč</strong></td></tr></tbody></table></div><p>Drátek.cz byl levnější u sedmi položek, LaskaKit u čtyř a čtyři stály stejně. U displeje OLED a senzoru BME280 prodává LaskaKit vlastní provedení desky, takže nejde o úplně stejné zboží. <strong>Bez těchto dvou řádků vychází Drátek.cz na 1 476 Kč a LaskaKit na 1 465 Kč.</strong></p><p><strong>Velký rozdíl jsme našli u originálu Arduino Uno Rev3: 999 Kč v Drátku, 648 Kč v LaskaKitu.</strong> Kdo trvá na originální desce, měl by ji koupit jinde a ušetří 351 Kč.</p><figure><img alt=\"Drátek.cz: desky Arduino s cenou a přesným počtem kusů skladem, stav k 30. 12. 2026\" decoding=\"async\" height=\"773\" loading=\"lazy\" src=\"/wp-content/uploads/2026/12/dratek-arduino-2026-12.webp\" width=\"1100\"/></figure><h2 id=\"original-nebo-klon-arduina\">Originál, nebo klon Arduina?</h2><p>Klon UNO za 177 Kč má stejný procesor ATmega328P a poběží na něm stejné programy. Rozdíl je v převodníku USB: levnější desky mají čip CH340, ke kterému může starší počítač potřebovat ovladač. Na první pokusy je klon rozumnější volba, protože případné zničení špatným zapojením tolik nebolí.</p><p>Originál kupte, když chcete podpořit výrobce, potřebujete dokumentaci pro školu nebo nechcete řešit ovladače.</p><h2 id=\"priklad-domaci-meteostanice\">Příklad: domácí meteostanice</h2><p>Teplota, vlhkost, displej a připojení k Wi-Fi. Na to vám stačí pět položek:</p><div class=\"tabulka\"><table><thead><tr><th>Co koupit</th><th>Cena</th></tr></thead><tbody><tr><td>Deska NodeMCU ESP8266 V3</td><td>89 Kč</td></tr><tr><td>Teploměr a vlhkoměr DHT22</td><td>167 Kč</td></tr><tr><td>Displej OLED 0,96\"</td><td>93 Kč</td></tr><tr><td>Nepájivé pole</td><td>37 Kč</td></tr><tr><td>40 propojovacích vodičů</td><td>33 Kč</td></tr><tr><td>Součástky celkem</td><td>419 Kč</td></tr><tr><td>GLS na výdejnu</td><td>74 Kč</td></tr><tr><td><strong>Celkem</strong></td><td><strong>493 Kč</strong></td></tr></tbody></table></div><p>Doprava tvoří 15 % celé částky. Přihoďte proto rovnou náhradní čidlo a vodiče, druhá objednávka kvůli součástce za 30 Kč by vás stála přes stovku. Deska ESP8266 pracuje s napětím 3,3 V, a proto si u každého modulu nejdřív ověřte, že mu tohle napětí stačí. Dobrý návod vám ušetří víc než nejlevnější cena.</p><h2 id=\"startovaci-sada-za-749-kc\">Startovací sada za 749 Kč</h2><figure><img alt=\"Drátek.cz: startovací sada s precizním klonem UNO R3 za 749 Kč, stav k 30. 12. 2026\" decoding=\"async\" height=\"773\" loading=\"lazy\" src=\"/wp-content/uploads/2026/12/dratek-starter-kit-2026-12.webp\" width=\"1100\"/></figure><p>Sada obsahuje precizní klon UNO, displej, čtečku RFID, krokový motor, serva, čidla, diody, stovku rezistorů a vodiče. Šest hlavních dílů, tedy deska, nepájivé pole, servo, čidlo DHT11, čtečka RC522 a relé, vyjde jednotlivě na 517 Kč. <strong>Za zbylých 232 Kč dostanete všechno ostatní, a navíc krabičku.</strong></p><p>Pro začátečníka nebo jako dárek je tedy sada výhodná. Zkušenější kutil ji využije méně, většinu dílů už má. Po rozbalení obsah přepočítejte podle seznamu: jeden z kupujících na webu upozornil, že mu některé součástky chyběly.</p><h2 id=\"podle-ceho-poznate-dobrou-nabidku\">Podle čeho poznáte dobrou nabídku</h2><ul><li><strong>Skladem je přesné číslo.</strong> U klonu UNO svítilo 480 kusů, u nepájivého pole poslední jeden. Hledejte tedy i jinou variantu téhož dílu.</li><li><strong>Podobných desek je víc.</strong> Klony UNO stály 177, 277 i 295 Kč, liší se převodníkem a konektorem.</li><li><strong>Množstevní sleva</strong> platí u řady položek už od dvou kusů: klon UNO pak stojí 168 Kč, od deseti kusů 156 Kč. To se hodí kroužkům a školám.</li><li><strong>Návody</strong> má obchod na zvláštním webu a u výrobku na ně odkazuje.</li></ul><h2 id=\"na-co-pri-prvni-objednavce-nezapomenout\">Na co při první objednávce nezapomenout</h2><ul><li><strong>USB kabel.</strong> Ke klonu UNO za 177 Kč se nepřikládá. Potřebujete typ B, v obchodě stál 23 Kč.</li><li><strong>Ovladač CH340.</strong> Odkaz pro Windows, Linux i Mac najdete na stránce výrobku. Když počítač desku nevidí, zkontrolujte ovladač dřív, než ji začnete reklamovat.</li><li><strong>Nepájivé pole a vodiče.</strong> Bez nich nezapojíte ani diodu, dohromady stojí kolem 70 Kč.</li><li><strong>Připájené nožičky.</strong> Některé desky Nano přicházejí nespájené. Hledejte v názvu slovo „nespájený“, pokud nemáte páječku.</li></ul><p>Učitelům a vedoucím kroužků pomůže množstevní cena. Deset klonů UNO vyjde na 1 557,60 Kč místo 1 770 Kč, takže ušetříte 212 Kč a dopravu zaplatíte jen jednou. Kupte raději o jeden kus víc, při pokusech se deska snadno zničí a bez náhradní by kroužek stál.</p><h2 id=\"kde-dratek-cz-ztraci\">Kde Drátek.cz ztrácí</h2><p>Na stránce o dopravě chybí hranice pro dopravu zdarma, i když ji web v patičce zmiňuje. LaskaKit ji uvádí jasně: na výdejnu zdarma od 1 400 Kč. U nákupu nad tuto částku tak může vyjít levněji, přestože má některé součástky dražší. Vrácení platíte sami a lhůta je základních 14 dnů.</p><h2 id=\"pro-koho-je-dratek-cz\">Pro koho je Drátek.cz</h2><div class=\"tabulka\"><table><thead><tr><th>Situace</th><th>Naše rada</th></tr></thead><tbody><tr><td>První pokusy s Arduinem</td><td>ano, se startovací sadou</td></tr><tr><td>Malý nákup senzorů</td><td>ano, objednejte vše najednou</td></tr><tr><td>Originální Arduino Uno</td><td>raději jinde</td></tr><tr><td>Dílenské nářadí a materiál</td><td><a href=\"/recenze-uni-max/\">uni-max</a></td></tr><tr><td>Hračky a stavebnice pro děti</td><td><a href=\"/recenze-bambule-cz/\">Bambule</a></td></tr></tbody></table></div>",
+ "faq": [
+  [
+   "Je levnější Drátek.cz, nebo LaskaKit?",
+   "U 15 součástek vyšel Drátek.cz na 1 768 Kč a LaskaKit na 1 841 Kč. Bez dvou desek v jiném provedení jsou na tom oba skoro stejně, rozhodne tedy doprava."
+  ],
+  [
+   "Kolik stojí doprava z Drátek.cz?",
+   "Od 74 Kč do výdejního místa GLS, 79 Kč Zásilkovna, 109 až 114 Kč domů. Dobírka stojí 39 Kč."
+  ],
+  [
+   "Je klon Arduina horší než originál?",
+   "Na běžné pokusy stačí. Má stejný procesor, jen jiný převodník USB, ke kterému může být potřeba ovladač."
+  ],
+  [
+   "Vyplatí se startovací sada?",
+   "Pro začátečníka ano. Šest hlavních dílů ze sady za 749 Kč by jednotlivě stálo 517 Kč."
+  ],
+  [
+   "Má Drátek.cz prodejnu?",
+   "Objednávku si vyzvednete v centrálním skladu v Havlíčkově Brodě v pracovní dny od 7 do 15 hodin."
+  ],
+  [
+   "Do kdy můžu součástky vrátit?",
+   "Do 14 dnů od převzetí, zpáteční poštu platíte sami."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Úvodní stránka (30. 12. 2026)",
+   "https://dratek.cz/"
+  ],
+  [
+   "Desky Arduino (30. 12. 2026)",
+   "https://dratek.cz/204-arduino/"
+  ],
+  [
+   "Startovací sada UNO R3 (30. 12. 2026)",
+   "https://dratek.cz/arduino-platforma/51533-super-starter-kit-s-preciznim-klonem-uno-r3.html"
+  ],
+  [
+   "Originál Arduino Uno Rev3 (30. 12. 2026)",
+   "https://dratek.cz/arduino-platforma/1511-original-arduino-uno-rev3.html"
+  ],
+  [
+   "Doprava zboží (30. 12. 2026)",
+   "https://dratek.cz/doprava-zbozi-20.htm"
+  ],
+  [
+   "Obchodní podmínky (30. 12. 2026)",
+   "https://dratek.cz/obchodni-podminky-19.htm"
+  ],
+  [
+   "Reklamační řád (30. 12. 2026)",
+   "https://dratek.cz/reklamacni-rad.htm"
+  ],
+  [
+   "LaskaKit (30. 12. 2026)",
+   "https://www.laskakit.cz/"
+  ],
+  [
+   "Doprava LaskaKit (30. 12. 2026)",
+   "https://www.laskakit.cz/doprava-a-platba/"
+  ]
+ ],
+ "porovnani": [
+  "recenze-uni-max",
+  "recenze-bambule-cz",
+  "recenze-jabkolevne-cz"
+ ],
+ "overeno": "2026-12-30"
+}

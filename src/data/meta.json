@@ -8370,5 +8370,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-potten-pannen/": {
+"status": 200,
+"title": "Potten & Pannen recenze: ceny KitchenAid a vrácení",
+"desc": "Potten & Pannen recenze: ceny robotů KitchenAid proti Datartu, vrácení do 30 dnů, klubová sleva a kdy prémiové nádobí nekupovat.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-potten-pannen/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/potten-pannen-homepage-2026-12.webp",
+"h1": "Potten & Pannen recenze: KitchenAid tu má jednu cenu, jinde záleží na barvě",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-husky/": {
+"status": 200,
+"title": "Husky recenze: spacáky podle teploty, slevy a klub",
+"desc": "Husky recenze: porovnali jsme 49 spacáků podle komfortní teploty, váhy a ceny. Jak funguje Husky klub, vrácení zdarma a výprodej.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-husky/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/husky-homepage-2026-12.webp",
+"h1": "Husky recenze: který spacák vybrat podle teploty a proč nestačí nápis „zimní“",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-dratek-cz/": {
+"status": 200,
+"title": "Drátek.cz recenze: ceny Arduina proti LaskaKitu",
+"desc": "Drátek.cz recenze: 15 stejných součástek proti LaskaKitu, originální Arduino vs. klon, startovací sada za 749 Kč a skutečná cena dopravy.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-dratek-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/dratek-homepage-2026-12.webp",
+"h1": "Drátek.cz recenze: 15 součástek proti LaskaKitu a cena první meteostanice",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-concept/": {
+"status": 200,
+"title": "Concept recenze: 2. jakost, slevy a prodloužená záruka",
+"desc": "Concept recenze: 8 z 32 kusů 2. jakosti stálo víc než stejný nový spotřebič. Kdy se zánovní zboží vyplatí a co stojí záruka navíc.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-concept/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/concept-homepage-2026-12.webp",
+"h1": "Concept recenze: kdy je 2. jakost dražší než nový spotřebič",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
