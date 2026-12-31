@@ -8574,5 +8574,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-officeo/": {
+"status": 200,
+"title": "Officeo recenze: množstevní slevy a doprava",
+"desc": "Officeo recenze: od kolika kusů se vyplatí množstevní sleva, kolik stojí doprava s příplatkem 25 Kč a co se vrátit nedá. Vlastní výpočet.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-officeo/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/officeo-homepage-2026-12.webp",
+"h1": "Officeo recenze: kdy se vyplatí množstevní sleva a proč nekupovat jeden balík papíru",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-evona/": {
+"status": 200,
+"title": "Evona recenze: punčochy, velikosti a vrácení",
+"desc": "Evona recenze: porovnali jsme ceny 85 punčochových kalhot a 52 zlevněných kusů. Jak vybrat velikost, doprava, výměna zdarma a lednová inventura.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-evona/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/evona-homepage-2026-12.webp",
+"h1": "Evona recenze: punčochy od 50 Kč, bezplatná výměna a inventura do 11. ledna",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-ponozkozrout-cz/": {
+"status": 200,
+"title": "Ponožkožrout recenze: balení, doprava a velikosti",
+"desc": "Ponožkožrout recenze: čtyři výhodná balení proti ponožkám po jednom, doprava za 1 Kč od 699 Kč, jak vybrat velikost a co hlídat v popisu.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-ponozkozrout-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/ponozkozrout-homepage-2026-12.webp",
+"h1": "Ponožkožrout recenze: výhodné balení bylo o 140 Kč dražší než ponožky po jednom",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-lamax/": {
+"status": 200,
+"title": "LAMAX recenze: ceny koloběžek, kamer a repráků",
+"desc": "LAMAX recenze: 39 modelů proti Datartu. Koloběžka eTank SA70 byla u výrobce o 15 990 Kč levnější, všech 13 kamer naopak dražších.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-lamax/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/lamax-homepage-2026-12.webp",
+"h1": "LAMAX recenze: koloběžky u výrobce o tisíce levnější, kamery naopak kupte jinde",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
