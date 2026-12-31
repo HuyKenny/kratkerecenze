@@ -8846,5 +8846,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-nanospace/": {
+"status": 200,
+"title": "Nanospace recenze: lůžkoviny pro alergiky, sady a ceny",
+"desc": "Nanospace recenze: přepočítali jsme sady lůžkovin pro alergiky. Kdy koupit komplet, kdy jednotlivé kusy, jestli stačí povlaky a kolik stojí doprava.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-nanospace/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/nanospace-homepage-2026-12.webp",
+"h1": "Nanospace recenze: kompletní sada lůžkovin nemusí být ta levnější",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-hotovebryle/": {
+"status": 200,
+"title": "Hotovebryle.cz recenze: brýle na čtení, dioptrie a ceny",
+"desc": "Hotovebryle.cz recenze: prošli jsme 4 659 brýlí na čtení podle dioptrií. Kde je největší výběr, kolik stojí nejlevnější kus, doprava a vrácení.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-hotovebryle/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/hotovebryle-homepage-2026-12.webp",
+"h1": "Hotovebryle.cz recenze: brýle od 99 Kč, čtvrtinové dioptrie ale vyjdou dráž",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-wikyhracky/": {
+"status": 200,
+"title": "WikyHračky recenze: ceny LEGO, prodejny a Wiky klub",
+"desc": "WikyHračky recenze: porovnali jsme 19 stavebnic LEGO s Datartem. Jak funguje Wiky klub a zlaťáky, kolik stojí doprava a proč se vyplatí prodejna.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-wikyhracky/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/wikyhracky-homepage-2026-12.webp",
+"h1": "WikyHračky recenze: skvělé vrácení do 30 dnů, LEGO ale kupte jinde",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-t-led/": {
+"status": 200,
+"title": "T-LED recenze: LED pásky, zdroje, ceny a doprava",
+"desc": "T-LED recenze: spočítali jsme 5 metrů LED pásku jako sadu i po částech. Jak silný zdroj koupit, kdy potřebujete hliníkovou lištu a kolik stojí doprava.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-t-led/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/t-led-homepage-2026-12.webp",
+"h1": "T-LED recenze: LED pásek jako hotová sada, nebo po částech?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
