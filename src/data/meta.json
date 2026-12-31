@@ -8710,5 +8710,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-tlama-games/": {
+"status": 200,
+"title": "TLAMA games recenze: výprodej, bazar a půjčovna",
+"desc": "TLAMA games recenze: porovnali jsme slevy u 75 poškozených a 55 nových položek. Kde ušetříte nejvíc, kdy se vyplatí půjčovna a kolik stojí doprava.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-tlama-games/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/tlama-homepage-2026-12.webp",
+"h1": "TLAMA games recenze: nová deskovka ve výprodeji bývá levnější než poškozená",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-dronpro/": {
+"status": 200,
+"title": "DronPro recenze: ceny dronů, půjčovna a bazar",
+"desc": "DronPro recenze: ceny 24 stejných sad jsme porovnali s Datartem. Kdy se vyplatí půjčovna od 249 Kč na den, kolik stojí pojistka a co čekat od bazaru.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-dronpro/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/dronpro-homepage-2026-12.webp",
+"h1": "DronPro recenze: dron si nejdřív půjčte od 249 Kč, některé sady jsou jinde levnější",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-leifheit/": {
+"status": 200,
+"title": "Leifheit recenze: ceny mopů, náhrad a sušáků",
+"desc": "Leifheit recenze: spočítali jsme cenu mopu i s náhradami, metr sušáku a porovnali 11 výrobků s Datartem. Na co si dát pozor u dopravy a poškození.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-leifheit/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/leifheit-homepage-2026-12.webp",
+"h1": "Leifheit recenze: mop s náhradou zdarma stojí méně než stejný mop bez ní",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-bagmaster/": {
+"status": 200,
+"title": "Bagmaster recenze: školní batohy, váha a slevy",
+"desc": "Bagmaster recenze: porovnali jsme parametry školních batohů. Proč starší LUMI za 899 Kč stačí místo nového za 2 390 Kč a jak batoh vybrat podle váhy dítěte.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-bagmaster/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/bagmaster-homepage-2026-12.webp",
+"h1": "Bagmaster recenze: starší školní batoh za 899 Kč má stejné parametry jako nový za 2 390 Kč",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
