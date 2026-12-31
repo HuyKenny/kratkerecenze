@@ -1341,5 +1341,21 @@
  "keramikaeshop": {
   "u": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=f6109114",
   "r": "5675"
+ },
+ "museum-of-bricks": {
+  "u": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=160115dc",
+  "r": "5676"
+ },
+ "zavarovacisklo": {
+  "u": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=4f262bbb",
+  "r": "5677"
+ },
+ "springos": {
+  "u": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=90de7edc",
+  "r": "5678"
+ },
+ "relaxworld": {
+  "u": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=40561439",
+  "r": "5679"
  }
 }

@@ -9118,5 +9118,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-museum-of-bricks/": {
+"status": 200,
+"title": "Museum of Bricks recenze: vstupné a rodinné balíčky",
+"desc": "Museum of Bricks recenze: kolik stojí vstupné v pěti muzeích kostek, co ušetří rodinný balíček, jak dlouho platí vstupenka a kterou pobočku vybrat.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-museum-of-bricks/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/museumofbricks-homepage-2026-12.webp",
+"h1": "Museum of Bricks recenze: rodinná vstupenka ušetří až 400 Kč",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-zavarovacisklo-cz/": {
+"status": 200,
+"title": "Zavařovacísklo.cz recenze: ceny sklenic a doprava",
+"desc": "Zavařovacísklo.cz recenze: které balení zavařovacích sklenic vyjde na kus nejlevněji, kolik stojí víčka, doprava a co dělat s rozbitým sklem.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-zavarovacisklo-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/zavarovacisklo-homepage-2026-12.webp",
+"h1": "Zavařovacísklo.cz recenze: nejlevnější není větší krabice, ale PACK",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-springos-cz/": {
+"status": 200,
+"title": "Springos.cz recenze: činky, regály, doprava a vrácení",
+"desc": "Springos.cz recenze: kolik stojí kilo závaží, kdy se vyplatí sada činek, jak ověřit slevu, kolik stojí doprava a jak dlouho lze zboží vrátit.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-springos-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/springos-homepage-2026-12.webp",
+"h1": "Springos recenze: činky od 28 Kč za kilo a sleva, která je poloviční",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-relaxworld-cz/": {
+"status": 200,
+"title": "Relax recenze: lyžařské helmy, brýle a velikosti",
+"desc": "Relax recenze: kolik váží a stojí lyžařské helmy Relax, jestli brát štít, nebo brýle, jak vybrat velikost a jak funguje doprava a vrácení.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-relaxworld-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/relaxworld-homepage-2026-12.webp",
+"h1": "Relax recenze: lyžařská helma 1 999 Kč a doprava zdarma za korunu",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
