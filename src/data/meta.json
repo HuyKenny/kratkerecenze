@@ -8438,5 +8438,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-karcher/": {
+"status": 200,
+"title": "Kärcher recenze: ceny e-shopu výrobce proti Datartu",
+"desc": "Kärcher recenze: 11 stejných strojů na e-shopu výrobce a v Datartu, sleva 15 %, vrácení zdarma do 30 dnů a pětiletá záruka na tlakové myčky.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-karcher/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/karcher-homepage-2026-12.webp",
+"h1": "Kärcher recenze: kdy se vyplatí e-shop výrobce a kdy koupit stejný stroj jinde",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-grada/": {
+"status": 200,
+"title": "Grada recenze: ceny knih, e-knihy a doprava",
+"desc": "Grada recenze: 16 knih podle ISBN proti Knihám Dobrovský, slevy na e-knihy, studentských 25 % a kdy poštovné smaže celou úsporu.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-grada/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/grada-homepage-2026-12.webp",
+"h1": "Grada recenze: přímo od nakladatele levněji, na tištěné knihy si teď ale počkáte",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-ccc/": {
+"status": 200,
+"title": "CCC recenze: skutečné slevy, vrácení a klub",
+"desc": "CCC recenze: u 200 zlevněných bot jsme porovnali původní cenu s nejnižší za 30 dnů. Vrácení, doprava a kdy se vyplatí MODIVOclub GOLD.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-ccc/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/ccc-homepage-2026-12.webp",
+"h1": "CCC recenze: jaká je skutečná sleva na boty a kdy se vyplatí MODIVOclub GOLD",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-scanquilt/": {
+"status": 200,
+"title": "SCANquilt recenze: povlečení, přikrývky a ceny",
+"desc": "SCANquilt recenze: srovnali jsme 833 sad povlečení podle materiálu a 23 přikrývek podle hřejivosti. Ceny, doprava, slevy a vrácení.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-scanquilt/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/scanquilt-homepage-2026-12.webp",
+"h1": "SCANquilt recenze: které povlečení nemusíte žehlit a jak vybrat přikrývku podle tepla",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
