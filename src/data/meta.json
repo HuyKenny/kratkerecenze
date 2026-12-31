@@ -8642,5 +8642,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-vermont/": {
+"status": 200,
+"title": "Vermont recenze: výprodej, doprava a vrácení",
+"desc": "Vermont recenze: prošli jsme 319 pánských bund a spočítali skutečné slevy. Kde hledat bundy o 70 % levnější, kolik stojí doprava a jak zboží vrátit.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-vermont/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/vermont-homepage-2026-12.webp",
+"h1": "Vermont recenze: výprodej hlásí 30 %, my jsme našli bundy se slevou 70 %",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-triola/": {
+"status": 200,
+"title": "Triola recenze: velikosti, slevy a zkoušení",
+"desc": "Triola recenze: jak spočítat velikost podprsenky, kolik ušetří výprodej a Triola klub a proč si nechat poslat až šest kusů na prodejnu zdarma.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-triola/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/triola-homepage-2026-12.webp",
+"h1": "Triola recenze: šest podprsenek na zkoušku zdarma a velikost jedním odečtem",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-armyshop/": {
+"status": 200,
+"title": "Armyshop recenze: batohy, doprava a body",
+"desc": "Armyshop recenze: přepočet batohů na cenu za litr, srovnání stejného modelu jinde, rozpor v dopravě zdarma a kolik vrátí věrnostní body.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-armyshop/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/armyshop-homepage-2026-12.webp",
+"h1": "Armyshop recenze: který batoh má nejlevnější litr a od kolika je doprava opravdu zdarma",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-swissten/": {
+"status": 200,
+"title": "Swissten recenze: powerbanky a ceny vs. Datart",
+"desc": "Swissten recenze: porovnali jsme 20 stejných výrobků s Datartem a přepočítali powerbanky na cenu za 1 000 mAh. Která se hodí i do letadla.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-swissten/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/swissten-homepage-2026-12.webp",
+"h1": "Swissten recenze: 20 stejných výrobků proti Datartu a powerbanky přepočítané na cenu",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
