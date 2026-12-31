@@ -8982,5 +8982,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-knihy-cz/": {
+"status": 200,
+"title": "Knihy.cz recenze: srovnání cen 22 knih a doprava",
+"desc": "Knihy.cz recenze: porovnali jsme ceny 22 knih s Kosmasem, prošli dopravu i vrácení. Kdy se tu nákup vyplatí a kde si dát pozor na expedici.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-knihy-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/knihy-cz-homepage-2026-12.webp",
+"h1": "Knihy.cz recenze: 22 knih vyšlo o 12 % levněji než u Kosmasu",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-barefootboty-cz/": {
+"status": 200,
+"title": "Barefootboty.cz recenze: velikosti, výprodej a vrácení",
+"desc": "Barefootboty.cz recenze: prošli jsme 169 bot ve výprodeji i velikosti skladem. Jak změřit nohu, kolik stojí doprava a proč boty nejde vyměnit.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-barefootboty-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/barefootboty-homepage-2026-12.webp",
+"h1": "Barefootboty.cz recenze: ve výprodeji zbývá u 86 % bot jediná velikost",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-swix-cz/": {
+"status": 200,
+"title": "Swix.cz recenze: jaký vosk na běžky a kolik stojí",
+"desc": "Swix.cz recenze: porovnali jsme ceny vosků na běžky podle teploty i balení. Co stačí začátečníkovi, co je pro závodníky a jak zboží vrátit.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-swix-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/swix-homepage-2026-12.webp",
+"h1": "Swix.cz recenze: dva vosky na běžky v sadě za 144 Kč, zvlášť za 474 Kč",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-kreativni-svet/": {
+"status": 200,
+"title": "Kreativní svět recenze: FIMO, ceny a doprava",
+"desc": "Kreativní svět recenze: spočítali jsme cenu FIMO za 100 gramů ve všech baleních. Kdy zaplatíte balné, co koupit na začátek a co přijde až po Novém roce.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-kreativni-svet/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/kreativni-svet-homepage-2026-12.webp",
+"h1": "Kreativní svět recenze: sada FIMO za 259 Kč vyjde s poštou a balným na 377 Kč",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }

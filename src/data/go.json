@@ -1309,5 +1309,21 @@
  "merinoobchod": {
   "u": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=e84cd8e4",
   "r": "5667"
+ },
+ "knihy": {
+  "u": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=5101b902",
+  "r": "5668"
+ },
+ "barefootboty": {
+  "u": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=8b80bc8b",
+  "r": "5669"
+ },
+ "swix": {
+  "u": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=1e7916ca",
+  "r": "5670"
+ },
+ "kreativni-svet": {
+  "u": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=7f9d7c50",
+  "r": "5671"
  }
 }
