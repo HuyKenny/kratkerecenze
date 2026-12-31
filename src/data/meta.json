@@ -8506,5 +8506,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-jbl-cz/": {
+"status": 200,
+"title": "JBL.cz recenze: ceny reproduktorů a sluchátek",
+"desc": "JBL.cz recenze: 71 stejných modelů proti Datartu, který reproduktor vybrat podle výkonu a výdrže, doprava, vrácení a servis v Praze.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-jbl-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/jbl-homepage-2026-12.webp",
+"h1": "JBL.cz recenze: reproduktory za stejnou cenu jako jinde, u sluchátek pozor",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-mamido-cz/": {
+"status": 200,
+"title": "Mamido recenze: výdrž autíček, doprava a vrácení",
+"desc": "Mamido recenze: u devíti elektrických autíček jsme z baterie a motorů spočítali výdrž. Doprava 119 až 699 Kč, vrácení a na co si dát pozor.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-mamido-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/mamido-homepage-2026-12.webp",
+"h1": "Mamido recenze: jak dlouho elektrické autíčko opravdu vydrží a kolik stojí doprava",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-iron-aesthetics/": {
+"status": 200,
+"title": "Iron Aesthetics recenze: slevy, velikosti, vrácení",
+"desc": "Iron Aesthetics recenze: prošli jsme 185 kusů ze zimního výprodeje, tabulku velikostí, dopravu od 89 Kč a vrácení zdarma přes Zásilkovnu.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-iron-aesthetics/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/ironaesthetics-homepage-2026-12.webp",
+"h1": "Iron Aesthetics recenze: jak velký je zimní výprodej a jak trefit velikost",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-bagalio/": {
+"status": 200,
+"title": "Bagalio recenze: kufry do letadla, ceny a vrácení",
+"desc": "Bagalio recenze: osm palubních kufrů podle objemu, váhy a ceny, 365 dnů na vrácení, sleva 15 % a proč velký kufr zdarma nevrátíte.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-bagalio/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/bagalio-homepage-2026-12.webp",
+"h1": "Bagalio recenze: který kufr do letadla má nejvíc místa a kdy je vrácení zdarma",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }

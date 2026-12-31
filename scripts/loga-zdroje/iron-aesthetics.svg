@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="268" viewBox="0 90 512 268" fill="#231f20">
+  <!-- Znak IRON Aesthetics. Vytiahnuty z glyfu monsta-icon vo fonts/monsta.svg,
+       aby hlavicka na mobile a tablete nemusela pouzivat rastrove PS_LOGO. -->
+  <g transform="translate(0,480) scale(1,-1)"><path d="M2 360c0-21 16-42 35-50l152-52 8 33z m320-69l6-33 147 51c19 6 35 29 35 48l0 1z m-245 96c0-21 16-41 35-49l88-31 8 34z m328-48c19 7 35 29 35 48l-128-45 6-35z m-147-118l-226 77 0-2c0-19 16-42 35-48l191-66 187 66c19 6 35 29 35 48l0 2z m60-29l-40-14 0-5 2-16 2-32 49 0-5 35 84 29c19 6 35 29 35 48l0 1z m-81-14l-42 14-3 2-123 43 0-2c0-19 16-41 35-48l83-29-5-35 50 0 2 32z m72 102l-3 14-7 34-8 48-32-32-32 32-11-50-8-33 0-15-5-25 42-15c1 7 1 13 3 20 0 1 0 4 2 6 0 5 1 10 1 14 0 2 0 5 2 7 1 9 3 19 3 27 0 0 0 0 0 2 2 6 2 11 3 16l2 0c0-5 1-10 1-15 2-11 4-22 5-35 0-5 2-10 2-14 1-10 3-20 3-28l43 15z m-21 109l-29-29-27 29z"/></g>
+</svg>
