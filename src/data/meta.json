@@ -8914,5 +8914,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-kabelka-cz/": {
+"status": 200,
+"title": "Kabelka.cz recenze: výprodej, pravá kůže a vrácení",
+"desc": "Kabelka.cz recenze: prošli jsme všech 410 kusů ve výprodeji. Kolik slevy čekat, kolik stojí pravá kůže a jak kabelku vrátit bez poštovného.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-kabelka-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/kabelka-homepage-2026-12.webp",
+"h1": "Kabelka.cz recenze: ve výprodeji rozhoduje barva, stejná taška stojí 599 i 999 Kč",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-ministerstvo-hracek/": {
+"status": 200,
+"title": "Ministerstvo hraček recenze: elektrická autíčka a ceny",
+"desc": "Ministerstvo hraček recenze: porovnali jsme 307 elektrických vozítek. Kolik jízdy čekat, co stojí nová baterie a proč pozor na rozbalené kusy.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-ministerstvo-hracek/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/ministerstvo-hracek-homepage-2026-12.webp",
+"h1": "Ministerstvo hraček recenze: rozbalené autíčko tu může být dražší než nové",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-manutea/": {
+"status": 200,
+"title": "ManuTea recenze: ceny sypaných čajů a cena za šálek",
+"desc": "ManuTea recenze: spočítali jsme cenu šálku ve všech velikostech balení. Jak levně ochutnat, kdy koupit půlkilo a kolik stojí doprava.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-manutea/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/manutea-homepage-2026-12.webp",
+"h1": "ManuTea recenze: půlkilo čaje se vyplatí, kilo už skoro ne",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-merinoobchod/": {
+"status": 200,
+"title": "Merinoobchod.cz recenze: icebreaker, slevy a vrácení",
+"desc": "Merinoobchod.cz recenze: stejné merino triko stojí podle barvy o 1 020 Kč víc. Jak vybrat gramáž, kolik dá věrnostní sleva a jak zboží vrátit zdarma.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-merinoobchod/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/merinoobchod-homepage-2026-12.webp",
+"h1": "Merinoobchod.cz recenze: stejné triko icebreaker za 1 529, nebo 2 549 Kč",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }

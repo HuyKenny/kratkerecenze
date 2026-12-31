@@ -1293,5 +1293,21 @@
  "t-led": {
   "u": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=9daee479",
   "r": "5663"
+ },
+ "kabelka": {
+  "u": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=57bf721f",
+  "r": "5664"
+ },
+ "ministerstvo-hracek": {
+  "u": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=bfe5db0e",
+  "r": "5665"
+ },
+ "manutea": {
+  "u": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=574a1dd3",
+  "r": "5666"
+ },
+ "merinoobchod": {
+  "u": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=e84cd8e4",
+  "r": "5667"
  }
 }
