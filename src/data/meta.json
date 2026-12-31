@@ -8778,5 +8778,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-mikov/": {
+"status": 200,
+"title": "Mikov recenze: nože, Rybička, broušení a akční sady",
+"desc": "Mikov recenze: kdy se vyplatí poslat nože na broušení, jaký nůž vybrat a proč akční sada RUBY nemusí být výhodná. Ceny, doprava a vrácení.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-mikov/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/mikov-homepage-2026-12.webp",
+"h1": "Mikov recenze: nabrousit Rybičku poštou stojí víc než dvě nové",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-little-shoes/": {
+"status": 200,
+"title": "Little Shoes recenze: barefoot boty, velikosti a vrácení",
+"desc": "Little Shoes recenze: spočítali jsme, za kolik měsíců dítě vyroste ze zimních bot. Která značka sedne na jakou nohu, kolik stojí doprava a vrácení.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-little-shoes/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/little-shoes-homepage-2026-12.webp",
+"h1": "Little Shoes recenze: jak dlouho dítěti vydrží boty a která značka mu padne",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-cubenest/": {
+"status": 200,
+"title": "Cubenest recenze: nabíječky, MagSafe a vrácení",
+"desc": "Cubenest recenze: 21 výrobků jsme porovnali s Datartem. Kterou nabíječku vybrat k iPhonu a MacBooku a co skutečně znamená 90 dní na vrácení.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-cubenest/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/cubenest-homepage-2026-12.webp",
+"h1": "Cubenest recenze: 90 dní na vrácení ano, peníze ale dostanete jen prvních 14",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-outdoormarket/": {
+"status": 200,
+"title": "OutdoorMarket recenze: ceny, velikosti a vrácení",
+"desc": "OutdoorMarket recenze: boty La Sportiva, Altra a bundy Trimm jsme porovnali s Hudym a výrobcem. Co čekat od dopravy, velikostí a delšího vrácení.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-outdoormarket/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/outdoormarket-homepage-2026-12.webp",
+"h1": "OutdoorMarket recenze: sedm kusů výbavy vyšlo o čtvrtinu levněji než jinde",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
