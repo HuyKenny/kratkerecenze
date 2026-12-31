@@ -9050,5 +9050,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-fjallraven-shop-cz/": {
+"status": 200,
+"title": "Fjallraven-shop.cz recenze: Kånken, ceny, vrácení",
+"desc": "Fjallraven-shop.cz recenze: který batoh Kånken vybrat, kolik stojí litr objemu, na které barvy platí sleva a jak funguje vrácení a doprava.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-fjallraven-shop-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/fjallraven-homepage-2026-12.webp",
+"h1": "Fjällräven recenze: sleva na Kånken platí jen na 4 barvy z 31",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-olpran/": {
+"status": 200,
+"title": "Olpran recenze: dětská kola, elektrokola, záruka",
+"desc": "Olpran recenze: srovnali jsme váhu a velikosti dětských kol, elektrokolo Watt za 16 990 Kč, dopravu a podmínku, bez které přijdete o záruku.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-olpran/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/olpran-homepage-2026-12.webp",
+"h1": "Olpran recenze: dětská kola podle výšky a elektrokolo za 16 990 Kč",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-sevt-cz/": {
+"status": 200,
+"title": "SEVT.cz recenze: ceny, doprava a kdy se vyplatí",
+"desc": "SEVT.cz recenze: školní a kancelářské potřeby, srovnání cen kalendářů s Officeem, doprava od 69 Kč, vrácení a provoz po Novém roce.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-sevt-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/sevt-homepage-2026-12.webp",
+"h1": "SEVT.cz recenze: stejná modelína za 31 i za 90 Kč",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-keramikaeshop-cz/": {
+"status": 200,
+"title": "Keramikaeshop.cz recenze: olla, zelák a hrnky",
+"desc": "Keramikaeshop.cz recenze: která zavlažovací olla se vyplatí, čím se liší zelák od kimchi dózy, dodací lhůty a vrácení ruční keramiky.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-keramikaeshop-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2026/12/keramikaeshop-homepage-2026-12.webp",
+"h1": "Keramikaeshop.cz recenze: velká olla vyjde levněji než malá",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }

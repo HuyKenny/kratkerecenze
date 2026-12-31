@@ -1325,5 +1325,21 @@
  "kreativni-svet": {
   "u": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=7f9d7c50",
   "r": "5671"
+ },
+ "fjallraven-shop": {
+  "u": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=d9ef0e56",
+  "r": "5672"
+ },
+ "olpran": {
+  "u": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=f93a0993",
+  "r": "5673"
+ },
+ "sevt": {
+  "u": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=22691232",
+  "r": "5674"
+ },
+ "keramikaeshop": {
+  "u": "https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=f6109114",
+  "r": "5675"
  }
 }
