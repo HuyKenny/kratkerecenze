@@ -1,0 +1,135 @@
+{
+ "id": 5704,
+ "path": "/recenze-minirenta-cz/",
+ "title": "MiniRenta.cz recenze: výsledky, kontrola tiketu a skutečné šance",
+ "date": "2027-01-01T12:03:28Z",
+ "modified": "2027-01-01T12:03:28Z",
+ "cover": {
+  "src": "/wp-content/uploads/2027/01/minirenta-homepage-2027-01.webp",
+  "alt": "MiniRenta.cz: úvodní stránka webu, stav k 1. 1. 2027",
+  "w": 1100,
+  "h": 688
+ },
+ "nazev": "MiniRenta.cz",
+ "cats": [
+  108
+ ],
+ "tags": [],
+ "skore": null,
+ "shrnuti": "Rychlé výsledky, srozumitelný archiv a kontrola tiketu, která v našem testu počítala správně. Návratnost ale web uvádí dvěma různými čísly a po prohře nabízí další sázku. Výhru vždy ověřte u provozovatele.",
+ "klady": [
+  "Kontrola tiketu označila zásahy správně",
+  "Šance odpovídají našemu výpočtu",
+  "Archiv losování jde stáhnout",
+  "Výsledky bez registrace"
+ ],
+ "zapory": [
+  "Návratnost 60 % a 65,7 % bez vysvětlení",
+  "Po prohře láká na další sázku",
+  "Statistiky můžou budit falešnou naději",
+  "Archiv začíná až v září 2026"
+ ],
+ "kriteria": [],
+ "zdroj": "reserse",
+ "odkaz": "https://minirenta.cz/",
+ "toc": [
+  [
+   "kontrola-tiketu-v-praxi",
+   "Kontrola tiketu v praxi"
+  ],
+  [
+   "skutecne-sance",
+   "Skutečné šance"
+  ],
+  [
+   "nesrovnalost-na-kterou-si-dejte-pozor",
+   "Nesrovnalost, na kterou si dejte pozor"
+  ],
+  [
+   "statistiky-cisel-nic-nepredpovi",
+   "Statistiky čísel nic nepředpoví"
+  ],
+  [
+   "reklama-hned-vedle-vysledku",
+   "Reklama hned vedle výsledků"
+  ],
+  [
+   "jak-si-drzet-hranici",
+   "Jak si držet hranici"
+  ],
+  [
+   "spolecne-sazeni-v-praci-nebo-v-rodine",
+   "Společné sázení v práci nebo v rodině"
+  ],
+  [
+   "kolik-stoji-zvyk",
+   "Kolik stojí zvyk"
+  ],
+  [
+   "kde-jsou-oficialni-vysledky",
+   "Kde jsou oficiální výsledky"
+  ],
+  [
+   "dan-z-vyhry",
+   "Daň z výhry"
+  ],
+  [
+   "co-bychom-zlepsili",
+   "Co bychom zlepšili"
+  ]
+ ],
+ "body": "<p><a href=\"https://minirenta.cz/\" rel=\"nofollow noopener\" target=\"_blank\">MiniRenta.cz</a> ukazuje výsledky loterie Mini Renta a zkontroluje vám tiket. Sázky neprodává. Kontrolu jsme vyzkoušeli a šance sami přepočítali. <strong>Z desetikoruny se podle výher uvedených na webu vrátí v průměru 6,01 Kč.</strong> Herní plán, na který se web odvolává, mluví o 65,7 %. Ten rozdíl stránka nevysvětluje.</p><p>Ověřeno 1. 1. 2027. Článek je informační, k sázení nevybízí. Nic jsme nevsadili.</p><div class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Co web dělá</td><td>výsledky, archiv, statistiky a kontrola tiketu</td></tr><tr><td>Archiv</td><td>od 6. 9. 2026, ke stažení jako tabulka</td></tr><tr><td>Cena</td><td>zdarma, bez registrace</td></tr><tr><td>Prodej sázek</td><td>žádný, loterii provozuje Allwyn</td></tr><tr><td>Cena sloupce v loterii</td><td>10 Kč</td></tr><tr><td>Věk</td><td>hrát smí jen dospělí</td></tr></tbody></table></div><h2 id=\"kontrola-tiketu-v-praxi\">Kontrola tiketu v praxi</h2><p>Vybrali jsme losování z 31. prosince 2026 a zadali čísla 1 až 7. Padla čísla 4, 5, 6, 10, 16, 17 a 20. Web správně označil tři zásahy a napsal výhru 10 Kč. Potom jsme zadali sedm čísel, z nichž nepadlo žádné, a dostali jsme odpověď, že nejde o výhru.</p><p>Ovládání zvládne i člověk, který obvykle chodí s tiketem do trafiky. <strong>Rozhoduje ale vždy jen Allwyn.</strong> Tiket proto nevyhazujte, dokud ho neověříte v prodejně, v aplikaci nebo na oficiálním webu.</p><figure><img alt=\"MiniRenta.cz: kontrola tiketu se třemi uhodnutými čísly, stav k 1. 1. 2027\" decoding=\"async\" height=\"688\" loading=\"lazy\" src=\"/wp-content/uploads/2027/01/minirenta-tiket-2027-01.webp\" width=\"1100\"/></figure><h2 id=\"skutecne-sance\">Skutečné šance</h2><div class=\"tabulka\"><table><thead><tr><th>Uhodnuto</th><th>Výhra</th><th>Šance na sloupec</th></tr></thead><tbody><tr><td>7 čísel</td><td>1 000 Kč denně na rok</td><td>1 : 346 104</td></tr><tr><td>6 čísel</td><td>1 000 Kč</td><td>1 : 2 908</td></tr><tr><td>5 čísel</td><td>100 Kč</td><td>1 : 121</td></tr><tr><td>4 čísla</td><td>20 Kč</td><td>1 : 15</td></tr><tr><td>3 čísla</td><td>10 Kč</td><td>1 : 4</td></tr></tbody></table></div><p>Tabulku jsme ověřili vlastním výpočtem a sedí. Nějakou výhru má zhruba každý třetí sloupec. Tři uhodnutá čísla vám ale vrátí jen vsazenou desetikorunu, takže nejčastější „výhra“ znamená nulu.</p><p>Kdo vsadí jeden sloupec denně, čekal by na hlavní výhru v průměru 948 let. <strong>Za rok dá 3 650 Kč a podle uvedených výher se mu v průměru vrátí o 1 458 Kč méně.</strong> Průměr navíc zvedá renta, kterou skoro nikdo nedostane. Běžný hráč proto prodělá víc.</p><h2 id=\"nesrovnalost-na-kterou-si-dejte-pozor\">Nesrovnalost, na kterou si dejte pozor</h2><p>Výhry 10, 20, 100, 1 000 a 365 000 Kč dávají dohromady návratnost 60 %, ne 65,7 %. Web obě čísla uvádí kousek od sebe a nevysvětluje, kde se zbytek bere. Může jít o výhru, kterou tabulka neobsahuje, nebo o zaokrouhlení v herním plánu. My jsme to u Allwynu ověřit nedokázali, jeho stránky s výsledky se nám automaticky nenačetly.</p><p>Praktický závěr je prostý: výherní pořadí si přečtěte v aktuálním herním plánu na webu provozovatele. Platí jen ten.</p><figure><img alt=\"MiniRenta.cz: tabulka výher a pravděpodobností v loterii Mini Renta, stav k 1. 1. 2027\" decoding=\"async\" height=\"688\" loading=\"lazy\" src=\"/wp-content/uploads/2027/01/minirenta-vyhry-2027-01.webp\" width=\"1100\"/></figure><h2 id=\"statistiky-cisel-nic-nepredpovi\">Statistiky čísel nic nepředpoví</h2><p>Web ukazuje, že dvojka padla za 116 losování 42krát a patnáctka jen 24krát. Je to zajímavé, pro další tah to ale nemá význam. Losování si minulost nepamatuje. „Horká“ i „studená“ čísla mají zítra stejnou šanci.</p><p>Totéž platí pro generátor. Náhodný tip není horší než narozeniny vašich dětí. Má dokonce drobnou výhodu: kdyby rentu vyhrálo víc lidí najednou, budete se o ni nejspíš dělit s méně lidmi.</p><h2 id=\"reklama-hned-vedle-vysledku\">Reklama hned vedle výsledků</h2><p>Web žije z provizí a pod kontrolou tiketu má výrazné tlačítko na další sázku. Objeví se i ve chvíli, kdy jste nic neuhodli, s otázkou, jestli nechcete zkusit další tiket. <strong>To se nám nelíbí.</strong> Zrovna po prohře je pozvánka k další sázce to poslední, co člověk potřebuje. Odkazy jsou označené jako reklama a doplněné varováním, na první pohled ale hraje hlavní roli tlačítko.</p><h2 id=\"jak-si-drzet-hranici\">Jak si držet hranici</h2><ol><li>Určete si částku na měsíc a berte ji jako cenu zábavy, ne investici.</li><li>Předplatné si zapište do výdajů, jinak na něj zapomenete.</li><li>Prohru nikdy nedohánějte větší sázkou.</li><li>Nesázejte z peněz na nájem, jídlo ani splátky.</li><li>Výhru nejdřív vyberte, teprve potom přemýšlejte, co s ní.</li></ol><p><strong>Hazard je jen pro lidi starší 18 let a může způsobit závislost.</strong> Když hrajete déle, než jste chtěli, půjčujete si nebo o hraní lžete, zavolejte na Národní linku pro odvykání 800 350 000. Je zdarma. Zápisem do rejstříku vyloučených osob si můžete sami zablokovat přístup ke všem legálním provozovatelům.</p><h2 id=\"spolecne-sazeni-v-praci-nebo-v-rodine\">Společné sázení v práci nebo v rodině</h2><p>Skupinová sázka pro zábavu umí udělat zlou krev ve chvíli, kdy opravdu něco vyjde. Sepište proto na papír, kdo se účastní, kolik dal a jak se výhra dělí. Tiket vyfoťte a pošlete všem ještě před losováním. <strong>Kdo se neúčastní, toho nepřemlouvejte.</strong> Může mít důvod, o kterém nechce mluvit.</p><p>Dětem tiket jako dárek nedávejte. Kupovat si sázky nesmějí a učí je to, že peníze přijdou náhodou.</p><h2 id=\"kolik-stoji-zvyk\">Kolik stojí zvyk</h2><p>Jeden sloupec denně vypadá nevinně. Za pět let je to ale přes osmnáct tisíc korun. Zkuste si stejnou částku posílat na spořicí účet a na konci roku se podívejte, co by vás potěšilo víc.</p><h2 id=\"kde-jsou-oficialni-vysledky\">Kde jsou oficiální výsledky</h2><p>U provozovatele loterie, tedy u Allwynu, dříve Sazky. Jak funguje, píšeme v <a href=\"/recenze-sazka-cz-nejvetsi-ceska-loterijni-a-sazkova-platforma-ktera-prinasi-zabavu-i-sanci-na-milionove-vyhry/\">recenzi Sazky</a>. Web MiniRenta.cz se hodí jako rychlý přehled a archiv. Výhru z něj ale nikdo nevyplatí a při sporu se na něj nemůžete odvolat.</p><h2 id=\"dan-z-vyhry\">Daň z výhry</h2><p>Drobné výhry vás zajímat nemusí, u velkých se ale pravidla mění. Než peníze utratíte, ověřte si aktuální hranici osvobození na webu Finanční správy nebo se zeptejte daňového poradce. U renty rozhoduje i to, jestli ji čerpáte postupně, nebo najednou.</p><h2 id=\"co-bychom-zlepsili\">Co bychom zlepšili</h2><p>Vysvětlit rozdíl v návratnosti, odstranit tlačítko k další sázce po prohře a k výsledku přidat odkaz na oficiální stránku konkrétního losování. Návštěvník by tak měl druhou kontrolu na jedno kliknutí.</p>",
+ "nase": true,
+ "faq": [
+  [
+   "Můžu na MiniRenta.cz vsadit?",
+   "Ne. Web jen ukazuje výsledky. Loterii provozuje Allwyn a hrát smí pouze dospělí."
+  ],
+  [
+   "Jaká je šance na rentu?",
+   "Jedna ku 346 104 na jeden sloupec."
+  ],
+  [
+   "Vyplatí se Mini Renta?",
+   "Ne, v dlouhodobém průměru prodělává každý hráč. Berte ji nanejvýš jako zábavu."
+  ],
+  [
+   "Pomůžou mi statistiky čísel?",
+   "Ne. Každé losování je nezávislé a všechna čísla mají stejnou šanci."
+  ],
+  [
+   "Stačí kontrola tiketu na webu?",
+   "Jako první informace ano. Rozhoduje ale ověření u Allwynu."
+  ],
+  [
+   "Kdo web provozuje?",
+   "Stejný tým jako Krátké recenze, proto webu nedáváme známku."
+  ]
+ ],
+ "zdroje": [
+  [
+   "MiniRenta.cz, výsledky (1. 1. 2027)",
+   "https://minirenta.cz/"
+  ],
+  [
+   "MiniRenta.cz, kontrola tiketu (1. 1. 2027)",
+   "https://minirenta.cz/kontrola-tiketu/"
+  ],
+  [
+   "MiniRenta.cz, výhry a šance (1. 1. 2027)",
+   "https://minirenta.cz/vyhry/"
+  ],
+  [
+   "MiniRenta.cz, o webu (1. 1. 2027)",
+   "https://minirenta.cz/o-webu/"
+  ],
+  [
+   "Allwyn (1. 1. 2027)",
+   "https://www.allwyn.cz/"
+  ]
+ ],
+ "porovnani": [
+  "recenze-sazka-cz-nejvetsi-ceska-loterijni-a-sazkova-platforma-ktera-prinasi-zabavu-i-sanci-na-milionove-vyhry"
+ ],
+ "overeno": "2027-01-01"
+}

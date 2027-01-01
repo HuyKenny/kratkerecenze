@@ -9593,5 +9593,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-minirenta-cz/": {
+"status": 200,
+"title": "MiniRenta.cz recenze: výsledky a kontrola tiketu",
+"desc": "MiniRenta.cz recenze: vyzkoušeli jsme kontrolu tiketu a přepočítali šance v loterii Mini Renta. Kolik se v průměru vrátí a proč tiket ověřit ještě jednou.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-minirenta-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/minirenta-homepage-2027-01.webp",
+"h1": "MiniRenta.cz recenze: výsledky, kontrola tiketu a skutečné šance",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-sportstreamy-cz/": {
+"status": 200,
+"title": "SportStreamy recenze: kde je háček u přenosů",
+"desc": "SportStreamy recenze: web sám nic nevysílá, vede k přenosům u sázkových kanceláří. Co je potřeba k přehrání, co je zdarma bez účtu a na co si dát pozor.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-sportstreamy-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/sportstreamy-homepage-2027-01.webp",
+"h1": "SportStreamy recenze: opravdu živé přenosy zdarma?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-freespiny-eu/": {
+"status": 200,
+"title": "FreeSpiny.eu recenze: kontrola podmínek bonusů",
+"desc": "FreeSpiny.eu recenze: web eviduje 126 nabídek, ověřených podmínek měl ale v den kontroly nula. Co z něj jde využít a jak si spočítat cenu spinů.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-freespiny-eu/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/freespiny-homepage-2027-01.webp",
+"h1": "FreeSpiny.eu recenze: kolik nabídek je opravdu ověřených?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-casinoportal-cz/": {
+"status": 200,
+"title": "Casinoportal.cz recenze: co o casinech opravdu ví",
+"desc": "Casinoportal.cz recenze: srovnání 24 legálních casin uvádí u údajů zdroj a datum. Vyzkoušeli jsme kalkulačku a našli, kde informace chybí nebo zestárly.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-casinoportal-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/casinoportal-homepage-2027-01.webp",
+"h1": "Casinoportal.cz recenze: srovnání casin bez známek",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
