@@ -1,0 +1,132 @@
+{
+ "id": 5691,
+ "path": "/recenze-slozpc-cz/",
+ "title": "SložPC recenze: postaví konfigurátor počítač bez chyb?",
+ "date": "2027-01-01T11:05:37Z",
+ "modified": "2027-01-01T11:05:37Z",
+ "cover": {
+  "src": "/wp-content/uploads/2027/01/slozpc-homepage-2027-01.webp",
+  "alt": "SložPC: úvodní stránka webu, stav k 1. 1. 2027",
+  "w": 1100,
+  "h": 688
+ },
+ "nazev": "SložPC",
+ "cats": [
+  83
+ ],
+ "tags": [],
+ "skore": null,
+ "shrnuti": "Silný nástroj pro každého, kdo skládá počítač a bojí se, že díly nebudou pasovat. Chybu v chlazení poznal sám. Ceny jednoho obchodu byly staré, proto si je před nákupem ověřte v košíku.",
+ "klady": [
+  "Upozornil na slabý chladič i při správné patici",
+  "Ceny Tery a Comforu seděly všechny",
+  "FPS jen ze zveřejněných testů",
+  "Umí spočítat nákup v jednom až dvou obchodech"
+ ],
+ "zapory": [
+  "U BScomu nesedělo pět ze sedmi cen",
+  "Nejlevnější volba nabídla jen 8 GB paměti",
+  "FPS platí pro silnější procesor",
+  "U části dílů chybí údaje a kompatibilitu neověří"
+ ],
+ "kriteria": [],
+ "zdroj": "reserse",
+ "odkaz": "https://slozpc.cz/",
+ "toc": [
+  [
+   "slozili-jsme-herni-pocitac",
+   "Složili jsme herní počítač"
+  ],
+  [
+   "kontrola-cen-u-obchodu",
+   "Kontrola cen u obchodů"
+  ],
+  [
+   "pruvodce-nebo-volna-stavba",
+   "Průvodce, nebo volná stavba?"
+  ],
+  [
+   "fps-bez-vymyslenych-cisel",
+   "FPS bez vymyšlených čísel"
+  ],
+  [
+   "kam-dat-penize-v-hernim-pocitaci",
+   "Kam dát peníze v herním počítači"
+  ],
+  [
+   "co-znamena-nelze-overit",
+   "Co znamená „nelze ověřit“"
+  ],
+  [
+   "jeden-balik-nebo-pet",
+   "Jeden balík, nebo pět?"
+  ],
+  [
+   "kdy-si-pocitac-neskladat",
+   "Kdy si počítač neskládat"
+  ],
+  [
+   "z-ceho-web-zije",
+   "Z čeho web žije"
+  ]
+ ],
+ "body": "<p><a href=\"https://slozpc.cz/\" rel=\"nofollow noopener\" target=\"_blank\">SložPC</a> pomáhá složit počítač z dílů, které k sobě pasují, a porovnává jejich ceny. Vybrali jsme osm druhů dílů pro herní sestavu. <strong>Konfigurátor sám upozornil, že zvolený chladič na procesor nestačí.</strong> Z 16 cen ověřených u obchodů jich 11 sedělo a pět ne, všech pět u jednoho prodejce.</p><p>Test jsme dělali 1. 1. 2027. Počítač jsme nekoupili.</p><div class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Komponenty</td><td>4 317</td></tr><tr><td>Kategorie</td><td>16, od procesorů po headsety</td></tr><tr><td>Ceny</td><td>obnovují se jednou denně</td></tr><tr><td>Kontrola</td><td>patice, paměti, chladič, zdroj, rozměry skříně</td></tr><tr><td>Údaje o FPS</td><td>převzaté z testů, s uvedeným zdrojem</td></tr><tr><td>Registrace</td><td>není potřeba</td></tr></tbody></table></div><h2 id=\"slozili-jsme-herni-pocitac\">Složili jsme herní počítač</h2><p>Začali jsme procesorem Ryzen 5 7600X a grafikou RTX 5060. Ostatní díly jsme brali nejlevnější, které nám konfigurátor nabídl jako vhodné. Bez disku vyšla sestava na 22 723 Kč a s odhadem spotřeby 305 W.</p><div class=\"tabulka\"><table><thead><tr><th>Díl</th><th>Co jsme vybrali</th></tr></thead><tbody><tr><td>Procesor</td><td>AMD Ryzen 5 7600X</td></tr><tr><td>Základní deska</td><td>MSI PRO A620AM-B EVO</td></tr><tr><td>Paměť</td><td>Patriot DDR5, 1× 8 GB</td></tr><tr><td>Grafika</td><td>Zotac GeForce RTX 5060 8 GB</td></tr><tr><td>Chladič</td><td>Arctic Alpine 23 CO</td></tr><tr><td>Zdroj</td><td>ASRock PRO 650 W</td></tr><tr><td>Skříň</td><td>VeinX ID02A</td></tr></tbody></table></div><p>U chladiče se objevilo varování: výrobce uvádí výkon 100 W, procesor ale potřebuje 105 W a při zátěži může zpomalit. <strong>Přesně tohle začátečník sám nepozná.</strong> Patice seděla, a přesto by počítač nejel naplno.</p><p>Na jednu věc nás naopak neupozornil dost důrazně. Jeden modul paměti 8 GB je na nové hry málo. Kdo skládá podle nejnižší ceny, dostane funkční, ale špatně vyvážený počítač. Berte aspoň dva moduly po 8 GB, raději 2× 16 GB.</p><figure><img alt=\"SložPC: volný konfigurátor s vybranými díly, cenou sestavy a upozorněním na chladič, stav k 1. 1. 2027\" decoding=\"async\" height=\"688\" loading=\"lazy\" src=\"/wp-content/uploads/2027/01/slozpc-sestava-2027-01.webp\" width=\"1100\"/></figure><h2 id=\"kontrola-cen-u-obchodu\">Kontrola cen u obchodů</h2><p>Devět cen z obchodů Tera a Comfor sedělo na korunu. Problém měl BScom, kde neseděla pětice ze sedmi:</p><div class=\"tabulka\"><table><thead><tr><th>Díl</th><th>BScom na SložPC</th><th>BScom v obchodě</th></tr></thead><tbody><tr><td>Radeon RX 9070 XT Gigabyte Gaming OC</td><td>25 402 Kč</td><td>28 612 Kč</td></tr><tr><td>Radeon RX 9070 Sapphire Pulse</td><td>22 435 Kč</td><td>28 679 Kč</td></tr><tr><td>Ryzen 5 9600X</td><td>4 761 Kč</td><td>5 079 Kč</td></tr><tr><td>Ryzen 5 7600X</td><td>4 227 Kč</td><td>4 473 Kč</td></tr><tr><td>Ryzen 5 5600</td><td>3 647 Kč</td><td>3 687 Kč</td></tr><tr><td>paměť Kingston Fury 32 GB</td><td>20 118 Kč</td><td>20 118 Kč</td></tr><tr><td>Core i5-14400F</td><td>4 147 Kč</td><td>4 147 Kč</td></tr></tbody></table></div><p>Největší rozdíl byl 6 244 Kč u grafické karty. V žádném z případů nebyl BScom nejlevnější, takže výběr nejlepší ceny to nezkazilo. Zkreslilo to ale dojem, že je karta levná i jinde. Nabídky Smarty, Alzy a Allegra jsme automaticky ověřit nemohli, cenu si zkontrolujte po kliknutí.</p><h2 id=\"pruvodce-nebo-volna-stavba\">Průvodce, nebo volná stavba?</h2><p>Web má dva způsoby. Průvodce se zeptá na využití, rozpočet, rozlišení monitoru a hru, a potom jde díl po dílu. Volný konfigurátor nechá výběr na vás a jen schovává to, co nepasuje. <strong>Pro první počítač začněte průvodcem.</strong> Zkušenější ocení tabulku se všemi díly.</p><p>Než cokoliv koupíte, přečtěte si <a href=\"https://slozpc.cz/navod/jak-slozit-pc/\" rel=\"noopener\" target=\"_blank\">návod, jak počítač složit</a>. Zjistíte, jestli si na montáž troufnete a jaké nářadí potřebujete.</p><figure><img alt=\"SložPC: detail procesoru AMD Ryzen 5 9600X s cenou ze sedmi obchodů, stav k 1. 1. 2027\" decoding=\"async\" height=\"688\" loading=\"lazy\" src=\"/wp-content/uploads/2027/01/slozpc-karta-2027-01.webp\" width=\"1100\"/></figure><h2 id=\"fps-bez-vymyslenych-cisel\">FPS bez vymyšlených čísel</h2><p>U grafik web ukazuje, kolik snímků za sekundu dosáhly ve hrách. Čísla přebírá z německého ComputerBase a neodhaduje je. Má to háček. Testy běžely s výkonným procesorem Ryzen 7 9800X3D a zapnutým upscalingem. <strong>S levnějším procesorem uvidíte čísla nižší.</strong> Používejte je k porovnání karet, ne jako slib pro váš počítač.</p><h2 id=\"kam-dat-penize-v-hernim-pocitaci\">Kam dát peníze v herním počítači</h2><p>Nejvíc rozhoduje grafická karta. Procesor střední třídy s ní na hraní obvykle stačí, peníze ušetřené na dražším modelu dejte raději do paměti a disku. U disku nekupujte 128 GB jen proto, že je v seznamu první. Jedna velká hra zabere i přes 100 GB, rozumné minimum je 1 TB.</p><p><strong>Na zdroji nešetřete.</strong> Konfigurátor doporučil 600 W a my vybrali 650 W, rezerva je tedy v pořádku. U monitoru myslete na rozlišení: karta, která stačí na Full HD, se ve 4K zadýchá.</p><h2 id=\"co-znamena-nelze-overit\">Co znamená „nelze ověřit“</h2><p>U některých dílů web přizná, že mu chybí údaj, třeba zda je v krabici s procesorem chladič. Zelené zaškrtnutí pak nedá. Je to lepší než tichý odhad, jen to neberte jako zákaz. Údaj dohledejte u výrobce nebo v popisu obchodu a teprve potom se rozhodněte.</p><h2 id=\"jeden-balik-nebo-pet\">Jeden balík, nebo pět?</h2><p>Nejlevnější součet často znamená nákup ve více obchodech. Každý má svou dopravu, termín a reklamaci. SložPC umí spočítat i variantu s nejvýše dvěma prodejci. U sestavy kolem 25 tisíc bychom kvůli pár stovkám nedělili nákup na pět balíků.</p><ol><li>Uložte si odkaz na sestavu.</li><li>Zkontrolujte ceny v košících, hlavně u grafiky a pamětí.</li><li>Ověřte délku grafiky a výšku chladiče proti skříni.</li><li>Objednejte vše tak, aby díly dorazily ve stejném týdnu.</li><li>Otestujte počítač do 14 dnů, dokud jde zboží vrátit.</li></ol><h2 id=\"kdy-si-pocitac-neskladat\">Kdy si počítač neskládat</h2><p>Když chcete jednu záruku na celek a nikoho, kdo by hledal vadný díl. Hotový počítač bývá dražší o práci, ušetří vám však večer a nervy. Web má i přehled hotových sestav. Kdo hraje jen občas, ať zváží ruční konzoli nebo PlayStation.</p><div class=\"tabulka\"><table><thead><tr><th>Co chcete</th><th>Kde začít</th></tr></thead><tbody><tr><td>Herní PC podle vlastního výběru</td><td>SložPC</td></tr><tr><td>Hotový počítač s montáží</td><td><a href=\"/recenze-mironet-cz/\">Mironet</a></td></tr><tr><td>Hraní na gauči a na cestách</td><td><a href=\"/recenze-na-steam-deck-nelituji-ani-koruny-idealni-terapie-pro-vytizeneho-hrace/\">Steam Deck</a></td></tr><tr><td>Jen nový disk do starého počítače</td><td><a href=\"/solidigm-p41-plus-2-tb-recenze-levny-prostorny-a-rychly-ssd/\">levný SSD 2 TB</a></td></tr></tbody></table></div><h2 id=\"z-ceho-web-zije\">Z čeho web žije</h2><p>Z provizí obchodů. Nabídky řadí podle ceny a provize podle webu pořadí nemění. V našich příkladech to odpovídalo, nahoře byla vždy nejnižší uvedená částka. U Allegra počítejte s tím, že prodává jednotlivý prodejce, ne samotné tržiště.</p>",
+ "nase": true,
+ "faq": [
+  [
+   "Prodává SložPC počítače?",
+   "Ne. Porovná ceny a díly koupíte v jednotlivých obchodech."
+  ],
+  [
+   "Pozná, že díly k sobě nepasují?",
+   "Ano, kontroluje například patici, paměti, chladič, zdroj a skříň. Když údaj chybí, napíše, že shodu ověřit nelze."
+  ],
+  [
+   "Jsou ceny aktuální?",
+   "Obnovují se denně. V testu sedělo 11 z 16, neseděly nabídky jednoho obchodu."
+  ],
+  [
+   "Poradí, kolik FPS budu mít?",
+   "Ukáže výsledky z nezávislých testů. Ve vašem počítači mohou být nižší."
+  ],
+  [
+   "Zvládne to začátečník?",
+   "Výběr dílů s průvodcem ano. Na montáž si vyhraďte večer a řiďte se návodem."
+  ],
+  [
+   "Kdo web provozuje?",
+   "Stejný tým jako Krátké recenze, proto web neznámkujeme."
+  ]
+ ],
+ "zdroje": [
+  [
+   "SložPC, volný konfigurátor (1. 1. 2027)",
+   "https://slozpc.cz/konfigurator/volny/"
+  ],
+  [
+   "SložPC, jak porovnává ceny (1. 1. 2027)",
+   "https://slozpc.cz/metodika-cen/"
+  ],
+  [
+   "SložPC, zdroje FPS (1. 1. 2027)",
+   "https://slozpc.cz/metodika-fps/"
+  ],
+  [
+   "BScom, Radeon RX 9070 (1. 1. 2027)",
+   "https://www.bscom.cz/sapphire-pulse-amd-radeon-rx-9070-gaming-16g-11349-03-20g-11349-03-20g_d2362701/"
+  ],
+  [
+   "Tera, Ryzen 5 9600X (1. 1. 2027)",
+   "https://www.tera.cz/amd-ryzen-5-9600x_d1351835.html"
+  ],
+  [
+   "Comfor, Kingston Fury (1. 1. 2027)",
+   "https://www.comfor.cz/kingston-fury-beast-expo-ddr5-32gb-6000mhz-cl30-1x32gb-black"
+  ]
+ ],
+ "porovnani": [
+  "recenze-mironet-cz",
+  "solidigm-p41-plus-2-tb-recenze-levny-prostorny-a-rychly-ssd"
+ ],
+ "overeno": "2027-01-01"
+}

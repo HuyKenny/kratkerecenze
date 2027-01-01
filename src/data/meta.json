@@ -9321,5 +9321,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-uverko-cz/": {
+"status": 200,
+"title": "Úvěrko.cz recenze: test RPSN a kalkulaček půjček",
+"desc": "Úvěrko.cz recenze: RPSN šesti poskytovatelů jsme ověřili u zdroje a přepočítali kalkulačky. Jedna z nich v oddlužení počítá s nesprávnou dobou.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-uverko-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/uverko-homepage-2027-01.webp",
+"h1": "Úvěrko.cz recenze: srovnání půjček a kalkulačky v testu",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-expirovane-cz/": {
+"status": 200,
+"title": "Expirované.cz recenze: najdete tu volnou doménu?",
+"desc": "Expirované.cz recenze: stav domén jsme porovnali s registrem CZ.NIC. Proč „dostupná“ ještě neznamená volná, kolik stojí aukce a co ověřit před koupí.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-expirovane-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/expirovane-homepage-2027-01.webp",
+"h1": "Expirované.cz recenze: jak hledat volnou doménu .cz",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-damenic-cz/": {
+"status": 200,
+"title": "DámeNic recenze: k čemu je falešný rozvoz jídla?",
+"desc": "DámeNic recenze: zkusili jsme objednat burger nanečisto. Jak simulace funguje, co je v ní skutečné, jestli chce osobní údaje a kolik ušetří recept.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-damenic-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/damenic-homepage-2027-01.webp",
+"h1": "DámeNic recenze: objednávka jídla, které nikdy nepřijede",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-slozpc-cz/": {
+"status": 200,
+"title": "SložPC recenze: test konfigurátoru a cen komponent",
+"desc": "SložPC recenze: v konfigurátoru jsme složili herní počítač a porovnali 16 cen komponent s obchody. Co pohlídá, kde ceny neseděly a kdo by ho měl použít.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-slozpc-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/slozpc-homepage-2027-01.webp",
+"h1": "SložPC recenze: postaví konfigurátor počítač bez chyb?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
