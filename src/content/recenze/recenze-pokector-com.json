@@ -1,0 +1,136 @@
+{
+ "id": 5702,
+ "path": "/recenze-pokector-com/",
+ "title": "Pokector recenze: kolik stojí vaše karty Pokémon?",
+ "date": "2027-01-01T11:38:43Z",
+ "modified": "2027-01-01T11:38:43Z",
+ "cover": {
+  "src": "/wp-content/uploads/2027/01/pokector-homepage-2027-01.webp",
+  "alt": "Pokector: úvodní stránka webu, stav k 1. 1. 2027",
+  "w": 1100,
+  "h": 688
+ },
+ "nazev": "Pokector",
+ "cats": [
+  123
+ ],
+ "tags": [],
+ "skore": null,
+ "shrnuti": "Přehledná evidence sbírky v češtině s poctivě uvedenými zdroji. Cena běžné karty dává smysl. U vzácných ji ale může určit jediná nabídka, proto se vždy podívejte i na nejnižší cenu a skutečné prodeje.",
+ "klady": [
+  "Celou sbírku vedete zdarma",
+  "U ceny je zdroj a datum",
+  "Export do CSV a JSON bez placení",
+  "Kalkulačka gradingu počítá správně"
+ ],
+ "zapory": [
+  "Odhad vzácné karty může stát na jediné nabídce",
+  "Koruny chybí",
+  "Eurové ceny byly dva týdny staré",
+  "Stav karty se do hodnoty nepočítá"
+ ],
+ "kriteria": [],
+ "zdroj": "reserse",
+ "odkaz": "https://pokector.com/cs",
+ "toc": [
+  [
+   "co-ukaze-stranka-karty",
+   "Co ukáže stránka karty"
+  ],
+  [
+   "kdy-odhadu-neverit",
+   "Kdy odhadu nevěřit"
+  ],
+  [
+   "skokani-tydne-nejsou-tip-na-investici",
+   "Skokani týdne nejsou tip na investici"
+  ],
+  [
+   "vyplati-se-poslat-kartu-k-ohodnoceni",
+   "Vyplatí se poslat kartu k ohodnocení?"
+  ],
+  [
+   "zdarma-nebo-pro",
+   "Zdarma, nebo Pro"
+  ],
+  [
+   "ceny-v-dolarech-a-cesky-trh",
+   "Ceny v dolarech a český trh"
+  ],
+  [
+   "jak-odhadnout-hodnotu-sbirky",
+   "Jak odhadnout hodnotu sbírky"
+  ],
+  [
+   "stav-karty-rozhodne-vic-nez-graf",
+   "Stav karty rozhodne víc než graf"
+  ],
+  [
+   "pojisteni-a-ulozeni",
+   "Pojištění a uložení"
+  ],
+  [
+   "deti-a-sbirani",
+   "Děti a sbírání"
+  ],
+  [
+   "kde-karty-a-hry-koupit",
+   "Kde karty a hry koupit"
+  ]
+ ],
+ "body": "<p><a href=\"https://pokector.com/cs\" rel=\"nofollow noopener\" target=\"_blank\">Pokector</a> vede sbírku karet Pokémon a ukazuje, jakou má přibližnou cenu. Evidence celé sbírky je zdarma a web mluví česky. <strong>U běžných karet je odhad užitečný. U vzácných může celou cenu určovat jediná nabídka,</strong> což jsme našli hned u několika nejdražších kousků.</p><p>Web jsme prošli 1. 1. 2027 bez registrace. Karty jsme nekupovali, neprodávali a účet jsme nezkoušeli.</p><div class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Cena</td><td>základ zdarma, Pro 40 USD za rok (3,33 USD měsíčně)</td></tr><tr><td>Zdroj cen</td><td>TCGplayer v dolarech, Cardmarket v eurech</td></tr><tr><td>Aktualizace</td><td>dolarové ceny denně</td></tr><tr><td>Karty</td><td>anglické vydání Pokémon</td></tr><tr><td>Jazyk</td><td>čeština a dalších deset jazyků</td></tr><tr><td>Bez registrace</td><td>katalog, ceny, pohyby a kalkulačka</td></tr></tbody></table></div><h2 id=\"co-ukaze-stranka-karty\">Co ukáže stránka karty</h2><p>Otevřeli jsme Charizard ex ze sady 151. Odhad byl 302,36 USD, nejlevnější nabídka 248,75 USD a cena na Cardmarketu 317,74 €. Vidíte i cenu ohodnocených kusů PSA 9 a PSA 10 a graf vývoje od července 2026. Od té doby karta zlevnila o čtvrtinu.</p><p>Web poctivě píše, odkud číslo je a kdy vzniklo. Oceňujeme i to, že kartu bez ceny nepočítá za nulu, ale přizná, že ji nezná.</p><figure><img alt=\"Pokector: stránka karty Charizard ex s cenou v dolarech, eurech a hodnocením PSA, stav k 1. 1. 2027\" decoding=\"async\" height=\"688\" loading=\"lazy\" src=\"/wp-content/uploads/2027/01/pokector-karta-2027-01.webp\" width=\"1100\"/></figure><h2 id=\"kdy-odhadu-neverit\">Kdy odhadu nevěřit</h2><p>Podívejte se na čtyři čísla: odhad, nejnižší, střední a nejvyšší nabídku. U karty Celebi ze sady Skyridge byla všechna stejná, 8 499,99 USD. <strong>To neznamená přesnou cenu, ale že někdo nabízí jeden jediný kus.</strong> Na Cardmarketu byl přitom odhad jen 1 247 €.</p><div class=\"tabulka\"><table><thead><tr><th>Karta</th><th>Odhad</th><th>Nejlevnější nabídka</th><th>Co z toho plyne</th></tr></thead><tbody><tr><td>Celebi, Skyridge</td><td>8 499,99 $</td><td>8 499,99 $</td><td>jediná nabídka, odhad nic nedokazuje</td></tr><tr><td>Copycat, reverse holo</td><td>119,99 $</td><td>18,91 $</td><td>jeden drahý prodej zvedl odhad skoro na čtyřnásobek střední nabídky</td></tr><tr><td>Charizard ex, 151</td><td>302,36 $</td><td>248,75 $</td><td>dost nabídek, odhad dává smysl</td></tr></tbody></table></div><figure><img alt=\"Pokector: karta Celebi, u které se odhad rovná jediné nabídce na trhu, stav k 1. 1. 2027\" decoding=\"async\" height=\"688\" loading=\"lazy\" src=\"/wp-content/uploads/2027/01/pokector-celebi-2027-01.webp\" width=\"1100\"/></figure><h2 id=\"skokani-tydne-nejsou-tip-na-investici\">Skokani týdne nejsou tip na investici</h2><p>Stránka s <a href=\"https://pokector.com/cs/price-movers\" rel=\"noopener\" target=\"_blank\">pohyby cen karet Pokémon</a> ukazovala v den testu růst až o 298 %. Zní to lákavě. Na prvních příčkách ale byly málo obchodované verze reverse holo, kde stačí jeden prodej. U Copycatu se zároveň prodávaly kusy od 18,91 USD.</p><p>Použijte žebříček opačně. Když vlastníte kartu, která vyskočila, zkontrolujte skutečné prodeje a zvažte, jestli ji nenabídnout.</p><h2 id=\"vyplati-se-poslat-kartu-k-ohodnoceni\">Vyplatí se poslat kartu k ohodnocení?</h2><p>Kalkulačka sečte cenu karty, poplatek PSA a poštovné. U Charizarda vyšly náklady na 347,36 USD. S hodnocením PSA 9 by zbylo 77,63 USD, s desítkou 1 202,64 USD. Výpočet jsme zkontrolovali a sedí.</p><p><strong>Důležité je, co v něm není.</strong> Nikdo vám nezaručí desítku. Ceny ohodnocených karet web bere z nabídek na eBay, ne z dokončených prodejů. A z Česka zaplatíte delší dopravu, pojištění a možná i clo. Při PSA 8 můžete skončit v minusu.</p><h2 id=\"zdarma-nebo-pro\">Zdarma, nebo Pro</h2><div class=\"tabulka\"><table><thead><tr><th>Funkce</th><th>Zdarma</th><th>Pro</th></tr></thead><tbody><tr><td>Sledování celé sbírky</td><td>ano</td><td>ano</td></tr><tr><td>Alba</td><td>3</td><td>neomezeně</td></tr><tr><td>Seznam přání</td><td>100 karet</td><td>neomezeně</td></tr><tr><td>Upozornění na cenu</td><td>3</td><td>neomezeně</td></tr><tr><td>Ohodnocené karty</td><td>10</td><td>neomezeně</td></tr><tr><td>Export dat</td><td>ano</td><td>ano</td></tr></tbody></table></div><p>Většině sběratelů stačí bezplatná verze. Cení se hlavně export do tabulky bez placení. Data tak nezůstanou uvězněná, i kdyby web skončil.</p><h2 id=\"ceny-v-dolarech-a-cesky-trh\">Ceny v dolarech a český trh</h2><p>Koruny web neumí a měny mezi sebou nepřepočítává. Český sběratel se řídí spíš Cardmarketem, odkud se u nás běžně nakupuje. Jeho ceny ale byly v den testu dva týdny staré, zatímco dolarové jen den. Před prodejem si proto cenu v eurech otevřete přímo na Cardmarketu a zvolte anglický jazyk a stav karty.</p><h2 id=\"jak-odhadnout-hodnotu-sbirky\">Jak odhadnout hodnotu sbírky</h2><ol><li>Zadejte jen karty nad deset dolarů, zbytek spočítejte hromadně.</li><li>Zvolte správnou variantu, holo a reverse holo mají jinou cenu.</li><li>U poškozené karty odhad výrazně snižte, web stav do ceny nepočítá.</li><li>Odečtěte poplatky a poštovné, při rychlém prodeji počítejte s nižší částkou.</li><li>Jednou za čtvrt roku si data exportujte.</li></ol><h2 id=\"stav-karty-rozhodne-vic-nez-graf\">Stav karty rozhodne víc než graf</h2><p>Odhady platí pro neohodnocené karty ve skoro dokonalém stavu. Ohnutý roh, bílé hrany nebo škrábanec přes obrázek dokážou cenu srazit na polovinu i níž. Kartu si prohlédněte pod lampou z obou stran a porovnejte ji s popisem stavů na Cardmarketu. <strong>Buďte přísní, kupující bude taky.</strong></p><p>Dejte pozor i na tisk. Stejný obrázek vyšel v různých sadách a cena se může lišit stokrát. Rozhoduje číslo dole na kartě a symbol sady, ne jméno Pokémona. Ve vyhledávání proto zadávejte obojí. Když si nejste jistí, zeptejte se ve sběratelské skupině dřív, než kartu prodáte. Zkušený sběratel pozná vydání z jedné dobré fotky a ušetří vám omyl, který už nejde vzít zpátky.</p><h2 id=\"pojisteni-a-ulozeni\">Pojištění a uložení</h2><p>Když sbírka přeroste několik desítek tisíc korun, podívejte se do smlouvy na domácnost, jestli kryje sběratelské předměty. Export z Pokectoru spolu s fotkami poslouží jako soupis. Karty chraňte před sluncem a vlhkem, drahé kusy patří do pevných obalů. Soupis i fotky uložte mimo byt, například do cloudu. Při krádeži nebo požáru budou mít větší cenu než samotný graf.</p><h2 id=\"deti-a-sbirani\">Děti a sbírání</h2><p>Dítěti web pomůže hlídat, které karty mu chybí do sady. Hodnotu v dolarech bychom ale nedávali na první místo. Sbírka má bavit, a když každá karta dostane cenovku, kamarádi se přestanou vyměňovat. U drahých karet si před výměnou domluvte, že rozhoduje rodič.</p><p>Starší sbírku z půdy nejdřív opatrně vložte do obalů a nečistěte ji. Setřená plocha srazí cenu víc než malé škrábnutí.</p><h2 id=\"kde-karty-a-hry-koupit\">Kde karty a hry koupit</h2><p>Nové balíčky nakoupíte u velkých hračkářství, například v <a href=\"/recenze-pompo-cz/\">Pompu</a> nebo u <a href=\"/recenze-sparkys-cz/\">Sparkys</a>. Z druhé ruky můžete hledat přes <a href=\"/recenze-aukro-cz/\">Aukro</a>. U drahého kusu chtějte fotku obou stran a rohů v dobrém světle, padělků koluje hodně.</p>",
+ "nase": true,
+ "faq": [
+  [
+   "Je Pokector zdarma?",
+   "Ano, včetně celé sbírky a exportu. Placená verze Pro ruší limity a stojí 40 USD za rok."
+  ],
+  [
+   "Odkud jsou ceny karet?",
+   "Dolarové z TCGplayeru, eurové z Cardmarketu."
+  ],
+  [
+   "Koupím tam karty?",
+   "Ne přímo. Stránky karet odkazují na eBay, část odkazů je provizních."
+  ],
+  [
+   "Umí české nebo japonské karty?",
+   "Katalog se zaměřuje na anglické vydání."
+  ],
+  [
+   "Můžu podle odhadu kartu prodat?",
+   "Berte ho jako začátek. Ověřte skutečné prodeje a odečtěte stav, poplatky a dopravu."
+  ],
+  [
+   "Kdo web provozuje?",
+   "Stejný tým jako Krátké recenze, proto bez známky."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Pokector, česká verze (1. 1. 2027)",
+   "https://pokector.com/cs"
+  ],
+  [
+   "Pokector, metodika cen (1. 1. 2027)",
+   "https://pokector.com/methodology"
+  ],
+  [
+   "Pokector, Charizard ex (1. 1. 2027)",
+   "https://pokector.com/cards/sv3pt5-199-charizard-ex"
+  ],
+  [
+   "Pokector, Celebi (1. 1. 2027)",
+   "https://pokector.com/cards/ecard3-145-celebi"
+  ],
+  [
+   "Pokector, ceník (1. 1. 2027)",
+   "https://pokector.com/cs/pricing"
+  ]
+ ],
+ "porovnani": [
+  "recenze-aukro-cz",
+  "recenze-sparkys-cz"
+ ],
+ "overeno": "2027-01-01"
+}

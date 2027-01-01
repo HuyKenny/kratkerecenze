@@ -9525,5 +9525,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-pranicky-cz/": {
+"status": 200,
+"title": "Přáničky.cz recenze: seznam přání pro celou rodinu",
+"desc": "Přáničky.cz recenze: zamluvili jsme dárek v ukázkovém seznamu a podívali se na něj očima hosta i majitele. Co je zdarma a kde se může překvapení prozradit.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-pranicky-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/pranicky-homepage-2027-01.webp",
+"h1": "Přáničky.cz recenze: seznam přání, který nikdo nepokazí?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-najdihosting-cz/": {
+"status": 200,
+"title": "NajdiHosting.cz recenze: test 12 cen hostingů",
+"desc": "NajdiHosting.cz recenze: ceny dvanácti hostingů jsme porovnali s jejich weby. Dnes seděly jen dvě. Co je na srovnání užitečné a jak hosting vybrat správně.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-najdihosting-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/najdihosting-homepage-2027-01.webp",
+"h1": "NajdiHosting.cz recenze: sedí srovnání českých hostingů?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-pokector-com/": {
+"status": 200,
+"title": "Pokector recenze: ceny a sbírka karet Pokémon",
+"desc": "Pokector recenze: prošli jsme ceny karet, kalkulačku gradingu i největší skokany týdne. Kde je odhad užitečný a kdy ho určí jediná nabídka.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-pokector-com/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/pokector-homepage-2027-01.webp",
+"h1": "Pokector recenze: kolik stojí vaše karty Pokémon?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-qrflowy-com/": {
+"status": 200,
+"title": "QRFlowy recenze: test generátoru QR kódů",
+"desc": "QRFlowy recenze: vytvořili jsme kód na web i WiFi a ověřili, že jde přečíst. Co je zdarma, za co se platí a které funkce zatím chybí.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-qrflowy-com/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/qrflowy-homepage-2027-01.webp",
+"h1": "QRFlowy recenze: QR kód zdarma, který nepřestane fungovat",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }

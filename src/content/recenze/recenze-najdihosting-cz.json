@@ -1,0 +1,136 @@
+{
+ "id": 5701,
+ "path": "/recenze-najdihosting-cz/",
+ "title": "NajdiHosting.cz recenze: sedí srovnání českých hostingů?",
+ "date": "2027-01-01T11:45:43Z",
+ "modified": "2027-01-01T11:45:43Z",
+ "cover": {
+  "src": "/wp-content/uploads/2027/01/najdihosting-homepage-2027-01.webp",
+  "alt": "NajdiHosting.cz: úvodní stránka webu, stav k 1. 1. 2027",
+  "w": 1100,
+  "h": 688
+ },
+ "nazev": "NajdiHosting.cz",
+ "cats": [
+  114
+ ],
+ "tags": [],
+ "skore": null,
+ "shrnuti": "Dobrý rozcestník a praktický nástroj na zjištění hostingu. Ceny ale zestárly, z dvanácti seděly jen dvě, a partneři jsou v tabulce nahoře. Vyberte si tu dva tři kandidáty a ceník čtěte přímo u nich.",
+ "klady": [
+  "Přehled větších i menších českých hostingů",
+  "Nástroj ukáže, kde web běží",
+  "Zveřejňuje váhy hodnocení i provize",
+  "U ceny je odkaz na zdroj"
+ ],
+ "zapory": [
+  "Ceny z června 2026, z dvanácti sedí dvě",
+  "Většinou nepíše, jestli je cena s DPH",
+  "Prvních jedenáct míst patří partnerům",
+  "Rychlost hostingů neměří"
+ ],
+ "kriteria": [],
+ "zdroj": "reserse",
+ "odkaz": "https://najdihosting.cz/",
+ "toc": [
+  [
+   "dvanact-cen-u-poskytovatelu",
+   "Dvanáct cen u poskytovatelů"
+  ],
+  [
+   "poradi-a-provize",
+   "Pořadí a provize"
+  ],
+  [
+   "zjisti-kde-web-bezi",
+   "Zjistí, kde web běží"
+  ],
+  [
+   "na-co-se-divat-misto-prvni-ceny",
+   "Na co se dívat místo první ceny"
+  ],
+  [
+   "jaky-hosting-potrebujete",
+   "Jaký hosting potřebujete"
+  ],
+  [
+   "domenu-drzte-ve-svych-rukou",
+   "Doménu držte ve svých rukou"
+  ],
+  [
+   "jak-zmenit-hosting-bez-vypadku",
+   "Jak změnit hosting bez výpadku"
+  ],
+  [
+   "priklad-kolik-stoji-prvni-rok-a-kolik-druhy",
+   "Příklad: kolik stojí první rok a kolik druhý"
+  ],
+  [
+   "pro-koho-se-hodi",
+   "Pro koho se hodí"
+  ],
+  [
+   "kdy-ma-srovnani-smysl-znovu-otevrit",
+   "Kdy má srovnání smysl znovu otevřít"
+  ]
+ ],
+ "body": "<p><a href=\"https://najdihosting.cz/\" rel=\"nofollow noopener\" target=\"_blank\">NajdiHosting.cz</a> srovnává české webhostingy podle ceny, podpory a typu webu. Zkontrolovali jsme dvanáct cen přímo u poskytovatelů. <strong>Odpovídaly dvě.</strong> Ostatní se od poslední kontroly v červnu 2026 změnily, často o desítky procent. Jako rozcestník web poslouží, jako ceník teď ne.</p><p>Ceny jsme ověřovali 1. 1. 2027. Hosting jsme přes web neobjednali a rychlost serverů neměřili.</p><div class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Srovnání</td><td>16 hostingů v tabulce, web uvádí 17</td></tr><tr><td>Poslední kontrola cen</td><td>18. 6. 2026</td></tr><tr><td>Kategorie</td><td>WordPress, levný hosting, e-shop, VPS, e-mail a další</td></tr><tr><td>Nástroj navíc</td><td>kdo hostuje zadaný web</td></tr><tr><td>Hodnocení</td><td>redakční skóre, ne zkušenosti zákazníků</td></tr><tr><td>Registrace</td><td>není potřeba</td></tr></tbody></table></div><h2 id=\"dvanact-cen-u-poskytovatelu\">Dvanáct cen u poskytovatelů</h2><div class=\"tabulka\"><table><thead><tr><th>Hosting</th><th>NajdiHosting, od</th><th>Poskytovatel dnes, měsíčně</th><th>Výsledek</th></tr></thead><tbody><tr><td>VEDOS</td><td>33 Kč</td><td>77 Kč bez DPH</td><td>nesedí</td></tr><tr><td>WP-hosting</td><td>129 Kč</td><td>73 Kč s DPH (877 Kč za rok)</td><td>nesedí</td></tr><tr><td>Český hosting</td><td>65 Kč</td><td>59 Kč bez DPH, 71,39 Kč s DPH</td><td>nesedí</td></tr><tr><td>Webkitty</td><td>106 Kč</td><td>106,25 Kč bez DPH</td><td>sedí</td></tr><tr><td>Webglobe</td><td>49 Kč</td><td>79 Kč</td><td>nesedí</td></tr><tr><td>Netio, VPS</td><td>399 Kč</td><td>399 Kč</td><td>sedí</td></tr><tr><td>MyDreams</td><td>49 Kč</td><td>66 Kč</td><td>nesedí</td></tr><tr><td>Blueboard</td><td>49 Kč</td><td>99 Kč bez DPH</td><td>nesedí</td></tr><tr><td>Forpsi</td><td>49 Kč</td><td>39,33 Kč s DPH, další roky 78,65 Kč</td><td>nesedí</td></tr><tr><td>Websupport</td><td>69 Kč</td><td>49 Kč bez DPH, 59,29 Kč s DPH</td><td>nesedí</td></tr><tr><td>Gigaserver</td><td>25 Kč</td><td>10 Kč bez DPH</td><td>nesedí</td></tr><tr><td>Ebola</td><td>45 Kč</td><td>69 Kč</td><td>nesedí</td></tr></tbody></table></div><p>Největší rozdíl je u vítěze tabulky. VEDOS má podle webu začínat na 33 Kč, jeho nejlevnější tarif ale v den testu stál 77 Kč měsíčně bez DPH, tedy 924 Kč za rok. Odkaz na ceník Websupportu dokonce skončil chybou 404.</p><p><strong>Druhý problém je DPH.</strong> Tabulka u většiny cen nepíše, jestli je v nich daň. U ročního tarifu za 924 Kč je to rozdíl skoro dvě stě korun. Firma plátce daně si ji odečte, člověk s osobním webem ne.</p><figure><img alt=\"NajdiHosting.cz: tabulka hostingů s cenou, skóre a datem kontroly, stav k 1. 1. 2027\" decoding=\"async\" height=\"688\" loading=\"lazy\" src=\"/wp-content/uploads/2027/01/najdihosting-tabulka-2027-01.webp\" width=\"1100\"/></figure><h2 id=\"poradi-a-provize\">Pořadí a provize</h2><p>Prvních jedenáct míst mají hostingy s partnerským odkazem. Pět posledních vede na běžný web bez provize. Může to být náhoda, protože partnery si člověk vybírá mezi těmi lepšími. Přesto z toho plyne jednoduchá rada: <strong>skóre berte jako názor a podívejte se i na konec tabulky.</strong></p><p>Web provize přiznává a zveřejňuje váhy hodnocení. Čtvrtinu tvoří cena a její obnova, čtvrtinu vhodnost pro typ webu, zbytek technika, podpora a průhlednost ceníku. Vlastní měření výkonu mezi nimi není.</p><h2 id=\"zjisti-kde-web-bezi\">Zjistí, kde web běží</h2><p>Povedený je nástroj na zjištění, <a href=\"https://najdihosting.cz/kde-hostuje/\" rel=\"noopener\" target=\"_blank\">kde je web hostovaný</a>. Zadali jsme vedos.cz a během několika vteřin jsme viděli IP adresu, síť WEDOS, jmenné servery i platnost certifikátu. Hodí se, když přebíráte starý firemní web a nikdo neví, komu se platí.</p><p>Neprozradí ale všechno. Když web stojí za službou Cloudflare, uvidíte ji a skutečný hosting zůstane skrytý. V takovém případě hledejte faktury nebo se zeptejte člověka, který web vytvořil.</p><figure><img alt=\"NajdiHosting.cz: výsledek kontroly domény s IP adresou, hostingem a jmennými servery, stav k 1. 1. 2027\" decoding=\"async\" height=\"688\" loading=\"lazy\" src=\"/wp-content/uploads/2027/01/najdihosting-kde-2027-01.webp\" width=\"1100\"/></figure><h2 id=\"na-co-se-divat-misto-prvni-ceny\">Na co se dívat místo první ceny</h2><div class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Proč na něm záleží</th></tr></thead><tbody><tr><td>Cena po prvním roce</td><td>bývá i dvojnásobná, hledejte slovo obnova</td></tr><tr><td>Cena s DPH</td><td>srovnávejte u všech stejně</td></tr><tr><td>Zálohy</td><td>jak často, kolik dní zpět a kolik stojí obnova</td></tr><tr><td>Podpora</td><td>zkuste napsat dotaz ještě před koupí</td></tr><tr><td>Limity</td><td>velikost, počet webů, databáze a e-mailové schránky</td></tr><tr><td>Odchod</td><td>jak snadno stáhnete data a převedete doménu</td></tr></tbody></table></div><h2 id=\"jaky-hosting-potrebujete\">Jaký hosting potřebujete</h2><ol><li>Osobní stránka nebo vizitka: nejlevnější tarif se zálohami.</li><li>Firemní web na WordPressu: důležitější je podpora a rychlost než dvacet korun.</li><li>E-shop: zvažte hotovou platformu místo vlastního hostingu.</li><li>Aplikace v Node.js nebo Pythonu: ověřte, že ji hosting opravdu umí spustit.</li><li>Statický web: často stačí bezplatná služba a vlastní doména.</li></ol><p>Pro první web máme podrobný návod <a href=\"/webhosting-pro-zacatecniky/\">webhosting pro začátečníky</a>. Jestli chcete prodávat, podívejte se na recenzi <a href=\"/recenze-upgates-cz/\">Upgates</a>, kde o server nemusíte pečovat vůbec.</p><h2 id=\"domenu-drzte-ve-svych-rukou\">Doménu držte ve svých rukou</h2><p>Hosting jde vyměnit za odpoledne, ztracená doména bolí roky. Registrujte ji vždy na své jméno nebo firmu, ne na jméno grafika či agentury. Kde ji koupit a kolik stojí prodloužení, řešíme ve <a href=\"/registrace-domeny-cz-srovnani-registratoru/\">srovnání registrátorů</a>. Doména a hosting klidně můžou být u dvou různých firem.</p><h2 id=\"jak-zmenit-hosting-bez-vypadku\">Jak změnit hosting bez výpadku</h2><p>Nový hosting si objednejte dřív, než starý vypovíte. Zkopírujte soubory a databázi, vyzkoušejte web na dočasné adrese a potom přepněte DNS. Starý účet nechte běžet ještě dva týdny. Nezapomeňte na e-maily, lidé na ně myslí obvykle až ve chvíli, kdy přestanou chodit.</p><p>Zálohu si stáhněte i k sobě. Spoléhat jen na zálohu u firmy, od které odcházíte, není dobrý nápad.</p><h2 id=\"priklad-kolik-stoji-prvni-rok-a-kolik-druhy\">Příklad: kolik stojí první rok a kolik druhý</h2><p>U Forpsi začíná nejlevnější linuxový tarif na 39,33 Kč měsíčně s DPH, po roce se ale platí 78,65 Kč. Za dva roky je to 1 416 Kč, tedy průměrně 59 Kč měsíčně. Takhle si spočítejte každou nabídku, kterou zvažujete. <strong>Jedině dvouletý součet ukáže, kdo je opravdu levný.</strong> K tomu připočtěte doménu, pokud není v ceně. U druhého kandidáta udělejte totéž.</p><h2 id=\"pro-koho-se-hodi\">Pro koho se hodí</h2><p>Pro člověka, který chce během pěti minut zjistit, jaké české hostingy existují a na co se zaměřují. Seznam zahrnuje i menší firmy, na které byste sami nepřišli. Konečnou cenu si pak otevřete u dvou nebo tří kandidátů.</p><h2 id=\"kdy-ma-srovnani-smysl-znovu-otevrit\">Kdy má srovnání smysl znovu otevřít</h2><p>Až u cen uvidíte čerstvé datum kontroly. Šest měsíců je u hostingu dlouhá doba, protože poskytovatelé mění tarify i akce pro nové zákazníky několikrát ročně. U každého řádku je naštěstí odkaz na zdroj, takže ověření zabere pár vteřin.</p>",
+ "nase": true,
+ "faq": [
+  [
+   "Prodává NajdiHosting webhosting?",
+   "Ne. Srovnává nabídky a odkazuje na poskytovatele."
+  ],
+  [
+   "Jsou ceny aktuální?",
+   "Nejsou. K 1. 1. 2027 seděly dvě z dvanácti, které jsme ověřili."
+  ],
+  [
+   "Jak vzniká skóre?",
+   "Jde o hodnocení redakce podle ceny, vhodnosti, techniky, podpory a průhlednosti. Nejsou to hlasy zákazníků."
+  ],
+  [
+   "Zjistím, kde hostuje cizí web?",
+   "Ano, zadáte doménu. U webů za Cloudflare ale skutečný hosting neuvidíte."
+  ],
+  [
+   "Stačí mi nejlevnější hosting?",
+   "Na osobní stránku často ano. U firemního webu dejte přednost zálohám a podpoře."
+  ],
+  [
+   "Kdo web provozuje?",
+   "Stejný tým jako Krátké recenze, proto web neznámkujeme."
+  ]
+ ],
+ "zdroje": [
+  [
+   "NajdiHosting.cz, srovnání (1. 1. 2027)",
+   "https://najdihosting.cz/"
+  ],
+  [
+   "NajdiHosting.cz, metodika (1. 1. 2027)",
+   "https://najdihosting.cz/metodika-hodnoceni/"
+  ],
+  [
+   "NajdiHosting.cz, kde hostuje web (1. 1. 2027)",
+   "https://najdihosting.cz/kde-hostuje/"
+  ],
+  [
+   "VEDOS, webhosting (1. 1. 2027)",
+   "https://vedos.cz/webhosting/"
+  ],
+  [
+   "WP-hosting, ceník (1. 1. 2027)",
+   "https://wp-hosting.cz/"
+  ],
+  [
+   "Forpsi, webhosting (1. 1. 2027)",
+   "https://www.forpsi.com/webhosting/"
+  ]
+ ],
+ "porovnani": [
+  "recenze-upgates-cz",
+  "webhosting-pro-zacatecniky"
+ ],
+ "overeno": "2027-01-01"
+}
