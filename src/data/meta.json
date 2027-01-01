@@ -9253,5 +9253,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-alkoholicky-cz/": {
+"status": 200,
+"title": "Alkoholický.cz recenze: test 26 cen alkoholu",
+"desc": "Alkoholický.cz recenze: 26 cen lahví jsme porovnali s e-shopy. Dvacet sedělo, šest ne a všechny u jednoho obchodu. Jak srovnávač používat bez zklamání.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-alkoholicky-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/alkoholicky-homepage-2027-01.webp",
+"h1": "Alkoholický.cz recenze: sedí nejnižší ceny lahví?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-sbalit-cz/": {
+"status": 200,
+"title": "Sbalit.cz recenze: kontrola žebříčku 28 seznamek",
+"desc": "Sbalit.cz recenze: přepočítali jsme známky seznamek a ověřili ceny aplikací v App Store. Co žebříček umí, co netestuje a kdy vám pomůže s výběrem.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-sbalit-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/sbalit-homepage-2027-01.webp",
+"h1": "Sbalit.cz recenze: dá se věřit žebříčku seznamek?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-vian-cz/": {
+"status": 200,
+"title": "Vian.cz recenze: test 9 cen nábytku u obchodů",
+"desc": "Vian.cz recenze: devět cen nábytku jsme ověřili u obchodů a všechny seděly. Jak hledat podle rozměrů, kdy nevěřit slevě 75 % a co web neukáže o dopravě.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-vian-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/vian-homepage-2027-01.webp",
+"h1": "Vian.cz recenze: srovnání nábytku podle centimetrů",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-vterinka-cz/": {
+"status": 200,
+"title": "Vteřinka.cz recenze: test 20 cen hodinek",
+"desc": "Vteřinka.cz recenze: dvacet cen hodinek jsme ověřili u prodejců a všechny seděly. Mezi obchody byl rozdíl až 3 700 Kč. Na co si dát pozor u nejlevnějšího.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-vterinka-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/vterinka-homepage-2027-01.webp",
+"h1": "Vteřinka.cz recenze: ušetří srovnání hodinek tisíce?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
