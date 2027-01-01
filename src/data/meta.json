@@ -9457,5 +9457,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-sporteka-cz/": {
+"status": 200,
+"title": "Sporteka.cz recenze: test cen v 11 nabídkách",
+"desc": "Sporteka.cz recenze: ceny bot, bund a trik jsme ověřili přímo v obchodech. Deset z jedenácti sedělo. Kde srovnání ušetří tisíce a kdy ukáže jediný obchod.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-sporteka-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/sporteka-homepage-2027-01.webp",
+"h1": "Sporteka.cz recenze: najde nejlevnější sportovní vybavení?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-hrackarium-cz/": {
+"status": 200,
+"title": "Hračkárium recenze: kontrola 18 cen hraček a LEGO",
+"desc": "Hračkárium.cz recenze: osmnáct cen hraček jsme ověřili v e-shopech a všechny seděly. Kolik ušetříte na LEGO a proč u věku dítěte čtěte štítek.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-hrackarium-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/hrackarium-homepage-2027-01.webp",
+"h1": "Hračkárium recenze: srovnání cen hraček v testu",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-auty-cz/": {
+"status": 200,
+"title": "Auty.cz recenze: ověřili jsme 19 cen pneumatik",
+"desc": "Auty.cz recenze: osmnáct z devatenácti cen pneumatik sedělo na korunu. Kolik ušetříte na sadě, co v ceně chybí a jak si přečíst rozměr na boku pneumatiky.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-auty-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/auty-homepage-2027-01.webp",
+"h1": "Auty.cz recenze: kde koupit nejlevnější pneumatiky?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-zviratkum-cz/": {
+"status": 200,
+"title": "Zvířátkům.cz recenze: test 17 cen granulí Brit",
+"desc": "Zvířátkům.cz recenze: sedmnáct cen granulí jsme ověřili v obchodech. Jedenáct sedělo přesně, u jednoho prodejce web přehlédl nejlevnější nabídku.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-zviratkum-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/zviratkum-homepage-2027-01.webp",
+"h1": "Zvířátkům.cz recenze: ušetříte na granulích pro psa?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
