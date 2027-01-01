@@ -9661,5 +9661,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-kurzovyradar-cz/": {
+"status": 200,
+"title": "KurzovýRadar recenze: má porovnání kurzů smysl?",
+"desc": "KurzovýRadar recenze: web sleduje kurzy Tipsportu a Chance. U 724 zápasů jsme nenašli ani jeden rozdíl. K čemu se tedy hodí a co z kurzu opravdu vyčtete.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-kurzovyradar-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/kurzovyradar-homepage-2027-01.webp",
+"h1": "KurzovýRadar recenze: porovnání kurzů, které jsou stejné",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-eroka-cz/": {
+"status": 200,
+"title": "Eroka.cz recenze: sedí ceny a je nákup diskrétní?",
+"desc": "Eroka.cz recenze: porovnali jsme 29 cen přímo v obchodech. Nejlevnější nabídka seděla u všech čtyř výrobků. Jak nakoupit bezpečně, diskrétně a bez přeplácení.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-eroka-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/eroka-homepage-2027-01.webp",
+"h1": "Eroka.cz recenze: srovnání cen pro dospělé v testu",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-rankizo-com/": {
+"status": 200,
+"title": "Rankizo recenze: cena, limity a háček s indexací",
+"desc": "Rankizo recenze: nástroj posílá adresy Googlu, indexaci ale nezaručí. Spočítali jsme cenu i čekání kvůli limitu 200 adres denně a vyzkoušeli ukázku.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-rankizo-com/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/rankizo-homepage-2027-01.webp",
+"h1": "Rankizo recenze: opravdu dostane stránky do Googlu?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-pastguess-com/": {
+"status": 200,
+"title": "PastGuess recenze: hra se starými fotografiemi",
+"desc": "PastGuess recenze: hádáte místo a rok archivní fotografie. Zahráli jsme si kolo, přepočítali bodování a sepsali, čeho si na snímku všímat.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-pastguess-com/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/pastguess-homepage-2027-01.webp",
+"h1": "PastGuess recenze: poznáte místo a rok staré fotografie?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }

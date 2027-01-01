@@ -1,0 +1,137 @@
+{
+ "id": 5708,
+ "path": "/recenze-kurzovyradar-cz/",
+ "title": "KurzovýRadar recenze: porovnání kurzů, které jsou stejné",
+ "date": "2027-01-01T12:12:47Z",
+ "modified": "2027-01-01T12:12:47Z",
+ "cover": {
+  "src": "/wp-content/uploads/2027/01/kurzovyradar-homepage-2027-01.webp",
+  "alt": "KurzovýRadar: úvodní stránka webu, stav k 1. 1. 2027",
+  "w": 1100,
+  "h": 688
+ },
+ "nazev": "KurzovýRadar",
+ "cats": [
+  108
+ ],
+ "tags": [],
+ "skore": null,
+ "shrnuti": "Srozumitelné vysvětlení kurzů a správné kalkulačky. Jako srovnávač ale naráží: sleduje dvě kanceláře ze stejné skupiny a mezi 724 zápasy nenašel jediný rozdíl. Bezpečné tipy nečekejte, web je ani nedává.",
+ "klady": [
+  "Výpočty výher a změn sedí",
+  "Metodika přiznává, co web nevidí",
+  "Nedává tipy na sázky",
+  "Bez registrace"
+ ],
+ "zapory": [
+  "Porovnává jen Tipsport a Chance",
+  "Rozdílů v kurzech bylo 0 ze 724 zápasů",
+  "Intervaly kontroly se na webu liší",
+  "Výrazné tlačítko s bonusy v záhlaví"
+ ],
+ "kriteria": [],
+ "zdroj": "reserse",
+ "odkaz": "https://kurzovyradar.cz/",
+ "toc": [
+  [
+   "srovnavac-ktery-nema-co-srovnat",
+   "Srovnávač, který nemá co srovnat"
+  ],
+  [
+   "co-pohyb-kurzu-rika-a-co-ne",
+   "Co pohyb kurzu říká a co ne"
+  ],
+  [
+   "kde-vydelava-kancelar",
+   "Kde vydělává kancelář"
+  ],
+  [
+   "kalkulacky",
+   "Kalkulačky"
+  ],
+  [
+   "jak-cist-kurz",
+   "Jak číst kurz"
+  ],
+  [
+   "kdyz-vas-pohyb-kurzu-laka",
+   "Když vás pohyb kurzu láká"
+  ],
+  [
+   "male-zapasy-a-pozdni-informace",
+   "Malé zápasy a pozdní informace"
+  ],
+  [
+   "pro-koho-ma-web-smysl",
+   "Pro koho má web smysl"
+  ],
+  [
+   "partnerstvi",
+   "Partnerství"
+  ],
+  [
+   "jak-poznat-ze-je-cas-prestat",
+   "Jak poznat, že je čas přestat"
+  ],
+  [
+   "drobne-nepresnosti",
+   "Drobné nepřesnosti"
+  ],
+  [
+   "co-bychom-zlepsili",
+   "Co bychom zlepšili"
+  ]
+ ],
+ "body": "<p><a href=\"https://kurzovyradar.cz/\" rel=\"nofollow noopener\" target=\"_blank\">KurzovýRadar</a> ukazuje kurzy Tipsportu a Chance vedle sebe a zapisuje, jak se mění. Zní to jako cesta k lepší výhře. <strong>V den našeho testu ale nenašel rozdíl ani u jednoho ze 724 zápasů.</strong> Obě kanceláře patří do stejné skupiny a kurzy mají většinou shodné. Web to sám přiznává.</p><p>Ověřeno 1. 1. 2027. Text je informační a jen pro dospělé. Nic jsme nevsadili a nedáváme žádné tipy.</p><div class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Sledované kanceláře</td><td>Tipsport a Chance</td></tr><tr><td>Zápasy s kurzy</td><td>724, z toho 110 ještě ten den</td></tr><tr><td>Nalezené rozdíly v kurzu</td><td>0</td></tr><tr><td>Obnova</td><td>po 15 až 20 minutách, web uvádí obojí</td></tr><tr><td>Cena</td><td>zdarma, bez registrace</td></tr><tr><td>Tipy na sázky</td><td>žádné</td></tr></tbody></table></div><h2 id=\"srovnavac-ktery-nema-co-srovnat\">Srovnávač, který nemá co srovnat</h2><p>Otevřeli jsme pohled „Vyšší kurz u druhé kanceláře“. Zobrazil nulu a vysvětlení, že teď mají obě kanceláře všude stejné kurzy. Na stránkách Dnes, Fotbal a Hokej byla u každého zobrazeného zápasu stejná poznámka.</p><p>Ostatní kanceláře web jen popisuje, jejich kurzy nesleduje. Chybí tedy Fortuna, Betano, Allwyn i další, kde by se ceny lišit mohly. <strong>Kdo hledá nejvyšší kurz na trhu, tady ho nenajde.</strong></p><figure><img alt=\"KurzovýRadar: přehled zápasů, u kterých kurz klesl, stav k 1. 1. 2027\" decoding=\"async\" height=\"688\" loading=\"lazy\" src=\"/wp-content/uploads/2027/01/kurzovyradar-pohyby-2027-01.webp\" width=\"1100\"/></figure><h2 id=\"co-pohyb-kurzu-rika-a-co-ne\">Co pohyb kurzu říká a co ne</h2><p>U stolního tenisu klesl kurz na jednoho hráče za šest hodin z 2,40 na 1,62. Propočet jsme ověřili: ze stokoruny by při výhře bylo 162 místo 240 Kč a pokles je 32,5 %. Web počítá správně.</p><p>Pokles znamená, že kancelář změnila cenu. Důvod z něj nepoznáte. Může jít o zranění, velké sázky jiných lidí nebo opravu chyby. <strong>Není to zpráva, že hráč vyhraje.</strong> V okamžiku, kdy pohyb uvidíte, je navíc informace už v ceně započítaná.</p><h2 id=\"kde-vydelava-kancelar\">Kde vydělává kancelář</h2><p>Vzali jsme zápas s kurzy 1,70 a 2,02. Kdyby byla sázka férová, součet převrácených hodnot by byl 100 %. Tady vychází 108,3 %. Ten přebytek je marže.</p><p>V praxi to znamená, že z každých vsazených 100 Kč se sázejícím v průměru vrátí 92,30 Kč. <strong>Kdo protočí 1 000 Kč, zaplatí za zábavu průměrně 77 Kč.</strong> Jednou vyhrajete, jindy prohrajete, při stovkách sázek se ale výsledek k tomuto číslu blíží. Kalkulačky na webu převod kurzu na procenta ukážou a na marži upozorní.</p><figure><img alt=\"KurzovýRadar: kalkulačka výhry a rozdílu mezi dvěma kurzy, stav k 1. 1. 2027\" decoding=\"async\" height=\"688\" loading=\"lazy\" src=\"/wp-content/uploads/2027/01/kurzovyradar-kalkulacky-2027-01.webp\" width=\"1100\"/></figure><h2 id=\"kalkulacky\">Kalkulačky</h2><p>Výpočet výhry, rozdílu dvou kurzů i převod na procenta jsou správně. Mezi pokročilými je i takzvaný surebet, tedy rozdělení vkladu mezi několik kanceláří s jistým ziskem. S daty webu ho sestavit nejde, když jsou kurzy totožné. A kdo by to zkoušel jinde, ať počítá s limity, zrušenými sázkami i zablokovaným účtem.</p><h2 id=\"jak-cist-kurz\">Jak číst kurz</h2><div class=\"tabulka\"><table><thead><tr><th>Kurz</th><th>Čistý zisk ze 100 Kč</th><th>Přepočet na procenta</th></tr></thead><tbody><tr><td>1,20</td><td>20 Kč</td><td>83 %</td></tr><tr><td>1,70</td><td>70 Kč</td><td>59 %</td></tr><tr><td>2,02</td><td>102 Kč</td><td>50 %</td></tr><tr><td>3,50</td><td>250 Kč</td><td>29 %</td></tr><tr><td>10,00</td><td>900 Kč</td><td>10 %</td></tr></tbody></table></div><p>Procenta ve třetím sloupci jsou vždy o něco vyšší než skutečná šance, protože obsahují marži. Ani „jistota“ s kurzem 1,20 proto není jistota. Aby se dlouhodobě vyplatila, musela by vyjít víc než pětkrát z šesti.</p><h2 id=\"kdyz-vas-pohyb-kurzu-laka\">Když vás pohyb kurzu láká</h2><p>Prudká změna vypadá jako tajná zpráva. Zkuste ale jednoduchý pokus bez peněz. Napište si deset největších pohybů dne, u každého dopište svůj odhad výsledku a večer je zkontrolujte. <strong>Dělejte to aspoň měsíc a jen na papíře.</strong> Většina lidí zjistí, že tipuje stejně dobře jako hod mincí, jen s marží navíc.</p><p>Pozor na výběr paměti. Jednu trefu za kurz 5,00 si pamatujete roky, dvacet proher splyne. Poctivý zápis všech sázek včetně neúspěšných vám ukáže skutečný výsledek. Kdo si ho vést nechce, už vlastně odpověď zná.</p><h2 id=\"male-zapasy-a-pozdni-informace\">Malé zápasy a pozdní informace</h2><p>Největší pohyby v den testu měl stolní tenis, kde se hraje jeden zápas za druhým a o hráčích se skoro nic neví. Běžný člověk tu nemá žádnou výhodu, kancelář ano. U velké ligy zase kurz obsahuje všechno, co si můžete přečíst v novinách.</p><h2 id=\"pro-koho-ma-web-smysl\">Pro koho má web smysl</h2><p>Pro člověka, který chce kurzům porozumět, má web dobré vysvětlivky a poctivou metodiku. Fanoušek tu rychle uvidí, co se dnes hraje. Jako pomoc k vydělávání nefunguje a ani to neslibuje.</p><p>Nehodí se pro nikoho, kdo má s hraním potíže. Sledování změn po minutách umí být návykové samo o sobě. Totéž platí pro dlouhý seznam zápasů stolního tenisu a e-sportů, které začínají každou chvíli.</p><h2 id=\"partnerstvi\">Partnerství</h2><p>Web dostává provizi od Tipsportu, Chance, Allwynu a MerkurXtipu. Odkazy označuje a uvádí, že zvýraznění si kancelář koupit nemůže. Tlačítko s bonusy ale svítí oranžově v každém záhlaví. Než nějaký přijmete, přečtěte si podmínky protočení. O kancelářích píšeme v recenzích <a href=\"/recenze-tipsport-cz-nejvetsi-sazkova-kancelar-v-ceske-republice/\">Tipsportu</a>, <a href=\"/recenze-chance-cz-moderni-sazkova-kancelar-s-bohatou-nabidkou-a-komunitou-sazkaru/\">Chance</a> a <a href=\"/recenze-fortuna/\">Fortuny</a>.</p><h2 id=\"jak-poznat-ze-je-cas-prestat\">Jak poznat, že je čas přestat</h2><ol><li>Sázíte víc, než jste si určili.</li><li>Sledujete kurzy i v práci nebo v noci.</li><li>Po prohře hned hledáte další zápas.</li><li>O sázkách lžete doma.</li><li>Půjčujete si, abyste mohli pokračovat.</li></ol><p><strong>Hazard je jen pro lidi starší 18 let a může způsobit závislost.</strong> Zdarma a anonymně pomůže Národní linka pro odvykání 800 350 000. Zápisem do rejstříku vyloučených osob si můžete přístup k legálnímu hazardu sami zavřít.</p><h2 id=\"drobne-nepresnosti\">Drobné nepřesnosti</h2><p>Metodika mluví o kontrole každých 15 minut, stránky s pohyby o dvaceti. U předzápasového kurzu to nevadí, údaj by ale měl být všude stejný. Průvodce i přehled kanceláří nesou datum z října 2026. Podmínky bonusů a licence si proto ověřte u kanceláře a na webu Ministerstva financí.</p><h2 id=\"co-bychom-zlepsili\">Co bychom zlepšili</h2><p>Přidat aspoň jednu kancelář mimo tuto skupinu. Teprve pak bude mít slovo porovnání plný význam. Hodila by se i věta přímo na úvodní stránce: kurzy obou sledovaných kanceláří jsou většinou stejné. Dnes se to návštěvník dozví, až když otevře prázdný přehled rozdílů.</p>",
+ "nase": true,
+ "faq": [
+  [
+   "Najdu na webu nejvyšší kurz?",
+   "Jen mezi Tipsportem a Chance, a ty mají kurzy většinou stejné. Ostatní kanceláře web nesleduje."
+  ],
+  [
+   "Znamená pokles kurzu, že hráč vyhraje?",
+   "Ne. Znamená jen to, že kancelář změnila cenu."
+  ],
+  [
+   "Jak převedu kurz na procenta?",
+   "Vydělte stovku kurzem. U kurzu 2,00 vyjde 50 %, v čísle je ale i marže kanceláře."
+  ],
+  [
+   "Dá se sázením dlouhodobě vydělávat?",
+   "Většina lidí prodělá, protože v každém kurzu je marže kanceláře."
+  ],
+  [
+   "Stojí web něco?",
+   "Ne. Žije z provizí od sázkových kanceláří."
+  ],
+  [
+   "Kdo web provozuje?",
+   "Stejný tým jako Krátké recenze, proto ho neznámkujeme."
+  ]
+ ],
+ "zdroje": [
+  [
+   "KurzovýRadar, úvodní stránka (1. 1. 2027)",
+   "https://kurzovyradar.cz/"
+  ],
+  [
+   "KurzovýRadar, pohyby a rozdíly kurzů (1. 1. 2027)",
+   "https://kurzovyradar.cz/radar/"
+  ],
+  [
+   "KurzovýRadar, metodika (1. 1. 2027)",
+   "https://kurzovyradar.cz/metodika/"
+  ],
+  [
+   "KurzovýRadar, financování (1. 1. 2027)",
+   "https://kurzovyradar.cz/financovani/"
+  ]
+ ],
+ "porovnani": [
+  "recenze-tipsport-cz-nejvetsi-sazkova-kancelar-v-ceske-republice",
+  "recenze-chance-cz-moderni-sazkova-kancelar-s-bohatou-nabidkou-a-komunitou-sazkaru",
+  "recenze-fortuna"
+ ],
+ "overeno": "2027-01-01"
+}

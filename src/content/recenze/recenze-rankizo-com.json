@@ -1,0 +1,137 @@
+{
+ "id": 5710,
+ "path": "/recenze-rankizo-com/",
+ "title": "Rankizo recenze: opravdu dostane stránky do Googlu?",
+ "date": "2027-01-01T11:58:47Z",
+ "modified": "2027-01-01T11:58:47Z",
+ "cover": {
+  "src": "/wp-content/uploads/2027/01/rankizo-homepage-2027-01.webp",
+  "alt": "Rankizo: úvodní stránka webu, stav k 1. 1. 2027",
+  "w": 1100,
+  "h": 688
+ },
+ "nazev": "Rankizo",
+ "cats": [
+  114
+ ],
+ "tags": [],
+ "skore": null,
+ "shrnuti": "Poctivě popsaný nástroj pro úzkou skupinu webů. U pracovních nabídek ušetří ruční práci. Blogu a e-shopu raději poradíme Search Console, protože indexaci nezaručí nikdo a společný limit 200 adres denně je malý.",
+ "klady": [
+  "Odděluje odeslání od skutečné indexace",
+  "Jednorázová platba, kredity nepropadnou",
+  "25 kreditů na zkoušku bez karty",
+  "Ukázka správně odhalila duplicitu i cizí doménu"
+ ],
+ "zapory": [
+  "Oficiálně jen pracovní nabídky a živá vysílání",
+  "200 oznámení denně pro všechny zákazníky dohromady",
+  "Vyžaduje práva vlastníka v Search Console",
+  "Jen anglicky a v dolarech"
+ ],
+ "kriteria": [],
+ "zdroj": "reserse",
+ "odkaz": "https://rankizo.com/",
+ "toc": [
+  [
+   "nejdriv-to-nejdulezitejsi",
+   "Nejdřív to nejdůležitější"
+  ],
+  [
+   "cena-a-skutecna-rychlost",
+   "Cena a skutečná rychlost"
+  ],
+  [
+   "co-jsme-vyzkouseli",
+   "Co jsme vyzkoušeli"
+  ],
+  [
+   "totez-zdarma-v-search-console",
+   "Totéž zdarma v Search Console"
+  ],
+  [
+   "proc-google-stranky-nezaradi",
+   "Proč Google stránky nezařadí"
+  ],
+  [
+   "pristup-k-vasemu-webu",
+   "Přístup k vašemu webu"
+  ],
+  [
+   "jak-sluzbu-bezpecne-vyzkouset",
+   "Jak službu bezpečně vyzkoušet"
+  ],
+  [
+   "ohlaseni-neni-odkaz-ani-kvalita",
+   "Ohlášení není odkaz ani kvalita"
+  ],
+  [
+   "pro-koho-ma-smysl",
+   "Pro koho má smysl"
+  ],
+  [
+   "alternativy",
+   "Alternativy"
+  ],
+  [
+   "anglictina-a-podpora",
+   "Angličtina a podpora"
+  ],
+  [
+   "co-bychom-zlepsili",
+   "Co bychom zlepšili"
+  ]
+ ],
+ "body": "<p><a href=\"https://rankizo.com/\" rel=\"nofollow noopener\" target=\"_blank\">Rankizo</a> odesílá adresy stránek Googlu a sleduje, co se s nimi stalo. Hodí se hlavně pro weby s pracovními nabídkami nebo živým vysíláním. <strong>Pro běžný e-shop nebo blog oficiálně určený není.</strong> Web to píše otevřeně, zápis do vyhledávače neslibuje a limit 200 adres denně sdílejí všichni zákazníci.</p><p>Web v angličtině jsme prošli 1. 1. 2027 a vyzkoušeli jeho ukázku bez přihlášení. Placenou verzi jsme netestovali.</p><div class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>K čemu slouží</td><td>oznámení nových a změněných stránek Googlu</td></tr><tr><td>Zdarma</td><td>25 kreditů na účet, bez karty</td></tr><tr><td>Starter</td><td>23 USD za 3 500 kreditů</td></tr><tr><td>Growth</td><td>39 USD za 7 000 kreditů</td></tr><tr><td>Pro</td><td>65 USD za 12 500 kreditů</td></tr><tr><td>Platba</td><td>jednorázová, kredity nepropadnou</td></tr><tr><td>Denní strop</td><td>200 oznámení, společný pro všechny zákazníky</td></tr></tbody></table></div><h2 id=\"nejdriv-to-nejdulezitejsi\">Nejdřív to nejdůležitější</h2><p>Indexing API, které nástroj používá, podporuje Google jen pro pracovní nabídky a přímé přenosy. Články, produkty a kategorie mezi ně nepatří. Rankizo je dovolí odeslat jako pokus, upozorní ale, že jde o použití mimo pravidla Googlu.</p><p><strong>Odeslaná adresa není totéž co adresa v Googlu.</strong> Google jen potvrdí, že zprávu přijal. Jestli stránku navštíví a zařadí, rozhodne sám. Nástroj tyto dva stavy poctivě odděluje. To se u podobných služeb nevidí často.</p><h2 id=\"cena-a-skutecna-rychlost\">Cena a skutečná rychlost</h2><div class=\"tabulka\"><table><thead><tr><th>Balíček</th><th>Cena za jednu adresu</th><th>Nejkratší doba na vyčerpání</th></tr></thead><tbody><tr><td>Starter</td><td>0,66 centu</td><td>18 dní</td></tr><tr><td>Growth</td><td>0,56 centu</td><td>35 dní</td></tr><tr><td>Pro</td><td>0,52 centu</td><td>63 dní</td></tr></tbody></table></div><p>Dobu jsme spočítali z denního limitu 200 oznámení. Platila by jen tehdy, kdybyste byli jediný zákazník. O limit se ale dělíte s ostatními, takže čekejte déle. Koupí většího balíčku se fronta nezrychlí. Rankizo to na stránce s cenami píše také.</p><p>Za částku z tabulky si připočtěte daň, pokud se vás týká, a převod z dolarů. Začněte bezplatnými 25 kredity. Uvidíte, jestli vám propojení s Googlem vůbec projde.</p><h2 id=\"co-jsme-vyzkouseli\">Co jsme vyzkoušeli</h2><p>V ukázce jsme vložili čtyři adresy: jednu dvakrát a jednu z cizího webu. Nástroj správně připravil dvě, duplicitu přeskočil a cizí doménu odmítl. U každého řádku vypsal důvod a dopředu řekl, kolik kreditů rezervuje. Jde o ukázková data, nic se skutečně neposlalo.</p><figure><img alt=\"Rankizo: ukázka kontroly seznamu adres před odesláním, stav k 1. 1. 2027\" decoding=\"async\" height=\"688\" loading=\"lazy\" src=\"/wp-content/uploads/2027/01/rankizo-demo-2027-01.webp\" width=\"1100\"/></figure><p>Nabízí se i <a href=\"https://rankizo.com/google-index-checker\" rel=\"noopener\" target=\"_blank\">bezplatná kontrola technických překážek stránky</a>. Podle popisu ověří stavový kód, přesměrování, robots.txt, značku noindex a kanonickou adresu. Před spuštěním chce potvrdit, že nejste robot. Náš automatický prohlížeč neprošel, výsledek tedy nehodnotíme.</p><figure><img alt=\"Rankizo: ceník tří balíčků a upozornění na společný denní limit, stav k 1. 1. 2027\" decoding=\"async\" height=\"688\" loading=\"lazy\" src=\"/wp-content/uploads/2027/01/rankizo-cenik-2027-01.webp\" width=\"1100\"/></figure><h2 id=\"totez-zdarma-v-search-console\">Totéž zdarma v Search Console</h2><p>Majitel malého webu si vystačí s Google Search Console. Vložíte adresu do horního pole, zjistíte stav a můžete požádat o indexování. Je to ruční práce a počet žádostí za den je omezený. Na deset nových článků to ale bohatě stačí.</p><p>Pro víc stránek odešlete soubor sitemap. Google si z něj nové adresy bere sám. U stovek pracovních nabídek, které za měsíc zmizí, už má automatizace smysl.</p><h2 id=\"proc-google-stranky-nezaradi\">Proč Google stránky nezařadí</h2><ol><li>Stránka má značku noindex nebo ji blokuje robots.txt.</li><li>Kanonická adresa ukazuje jinam.</li><li>Obsah je skoro stejný jako na jiných stránkách.</li><li>Na stránku nevede žádný odkaz z vašeho webu.</li><li>Web je nový a Google mu zatím nevěnuje mnoho návštěv.</li></ol><p>Ani jeden z těchto problémů odeslání adresy nevyřeší. <strong>Dřív než zaplatíte, projděte prvních čtyři body.</strong> Často stojí opravit jednu šablonu a přidat odkazy z kategorie.</p><h2 id=\"pristup-k-vasemu-webu\">Přístup k vašemu webu</h2><p>Aby nástroj mohl adresy odesílat, musíte jeho servisní účet přidat v Search Console jako vlastníka. To je vysoké oprávnění. Dejte ho jen službě, které věříte, a po skončení práce ho odeberte. U klientského webu si vyžádejte souhlas majitele.</p><h2 id=\"jak-sluzbu-bezpecne-vyzkouset\">Jak službu bezpečně vyzkoušet</h2><ol><li>Vyberte tři stránky, které Google ještě nezná.</li><li>Ověřte je v Search Console a zapište si datum.</li><li>Dvě pošlete přes Rankizo, třetí nechte být.</li><li>Za dva týdny porovnejte stav všech tří.</li><li>Teprve potom se rozhodněte o placeném balíčku.</li></ol><p>Tři stránky nejsou důkaz, ušetří vám ale zbytečný nákup. <strong>Nikdy neposílejte stejnou adresu opakovaně každý den.</strong> Google tím k zařazení nedonutíte a jen spotřebujete kredity i společný limit.</p><h2 id=\"ohlaseni-neni-odkaz-ani-kvalita\">Ohlášení není odkaz ani kvalita</h2><p>Nástroj nezlepší obsah stránky, nepřidá jí autoritu a neposune ji výš ve výsledcích. Když je web plný prázdných nebo zkopírovaných stránek, rychlejší oznámení jen dřív ukáže, že je Google nechce. Začněte proto od nejlepších deseti stránek webu a ostatní spojte nebo doplňte.</p><p>U pracovních nabídek nezapomeňte odeslat i smazání. Zájemce, který z Googlu přijde na obsazené místo, odejde naštvaný. Odstranění se počítá jako další oznámení.</p><h2 id=\"pro-koho-ma-smysl\">Pro koho má smysl</h2><div class=\"tabulka\"><table><thead><tr><th>Web</th><th>Doporučení</th></tr></thead><tbody><tr><td>Pracovní portál s denními nabídkami</td><td>ano, typ stránek je podporovaný</td></tr><tr><td>Web s živými přenosy</td><td>ano, pokud má správná strukturovaná data</td></tr><tr><td>Velký e-shop</td><td>jen jako pokus bez záruky</td></tr><tr><td>Malý blog nebo firemní web</td><td>spíš ne, stačí Search Console</td></tr></tbody></table></div><h2 id=\"alternativy\">Alternativy</h2><p>Kdo zvládne základy programování, může Indexing API používat přímo. Google za volání nic neúčtuje a denní kvótu budete mít pro sebe. Zaplatíte časem. Pro hledání slov a sledování pozic se hodí jiné služby, přehled najdete v článku <a href=\"/seo-nastroje-pro-male-weby-srovnani/\">SEO nástroje pro malé weby</a>. Rankizo je nenahrazuje a pozice neměří.</p><h2 id=\"anglictina-a-podpora\">Angličtina a podpora</h2><p>Rozhraní i návody jsou anglicky. Podpora funguje e-mailem. Provozovatel je podnikatel z Česka, platba ale běží v dolarech přes Stripe. Před nákupem většího balíčku si pošlete podpoře dotaz a podívejte se, jak rychle odpoví. Podmínky vrácení peněz nejsou popsané přesným postupem, jen odkazem na podporu.</p><h2 id=\"co-bychom-zlepsili\">Co bychom zlepšili</h2><p>Ukázat na úvodu, jak dlouhá je právě fronta. Zákazník by věděl, jestli čeká hodinu, nebo týden. Uvítali bychom také českou verzi a jasná pravidla pro vrácení peněz.</p>",
+ "nase": true,
+ "faq": [
+  [
+   "Zaručí Rankizo zařazení do Googlu?",
+   "Ne. Google potvrdí jen přijetí oznámení, o zařazení rozhoduje sám."
+  ],
+  [
+   "Kolik stojí?",
+   "Od 23 USD za 3 500 kreditů. Nový účet dostane 25 kreditů zdarma."
+  ],
+  [
+   "Hodí se pro e-shop?",
+   "Jen jako pokus. Produkty Google v Indexing API oficiálně nepodporuje."
+  ],
+  [
+   "Propadnou kredity?",
+   "Podle ceníku ne a platba se sama neopakuje."
+  ],
+  [
+   "Jde to udělat zdarma?",
+   "Ano, po jedné adrese v Google Search Console nebo vlastním napojením na Indexing API."
+  ],
+  [
+   "Kdo web provozuje?",
+   "Stejný tým jako Krátké recenze. Nástroj proto neznámkujeme."
+  ]
+ ],
+ "zdroje": [
+  [
+   "Rankizo, ceník (1. 1. 2027)",
+   "https://rankizo.com/pricing"
+  ],
+  [
+   "Rankizo, podmínky Indexing API (1. 1. 2027)",
+   "https://rankizo.com/google-indexing-api"
+  ],
+  [
+   "Rankizo, ukázka (1. 1. 2027)",
+   "https://rankizo.com/demo"
+  ],
+  [
+   "Google, Indexing API (1. 1. 2027)",
+   "https://developers.google.com/search/apis/indexing-api/v3/using-api"
+  ],
+  [
+   "Google, kvóty Indexing API (1. 1. 2027)",
+   "https://developers.google.com/search/apis/indexing-api/v3/quota-pricing"
+  ]
+ ],
+ "porovnani": [],
+ "overeno": "2027-01-01"
+}

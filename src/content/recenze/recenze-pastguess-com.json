@@ -1,0 +1,137 @@
+{
+ "id": 5711,
+ "path": "/recenze-pastguess-com/",
+ "title": "PastGuess recenze: poznáte místo a rok staré fotografie?",
+ "date": "2027-01-01T11:51:47Z",
+ "modified": "2027-01-01T11:51:47Z",
+ "cover": {
+  "src": "/wp-content/uploads/2027/01/pastguess-homepage-2027-01.webp",
+  "alt": "PastGuess: úvodní stránka webu, stav k 1. 1. 2027",
+  "w": 1100,
+  "h": 688
+ },
+ "nazev": "PastGuess",
+ "cats": [
+  43
+ ],
+ "tags": [],
+ "skore": null,
+ "shrnuti": "Příjemná denní hra pro lidi, které baví historie a mapy. Bodování sedí, fotografie mají dohledatelný zdroj a účet nepotřebujete. Počítejte s angličtinou a stručnými popisky.",
+ "klady": [
+  "Denní výzva bez registrace",
+  "Bodování odpovídá zveřejněnému vzorci",
+  "U snímků je autor, licence i zdroj",
+  "Pět režimů včetně hry s přáteli"
+ ],
+ "zapory": [
+  "Jen v angličtině",
+  "Mapa bez názvů států",
+  "Popisek fotografie často málo vysvětlí",
+  "Hosté nejsou ve veřejném žebříčku"
+ ],
+ "kriteria": [],
+ "zdroj": "reserse",
+ "odkaz": "https://pastguess.com/",
+ "toc": [
+  [
+   "nase-kolo-ve-sprintu",
+   "Naše kolo ve sprintu"
+  ],
+  [
+   "jak-se-pocitaji-body",
+   "Jak se počítají body"
+  ],
+  [
+   "ceho-si-na-fotografii-vsimat",
+   "Čeho si na fotografii všímat"
+  ],
+  [
+   "ktery-rezim-zvolit",
+   "Který režim zvolit"
+  ],
+  [
+   "co-se-nam-libi-na-fotografiich",
+   "Co se nám líbí na fotografiích"
+  ],
+  [
+   "strategie-na-vyssi-skore",
+   "Strategie na vyšší skóre"
+  ],
+  [
+   "kolik-casu-zabere",
+   "Kolik času zabere"
+  ],
+  [
+   "hra-ve-dvou-u-jedne-obrazovky",
+   "Hra ve dvou u jedné obrazovky"
+  ],
+  [
+   "hodi-se-pro-deti-a-do-skoly",
+   "Hodí se pro děti a do školy?"
+  ],
+  [
+   "mapa-a-ovladani",
+   "Mapa a ovládání"
+  ],
+  [
+   "podvadeni",
+   "Podvádění"
+  ],
+  [
+   "alternativy",
+   "Alternativy"
+  ],
+  [
+   "co-nam-chybi",
+   "Co nám chybí"
+  ]
+ ],
+ "body": "<p><a href=\"https://pastguess.com/\" rel=\"nofollow noopener\" target=\"_blank\">PastGuess</a> vám ukáže starou fotografii a chce vědět, kde a kdy vznikla. Je zdarma, hraje se v prohlížeči a na denní pětici nepotřebujete účet. <strong>Zkusili jsme rychlé kolo a spletli se o 17 606 kilometrů.</strong> Přesto nás bavilo. Jediná větší překážka je angličtina.</p><p>Hráli jsme 1. 1. 2027 na počítači.</p><div class=\"tabulka\"><table><thead><tr><th>Údaj</th><th>Co web uvádí</th></tr></thead><tbody><tr><td>Princip</td><td>určete místo na mapě a rok na ose 1850 až dnes</td></tr><tr><td>Denní výzva</td><td>pět stejných fotografií pro všechny</td></tr><tr><td>Maximum</td><td>10 000 bodů za kolo, 50 000 za den</td></tr><tr><td>Režimy</td><td>denní, sprint, klasika, párty a duel</td></tr><tr><td>Cena</td><td>zdarma</td></tr><tr><td>Jazyk</td><td>angličtina</td></tr><tr><td>Zdroj snímků</td><td>Wikimedia Commons</td></tr></tbody></table></div><h2 id=\"nase-kolo-ve-sprintu\">Naše kolo ve sprintu</h2><p>Sprint dá jednu fotografii a šedesát sekund. Dostali jsme parní vlak s naloženými kládami a dřevěný dům. Tipli jsme Evropu a rok 1955. Správně byla Austrálie a rok 1923.</p><p>Za místo jsme dostali nulu, za rok 592 bodů. Přepočítali jsme to podle zveřejněného vzorce a výsledek sedí. Po odeslání hra ukázala obě místa na mapě, správný rok, autora i odkaz na původní snímek. Díky tomu se z chyby něco naučíte.</p><figure><img alt=\"PastGuess: výsledek kola s archivní fotografií vlaku, mapou a body, stav k 1. 1. 2027\" decoding=\"async\" height=\"688\" loading=\"lazy\" src=\"/wp-content/uploads/2027/01/pastguess-vysledek-2027-01.webp\" width=\"1100\"/></figure><h2 id=\"jak-se-pocitaji-body\">Jak se počítají body</h2><div class=\"tabulka\"><table><thead><tr><th>Vzdálenost</th><th>Body za místo</th><th>Chyba v roce</th><th>Body za rok</th></tr></thead><tbody><tr><td>úplná trefa</td><td>5 000</td><td>úplná trefa</td><td>5 000</td></tr><tr><td>100 km</td><td>4 678</td><td>5 let</td><td>3 583</td></tr><tr><td>500 km</td><td>3 583</td><td>10 let</td><td>2 567</td></tr><tr><td>1 000 km</td><td>2 567</td><td>20 let</td><td>1 318</td></tr><tr><td>3 000 km</td><td>677</td><td>32 let</td><td>592</td></tr></tbody></table></div><p>Hodnoty jsme spočítali ze vzorce, který má stránka <a href=\"https://pastguess.com/how-to-play\" rel=\"noopener\" target=\"_blank\">s pravidly a bodováním hry</a>. Vyplatí se odhadnout správný světadíl a desetiletí. Chyba o deset let stojí stejně bodů jako tisíc kilometrů. <strong>Když si nejste jistí ničím, dejte rok do poloviny pravděpodobného období.</strong></p><h2 id=\"ceho-si-na-fotografii-vsimat\">Čeho si na fotografii všímat</h2><ol><li>Dopravní prostředky: tvar aut, koně, trolejové vedení, tramvaje.</li><li>Oblečení: délka sukní, klobouky, uniformy.</li><li>Nápisy: jazyk, písmo a diakritika na obchodech.</li><li>Povrch ulic, lampy a dráty nad hlavami.</li><li>Rostliny a stíny: palmy, eukalypty, výška slunce.</li></ol><p>U našeho vlaku mohly pomoct dřevěný dům s plechovou střechou a stromy v pozadí. Na to jsme si vzpomněli, samozřejmě, až po odhalení výsledku.</p><h2 id=\"ktery-rezim-zvolit\">Který režim zvolit</h2><p>Začněte denní výzvou. Má pět snímků, každý den nové a pro všechny stejné, takže si výsledky můžete porovnat s rodinou. Resetuje se o půlnoci světového času, u nás v zimě v jednu hodinu ráno.</p><p>Klasika dovolí vybrat počet kol i období. Hodí se na trénink. Párty je až pro šest přátel, duel postaví dva hráče proti sobě. Veřejný žebříček ukazuje jen registrované. Kdo se přihlásí později, starší výsledek hosta do něj nedostane.</p><figure><img alt=\"PastGuess: hrací obrazovka s fotografií města, mapou a výběrem roku, stav k 1. 1. 2027\" decoding=\"async\" height=\"688\" loading=\"lazy\" src=\"/wp-content/uploads/2027/01/pastguess-hra-2027-01.webp\" width=\"1100\"/></figure><h2 id=\"co-se-nam-libi-na-fotografiich\">Co se nám líbí na fotografiích</h2><p>Hra nepoužívá „zhruba 1930“ jako přesnou odpověď. Snímek musí mít doložený rok a místo s přesností na pět kilometrů. Fotografie nejsou kolorované ani vylepšené umělou inteligencí. V době, kdy po síti kolují falešné historické záběry, je to velké plus.</p><p>Chyba v archivu se ale stát může. U výsledku jde fotografii nahlásit. Zdroj si otevřete jedním kliknutím, takže si údaj snadno ověříte.</p><h2 id=\"strategie-na-vyssi-skore\">Strategie na vyšší skóre</h2><p>Neklikejte na první nápad. Nejdřív vyřaďte kontinenty, které nepřipadají v úvahu, potom si zvolte období podle aut a oblečení. Teprve nakonec hledejte nápis nebo památku. Ve sprintu vás honí minuta, i tak ale věnujte prvních deset vteřin jen prohlížení, hlavně rohům snímku.</p><p>Tip na místo jde do odeslání přesouvat. <strong>Rok se započítá, až když ho sami vyberete</strong>, takže na něj v zápalu hledání nezapomeňte. Kdo zná místo, ale ne dobu, získá pořád až polovinu bodů.</p><h2 id=\"kolik-casu-zabere\">Kolik času zabere</h2><p>Pětice vyjde zhruba na pět až deset minut podle toho, jak dlouho přemýšlíte. Je to hezký rituál ke kávě. Hra vás netlačí do nákupů a po poslední fotografii prostě skončí. Kdo nechce skončit, má klasiku.</p><h2 id=\"hra-ve-dvou-u-jedne-obrazovky\">Hra ve dvou u jedné obrazovky</h2><p>Nemusíte nic nastavovat: jeden drží myš, druhý hádá nahlas a po každé fotografii se vystřídáte. Hádka o tom, jestli je klobouk z dvacátých, nebo třicátých let, k tomu patří.</p><h2 id=\"hodi-se-pro-deti-a-do-skoly\">Hodí se pro děti a do školy?</h2><p>Pro starší školáky ano, hlavně k dějepisu a zeměpisu. Nechte je vysvětlit, podle čeho hádají, ne jen klikat. Angličtiny je potřeba málo. Učitel by si ale měl fotografie projít předem, protože archivy zachycují i válku a dobové nápisy.</p><p>Časový limit ve sprintu může menší děti stresovat. Hrajte s nimi raději klasiku, tam je nic nehoní.</p><h2 id=\"mapa-a-ovladani\">Mapa a ovládání</h2><p>Na počítači se hraje pohodlně. Rok nastavíte posuvníkem, tlačítky po jednom a deseti letech, nebo ho napíšete. Mapa je tmavá a bez názvů států, takže malá evropská země chce přiblížení. Kdo si zeměpisem není jistý, hledá chvíli i Česko. Přepínač s názvy by pomohl začátečníkům.</p><h2 id=\"podvadeni\">Podvádění</h2><p>Správná odpověď se do prohlížeče pošle až po odeslání tipu. Zpětnému vyhledání obrázku ale hra nezabrání a přiznává to. Žebříček proto berte jako zábavu. Nehraje se o ceny ani o peníze.</p><h2 id=\"alternativy\">Alternativy</h2><p>Nejbližší příbuzný je TimeGuessr, který také hádá místo a rok. GeoGuessr pracuje s pohledy z ulic a řeší jen místo. Pokud máte raději krátké hry bez učení, podívejte se na náš přehled portálu <a href=\"/recenze-pixuvo-com/\">Pixuvo</a>. PastGuess si vyberte kvůli historii a doloženým zdrojům.</p><h2 id=\"co-nam-chybi\">Co nám chybí</h2><p>Čeština. Hra má málo textu, překlad by ji otevřel prarodičům, kteří by staré ulice poznali lépe než my. Uvítali bychom také krátký příběh ke každé fotografii. Teď po kole uvidíte jen název souboru, a ten bývá strohý. Náš vlak se jmenoval „1923 07 05 Insert 4a“.</p>",
+ "nase": true,
+ "faq": [
+  [
+   "Je PastGuess zdarma?",
+   "Ano, hraje se v prohlížeči bez placení."
+  ],
+  [
+   "Musím se registrovat?",
+   "Na denní výzvu ne. Účet potřebujete, pokud chcete být ve veřejném žebříčku."
+  ],
+  [
+   "Kolik bodů je maximum?",
+   "10 000 za kolo a 50 000 za denní pětici."
+  ],
+  [
+   "Kdy přijde nová výzva?",
+   "O půlnoci světového času. V Česku je to v zimě v jednu a v létě ve dvě ráno."
+  ],
+  [
+   "Odkud jsou fotografie?",
+   "Z Wikimedia Commons. U výsledku najdete autora, licenci a odkaz."
+  ],
+  [
+   "Kdo web provozuje?",
+   "Stejný tým jako Krátké recenze, proto hře nedáváme známku."
+  ]
+ ],
+ "zdroje": [
+  [
+   "PastGuess, úvodní stránka (1. 1. 2027)",
+   "https://pastguess.com/"
+  ],
+  [
+   "PastGuess, pravidla (1. 1. 2027)",
+   "https://pastguess.com/how-to-play"
+  ],
+  [
+   "PastGuess, zdroje fotografií (1. 1. 2027)",
+   "https://pastguess.com/sources"
+  ],
+  [
+   "TimeGuessr (1. 1. 2027)",
+   "https://timeguessr.com/"
+  ]
+ ],
+ "porovnani": [],
+ "overeno": "2027-01-01"
+}
