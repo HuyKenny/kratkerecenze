@@ -9729,5 +9729,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-fotoskoda-cz/": {
+"status": 200,
+"title": "FotoŠkoda recenze: bazar, výkup a cashback v číslech",
+"desc": "FotoŠkoda recenze: kdy se vyplatí použitý foťák, jak funguje výkup s bonusem až 20 %, cashback a půjčovna a na co si dát u bazarové záruky pozor.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-fotoskoda-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/fotoskoda-homepage-2027-01.webp",
+"h1": "FotoŠkoda recenze: bazar jednou ušetří třetinu, podruhé jen desetinu",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-superzoo-cz/": {
+"status": 200,
+"title": "Super zoo recenze: family cena, doprava a granule",
+"desc": "Super zoo recenze: kolik ušetří bezplatná family karta, kdy se vyplatí větší pytel granulí, jak vrátit krmivo, které pes nežere, a kde je levněji.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-superzoo-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/superzoo-homepage-2027-01.webp",
+"h1": "Super zoo recenze: 8 kg granulí navíc za 401 Kč a co umí family karta",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-fleurop-cz/": {
+"status": 200,
+"title": "Fleurop recenze: ceny kytic, doprava a reklamace",
+"desc": "Fleurop recenze: kolik stojí kytice i s doručením, která jede v krabici přes PPL a kterou uváže místní florista, kdy ji zrušit a jak reklamovat.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-fleurop-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/fleurop-homepage-2027-01.webp",
+"h1": "Fleurop recenze: nejlevnější kytice za 599 Kč jede poštou, ne z květinářství",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-littleangel-cz/": {
+"status": 200,
+"title": "Little Angel recenze: Outlast, velikosti a ceny",
+"desc": "Little Angel recenze: co je Outlast, jak se liší tenký a smykový úplet, kde je výprodej až 40 %, jak na velikosti a proč v lednu počítat se zdržením.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-littleangel-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/littleangel-homepage-2027-01.webp",
+"h1": "Little Angel recenze: české oblečení s Outlastem a zimní overal o tisícovku levněji",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
