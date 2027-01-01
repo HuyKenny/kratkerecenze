@@ -9185,5 +9185,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-kuponmat-cz/": {
+"status": 200,
+"title": "Kuponmat.cz recenze: test 7 slevových kódů u obchodů",
+"desc": "Kuponmat.cz recenze: sedm slevových kódů jsme porovnali s e-shopy. Kolik nabídek opravdu platí, proč má kód jen zlomek z nich a jak web používat.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-kuponmat-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/kuponmat-homepage-2027-01.webp",
+"h1": "Kuponmat.cz recenze: sedí slevové kódy s obchodem?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-kouzelnydeda-cz/": {
+"status": 200,
+"title": "Kouzelný děda recenze: test cen 10 zážitků a pobytů",
+"desc": "Kouzelný děda recenze: deset zážitků jsme porovnali s prodejci. Osm cen sedělo, dvě byly u prodejce o 20 % nižší. Kdy srovnávač použít a na co pozor.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-kouzelnydeda-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/kouzelnydeda-homepage-2027-01.webp",
+"h1": "Kouzelný děda recenze: sedí ceny zážitků u prodejců?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-testjazyka-cz/": {
+"status": 200,
+"title": "TestJazyka.cz recenze: 12 průchodů testem angličtiny",
+"desc": "TestJazyka.cz recenze: test angličtiny jsme prošli dvanáctkrát, šestkrát jen tipováním. Jak přesně určí úroveň A1 až C2 a kdy radši placená zkouška.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-testjazyka-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/testjazyka-homepage-2027-01.webp",
+"h1": "TestJazyka.cz recenze: dá se test angličtiny obelstít?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-repasovanyiphone-cz/": {
+"status": 200,
+"title": "Repasovanyiphone.cz recenze: test 13 cen iPhonů",
+"desc": "Repasovanyiphone.cz recenze: 13 cen použitých iPhonů jsme ověřili u obchodů. Deset sedělo na korunu, jeden telefon byl pryč. Co web neukáže o baterii.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-repasovanyiphone-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/repasovanyiphone-homepage-2027-01.webp",
+"h1": "Repasovanyiphone.cz recenze: 13 cen proti obchodům",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
