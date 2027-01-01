@@ -1483,7 +1483,10 @@
  "/registrace-domeny-cz-srovnani-registratoru/": {},
  "/recenze-movavi/": {},
  "/recenze-poda/": {},
- "/recenze-zlevnilo-cz/": {},
+ "/recenze-zlevnilo-cz/": {
+  "title": "Zlevnilo.cz recenze: sedí slevy, které web vybírá?",
+  "desc": "Zlevnilo.cz recenze: akce jsme porovnali s e-shopy před opravou webu a po ní. Kde se ceny pletly, co se změnilo a jak poznat dobrou slevu."
+ },
  "/recenze-expirovane-cz/": {
   "title": "Expirované.cz recenze: najdete tu volnou doménu?",
   "desc": "Expirované.cz recenze: stav domén jsme porovnali s registrem CZ.NIC a po opravě znovu. Proč „dostupná“ ještě neznamená volná a co ověřit před koupí."
