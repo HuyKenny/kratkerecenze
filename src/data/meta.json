@@ -9389,5 +9389,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-zaletet-cz/": {
+"status": 200,
+"title": "Zaletět.cz recenze: test cen letenek z Prahy",
+"desc": "Zaletět.cz recenze: devět cen letenek jsme porovnali přímo s Ryanairem. Všechny byly dražší, než web sliboval. Jak ho použít a neplatit zbytečně.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-zaletet-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/zaletet-homepage-2027-01.webp",
+"h1": "Zaletět.cz recenze: platí ceny levných letenek z Prahy?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-zlevnilo-cz/": {
+"status": 200,
+"title": "Zlevnilo.cz recenze: kontrola 17 slev u obchodů",
+"desc": "Zlevnilo.cz recenze: sedmnáct akcí jsme porovnali s e-shopy. Čtrnáct cen sedělo, jedna pneumatika stála na webu 3,2 milionu. Jak poznat dobrou slevu.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-zlevnilo-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/zlevnilo-homepage-2027-01.webp",
+"h1": "Zlevnilo.cz recenze: sedí slevy, které web vybírá?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-koupimnic-cz/": {
+"status": 200,
+"title": "KoupímNic recenze: pomůže nákup nanečisto?",
+"desc": "KoupímNic recenze: dali jsme do košíku dron za 20 490 Kč a nezaplatili nic. Jak nákup nanečisto funguje, co je v něm skutečné a komu může uškodit.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-koupimnic-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/koupimnic-homepage-2027-01.webp",
+"h1": "KoupímNic recenze: nákup nanečisto proti utrácení",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-jakyinternet-cz/": {
+"status": 200,
+"title": "JakýInternet.cz recenze: test cen internetu domů",
+"desc": "JakýInternet.cz recenze: ceny tarifů jsme porovnali s operátory a vyzkoušeli hledání podle adresy. Co web spočítá za dva roky a kterou slevu přehlédl.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-jakyinternet-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/jakyinternet-homepage-2027-01.webp",
+"h1": "JakýInternet.cz recenze: najde nejlevnější připojení?",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
