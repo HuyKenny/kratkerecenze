@@ -11,5 +11,7 @@ shots/
 src/data/komentare.local.json
 public/_redirects
 public/_headers
+/x390.png
+/x1440.png
 /dist390.png
 /dist1440.png

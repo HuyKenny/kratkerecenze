@@ -13,7 +13,7 @@ export function affiliate(url) {
 	const t = affil.obchody[host(u)];
 	return t ? t.replace('{url}', encodeURIComponent(u)) : u;
 }
-const TRACK = /ehub\.cz|go2cloud\.org|affilmaster\.com|scaletrk\.com|affiliateport\.eu|dognet\.|awin1\.com|\/click-\d+-\d+|[?&](a_box|a_aid|idp|haff|btag|ref|referral-code|sid|pid|afid|token|key)=|klient-privede-klienta|\/(referral|partner|track)\/|record\.sazka\.cz|link-pso\.xtb|\/invite\/|get\.wolt\.com|utm_medium=affiliate|q6q55khb/i;
+const TRACK = /ehub\.cz|go2cloud\.org|affilmaster\.com|scaletrk\.com|affiliateport\.eu|dognet\.|awin1\.com|\/click-\d+-\d+|[?&](cc|a_box|a_aid|idp|haff|btag|ref|referral-code|sid|pid|afid|token|key)=|klient-privede-klienta|\/(referral|partner|track)\/|record\.sazka\.cz|link-pso\.xtb|\/invite\/|get\.wolt\.com|utm_medium=affiliate|q6q55khb/i;
 const NASE = /^(spinydnes|uverko|kakapo)\.cz$|^pixuvo\.com$/;
 /** Tracking link, referral code own site, or a local pretty link (these are only ever used for partners). */
 export const jePartner = (url) => url.startsWith('/') || NASE.test(host(url)) || TRACK.test(un(url));
