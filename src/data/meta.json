@@ -9797,5 +9797,73 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-salente-cz/": {
+"status": 200,
+"title": "Salente recenze: vysavače, fritézy a ceny oprav",
+"desc": "Salente recenze: který robotický vysavač vybrat, kolik stojí výměna baterie po záruce, proč u rozbaleného zboží kontrolovat cenu a kde je levněji.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-salente-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/salente-homepage-2027-01.webp",
+"h1": "Salente recenze: rozbalená fritéza dráž než nová a kolik stojí oprava vysavače",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-dobre-knihy-cz/": {
+"status": 200,
+"title": "Dobré knihy recenze: ceny, doprava a poškozenky",
+"desc": "Dobré knihy recenze: srovnání cen bestsellerů s Megaknihami, Kosmasem a Dobrovským, skutečná hranice dopravy zdarma a knihy s vadou za 39 Kč.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-dobre-knihy-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/dobreknihy-homepage-2027-01.webp",
+"h1": "Dobré knihy recenze: tři bestsellery levněji než u konkurence a knihy za 39 Kč",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-ok-hracky-cz/": {
+"status": 200,
+"title": "OK Hračky recenze: Bruder, doprava a body",
+"desc": "OK Hračky recenze: srovnání cen hraček Bruder se Zboží.cz, kolik opravdu dostanete za věrnostní body, co stojí doprava a jak reklamovat.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-ok-hracky-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/okhracky-homepage-2027-01.webp",
+"h1": "OK Hračky recenze: Bruder skoro za nejnižší cenu, body za kombajn ale mají cenu 6 Kč",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-albi-cz/": {
+"status": 200,
+"title": "Albi recenze: ceny her, náhradní díly a vrácení",
+"desc": "Albi recenze: o kolik jsou hry Albi levnější u jiných prodejců, jak získat náhradní díly zdarma, kdo má slevu 15 % a jak vrátit dárek do 30 dnů.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-albi-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/albi-homepage-2027-01.webp",
+"h1": "Albi recenze: Karak 2 jinde o 388 Kč levněji, ztracené figurky ale pošlou zdarma",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
