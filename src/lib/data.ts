@@ -12,7 +12,7 @@ import { odkazyVTextu } from './affil.mjs';
 export type Obr = { src: string; alt: string; w: number; h: number };
 export type Kriterium = { nazev: string; hodnota: number | null; zduvodneni?: string; zdroj?: string };
 export type Clanek = { id: number; path: string; title: string; date: string; modified: string; cover: Obr | null; toc: [string, string][]; body: string };
-export type Recenze = Clanek & { slug: string; nazev: string; cats: number[]; tags: number[]; skore: number | null; shrnuti: string; klady: string[]; zapory: string[]; kriteria: Kriterium[]; zdroj: string; odkaz: string; faq?: [string, string][]; zdroje?: [string, string][]; overeno?: string; porovnani?: string[]; cta?: string };
+export type Recenze = Clanek & { slug: string; nazev: string; cats: number[]; tags: number[]; skore: number | null; shrnuti: string; klady: string[]; zapory: string[]; kriteria: Kriterium[]; zdroj: string; odkaz: string; faq?: [string, string][]; zdroje?: [string, string][]; overeno?: string; porovnani?: string[]; cta?: string; nase?: boolean };
 export type Kat = (typeof kategorieRaw)[number];
 export type Komentar = { id: number; post: number; parent: number; jmeno: string; text: string; hvezdy: number | null; ano: number; ne: number; datum: string; redakce?: number };
 
@@ -33,15 +33,17 @@ export const deti = (id: number) => kategorie.filter((k) => k.parent === id && p
 export const predci = (k: Kat): Kat[] => { const out: Kat[] = []; let p = byId.get(k.parent); while (p) { out.unshift(p); p = byId.get(p.parent); } return out; };
 const potomci = (id: number): number[] => [id, ...kategorie.filter((k) => k.parent === id).flatMap((k) => potomci(k.id))];
 const cache = new Map<number, Recenze[]>();
+/** Sites run by our own team (`nase`): described without a score, never ranked against others, listed on their own. */
+export const naseV = (id: number) => { const ids = new Set(potomci(id)); return recenze.filter((r) => r.nase && r.cats.some((c) => ids.has(c))); };
 /** Reviews of a category incl. subcategories: by score, unscored ones last (same order as the WP template and its ItemList). */
 export function zebricek(id: number): Recenze[] {
 	if (!cache.has(id)) {
 		const ids = new Set(potomci(id));
-		cache.set(id, recenze.filter((r) => r.cats.some((c) => ids.has(c))).sort((a, b) => (b.skore ?? -1) - (a.skore ?? -1) || cas(a, b)));
+		cache.set(id, recenze.filter((r) => !r.nase && r.cats.some((c) => ids.has(c))).sort((a, b) => (b.skore ?? -1) - (a.skore ?? -1) || cas(a, b)));
 	}
 	return cache.get(id)!;
 }
-export const pocetV = (id: number) => zebricek(id).length;
+export const pocetV = (id: number) => zebricek(id).length + naseV(id).length;
 export const hlavniKat = (r: Recenze) => byId.get(r.cats[0]);
 const cesta = (r: Recenze) => r.cats.map((c) => byId.get(c)?.path || '').join(' ');
 /** Things people hold in hand show a photo; brands without a logo get a letter, never a shrunken website screenshot. */
@@ -57,6 +59,7 @@ const JE_KAT = new Set(kategorie.map((k) => k.path));
 const CTA: [RegExp, string][] = [[/\/pujcky\//, 'Zobrazit podmínky půjčky'], [/\/(online-kasina|sazkova-kancelar|bonusove-portaly)\//, 'Zobrazit aktuální nabídku'], [/\/pojisteni\//, 'Spočítat cenu na webu'], [/\/finance\//, 'Podmínky a poplatky na webu'], [/\/e-shopy\//, 'Přejít do obchodu'], [/\/cestovani\//, 'Nabídka a ceny na webu'], [/\/(vpn|streamovani|tarify)\/|^\/nastroje\//, 'Aktuální ceny na webu'], [/\/seznamky\//, 'Přejít na seznamku'], [/\/hry\//, 'Přejít na hru'], [/\/audioknihy\//, 'Zobrazit audioknihu'], [/\/elektronika\/|\/zdravi\//, 'Zobrazit cenu v obchodě']];
 export const cta = (r: Recenze) => {
 	if (r.cta) return r.cta;
+	if (r.nase) return `Otevřít ${r.nazev}`;
 	if (/heureka\.cz/.test(r.odkaz)) return 'Porovnat ceny na Heurece';
 	const t = CTA.find(([re]) => re.test(cesta(r)))?.[1] ?? 'Přejít na web';
 	return /( webu?| obchodu| seznamku| hru)$/.test(t) ? (r.nazev.length <= 24 ? `${t} ${r.nazev}` : t) : t;

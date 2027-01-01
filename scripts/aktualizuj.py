@@ -39,8 +39,9 @@ for slug, s in json.load(open(sys.argv[1])).items():
         assert b.count(f'<h2 id="{h}"') == 1, (slug, h); b = b.replace(f'<h2 id="{h}"', x + f'\n<h2 id="{h}"')
     for h in re.findall(r'<h2>(.*?)</h2>', b): b = b.replace(f'<h2>{h}</h2>', f'<h2 id="{N["slug"](re.sub("<[^>]+>", "", h))}">{h}</h2>')
     r['body'] = b; r['toc'] = [[i, re.sub(r'<[^>]+>', '', t).strip()] for i, t in re.findall(r'<h2 id="([^"]+)"[^>]*>(.*?)</h2>', b, re.S)]
-    for k in ('shrnuti', 'klady', 'zapory', 'title', 'faq', 'zdroje', 'porovnani', 'overeno', 'zdroj', 'odkaz', 'skore'):
+    for k in ('shrnuti', 'klady', 'zapory', 'title', 'faq', 'zdroje', 'porovnani', 'overeno', 'zdroj', 'odkaz', 'skore', 'nase'):
         if k in s: r[k] = s[k]
+    if r.get('nase'): r['skore'] = None; r['kriteria'] = []  # our own site: no score
     kryt = [s['cover']['src']] if s.get('cover') else []
     for u in kryt + re.findall(r'<img[^>]+src="(/wp-content/[^"]+)', b):
         if u not in obr: _, obr[u] = fi['var'](u); assert 'err' not in obr[u], u

@@ -708,7 +708,9 @@
   "h1": "Silvercrest SSWR A1 recenze: robotický vysavač z Lidlu bez aplikace"
  },
  "/recenze-spinydnes-cz/": {
-  "desc": "SpinyDnes.cz: přehled free spinů, licencovaných casin a výsledků loterií. Co web umí, kde má chyby a kdo ho provozuje. 18+."
+  "desc": "Co ukazuje SpinyDnes.cz, jak staré jsou kontroly nabídek a kde si čísla odporují. Výsledky loterií, podmínky protočení a pro koho web není. 18+.",
+  "title": "SpinyDnes.cz recenze 2027: podmínky a loterie, 18+",
+  "h1": "SpinyDnes.cz recenze: jak čerstvé jsou nabídky casin"
  },
  "/recenze-star-casino/": {
   "desc": "Star Casino: za registraci 100 Kč a 100 free spinů. Povolení má jen na technickou hru, ne na živou. 18+, hazard je rizikový.",
@@ -1459,5 +1461,15 @@
  "/recenze-keramikaeshop-cz/": {},
  "/recenze-iron-aesthetics/": {},
  "/recenze-swix-cz/": {},
- "/recenze-hotovebryle/": {}
+ "/recenze-hotovebryle/": {},
+ "/recenze-kakapo-cz/": {
+  "title": "Kakapo.cz recenze: test cen zájezdů u 4 nabídek",
+  "desc": "Porovnali jsme ceny zájezdů na Kakapo.cz s cestovkami. Dvě seděly na korunu, dvě se lišily o 1 100 a 2 450 Kč. Kdy srovnávač použít a co zkontrolovat.",
+  "h1": "Kakapo.cz recenze: sedí ceny zájezdů u cestovek?"
+ },
+ "/recenze-pixuvo-com/": {
+  "title": "Pixuvo.com recenze: hry zdarma a co ohlídat u dětí",
+  "desc": "Pixuvo.com nabízí přes 54 000 her bez registrace a chatu. Reklama ale může být uvnitř her. Co nastavit před puštěním dítěte a jak v katalogu vybrat.",
+  "h1": "Pixuvo.com recenze: online hry zdarma a co ohlídat u dětí"
+ }
 }

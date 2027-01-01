@@ -14,7 +14,7 @@ const odhad = r.kriteria.some((k) => /^odhad/i.test(k.zdroj || ''));
 {jePujcka(r) && <aside class="pomoc" role="note" aria-label="Pomoc při potížích se splácením"><p><strong>Nezvládáte splácet?</strong> Zdarma a nezávisle poradí <a href="https://www.financnitisen.cz/" target="_blank" rel="noopener nofollow">Poradna při finanční tísni</a> na bezplatné lince 800 722 722. Praktický návod i mapu poraden najdete na webu <a href="https://jakprezitdluhy.cz/" target="_blank" rel="noopener nofollow">Jak přežít dluhy</a> od Člověka v tísni.</p></aside>}
 {maData && <section class:list={['verdikt', (jeHazard(r) || jePujcka(r)) && 'verdikt--klid']} data-u={uroven(r.skore)} aria-label="Hodnocení redakce">
 	<div class="verdikt__hlava">
-		<Skore n={r.skore} velke />
+		{!r.nase && <Skore n={r.skore} velke />}
 		<div><h2 id="verdikt">Verdikt</h2><p>{r.shrnuti}</p></div>
 		{nalada && <Postava n={nalada} v={104} hned />}
 		<Tlacitko r={r} m="verdikt" />
@@ -27,7 +27,7 @@ const odhad = r.kriteria.some((k) => /^odhad/i.test(k.zdroj || ''));
 		<dl>{r.kriteria.map((k) => <div data-u={uroven(k.hodnota)}><dt>{k.nazev}{/^odhad/i.test(k.zdroj || '') && <em>odhad</em>}</dt><dd><span class="pruh"><i style={`width:${(k.hodnota ?? 0) * 10}%`} /></span><b>{k.hodnota === null ? '–' : cislo(k.hodnota)}</b></dd>{k.zduvodneni && <p>{k.zduvodneni}</p>}</div>)}</dl>
 		{odhad && <p class="male">Kritéria označená „odhad“ nevyplývají z textu recenze, je to úsudek redakce. Víc na stránce <a href="/jak-hodnotime/">Jak hodnotíme</a>.</p>}
 	</details>}
-	{puvod[r.zdroj] && <p class="male verdikt__puvod">{puvod[r.zdroj]}</p>}
+	{(r.nase || puvod[r.zdroj]) && <p class="male verdikt__puvod">{r.nase ? 'Web jsme prošli a vyzkoušeli sami. Číslo mu nedáváme, protože patří nám.' : puvod[r.zdroj]}</p>}
 </section>}
 {!maData && r.odkaz && <p><Tlacitko r={r} m="verdikt" /></p>}
-<p class="male provize">Část odkazů je partnerská. Když přes ně nakoupíte, můžeme získat provizi. Cenu vám to nezvýší a hodnocení to neovlivňuje. <a href="/jak-hodnotime/">Jak hodnotíme</a></p>
+{r.nase ? <p class="male provize">{r.nazev} provozuje stejný tým jako Krátké recenze, z jeho návštěvnosti máme prospěch. <a href="/jak-hodnotime/#jak-piseme-o-vlastnich-webech">Jak píšeme o vlastních webech</a></p> : <p class="male provize">Část odkazů je partnerská. Když přes ně nakoupíte, můžeme získat provizi. Cenu vám to nezvýší a hodnocení to neovlivňuje. <a href="/jak-hodnotime/">Jak hodnotíme</a></p>}

@@ -27,7 +27,7 @@ const dalsi = recenze.filter((r) => { const z = r.zapory[0], k = r.cats[0]; if (
 const obory = [['finance', 'Finance'], ['e-shopy', 'E-shopy'], ['elektronika', 'Elektronika'], ['sluzby', 'Služby'], ['cestovani', 'Cestování'], ['zabava', 'Zábava'], ['zdravi', 'Zdraví'], ['nastroje', 'Podnikání a web']].map(([s, n]) => [s, n, kategorie.find((k) => k.slug === s && !k.parent)!.path]);
 const nejhur = recenze.filter((r) => r.skore && !jeHazard(r)).sort((a, b) => a.skore! - b.skore!).slice(0, 6);
 // Re-checked reviews. Those Google has not indexed yet go first: a homepage link is the strongest hint we can give.
-const overene = recenze.filter((r) => !jeHazard(r) && !jePujcka(r) && !!r.overeno && !sest.includes(r) && !/noindex/.test(head(r.path).robots || '')).sort((a, b) => +mimoIndex(b) - +mimoIndex(a) || (a.modified < b.modified ? 1 : -1)).slice(0, 32);
+const overene = recenze.filter((r) => !r.nase && !jeHazard(r) && !jePujcka(r) && !!r.overeno && !sest.includes(r) && !/noindex/.test(head(r.path).robots || '')).sort((a, b) => +mimoIndex(b) - +mimoIndex(a) || (a.modified < b.modified ? 1 : -1)).slice(0, 32);
 const nazor = vsechnyKomentare.filter((k) => !k.parent && !k.redakce).sort((a, b) => (a.datum < b.datum ? 1 : -1)).map((k) => ({ k, r: recenze.find((r) => r.id === k.post)! })).filter((x, i, a) => x.r && !jeHazard(x.r) && a.findIndex((y) => y.k.post === x.k.post) === i).slice(0, 4);
 ---
 <Base m={m} path="/" ld={ldHome(m.title)}>

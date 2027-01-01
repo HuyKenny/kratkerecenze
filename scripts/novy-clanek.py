@@ -15,7 +15,7 @@ def telo(raw):
     for c in r.find_all(string=lambda t: isinstance(t, Comment)): c.extract()
     for a in r.find_all('a', href=True):
         if a['href'].startswith(B): a['href'] = a['href'][len(B):] or '/'
-        if a['href'].startswith('http'): a['rel'] = 'noopener'; a['target'] = '_blank'
+        if a['href'].startswith('http'): a['rel'] = 'nofollow noopener' if 'nofollow' in (a.get('rel') or []) else 'noopener'; a['target'] = '_blank'
     for t in r.find_all('table'): t.attrs = {}; (t.parent.unwrap() if t.parent.name == 'figure' else None); t.wrap(d.new_tag('div', attrs={'class': 'tabulka'}))
     for h in r.find_all('h2'):
         i = b = slug(h.get_text()) or 'cast'; k = 2
@@ -26,6 +26,7 @@ def pevne(x):  # no line breaks inside numbers, prices and dates
     if isinstance(x, list): return [pevne(y) for y in x]
     return re.sub(r'(?<=\d) (?=\d{3}(?!\d)|Kč|€|%|eur|dn|let|hodin|měsíc)|(?<=\d\.) (?=\d)', '\xa0', x)
 def recenze(a):
+    if a.get('nase'): return {'skore': None, 'kriteria': [], 'zdroj': 'reserse', 'nase': True, **{k: pevne(a[k]) for k in ('shrnuti', 'klady', 'zapory', 'faq')}, **{k: a[k] for k in ('odkaz', 'zdroje', 'porovnani', 'overeno')}}  # our own site: no score
     import os; sys.path.insert(0, os.path.expanduser('~/ai/scripts/kratkerecenze')); from skore import celkove, KRITERIA
     N = {n: k for k, n in KRITERIA}; K = a['kriteria']; assert [k[0] for k in K] == list(N), 'criteria'
     s, d = celkove({N[k[0]]: k[1] for k in K}, len(a['zapory']), fakta_text=re.sub('<[^>]+>', ' ', a['html'])); print('score', s, d)
@@ -39,7 +40,7 @@ if __name__ == '__main__':
     now = datetime.now(timezone.utc).replace(microsecond=0)
     for n, a in enumerate(L(sys.argv[1])):
         p = f"/{a['slug']}/"; t = a.get('date') or (now - timedelta(minutes=7 * n)).strftime('%Y-%m-%dT%H:%M:%SZ'); body, toc = telo(a['html']); c = a['cover']; R = {}
-        if a.get('kriteria'): R = recenze(a); body = pevne(body)
+        if a.get('kriteria') or a.get('nase'): R = recenze(a); body = pevne(body)
         _, o = fi['var'](c['src']); assert 'err' not in o, o; D['obrazky'][c['src']] = o
         f = f"src/content/recenze/{a['slug']}.json"
         W(f, {'id': a['id'], 'path': p, 'title': a['title'], 'date': t, 'modified': t, 'cover': {**c, 'w': o['w'], 'h': o['h']}, 'nazev': a['nazev'], 'cats': a['cats'], 'tags': [], 'skore': None, 'shrnuti': '', 'klady': [], 'zapory': [], 'kriteria': [], 'zdroj': '', 'odkaz': '', 'toc': toc, 'body': body, **R}, indent=1)
