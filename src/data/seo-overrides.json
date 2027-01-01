@@ -1484,7 +1484,10 @@
  "/recenze-movavi/": {},
  "/recenze-poda/": {},
  "/recenze-zlevnilo-cz/": {},
- "/recenze-expirovane-cz/": {},
+ "/recenze-expirovane-cz/": {
+  "title": "Expirované.cz recenze: najdete tu volnou doménu?",
+  "desc": "Expirované.cz recenze: stav domén jsme porovnali s registrem CZ.NIC a po opravě znovu. Proč „dostupná“ ještě neznamená volná a co ověřit před koupí."
+ },
  "/recenze-bitiba-cz/": {},
  "/recenze-hrackarium-cz/": {},
  "/recenze-knihy-cz/": {},
