@@ -10137,5 +10137,141 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-woodisio-cz/": {
+"status": 200,
+"title": "Woodisio recenze: dětské postele a Piklerové trojúhelníky",
+"desc": "Woodisio recenze: ceny postelí z bukového masivu a Piklerových trojúhelníků, dodací lhůta až 10 týdnů, záruka 3 roky a na co myslet předem.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-woodisio-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/woodisio-homepage-2027-01.webp",
+"h1": "Woodisio recenze: dětská postel z buku od 4 940 Kč, čekat na ni ale můžete 10 týdnů",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-portal-cz/": {
+"status": 200,
+"title": "Portál recenze: ceny knih, věrnostní sleva a doprava",
+"desc": "Portál recenze: čtyři knihy v akci a mimo ni proti Zboží.cz, jak funguje věrnostní program se slevou 15 %, kolik stojí doprava a dobírka.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-portal-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/portal-homepage-2027-01.webp",
+"h1": "Portál recenze: v akci tři ze čtyř knih nejlevnější, běžná sleva 15 % už nestačí",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-zlutyobchod-cz/": {
+"status": 200,
+"title": "Žlutý obchod recenze: hygiena pro firmy, ceny a doprava",
+"desc": "Žlutý obchod recenze: srovnání cen papírových ručníků a mýdla, kolik zboží je skladem, cena dopravy a proč si hlídat typ dávkovače.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-zlutyobchod-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/zlutyobchod-homepage-2027-01.webp",
+"h1": "Žlutý obchod recenze: ručníky Merida o 178 Kč levněji, sklad si ale ověřte",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-darkoviny-cz/": {
+"status": 200,
+"title": "Dárkoviny.cz recenze: dárky, ceny a rychlost doručení",
+"desc": "Dárkoviny.cz recenze: srovnání cen dárků a lahví, kolik stojí doprava a dobírka, co se skrývá v balíčcích a proč nevěřit slevám 60 %.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-darkoviny-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/darkoviny-homepage-2027-01.webp",
+"h1": "Dárkoviny.cz recenze: vtipné drobnosti za dobrou cenu, láhve ale kupte jinde",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-erikafashion-cz/": {
+"status": 200,
+"title": "ErikaFashion recenze: velikosti, vrácení a doprava",
+"desc": "ErikaFashion recenze: proč si obchod neberete na výměnu, jak číst rozměry šatů, kolik stojí doprava a vrácení a kdy zajít do prodejny v Praze.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-erikafashion-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/erikafashion-homepage-2027-01.webp",
+"h1": "ErikaFashion recenze: šaty od českého obchodu s prodejnou, velikost vám ale nevymění",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-spime-cz/": {
+"status": 200,
+"title": "Spíme.cz recenze: matrace 1+1, 30 nocí a doprava",
+"desc": "Spíme.cz recenze: podmínky 30 nocí na vyzkoušení, skutečná cena výměny matrace, akce 1+1 a hustota pěny, doprava a montáž postele z masivu.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-spime-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/spime-homepage-2027-01.webp",
+"h1": "Spíme.cz recenze: 30 nocí na matraci zní skvěle, výměna ale stojí 600 až 1 500 Kč",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-fanstore-cz/": {
+"status": 200,
+"title": "Fanstore recenze: hokejové dresy, potisk a doprava",
+"desc": "Fanstore recenze: srovnání levného a značkového hokejového dresu, kolik stojí doprava, jak funguje potisk jménem a co z něj nejde vrátit.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-fanstore-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/fanstore-homepage-2027-01.webp",
+"h1": "Fanstore recenze: hokejový dres za 449 Kč na fandění stačí, ten s potiskem nevrátíte",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-sunshop-cz/": {
+"status": 200,
+"title": "Sunshop recenze: ceny, sklad a garance nižší ceny",
+"desc": "Sunshop recenze: prověřili jsme dostupnost 60 výrobků, ceny Petzl, Leki a Gumotex proti Zboží.cz a jak využít slib stejné ceny v Brně.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-sunshop-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/sunshop-homepage-2027-01.webp",
+"h1": "Sunshop recenze: výbava na vodu i skály, skladem ale jen 28 ze 60 věcí",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
