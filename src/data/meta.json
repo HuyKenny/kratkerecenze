@@ -9865,5 +9865,141 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-myprotein-cz/": {
+"status": 200,
+"title": "Myprotein recenze: ceny, slevy, doprava a vrácení",
+"desc": "Myprotein recenze: kolik stojí kilo proteinu v oficiálním e-shopu a jinde, jak číst věčné slevy, co stojí doprava a proč se nedá vrátit otevřený sáček.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-myprotein-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/myprotein-homepage-2027-01.webp",
+"h1": "Myprotein recenze: stejný protein je jinde o stovky levnější, slevu počítejte na kilo",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-merinoshop-cz/": {
+"status": 200,
+"title": "Merinoshop recenze: ceny trik, výměna a doprava",
+"desc": "Merinoshop recenze: srovnání cen merino trik Sensor se Zboží.cz, jak získat výměnu do 30 dnů zdarma, co stojí doprava a jak vlnu vybrat.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-merinoshop-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/merinoshop-homepage-2027-01.webp",
+"h1": "Merinoshop recenze: výměna do 30 dnů může být zdarma, ceny trik se vyplatí porovnat",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-pocitace24-cz/": {
+"status": 200,
+"title": "Počítače24 recenze: repasované notebooky a záruka",
+"desc": "Počítače24 recenze: srovnání cen repasovaných notebooků HP, co kryje záruka až 5 let, kolik smí mít baterie kapacity a které příplatky se vyplatí.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-pocitace24-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/pocitace24-homepage-2027-01.webp",
+"h1": "Počítače24 recenze: notebook od 6 516 Kč, baterie ale může mít jen polovinu kapacity",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-battery-cz/": {
+"status": 200,
+"title": "Battery.cz recenze: autobaterie, výměna a doprava",
+"desc": "Battery.cz recenze: srovnání cen autobaterií Varta a Exide, kolik stojí výměna na počkání, proč doprava zdarma neplatí pro těžké baterie a jak vybrat.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-battery-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/battery-homepage-2027-01.webp",
+"h1": "Battery.cz recenze: výměna autobaterie za 149 Kč, doprava zdarma má ale háček",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-kvalitex-cz/": {
+"status": 200,
+"title": "Kvalitex recenze: povlečení, ceny, rozměry a doprava",
+"desc": "Kvalitex recenze: ceny saténového povlečení podle rozměru, kdy se vyplatí nakoupit najednou, co stojí doprava a jak vybrat bavlnu, satén nebo flanel.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-kvalitex-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/kvalitex-homepage-2027-01.webp",
+"h1": "Kvalitex recenze: české povlečení od výrobce a kdy na něm opravdu ušetříte",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-edaxo-cz/": {
+"status": 200,
+"title": "Edaxo recenze: ceny doplňků, doprava a výprodej",
+"desc": "Edaxo recenze: srovnání cen doplňků Wenko a Atmosphera, kolik stojí doprava a dobírka, co čekat od výprodeje a jak vrátit zboží do 14 dnů.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-edaxo-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/edaxo-homepage-2027-01.webp",
+"h1": "Edaxo recenze: hezké doplňky do bytu, dobírka ale stojí 75 Kč navíc",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-najada-games/": {
+"status": 200,
+"title": "Najáda recenze: výkup karet Magic, ceny a slevy",
+"desc": "Najáda recenze: kolik zaplatí za karty Magic: The Gathering a za kolik je prodává, jak funguje kredit, věrnostní sleva a co platí pro vrácení.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-najada-games/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/najada-homepage-2027-01.webp",
+"h1": "Najáda recenze: karty vykupuje asi za 70 % ceny, s kreditem dostanete víc",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-grilovani-cz/": {
+"status": 200,
+"title": "Grilování.cz recenze: grily, udírny, ceny a doprava",
+"desc": "Grilování.cz recenze: srovnání cen udírny Bradley a teploměru Meater, jak funguje doprava grilu, kdy má prodejna otevřeno a proč nezapomenout na formulář.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-grilovani-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/grilovani-homepage-2027-01.webp",
+"h1": "Grilování.cz recenze: sleva 25 % na udírnu je běžná cena, i tak stojí obchod za návštěvu",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
