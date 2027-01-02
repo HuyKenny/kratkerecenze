@@ -10001,5 +10001,141 @@
 "WebPage",
 "WebSite"
 ]
+},
+"/recenze-fajnspanek-cz/": {
+"status": 200,
+"title": "Fajnspánek recenze: matrace, akce 1+1 a doprava",
+"desc": "Fajnspánek recenze: spočítali jsme akci 1+1 zdarma na matrace, podmínky testovacích nocí, dopravu, vrácení a jak si vybrat tuhost i výšku.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-fajnspanek-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/fajnspanek-homepage-2027-01.webp",
+"h1": "Fajnspánek recenze: matrace „1+1 zdarma“ může vyjít dráž než dva samostatné kusy",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-detskeboty-cz/": {
+"status": 200,
+"title": "Dětskéboty.cz recenze: ceny, výměna a věrnostní body",
+"desc": "Dětskéboty.cz recenze: srovnání cen zimních bot a batohů, výměna zdarma, vrácení do 30 dnů, jak změřit nohu a kdy uplatnit body za nákupy.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-detskeboty-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/detskeboty-homepage-2027-01.webp",
+"h1": "Dětskéboty.cz recenze: výměna zdarma i 30 dnů na vrácení, za jistotu si ale připlatíte",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-procamping-cz/": {
+"status": 200,
+"title": "Procamping recenze: ceny spacáků a stanů, doprava",
+"desc": "Procamping recenze: srovnání cen spacáků Outwell a stanů Coleman, kolik stojí doprava velkých věcí a jak číst komfortní teplotu spacáku.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-procamping-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/procamping-homepage-2027-01.webp",
+"h1": "Procamping recenze: spacáky Outwell o stovky levnější, slevě 50 % ale nevěřte doslova",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-tentino-cz/": {
+"status": 200,
+"title": "TENTino recenze: párty stany, ceny, záruka a doprava",
+"desc": "TENTino recenze: srovnání ocelového a hliníkového nůžkového stanu 3×3 m, co je v ceně, kolik stojí závaží a jak funguje vlastní doprava.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-tentino-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/tentino-homepage-2027-01.webp",
+"h1": "TENTino recenze: nůžkový stan od 8 287 Kč i s bočnicemi, závaží si ale kupte hned",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-nako-cz/": {
+"status": 200,
+"title": "Nako recenze: ceny nářadí, doprava a prodejna",
+"desc": "Nako recenze: srovnání cen nářadí Makita, Metabo a Narex, proč má e-shop jiné ceny než prodejna v Pardubicích, kolik stojí doprava a co vrátíte.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-nako-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/nako-homepage-2027-01.webp",
+"h1": "Nako recenze: aku nářadí za dobrou cenu, na internetu ale zaplatíte míň než na prodejně",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-ariete-cz/": {
+"status": 200,
+"title": "Ariete recenze: pec na pizzu, ceny a parní mopy",
+"desc": "Ariete recenze: kolik stojí pece na pizzu a parní mopy v oficiálním e-shopu a jinde, proč si dát pozor na bazar a co umí servis v Praze.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-ariete-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/ariete-homepage-2027-01.webp",
+"h1": "Ariete recenze: pec na pizzu je na oficiálním webu o 1 330 Kč dražší než jinde",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-barman-cz/": {
+"status": 200,
+"title": "Barman.cz recenze: shakery, sklenice a doprava",
+"desc": "Barman.cz recenze: jak vybrat shaker na domácí míchání, kolik stojí výbava pro začátečníka, proč sklo prodraží doprava a co když se rozbije.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-barman-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/barman-homepage-2027-01.webp",
+"h1": "Barman.cz recenze: shaker na doma do 530 Kč, sklenice ale prodraží váha balíku",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
+},
+"/recenze-alpik-cz/": {
+"status": 200,
+"title": "Alpík recenze: eko drogerie, bezobal a doprava",
+"desc": "Alpík recenze: srovnání cen eko drogerie Tierra Verde a Attitude, kolik stojí jedno praní, proč bezobalové zboží nejde poslat a co stojí doprava.",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"canonical": "https://kratkerecenze.cz/recenze-alpik-cz/",
+"ogimg": "https://kratkerecenze.cz/wp-content/uploads/2027/01/alpik-homepage-2027-01.webp",
+"h1": "Alpík recenze: ekologická drogerie s dopravou od 48 Kč, bezobal vám ale nepošlou",
+"ld": [
+"BlogPosting",
+"BreadcrumbList",
+"ImageObject",
+"Organization",
+"WebPage",
+"WebSite"
+]
 }
 }
